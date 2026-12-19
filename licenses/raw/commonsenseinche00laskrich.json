@@ -1,0 +1,1044 @@
+{"created":1797706080,"d1":"ia600807.us.archive.org","d2":"ia800807.us.archive.org","dir":"/19/items/commonsenseinche00laskrich","files":[{"name":"__ia_thumb.jpg","source":"original","mtime":"1655753432","size":"11743","md5":"78e1081ad5bf900da2e6b12cb6b273b7","crc32":"b5025663","sha1":"a6a0aa40635657cc9e079f94b4fffa61c8b7ccfd","format":"Item Tile","rotation":"0"},{"name":"_cloth_detection.log","source":"derivative","cloth_cover_detection_module_version":"1.2","format":"Cloth Cover Detection Log","original":"scandata.zip","mtime":"1699403893","size":"716","md5":"2df67db16d1caa90ce43a9b3f1066077","crc32":"c4d8ea96","sha1":"ff37a1c31d3d82fd000ba6dd3cdba11de1cf6019"},{"name":"commonsenseinche00laskrich.djvu","source":"derivative","format":"DjVu","original":"commonsenseinche00laskrich_djvu.xml","mtime":"1290964685","size":"4514215","md5":"a77a2cf383b7bc58c0e1374c9e8c016d","crc32":"760ac9bb","sha1":"4f3bb4adf1bd50535fe42ebdaf3a1c3c80c2b933"},{"name":"commonsenseinche00laskrich.epub","source":"derivative","original":"commonsenseinche00laskrich_abbyy.gz","mtime":"1713819604","size":"7941473","md5":"633968cecbd0bc0b19c895d613f23a56","crc32":"388262a0","sha1":"d2c6f9d1bef379c63830ae1451050df5f43cd201","format":"EPUB"},{"name":"commonsenseinche00laskrich.gif","source":"derivative","format":"Animated GIF","original":"commonsenseinche00laskrich_jp2.zip","mtime":"1290956775","size":"360996","md5":"ab5a8b5d0bcf679f51de375a026f1443","crc32":"24491151","sha1":"9199d5629d59f304a2dd222a911f48aab8ea3b28"},{"name":"commonsenseinche00laskrich.pdf","source":"derivative","format":"Text PDF","original":"commonsenseinche00laskrich_page_numbers.json","mtime":"1699403596","size":"6723153","md5":"4c97b789c71b774bce19f8b54a64df0f","crc32":"3eadfe27","sha1":"f55d702174dc92d8cb73bb5d7727ac5142a27ae0"},{"name":"commonsenseinche00laskrich_abbyy.gz","source":"derivative","format":"Abbyy GZ","original":"commonsenseinche00laskrich_jp2.zip","mtime":"1290963879","size":"1835481","md5":"a8c909c54e6796c73cd9b061289358dd","crc32":"4e39a1b6","sha1":"fb7a4c36d5155f206d3812bd54a88d8b0380fab2"},{"name":"commonsenseinche00laskrich_archive.torrent","source":"metadata","btih":"acabd048ca306782ed38ae65f0f83eff0dbb2842","mtime":"1718825166","size":"11657","md5":"95ce2d9b1548c79bf0ed4c594caefcc5","crc32":"7c4592c5","sha1":"31ea3cd0478de17f7e196c4277c4b3be355465a7","format":"Archive BitTorrent"},{"name":"commonsenseinche00laskrich_bw.pdf","source":"derivative","format":"Grayscale PDF","original":"commonsenseinche00laskrich_page_numbers.json","mtime":"1699403597","size":"5563947","md5":"30d18d5322096d5d47067921172fbc31","crc32":"902c4f5c","sha1":"1a2388d019f998ae2640408d2e41bd66cd404c17"},{"name":"commonsenseinche00laskrich_chocr.html.gz","source":"derivative","ocr_module_version":"0.0.21","ocr_converted":"abbyy-to-hocr 1.1.37","format":"chOCR","original":"commonsenseinche00laskrich_abbyy.gz","mtime":"1699403332","size":"1539877","md5":"9076df9e723c51da7d7fa847dc0042bc","crc32":"5e7166b4","sha1":"d78032fdbc6055d72b61d865e309249bd286b30d"},{"name":"commonsenseinche00laskrich_dc.xml","source":"original","format":"Dublin Core","md5":"008f07dcfa82eec85ba0ad536c46112d","mtime":"1648270142","size":"697","crc32":"d422c5d5","sha1":"3d0d5281ee6b9e64aab9c37df0ad1830f4eb91ff"},{"name":"commonsenseinche00laskrich_djvu.txt","source":"derivative","format":"DjVuTXT","original":"commonsenseinche00laskrich_djvu.xml","mtime":"1699403552","size":"136375","md5":"0367dac0c82cafa4bc4b4d7d25de44e4","crc32":"4237d527","sha1":"f98825f6ba57ddeaec896bafe9789becf45ad976"},{"name":"commonsenseinche00laskrich_djvu.xml","source":"derivative","format":"Djvu XML","original":"commonsenseinche00laskrich_hocr.html","mtime":"1699403435","size":"1896091","md5":"220da9da6a5eb7b48c489a4bf5967aa1","crc32":"33923fb9","sha1":"f3cee3a9abe42a212dd62154c79c9a79df95c2a4"},{"name":"commonsenseinche00laskrich_files.xml","source":"original","format":"Metadata","md5":"7cee70012b14799a33e1331502ae0714","summation":"md5"},{"name":"commonsenseinche00laskrich_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.2.0","hocr_char_to_word_hocr_version":"1.1.45","ocr_module_version":"0.0.21","ocr_converted":"abbyy-to-hocr 1.1.37","format":"hOCR","original":"commonsenseinche00laskrich_chocr.html.gz","mtime":"1699403417","size":"3930241","md5":"9a9b3bb3497ded35003c686e8b9fa451","crc32":"0b47355c","sha1":"4b9013d2070e3b57638bef0c33616e6e22040cdd"},{"name":"commonsenseinche00laskrich_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.15","format":"OCR Page Index","original":"commonsenseinche00laskrich_hocr.html","mtime":"1699403476","size":"1699","md5":"de4f720df4840457600f298d7b602ce8","crc32":"9d92a312","sha1":"da13ad4b1a41862b150bc43f4e0c94159ec2fb4e"},{"name":"commonsenseinche00laskrich_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.15","word_conf_0_10":"3348","word_conf_11_20":"1973","word_conf_21_30":"3138","word_conf_31_40":"2322","word_conf_41_50":"3690","word_conf_51_60":"2913","word_conf_61_70":"2343","word_conf_71_80":"1048","word_conf_81_90":"396","word_conf_91_100":"816","format":"OCR Search Text","original":"commonsenseinche00laskrich_hocr.html","mtime":"1699403495","size":"46162","md5":"4ae21cf8903b6d41517ba77ab443b4c9","crc32":"864cadc6","sha1":"99f5856fa4688392db28a6015788398e7ae927c1"},{"name":"commonsenseinche00laskrich_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"commonsenseinche00laskrich_raw_jp2.zip","mtime":"1290956722","size":"72339498","md5":"e06b7a9395d53dbad9efc5170737712a","crc32":"77bab653","sha1":"fae578d22a708ecf9ae8b7e63990639b1208b19c","filecount":"152"},{"name":"commonsenseinche00laskrich_marc.xml","source":"original","format":"MARC","md5":"e328ebe1da3a84758353fa6d55dc22e0","mtime":"1193955420","size":"2146","crc32":"b46e1d0e","sha1":"84811c7259495904c3e8164a438289cddabd69dd"},{"name":"commonsenseinche00laskrich_meta.mrc","source":"original","md5":"0dcde18c3aa0dd521077b1fd9ff266ef","format":"MARC Binary","mtime":"1193955420","size":"680","crc32":"83f139f7","sha1":"6bc2209bd651b9260f6f4019ff42c2470f6e8b92"},{"name":"commonsenseinche00laskrich_meta.sqlite","source":"original","mtime":"1464588327","size":"6144","format":"Metadata","md5":"bc9c2cdf9d2ca13422577295e3c33e1e","crc32":"d231ca8a","sha1":"109697ed7b1df2cd54631ac570aa5e4746af900f"},{"name":"commonsenseinche00laskrich_meta.xml","source":"original","format":"Metadata","mtime":"1718825154","size":"2907","md5":"ced7752a7d1ff1f6445c3430ea22f487","crc32":"7b9d50b6","sha1":"19ae64a2c7ab98ad839d822f60331e08f08e31cb"},{"name":"commonsenseinche00laskrich_metasource.xml","source":"original","format":"MARC Source","md5":"269c5e99f7627c890dc26b9797ead2d7","mtime":"1193955420","size":"421","crc32":"2d7e0fb7","sha1":"5f314b59264efb79e2e4ca3ab4aeae22c29b7e3b"},{"name":"commonsenseinche00laskrich_page_numbers.json","source":"derivative","hocr_pagenumber_module_version":"1.0.3","hocr_pagenumber_hocr_version":"1.1.54","hocr_pagenumber_confidence":"85","format":"Page Numbers JSON","original":"commonsenseinche00laskrich_hocr.html","mtime":"1699403527","size":"25032","md5":"a399a571d0b430e98cd7004c68be6646","crc32":"c812953c","sha1":"f85887698d64876225688258b89960febf299174"},{"name":"commonsenseinche00laskrich_raw_jp2.zip","source":"original","format":"Single Page Raw JP2 ZIP","md5":"454d4c60bcc84de48c8156f1cba3e7bd","mtime":"1194051126","size":"177010854","crc32":"8a5d81ad","sha1":"e797c0afafbd987bf7b42d75558492145c59bd6e","filecount":"152"},{"name":"commonsenseinche00laskrich_reviews.xml","source":"original","mtime":"1655753430","size":"930","md5":"b10c900c5a40ac84325061d8b540d819","crc32":"d98bb2a9","sha1":"db6c05ee2083c2a84cdf66db1be0b9d876081e82","format":"Metadata"},{"name":"scandata.zip","source":"original","format":"Scribe Scandata ZIP","md5":"22dbc5c55de9f5a1b4fb4ab70754aa29","mtime":"1699403893","size":"53475400","crc32":"6ac38c83","sha1":"4d2b288e36c629447a6a3cebfa9779f7e76ec640","filecount":"11"}],"files_count":27,"item_last_updated":1718825166,"item_size":337378535,"metadata":{"title":"Common sense in chess","creator":"Lasker, Emanuel, 1868-1941","subject":"Chess","publisher":"New York : J. S. Ogilivie","date":"[1910]","language":"eng","copyright-evidence-operator":"judyjordan","possible-copyright-status":"NOT_IN_COPYRIGHT","copyright-region":"US","copyright-evidence":"Evidence reported by judyjordan for item commonsenseinche00laskrich on November 1, 2007: no visible notice of copyright; exact publication date unknown.","copyright-evidence-date":"20071101221657","sponsor":"MSN","contributor":"University of California Libraries","scanningcenter":"rich","mediatype":"texts","call_number":"nrlf_ucb:GLAD-17169108","collection-library":"nrlf_ucb","identifier-bib":"GLAD-17169108","updatedate":"2007-11-01 22:17:00","updater":"judyjordan","identifier":"commonsenseinche00laskrich","uploader":"jordan@archive.org","addeddate":"2007-11-01 22:17:02","publicdate":"2007-11-01 22:17:05","imagecount":"152","ppi":"500","lcamid":"333388","rcamid":"333345","camera":"1Ds","operator":"scanner-adrian-wiemhoff@archive.org","scanner":"rich4","missingpages":"pgs. 15-18 misssing","scandate":"20071102232526","identifier-access":"http://www.archive.org/details/commonsenseinche00laskrich","identifier-ark":"ark:/13960/t0qr4rh9k","bookplateleaf":"0005","curation":"[curator]marcus@archive.org[/curator][date]20071219005308[/date][state]approved[/state]","sponsordate":"20071130","filesxml":["Wed Mar 17 6:49:39 UTC 2010","Wed Dec 23 20:10:11 UTC 2020"],"collection":["cdl","americana"],"foldoutcount":"0","repub_state":"4","backup_location":"ia903601_12","openlibrary_edition":"OL7140339M","openlibrary_work":"OL3782506W","external-identifier":"urn:oclc:record:1042544558","oclc-id":"7385288","description":["139 p. : 19 cm","\"An abstract of twelve lectures given before an audience of London chess players [during the spring of 1895]\"-Pref","First edition, London, 1896"],"ocr_module_version":"0.0.21","ocr_converted":"abbyy-to-hocr 1.1.37","page_number_confidence":"85","page_number_module_version":"1.0.3"},"page_numbers":{
+    "identifier": "commonsenseinche00laskrich",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.54",
+    "confidence": 85,
+    "pages": [
+        {
+            "leafNum": 1,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 2,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 3,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 4,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 5,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 6,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 7,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 8,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 9,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 10,
+            "confidence": 96,
+            "pageNumber": "8",
+            "pageProb": 86,
+            "wordConf": 33
+        },
+        {
+            "leafNum": 11,
+            "confidence": null,
+            "pageNumber": "9",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 12,
+            "confidence": null,
+            "pageNumber": "10",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 13,
+            "confidence": null,
+            "pageNumber": "11",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 14,
+            "confidence": 93,
+            "pageNumber": "12",
+            "pageProb": 83,
+            "wordConf": 18
+        },
+        {
+            "leafNum": 15,
+            "confidence": 91,
+            "pageNumber": "13",
+            "pageProb": 81,
+            "wordConf": 14
+        },
+        {
+            "leafNum": 16,
+            "confidence": 69,
+            "pageNumber": "14",
+            "pageProb": 59,
+            "wordConf": 3
+        },
+        {
+            "leafNum": 17,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 18,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 19,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 20,
+            "confidence": 100,
+            "pageNumber": "22",
+            "pageProb": 92,
+            "wordConf": 11
+        },
+        {
+            "leafNum": 21,
+            "confidence": null,
+            "pageNumber": "23",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 22,
+            "confidence": 90,
+            "pageNumber": "24",
+            "pageProb": 80,
+            "wordConf": 34
+        },
+        {
+            "leafNum": 23,
+            "confidence": null,
+            "pageNumber": "25",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 24,
+            "confidence": null,
+            "pageNumber": "26",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 25,
+            "confidence": 87,
+            "pageNumber": "27",
+            "pageProb": 77,
+            "wordConf": 11
+        },
+        {
+            "leafNum": 26,
+            "confidence": null,
+            "pageNumber": "28",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 27,
+            "confidence": 100,
+            "pageNumber": "29",
+            "pageProb": 92,
+            "wordConf": 88
+        },
+        {
+            "leafNum": 28,
+            "confidence": 100,
+            "pageNumber": "30",
+            "pageProb": 93,
+            "wordConf": 6
+        },
+        {
+            "leafNum": 29,
+            "confidence": 90,
+            "pageNumber": "31",
+            "pageProb": 80,
+            "wordConf": 47
+        },
+        {
+            "leafNum": 30,
+            "confidence": 100,
+            "pageNumber": "32",
+            "pageProb": 92,
+            "wordConf": 11
+        },
+        {
+            "leafNum": 31,
+            "confidence": 100,
+            "pageNumber": "33",
+            "pageProb": 92,
+            "wordConf": 9
+        },
+        {
+            "leafNum": 32,
+            "confidence": null,
+            "pageNumber": "34",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 33,
+            "confidence": null,
+            "pageNumber": "35",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 34,
+            "confidence": 65,
+            "pageNumber": "36",
+            "pageProb": 55,
+            "wordConf": 6
+        },
+        {
+            "leafNum": 35,
+            "confidence": null,
+            "pageNumber": "37",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 36,
+            "confidence": 100,
+            "pageNumber": "38",
+            "pageProb": 93,
+            "wordConf": 25
+        },
+        {
+            "leafNum": 37,
+            "confidence": null,
+            "pageNumber": "39",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 38,
+            "confidence": 100,
+            "pageNumber": "40",
+            "pageProb": 94,
+            "wordConf": 7
+        },
+        {
+            "leafNum": 39,
+            "confidence": 63,
+            "pageNumber": "41",
+            "pageProb": 53,
+            "wordConf": 7
+        },
+        {
+            "leafNum": 40,
+            "confidence": 100,
+            "pageNumber": "42",
+            "pageProb": 92,
+            "wordConf": 33
+        },
+        {
+            "leafNum": 41,
+            "confidence": null,
+            "pageNumber": "43",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 42,
+            "confidence": null,
+            "pageNumber": "44",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 43,
+            "confidence": 66,
+            "pageNumber": "45",
+            "pageProb": 56,
+            "wordConf": 2
+        },
+        {
+            "leafNum": 44,
+            "confidence": null,
+            "pageNumber": "46",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 45,
+            "confidence": 90,
+            "pageNumber": "47",
+            "pageProb": 80,
+            "wordConf": 9
+        },
+        {
+            "leafNum": 46,
+            "confidence": 64,
+            "pageNumber": "48",
+            "pageProb": 54,
+            "wordConf": 5
+        },
+        {
+            "leafNum": 47,
+            "confidence": 66,
+            "pageNumber": "49",
+            "pageProb": 56,
+            "wordConf": 0
+        },
+        {
+            "leafNum": 48,
+            "confidence": 75,
+            "pageNumber": "50",
+            "pageProb": 65,
+            "wordConf": 25
+        },
+        {
+            "leafNum": 49,
+            "confidence": null,
+            "pageNumber": "51",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 50,
+            "confidence": 60,
+            "pageNumber": "52",
+            "pageProb": 50,
+            "wordConf": 11
+        },
+        {
+            "leafNum": 51,
+            "confidence": null,
+            "pageNumber": "53",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 52,
+            "confidence": null,
+            "pageNumber": "54",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 53,
+            "confidence": 65,
+            "pageNumber": "55",
+            "pageProb": 55,
+            "wordConf": 51
+        },
+        {
+            "leafNum": 54,
+            "confidence": 69,
+            "pageNumber": "56",
+            "pageProb": 59,
+            "wordConf": 8
+        },
+        {
+            "leafNum": 55,
+            "confidence": null,
+            "pageNumber": "57",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 56,
+            "confidence": null,
+            "pageNumber": "58",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 57,
+            "confidence": 65,
+            "pageNumber": "59",
+            "pageProb": 55,
+            "wordConf": 14
+        },
+        {
+            "leafNum": 58,
+            "confidence": null,
+            "pageNumber": "60",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 59,
+            "confidence": null,
+            "pageNumber": "61",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 60,
+            "confidence": null,
+            "pageNumber": "62",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 61,
+            "confidence": 94,
+            "pageNumber": "63",
+            "pageProb": 84,
+            "wordConf": 38
+        },
+        {
+            "leafNum": 62,
+            "confidence": 63,
+            "pageNumber": "64",
+            "pageProb": 53,
+            "wordConf": 6
+        },
+        {
+            "leafNum": 63,
+            "confidence": 68,
+            "pageNumber": "65",
+            "pageProb": 58,
+            "wordConf": 22
+        },
+        {
+            "leafNum": 64,
+            "confidence": 100,
+            "pageNumber": "66",
+            "pageProb": 91,
+            "wordConf": 13
+        },
+        {
+            "leafNum": 65,
+            "confidence": 87,
+            "pageNumber": "67",
+            "pageProb": 77,
+            "wordConf": 40
+        },
+        {
+            "leafNum": 66,
+            "confidence": null,
+            "pageNumber": "68",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 67,
+            "confidence": 88,
+            "pageNumber": "69",
+            "pageProb": 78,
+            "wordConf": 11
+        },
+        {
+            "leafNum": 68,
+            "confidence": 92,
+            "pageNumber": "70",
+            "pageProb": 82,
+            "wordConf": 41
+        },
+        {
+            "leafNum": 69,
+            "confidence": 68,
+            "pageNumber": "71",
+            "pageProb": 58,
+            "wordConf": 14
+        },
+        {
+            "leafNum": 70,
+            "confidence": 89,
+            "pageNumber": "72",
+            "pageProb": 79,
+            "wordConf": 12
+        },
+        {
+            "leafNum": 71,
+            "confidence": 90,
+            "pageNumber": "73",
+            "pageProb": 80,
+            "wordConf": 1
+        },
+        {
+            "leafNum": 72,
+            "confidence": 89,
+            "pageNumber": "74",
+            "pageProb": 79,
+            "wordConf": 1
+        },
+        {
+            "leafNum": 73,
+            "confidence": 68,
+            "pageNumber": "75",
+            "pageProb": 58,
+            "wordConf": 54
+        },
+        {
+            "leafNum": 74,
+            "confidence": 100,
+            "pageNumber": "76",
+            "pageProb": 91,
+            "wordConf": 9
+        },
+        {
+            "leafNum": 75,
+            "confidence": 93,
+            "pageNumber": "77",
+            "pageProb": 83,
+            "wordConf": 10
+        },
+        {
+            "leafNum": 76,
+            "confidence": 86,
+            "pageNumber": "78",
+            "pageProb": 76,
+            "wordConf": 15
+        },
+        {
+            "leafNum": 77,
+            "confidence": 69,
+            "pageNumber": "79",
+            "pageProb": 59,
+            "wordConf": 42
+        },
+        {
+            "leafNum": 78,
+            "confidence": 66,
+            "pageNumber": "80",
+            "pageProb": 56,
+            "wordConf": 15
+        },
+        {
+            "leafNum": 79,
+            "confidence": 69,
+            "pageNumber": "81",
+            "pageProb": 59,
+            "wordConf": 35
+        },
+        {
+            "leafNum": 80,
+            "confidence": 100,
+            "pageNumber": "82",
+            "pageProb": 92,
+            "wordConf": 62
+        },
+        {
+            "leafNum": 81,
+            "confidence": 90,
+            "pageNumber": "83",
+            "pageProb": 80,
+            "wordConf": 27
+        },
+        {
+            "leafNum": 82,
+            "confidence": 100,
+            "pageNumber": "84",
+            "pageProb": 92,
+            "wordConf": 2
+        },
+        {
+            "leafNum": 83,
+            "confidence": null,
+            "pageNumber": "85",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 84,
+            "confidence": 65,
+            "pageNumber": "86",
+            "pageProb": 55,
+            "wordConf": 37
+        },
+        {
+            "leafNum": 85,
+            "confidence": 90,
+            "pageNumber": "87",
+            "pageProb": 80,
+            "wordConf": 11
+        },
+        {
+            "leafNum": 86,
+            "confidence": null,
+            "pageNumber": "88",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 87,
+            "confidence": 100,
+            "pageNumber": "89",
+            "pageProb": 93,
+            "wordConf": 51
+        },
+        {
+            "leafNum": 88,
+            "confidence": null,
+            "pageNumber": "90",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 89,
+            "confidence": 68,
+            "pageNumber": "91",
+            "pageProb": 58,
+            "wordConf": 72
+        },
+        {
+            "leafNum": 90,
+            "confidence": 100,
+            "pageNumber": "92",
+            "pageProb": 91,
+            "wordConf": 0
+        },
+        {
+            "leafNum": 91,
+            "confidence": null,
+            "pageNumber": "93",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 92,
+            "confidence": 63,
+            "pageNumber": "94",
+            "pageProb": 53,
+            "wordConf": 1
+        },
+        {
+            "leafNum": 93,
+            "confidence": null,
+            "pageNumber": "95",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 94,
+            "confidence": 66,
+            "pageNumber": "96",
+            "pageProb": 56,
+            "wordConf": 9
+        },
+        {
+            "leafNum": 95,
+            "confidence": 93,
+            "pageNumber": "97",
+            "pageProb": 83,
+            "wordConf": 6
+        },
+        {
+            "leafNum": 96,
+            "confidence": null,
+            "pageNumber": "98",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 97,
+            "confidence": 100,
+            "pageNumber": "99",
+            "pageProb": 92,
+            "wordConf": 100
+        },
+        {
+            "leafNum": 98,
+            "confidence": 89,
+            "pageNumber": "100",
+            "pageProb": 79,
+            "wordConf": 94
+        },
+        {
+            "leafNum": 99,
+            "confidence": 82,
+            "pageNumber": "101",
+            "pageProb": 72,
+            "wordConf": 22
+        },
+        {
+            "leafNum": 100,
+            "confidence": 89,
+            "pageNumber": "102",
+            "pageProb": 79,
+            "wordConf": 57
+        },
+        {
+            "leafNum": 101,
+            "confidence": 98,
+            "pageNumber": "103",
+            "pageProb": 88,
+            "wordConf": 15
+        },
+        {
+            "leafNum": 102,
+            "confidence": null,
+            "pageNumber": "104",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 103,
+            "confidence": null,
+            "pageNumber": "105",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 104,
+            "confidence": 84,
+            "pageNumber": "106",
+            "pageProb": 74,
+            "wordConf": 26
+        },
+        {
+            "leafNum": 105,
+            "confidence": 68,
+            "pageNumber": "107",
+            "pageProb": 58,
+            "wordConf": 48
+        },
+        {
+            "leafNum": 106,
+            "confidence": 78,
+            "pageNumber": "108",
+            "pageProb": 68,
+            "wordConf": 40
+        },
+        {
+            "leafNum": 107,
+            "confidence": 91,
+            "pageNumber": "109",
+            "pageProb": 81,
+            "wordConf": 0
+        },
+        {
+            "leafNum": 108,
+            "confidence": null,
+            "pageNumber": "110",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 109,
+            "confidence": null,
+            "pageNumber": "111",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 110,
+            "confidence": null,
+            "pageNumber": "112",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 111,
+            "confidence": 64,
+            "pageNumber": "113",
+            "pageProb": 54,
+            "wordConf": 19
+        },
+        {
+            "leafNum": 112,
+            "confidence": null,
+            "pageNumber": "114",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 113,
+            "confidence": null,
+            "pageNumber": "115",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 114,
+            "confidence": null,
+            "pageNumber": "116",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 115,
+            "confidence": 65,
+            "pageNumber": "117",
+            "pageProb": 55,
+            "wordConf": 17
+        },
+        {
+            "leafNum": 116,
+            "confidence": 63,
+            "pageNumber": "118",
+            "pageProb": 53,
+            "wordConf": 26
+        },
+        {
+            "leafNum": 117,
+            "confidence": 62,
+            "pageNumber": "119",
+            "pageProb": 52,
+            "wordConf": 75
+        },
+        {
+            "leafNum": 118,
+            "confidence": 100,
+            "pageNumber": "120",
+            "pageProb": 93,
+            "wordConf": 66
+        },
+        {
+            "leafNum": 119,
+            "confidence": 100,
+            "pageNumber": "121",
+            "pageProb": 91,
+            "wordConf": 36
+        },
+        {
+            "leafNum": 120,
+            "confidence": 85,
+            "pageNumber": "122",
+            "pageProb": 75,
+            "wordConf": 37
+        },
+        {
+            "leafNum": 121,
+            "confidence": 100,
+            "pageNumber": "123",
+            "pageProb": 92,
+            "wordConf": 52
+        },
+        {
+            "leafNum": 122,
+            "confidence": 82,
+            "pageNumber": "124",
+            "pageProb": 72,
+            "wordConf": 12
+        },
+        {
+            "leafNum": 123,
+            "confidence": 90,
+            "pageNumber": "125",
+            "pageProb": 80,
+            "wordConf": 44
+        },
+        {
+            "leafNum": 124,
+            "confidence": null,
+            "pageNumber": "126",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 125,
+            "confidence": 100,
+            "pageNumber": "127",
+            "pageProb": 92,
+            "wordConf": 70
+        },
+        {
+            "leafNum": 126,
+            "confidence": null,
+            "pageNumber": "128",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 127,
+            "confidence": null,
+            "pageNumber": "129",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 128,
+            "confidence": null,
+            "pageNumber": "130",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 129,
+            "confidence": null,
+            "pageNumber": "131",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 130,
+            "confidence": null,
+            "pageNumber": "132",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 131,
+            "confidence": 100,
+            "pageNumber": "133",
+            "pageProb": 90,
+            "wordConf": 32
+        },
+        {
+            "leafNum": 132,
+            "confidence": null,
+            "pageNumber": "134",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 133,
+            "confidence": null,
+            "pageNumber": "135",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 134,
+            "confidence": 100,
+            "pageNumber": "136",
+            "pageProb": 92,
+            "wordConf": 51
+        },
+        {
+            "leafNum": 135,
+            "confidence": 100,
+            "pageNumber": "137",
+            "pageProb": 92,
+            "wordConf": 32
+        },
+        {
+            "leafNum": 136,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 137,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 138,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 139,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 140,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 141,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 142,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 143,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 144,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 145,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 146,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 147,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 148,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        }
+    ]
+},"reviews":[{"reviewtitle":"Incomplete!","reviewbody":"p. 15-18 are missing (at least).  This affects the end of lecture 1 and the beginning of lecture; it also affects Lasker's 'rules' for opening moves.\n\nAt the very least, those four pages (and any others) should be prominently indicated by appropriate targets for missing pages (there is an ISO standard that can be used ISO 7000, see symbol 81 for 'missing page(s)'), and the lacuna should be documented in the description of the book.\n\n\n","stars":"1","reviewer":"A Thulin","reviewdate":"2022-06-20 19:30:25","createdate":"2022-06-20 19:30:25","reviewer_itemname":"@a_thulin"}],"server":"ia800807.us.archive.org","uniq":1504777777,"workable_servers":["ia800807.us.archive.org","ia600807.us.archive.org"]}
