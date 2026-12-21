@@ -10,9 +10,9 @@
 [Rating "833"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/L8xuA2wo#51"]
-[Solution "g2g3 d6g3"]
-[SolutionSAN "g3 Qxg3#"]
-[FEN "7k/ppp3pp/3q1n2/5Q2/8/3Nr2P/PPP3PK/RN3B1R w - - 8 26"]
+[Solution "d6g3"]
+[SolutionSAN "Qxg3#"]
+[FEN "7k/ppp3pp/3q1n2/5Q2/8/3Nr1PP/PPP4K/RN3B1R b - - 0 26"]
 [SetUp "1"]
 
-26. g3 Qxg3# *
+26... Qxg3# *

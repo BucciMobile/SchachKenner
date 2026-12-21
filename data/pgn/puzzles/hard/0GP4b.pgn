@@ -10,9 +10,9 @@
 [Rating "1936"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/qIvr3LfH#89"]
-[Solution "c3e1 f4f3 g2f3 f7f3"]
-[SolutionSAN "Qe1 f3 gxf3 Rxf3"]
-[FEN "8/4prkp/8/3P2p1/3P1p2/2Q1n3/6PP/7K w - - 1 45"]
+[Solution "f4f3 g2f3 f7f3"]
+[SolutionSAN "f3 gxf3 Rxf3"]
+[FEN "8/4prkp/8/3P2p1/3P1p2/4n3/6PP/4Q2K b - - 2 45"]
 [SetUp "1"]
 
-45. Qe1 f3 46. gxf3 Rxf3 *
+45... f3 46. gxf3 Rxf3 *

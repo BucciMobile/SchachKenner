@@ -10,9 +10,9 @@
 [Rating "1646"]
 [Themes "master mate mateIn2 middlegame queensideAttack short"]
 [GameUrl "https://lichess.org/game/v5szTz0w/black#46"]
-[Solution "d8e8 a7a8 c8d7 a8e8"]
-[SolutionSAN "Rxe8 Qa8+ Kd7 Qxe8#"]
-[FEN "2krR3/Qpp2pp1/3b4/1Pn4q/2Pp3n/P5B1/3N1P1P/4R1K1 b - - 8 23"]
+[Solution "a7a8 c8d7 a8e8"]
+[SolutionSAN "Qa8+ Kd7 Qxe8#"]
+[FEN "2k1r3/Qpp2pp1/3b4/1Pn4q/2Pp3n/P5B1/3N1P1P/4R1K1 w - - 0 24"]
 [SetUp "1"]
 
-23... Rxe8 24. Qa8+ Kd7 25. Qxe8# *
+24. Qa8+ Kd7 25. Qxe8# *

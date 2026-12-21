@@ -10,9 +10,9 @@
 [Rating "2038"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/l9vJlF2a/black#22"]
-[Solution "f8e7 e2e7 e8e7 c3d5 e7d6 d5b6"]
-[SolutionSAN "Be7 Qxe7+ Kxe7 Nxd5+ Kd6 Nxb6"]
-[FEN "r3kb1r/1p1b1pp1/pq3p1p/3p4/3P4/2N2N2/PPP1QPPP/R3K2R b KQkq - 1 11"]
+[Solution "e2e7 e8e7 c3d5 e7d6 d5b6"]
+[SolutionSAN "Qxe7+ Kxe7 Nxd5+ Kd6 Nxb6"]
+[FEN "r3k2r/1p1bbpp1/pq3p1p/3p4/3P4/2N2N2/PPP1QPPP/R3K2R w KQkq - 2 12"]
 [SetUp "1"]
 
-11... Be7 12. Qxe7+ Kxe7 13. Nxd5+ Kd6 14. Nxb6 *
+12. Qxe7+ Kxe7 13. Nxd5+ Kd6 14. Nxb6 *

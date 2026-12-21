@@ -10,9 +10,9 @@
 [Rating "950"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/QNVILkwd/black#56"]
-[Solution "g8h7 c7g7"]
-[SolutionSAN "Kh7 Rxg7#"]
-[FEN "r2r2k1/2R3p1/5pNp/p4N2/Pn2P3/7P/1P4P1/6K1 b - - 3 28"]
+[Solution "c7g7"]
+[SolutionSAN "Rxg7#"]
+[FEN "r2r4/2R3pk/5pNp/p4N2/Pn2P3/7P/1P4P1/6K1 w - - 4 29"]
 [SetUp "1"]
 
-28... Kh7 29. Rxg7# *
+29. Rxg7# *

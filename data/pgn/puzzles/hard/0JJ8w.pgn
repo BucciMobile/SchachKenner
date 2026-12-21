@@ -10,9 +10,9 @@
 [Rating "2515"]
 [Themes "crushing defensiveMove endgame hangingPiece rookEndgame short"]
 [GameUrl "https://lichess.org/game/P0RKvdEJ#91"]
-[Solution "c7c2 d3c2 e5e6 c2d3"]
-[SolutionSAN "Rxc2 Kxc2 e6 Kd3"]
-[FEN "8/2R5/1p6/4PK2/Pr3P2/3k4/2p5/8 w - - 0 46"]
+[Solution "d3c2 e5e6 c2d3"]
+[SolutionSAN "Kxc2 e6 Kd3"]
+[FEN "8/8/1p6/4PK2/Pr3P2/3k4/2R5/8 b - - 0 46"]
 [SetUp "1"]
 
-46. Rxc2 Kxc2 47. e6 Kd3 *
+46... Kxc2 47. e6 Kd3 *

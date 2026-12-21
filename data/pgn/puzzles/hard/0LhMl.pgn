@@ -10,9 +10,9 @@
 [Rating "2442"]
 [Themes "crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/6GPtfPU4#101"]
-[Solution "g5h6 d5d4 g4g3 d4a4 a5a4 b5a4"]
-[SolutionSAN "gxh6 Rd4+ Kg3 Ra4 Rxa4 bxa4"]
-[FEN "8/8/2p3k1/Rp1r2Pp/6KP/5P2/8/8 w - h6 0 51"]
+[Solution "d5d4 g4g3 d4a4 a5a4 b5a4"]
+[SolutionSAN "Rd4+ Kg3 Ra4 Rxa4 bxa4"]
+[FEN "8/8/2p3kP/Rp1r4/6KP/5P2/8/8 b - - 0 51"]
 [SetUp "1"]
 
-51. gxh6 Rd4+ 52. Kg3 Ra4 53. Rxa4 bxa4 *
+51... Rd4+ 52. Kg3 Ra4 53. Rxa4 bxa4 *

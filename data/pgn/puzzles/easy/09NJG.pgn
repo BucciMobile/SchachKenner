@@ -10,9 +10,9 @@
 [Rating "851"]
 [Themes "endgame mate mateIn2 queensideAttack short"]
 [GameUrl "https://lichess.org/game/z0E6FQO2#59"]
-[Solution "d1d2 f2f1 d2d1 f1d1"]
-[SolutionSAN "Rd2 Rf1+ Rd1 Rxd1#"]
-[FEN "1k6/1p4pQ/p3p3/3pP1P1/q1pP3P/P1P5/1P3r2/2KR4 w - - 0 30"]
+[Solution "f2f1 d2d1 f1d1"]
+[SolutionSAN "Rf1+ Rd1 Rxd1#"]
+[FEN "1k6/1p4pQ/p3p3/3pP1P1/q1pP3P/P1P5/1P1R1r2/2K5 b - - 1 30"]
 [SetUp "1"]
 
-30. Rd2 Rf1+ 31. Rd1 Rxd1# *
+30... Rf1+ 31. Rd1 Rxd1# *

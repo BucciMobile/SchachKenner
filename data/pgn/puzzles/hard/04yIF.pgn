@@ -10,9 +10,9 @@
 [Rating "2102"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/isy0PKcC/black#30"]
-[Solution "h8h2 h1h2 c7h2 b3b7 a8b8 b7c6"]
-[SolutionSAN "Rxh2 Rxh2 Qxh2 Qxb7 Rb8 Qxc6+"]
-[FEN "r3k2r/ppq2pp1/2p1pnp1/2P5/3P4/1Q3B2/PP3PPP/R3K2R b KQkq - 4 15"]
+[Solution "h1h2 c7h2 b3b7 a8b8 b7c6"]
+[SolutionSAN "Rxh2 Qxh2 Qxb7 Rb8 Qxc6+"]
+[FEN "r3k3/ppq2pp1/2p1pnp1/2P5/3P4/1Q3B2/PP3PPr/R3K2R w KQq - 0 16"]
 [SetUp "1"]
 
-15... Rxh2 16. Rxh2 Qxh2 17. Qxb7 Rb8 18. Qxc6+ *
+16. Rxh2 Qxh2 17. Qxb7 Rb8 18. Qxc6+ *

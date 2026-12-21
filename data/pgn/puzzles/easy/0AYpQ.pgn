@@ -10,9 +10,9 @@
 [Rating "954"]
 [Themes "backRankMate endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/IENcfiIU/black#50"]
-[Solution "g8h8 f7f8 e8f8 f1f8"]
-[SolutionSAN "Kh8 Qf8+ Rxf8 Rxf8#"]
-[FEN "3br1k1/5Qpp/4p3/1qppP3/p2P4/2B5/PP4PP/5R1K b - - 1 25"]
+[Solution "f7f8 e8f8 f1f8"]
+[SolutionSAN "Qf8+ Rxf8 Rxf8#"]
+[FEN "3br2k/5Qpp/4p3/1qppP3/p2P4/2B5/PP4PP/5R1K w - - 2 26"]
 [SetUp "1"]
 
-25... Kh8 26. Qf8+ Rxf8 27. Rxf8# *
+26. Qf8+ Rxf8 27. Rxf8# *

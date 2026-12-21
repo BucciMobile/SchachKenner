@@ -10,9 +10,9 @@
 [Rating "1224"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/nwgr1ghv#85"]
-[Solution "h1g1 a5a4"]
-[SolutionSAN "Rg1 a4#"]
-[FEN "4R3/kp6/2p5/pq5P/1P2Qp2/PKP3p1/5rP1/7R w - - 3 43"]
+[Solution "a5a4"]
+[SolutionSAN "a4#"]
+[FEN "4R3/kp6/2p5/pq5P/1P2Qp2/PKP3p1/5rP1/6R1 b - - 4 43"]
 [SetUp "1"]
 
-43. Rg1 a4# *
+43... a4# *

@@ -10,9 +10,9 @@
 [Rating "992"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/pdALIQ1y/black#114"]
-[Solution "e2e7 a8h8 e7h7 h8h7"]
-[SolutionSAN "Re7 Rh8+ Rh7 Rxh7#"]
-[FEN "R7/1p6/2p5/2P5/p2P1Bp1/6Pk/4r3/3b1K2 b - - 5 57"]
+[Solution "a8h8 e7h7 h8h7"]
+[SolutionSAN "Rh8+ Rh7 Rxh7#"]
+[FEN "R7/1p2r3/2p5/2P5/p2P1Bp1/6Pk/8/3b1K2 w - - 6 58"]
 [SetUp "1"]
 
-57... Re7 58. Rh8+ Rh7 59. Rxh7# *
+58. Rh8+ Rh7 59. Rxh7# *

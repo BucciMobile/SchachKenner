@@ -10,9 +10,9 @@
 [Rating "2058"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/7heZU6RL/black#92"]
-[Solution "d7c7 d4b5 c7c6 b5d6 b4b3 a2b3"]
-[SolutionSAN "Kc7 Nb5+ Kc6 Nxd6 b3 axb3"]
-[FEN "8/3k2p1/3b1p2/5P2/1p1NKP2/8/P7/8 b - - 9 46"]
+[Solution "d4b5 c7c6 b5d6 b4b3 a2b3"]
+[SolutionSAN "Nb5+ Kc6 Nxd6 b3 axb3"]
+[FEN "8/2k3p1/3b1p2/5P2/1p1NKP2/8/P7/8 w - - 10 47"]
 [SetUp "1"]
 
-46... Kc7 47. Nb5+ Kc6 48. Nxd6 b3 49. axb3 *
+47. Nb5+ Kc6 48. Nxd6 b3 49. axb3 *

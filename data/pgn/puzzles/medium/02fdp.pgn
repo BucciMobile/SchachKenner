@@ -10,9 +10,9 @@
 [Rating "1252"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/bl7tBVxz#51"]
-[Solution "h1e1 d4a1 d1d2 a1e1"]
-[SolutionSAN "Re1 Qa1+ Kd2 Qxe1#"]
-[FEN "4r2k/p1p3p1/Q6p/8/3q4/3B4/P1P2PPP/3K3R w - - 0 26"]
+[Solution "d4a1 d1d2 a1e1"]
+[SolutionSAN "Qa1+ Kd2 Qxe1#"]
+[FEN "4r2k/p1p3p1/Q6p/8/3q4/3B4/P1P2PPP/3KR3 b - - 1 26"]
 [SetUp "1"]
 
-26. Re1 Qa1+ 27. Kd2 Qxe1# *
+26... Qa1+ 27. Kd2 Qxe1# *

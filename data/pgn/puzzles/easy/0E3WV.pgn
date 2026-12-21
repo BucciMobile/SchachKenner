@@ -10,9 +10,9 @@
 [Rating "1016"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/rGh8kLAF/black#100"]
-[Solution "h2d2 f6h6"]
-[SolutionSAN "Rxd2 Rh6#"]
-[FEN "4r2k/1pb5/p4R2/P2p1p2/3P4/2P2K2/1P1B3r/6R1 b - - 5 50"]
+[Solution "f6h6"]
+[SolutionSAN "Rh6#"]
+[FEN "4r2k/1pb5/p4R2/P2p1p2/3P4/2P2K2/1P1r4/6R1 w - - 0 51"]
 [SetUp "1"]
 
-50... Rxd2 51. Rh6# *
+51. Rh6# *

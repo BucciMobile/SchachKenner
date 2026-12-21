@@ -10,9 +10,9 @@
 [Rating "863"]
 [Themes "epauletteMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/wRadFOYi/black#30"]
-[Solution "f8e7 h8g7"]
-[SolutionSAN "Ke7 Qxg7#"]
-[FEN "rnbqrk1Q/ppp3p1/3bp3/6N1/3P4/2P5/P1PB1PPP/R3K2R b KQ - 6 15"]
+[Solution "h8g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "rnbqr2Q/ppp1k1p1/3bp3/6N1/3P4/2P5/P1PB1PPP/R3K2R w KQ - 7 16"]
 [SetUp "1"]
 
-15... Ke7 16. Qxg7# *
+16. Qxg7# *

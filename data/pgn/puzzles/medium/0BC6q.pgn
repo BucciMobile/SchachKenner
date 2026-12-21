@@ -10,9 +10,9 @@
 [Rating "1281"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/rOhP39Fe#63"]
-[Solution "c2c4 a3c1 e2e1 c1e1"]
-[SolutionSAN "c4 Qc1+ Re1 Qxe1#"]
-[FEN "1r4k1/p4p2/2p3p1/7p/3p4/qP1P3Q/P1P1RPPP/6K1 w - - 1 32"]
+[Solution "a3c1 e2e1 c1e1"]
+[SolutionSAN "Qc1+ Re1 Qxe1#"]
+[FEN "1r4k1/p4p2/2p3p1/7p/2Pp4/qP1P3Q/P3RPPP/6K1 b - c3 0 32"]
 [SetUp "1"]
 
-32. c4 Qc1+ 33. Re1 Qxe1# *
+32... Qc1+ 33. Re1 Qxe1# *

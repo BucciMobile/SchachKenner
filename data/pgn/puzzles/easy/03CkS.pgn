@@ -10,9 +10,9 @@
 [Rating "573"]
 [Themes "advantage kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/wahxkABn/black#46"]
-[Solution "f4g3 f3f6 f8f6 f2f6"]
-[SolutionSAN "fxg3 Qxf6+ Rxf6 Rxf6"]
-[FEN "r4r1k/2p5/p2p1q1p/1p1Pp1p1/4Pp2/PB1P1QPb/1PP2R2/4R1K1 b - - 1 23"]
+[Solution "f3f6 f8f6 f2f6"]
+[SolutionSAN "Qxf6+ Rxf6 Rxf6"]
+[FEN "r4r1k/2p5/p2p1q1p/1p1Pp1p1/4P3/PB1P1Qpb/1PP2R2/4R1K1 w - - 0 24"]
 [SetUp "1"]
 
-23... fxg3 24. Qxf6+ Rxf6 25. Rxf6 *
+24. Qxf6+ Rxf6 25. Rxf6 *

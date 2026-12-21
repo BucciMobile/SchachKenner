@@ -10,9 +10,9 @@
 [Rating "1052"]
 [Themes "endgame intermezzo mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/X0cQzF3t#39"]
-[Solution "g2f3 d8g5 g1h1 d5f3"]
-[SolutionSAN "gxf3 Qg5+ Kh1 Bxf3#"]
-[FEN "3q1rk1/2p2ppp/8/1P1b4/8/4Pn2/1P1Q1PPP/3R1RK1 w - - 2 20"]
+[Solution "d8g5 g1h1 d5f3"]
+[SolutionSAN "Qg5+ Kh1 Bxf3#"]
+[FEN "3q1rk1/2p2ppp/8/1P1b4/8/4PP2/1P1Q1P1P/3R1RK1 b - - 0 20"]
 [SetUp "1"]
 
-20. gxf3 Qg5+ 21. Kh1 Bxf3# *
+20... Qg5+ 21. Kh1 Bxf3# *

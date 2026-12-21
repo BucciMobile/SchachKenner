@@ -10,9 +10,9 @@
 [Rating "1559"]
 [Themes "advantage opening short"]
 [GameUrl "https://lichess.org/game/yvG6xyc8/black#16"]
-[Solution "c5f2 f1f2 g4f2 h3f2"]
-[SolutionSAN "Bxf2+ Rxf2 Nxf2 Nxf2"]
-[FEN "rnb1k2r/ppp2pp1/3p3p/2bPp3/2P1P1nq/3B3N/PP1N1PPP/R1BQ1RK1 b kq - 1 8"]
+[Solution "f1f2 g4f2 h3f2"]
+[SolutionSAN "Rxf2 Nxf2 Nxf2"]
+[FEN "rnb1k2r/ppp2pp1/3p3p/3Pp3/2P1P1nq/3B3N/PP1N1bPP/R1BQ1RK1 w kq - 0 9"]
 [SetUp "1"]
 
-8... Bxf2+ 9. Rxf2 Nxf2 10. Nxf2 *
+9. Rxf2 Nxf2 10. Nxf2 *

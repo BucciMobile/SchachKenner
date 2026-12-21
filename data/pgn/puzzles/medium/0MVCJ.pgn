@@ -10,9 +10,9 @@
 [Rating "1231"]
 [Themes "mate mateIn1 middlegame oneMove operaMate"]
 [GameUrl "https://lichess.org/game/faegvGcQ/black#50"]
-[Solution "e2c1 h7h8"]
-[SolutionSAN "Nxc1 Rh8#"]
-[FEN "r5k1/ppp4R/6p1/5bN1/2r5/8/PB2nKPP/2R5 b - - 5 25"]
+[Solution "h7h8"]
+[SolutionSAN "Rh8#"]
+[FEN "r5k1/ppp4R/6p1/5bN1/2r5/8/PB3KPP/2n5 w - - 0 26"]
 [SetUp "1"]
 
-25... Nxc1 26. Rh8# *
+26. Rh8# *

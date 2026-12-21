@@ -10,9 +10,9 @@
 [Rating "2250"]
 [Themes "crushing endgame knightEndgame short"]
 [GameUrl "https://lichess.org/game/RT1lQPL7#69"]
-[Solution "f3e4 f7f5 e4d3 c2d4"]
-[SolutionSAN "Ke4 f5+ Kd3 Nxd4"]
-[FEN "8/pp3p2/2p1k3/4N1p1/2PP4/P4K1P/1Pn5/8 w - - 1 35"]
+[Solution "f7f5 e4d3 c2d4"]
+[SolutionSAN "f5+ Kd3 Nxd4"]
+[FEN "8/pp3p2/2p1k3/4N1p1/2PPK3/P6P/1Pn5/8 b - - 2 35"]
 [SetUp "1"]
 
-35. Ke4 f5+ 36. Kd3 Nxd4 *
+35... f5+ 36. Kd3 Nxd4 *

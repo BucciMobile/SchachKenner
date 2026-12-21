@@ -10,9 +10,9 @@
 [Rating "656"]
 [Themes "endgame mate mateIn2 operaMate short"]
 [GameUrl "https://lichess.org/game/hS2HoOQQ#71"]
-[Solution "h7h6 e8e1 g1h2 e1h1"]
-[SolutionSAN "Rh6 Re1+ Kh2 Rh1#"]
-[FEN "4r3/pB5R/1kP5/3b4/8/1P4P1/P2P1P2/6K1 w - - 3 36"]
+[Solution "e8e1 g1h2 e1h1"]
+[SolutionSAN "Re1+ Kh2 Rh1#"]
+[FEN "4r3/pB6/1kP4R/3b4/8/1P4P1/P2P1P2/6K1 b - - 4 36"]
 [SetUp "1"]
 
-36. Rh6 Re1+ 37. Kh2 Rh1# *
+36... Re1+ 37. Kh2 Rh1# *

@@ -10,9 +10,9 @@
 [Rating "1250"]
 [Themes "endgame mate mateIn2 operaMate short"]
 [GameUrl "https://lichess.org/game/tBBaKL5q#81"]
-[Solution "g2h1 f2f1 h1g2 f1g1"]
-[SolutionSAN "Kh1 Rf1+ Kg2 Rg1#"]
-[FEN "1R2R3/p7/1p1k3p/1Pb5/P5p1/6P1/5rKP/8 w - - 6 41"]
+[Solution "f2f1 h1g2 f1g1"]
+[SolutionSAN "Rf1+ Kg2 Rg1#"]
+[FEN "1R2R3/p7/1p1k3p/1Pb5/P5p1/6P1/5r1P/7K b - - 7 41"]
 [SetUp "1"]
 
-41. Kh1 Rf1+ 42. Kg2 Rg1# *
+41... Rf1+ 42. Kg2 Rg1# *

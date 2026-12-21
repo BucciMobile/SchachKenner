@@ -10,9 +10,9 @@
 [Rating "1655"]
 [Themes "crushing defensiveMove endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/eZisuRFY/black#74"]
-[Solution "c4b3 h4h5 g6h5 f4f5"]
-[SolutionSAN "Kb3 h5 gxh5 f5"]
-[FEN "8/8/6pp/8/p1k1KP1P/P7/8/8 b - - 0 37"]
+[Solution "h4h5 g6h5 f4f5"]
+[SolutionSAN "h5 gxh5 f5"]
+[FEN "8/8/6pp/8/p3KP1P/Pk6/8/8 w - - 1 38"]
 [SetUp "1"]
 
-37... Kb3 38. h5 gxh5 39. f5 *
+38. h5 gxh5 39. f5 *

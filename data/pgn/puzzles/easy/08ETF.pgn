@@ -10,9 +10,9 @@
 [Rating "1022"]
 [Themes "advantage discoveredAttack discoveredCheck endgame short"]
 [GameUrl "https://lichess.org/game/xz36K3Tu/black#58"]
-[Solution "d4d3 f3e2 f7e7 e2d3"]
-[SolutionSAN "Rd3+ Ke2+ Ke7 Kxd3"]
-[FEN "8/1pp2kpp/3n2p1/p7/P1Pr2P1/1P3K1P/8/5R2 b - - 5 29"]
+[Solution "f3e2 f7e7 e2d3"]
+[SolutionSAN "Ke2+ Ke7 Kxd3"]
+[FEN "8/1pp2kpp/3n2p1/p7/P1P3P1/1P1r1K1P/8/5R2 w - - 6 30"]
 [SetUp "1"]
 
-29... Rd3+ 30. Ke2+ Ke7 31. Kxd3 *
+30. Ke2+ Ke7 31. Kxd3 *

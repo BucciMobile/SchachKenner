@@ -10,9 +10,9 @@
 [Rating "782"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/cfezKTks/black#46"]
-[Solution "g5h5 d7g7"]
-[SolutionSAN "Qh5 Qxg7#"]
-[FEN "r7/pp1Q2pk/2p4p/2Pp1rq1/4p3/1P2PbP1/PB3P1P/2R2RK1 b - - 10 23"]
+[Solution "d7g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "r7/pp1Q2pk/2p4p/2Pp1r1q/4p3/1P2PbP1/PB3P1P/2R2RK1 w - - 11 24"]
 [SetUp "1"]
 
-23... Qh5 24. Qxg7# *
+24. Qxg7# *

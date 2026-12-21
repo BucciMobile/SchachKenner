@@ -10,9 +10,9 @@
 [Rating "1057"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/Kb1LLNRB/black#26"]
-[Solution "d5e4 d1d5 c8e6 d5c5"]
-[SolutionSAN "dxe4 Qd5+ Be6 Qxc5"]
-[FEN "r1b2rk1/p1p3pp/5q2/2bp4/4B3/8/PP3PPP/RNBQ1RK1 b - - 0 13"]
+[Solution "d1d5 c8e6 d5c5"]
+[SolutionSAN "Qd5+ Be6 Qxc5"]
+[FEN "r1b2rk1/p1p3pp/5q2/2b5/4p3/8/PP3PPP/RNBQ1RK1 w - - 0 14"]
 [SetUp "1"]
 
-13... dxe4 14. Qd5+ Be6 15. Qxc5 *
+14. Qd5+ Be6 15. Qxc5 *

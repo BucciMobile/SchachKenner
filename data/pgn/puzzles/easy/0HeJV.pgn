@@ -10,9 +10,9 @@
 [Rating "944"]
 [Themes "hangingPiece kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/v2wGlVmr/black#44"]
-[Solution "e3f4 e1e8"]
-[SolutionSAN "Qxf4 Rxe8#"]
-[FEN "4r1k1/ppp2pp1/7p/8/5NbP/2PBq1r1/PPQ4K/R3R3 b - - 1 22"]
+[Solution "e1e8"]
+[SolutionSAN "Rxe8#"]
+[FEN "4r1k1/ppp2pp1/7p/8/5qbP/2PB2r1/PPQ4K/R3R3 w - - 0 23"]
 [SetUp "1"]
 
-22... Qxf4 23. Rxe8# *
+23. Rxe8# *

@@ -10,9 +10,9 @@
 [Rating "1280"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/nAzoeM6I/black#28"]
-[Solution "g8e7 e2b5 e8f8 e5d7"]
-[SolutionSAN "Ne7 Qb5+ Kf8 Nd7+"]
-[FEN "r3k1nr/pp3ppp/n3pq2/4Nb2/8/b1N2B2/P1PPQP1P/R3K2R b KQkq - 3 14"]
+[Solution "e2b5 e8f8 e5d7"]
+[SolutionSAN "Qb5+ Kf8 Nd7+"]
+[FEN "r3k2r/pp2nppp/n3pq2/4Nb2/8/b1N2B2/P1PPQP1P/R3K2R w KQkq - 4 15"]
 [SetUp "1"]
 
-14... Ne7 15. Qb5+ Kf8 16. Nd7+ *
+15. Qb5+ Kf8 16. Nd7+ *

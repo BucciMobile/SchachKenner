@@ -10,9 +10,9 @@
 [Rating "2203"]
 [Themes "advancedPawn crushing endgame promotion rookEndgame veryLong"]
 [GameUrl "https://lichess.org/game/wT3kRKDi/black#142"]
-[Solution "b6c6 f5f6 g7h8 f6f7 c6g6 g5f5 h8h7 f7f8q"]
-[SolutionSAN "Rc6 f6+ Kh8 f7 Rxg6+ Kf5 Kxh7 f8=Q"]
-[FEN "8/6kP/1r4P1/5PK1/8/8/8/8 b - - 0 71"]
+[Solution "f5f6 g7h8 f6f7 c6g6 g5f5 h8h7 f7f8q"]
+[SolutionSAN "f6+ Kh8 f7 Rxg6+ Kf5 Kxh7 f8=Q"]
+[FEN "8/6kP/2r3P1/5PK1/8/8/8/8 w - - 1 72"]
 [SetUp "1"]
 
-71... Rc6 72. f6+ Kh8 73. f7 Rxg6+ 74. Kf5 Kxh7 75. f8=Q *
+72. f6+ Kh8 73. f7 Rxg6+ 74. Kf5 Kxh7 75. f8=Q *

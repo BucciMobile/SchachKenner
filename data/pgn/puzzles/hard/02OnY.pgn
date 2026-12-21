@@ -10,9 +10,9 @@
 [Rating "1949"]
 [Themes "advancedPawn crushing endgame veryLong"]
 [GameUrl "https://lichess.org/game/AO2PzZEl/black#66"]
-[Solution "c8c5 b4c5 b8b1 e7e8 g7f8 c5c6 b1c1 c6c7"]
-[SolutionSAN "Rxc5 bxc5 Rxb1 Re8+ Bf8 c6 Rc1 c7"]
-[FEN "1rr3k1/4Rpbp/6p1/2P1p3/PPP5/5PP1/5PK1/1R6 b - - 0 33"]
+[Solution "b4c5 b8b1 e7e8 g7f8 c5c6 b1c1 c6c7"]
+[SolutionSAN "bxc5 Rxb1 Re8+ Bf8 c6 Rc1 c7"]
+[FEN "1r4k1/4Rpbp/6p1/2r1p3/PPP5/5PP1/5PK1/1R6 w - - 0 34"]
 [SetUp "1"]
 
-33... Rxc5 34. bxc5 Rxb1 35. Re8+ Bf8 36. c6 Rc1 37. c7 *
+34. bxc5 Rxb1 35. Re8+ Bf8 36. c6 Rc1 37. c7 *

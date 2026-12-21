@@ -10,9 +10,9 @@
 [Rating "1685"]
 [Themes "mate mateIn2 middlegame pin short"]
 [GameUrl "https://lichess.org/game/ro2tni1X/black#42"]
-[Solution "d4e6 f4d6 e6c5 a1a4"]
-[SolutionSAN "Nxe6 Bd6+ Nc5 Ra4#"]
-[FEN "r5nr/1p4pp/p3Rp2/8/1kPn1B2/1P6/1K1N1bPP/R7 b - - 3 21"]
+[Solution "f4d6 e6c5 a1a4"]
+[SolutionSAN "Bd6+ Nc5 Ra4#"]
+[FEN "r5nr/1p4pp/p3np2/8/1kP2B2/1P6/1K1N1bPP/R7 w - - 0 22"]
 [SetUp "1"]
 
-21... Nxe6 22. Bd6+ Nc5 23. Ra4# *
+22. Bd6+ Nc5 23. Ra4# *

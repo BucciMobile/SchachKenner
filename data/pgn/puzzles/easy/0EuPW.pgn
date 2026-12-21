@@ -10,9 +10,9 @@
 [Rating "1093"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/j9S9NSwD/black#78"]
-[Solution "g8g3 h5e8"]
-[SolutionSAN "Rxg3 Qe8#"]
-[FEN "2k3r1/ppp5/q3b3/P3pp1Q/8/3P2P1/1PPN2P1/R5K1 b - - 0 39"]
+[Solution "h5e8"]
+[SolutionSAN "Qe8#"]
+[FEN "2k5/ppp5/q3b3/P3pp1Q/8/3P2r1/1PPN2P1/R5K1 w - - 0 40"]
 [SetUp "1"]
 
-39... Rxg3 40. Qe8# *
+40. Qe8# *

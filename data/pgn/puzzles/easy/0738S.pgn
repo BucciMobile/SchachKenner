@@ -10,9 +10,9 @@
 [Rating "975"]
 [Themes "mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/BTx88m26/black#28"]
-[Solution "c8b8 c2c7"]
-[SolutionSAN "Kb8 Qxc7#"]
-[FEN "2kr3r/nppbqpp1/pN2pn1p/8/3P4/P2BPNP1/1PQ2PP1/2R1K2R b K - 3 14"]
+[Solution "c2c7"]
+[SolutionSAN "Qxc7#"]
+[FEN "1k1r3r/nppbqpp1/pN2pn1p/8/3P4/P2BPNP1/1PQ2PP1/2R1K2R w K - 4 15"]
 [SetUp "1"]
 
-14... Kb8 15. Qxc7# *
+15. Qxc7# *

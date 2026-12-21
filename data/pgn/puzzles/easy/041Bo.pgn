@@ -10,9 +10,9 @@
 [Rating "455"]
 [Themes "endgame hangingPiece master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/sD8w0FYB#65"]
-[Solution "f3d1 b1d1"]
-[SolutionSAN "Bd1 Rxd1#"]
-[FEN "8/3b3p/3p2pQ/8/2P2P2/3P1Bk1/P6p/1r5K w - - 1 33"]
+[Solution "b1d1"]
+[SolutionSAN "Rxd1#"]
+[FEN "8/3b3p/3p2pQ/8/2P2P2/3P2k1/P6p/1r1B3K b - - 2 33"]
 [SetUp "1"]
 
-33. Bd1 Rxd1# *
+33... Rxd1# *

@@ -10,9 +10,9 @@
 [Rating "1618"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/wYAZ9YAd/black#106"]
-[Solution "e2b2 f3f1"]
-[SolutionSAN "Rb2 Rf1#"]
-[FEN "8/p7/8/8/8/1P1KpR2/4r3/3k4 b - - 5 53"]
+[Solution "f3f1"]
+[SolutionSAN "Rf1#"]
+[FEN "8/p7/8/8/8/1P1KpR2/1r6/3k4 w - - 6 54"]
 [SetUp "1"]
 
-53... Rb2 54. Rf1# *
+54. Rf1# *

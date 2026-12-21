@@ -10,9 +10,9 @@
 [Rating "1400"]
 [Themes "crushing defensiveMove endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/QSR3D2PB#99"]
-[Solution "e4e3 e5e3 f2e3 g6f5"]
-[SolutionSAN "Re3 Rxe3 fxe3 Kf5"]
-[FEN "8/8/5pk1/4r2p/4R1pP/6P1/5PK1/8 w - - 2 50"]
+[Solution "e5e3 f2e3 g6f5"]
+[SolutionSAN "Rxe3 fxe3 Kf5"]
+[FEN "8/8/5pk1/4r2p/6pP/4R1P1/5PK1/8 b - - 3 50"]
 [SetUp "1"]
 
-50. Re3 Rxe3 51. fxe3 Kf5 *
+50... Rxe3 51. fxe3 Kf5 *

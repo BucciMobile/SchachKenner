@@ -10,9 +10,9 @@
 [Rating "1871"]
 [Themes "endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/Z1XenqfS/black#76"]
-[Solution "b6b8 h8f8 e7f8 c8e6"]
-[SolutionSAN "Rb8 Rf8+ Qxf8 Qe6#"]
-[FEN "2Q4R/4qkp1/1r6/1r1p1Pp1/2pPp3/2P1B3/1P6/5K2 b - - 4 38"]
+[Solution "h8f8 e7f8 c8e6"]
+[SolutionSAN "Rf8+ Qxf8 Qe6#"]
+[FEN "1rQ4R/4qkp1/8/1r1p1Pp1/2pPp3/2P1B3/1P6/5K2 w - - 5 39"]
 [SetUp "1"]
 
-38... Rb8 39. Rf8+ Qxf8 40. Qe6# *
+39. Rf8+ Qxf8 40. Qe6# *

@@ -10,9 +10,9 @@
 [Rating "990"]
 [Themes "advantage kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/AnDKGXt8/black#36"]
-[Solution "d8d6 e1e8 a8e8 h5e8"]
-[SolutionSAN "Qd6 Rxe8+ Rxe8 Qxe8+"]
-[FEN "r2qr1k1/p1p3pp/1p6/3n3Q/5P2/1P1P4/1PP3PP/4RRK1 b - - 5 18"]
+[Solution "e1e8 a8e8 h5e8"]
+[SolutionSAN "Rxe8+ Rxe8 Qxe8+"]
+[FEN "r3r1k1/p1p3pp/1p1q4/3n3Q/5P2/1P1P4/1PP3PP/4RRK1 w - - 6 19"]
 [SetUp "1"]
 
-18... Qd6 19. Rxe8+ Rxe8 20. Qxe8+ *
+19. Rxe8+ Rxe8 20. Qxe8+ *

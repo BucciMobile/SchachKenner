@@ -10,9 +10,9 @@
 [Rating "909"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/el3j64I3/black#54"]
-[Solution "h7g8 h3h8"]
-[SolutionSAN "Kg8 Qh8#"]
-[FEN "r4r2/pp3Npk/2b1pR2/3q4/3P4/1P5Q/PB4PP/6K1 b - - 1 27"]
+[Solution "h3h8"]
+[SolutionSAN "Qh8#"]
+[FEN "r4rk1/pp3Np1/2b1pR2/3q4/3P4/1P5Q/PB4PP/6K1 w - - 2 28"]
 [SetUp "1"]
 
-27... Kg8 28. Qh8# *
+28. Qh8# *

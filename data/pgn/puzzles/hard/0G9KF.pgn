@@ -10,9 +10,9 @@
 [Rating "1768"]
 [Themes "advancedPawn crushing enPassant endgame master short trappedPiece"]
 [GameUrl "https://lichess.org/game/dA5IHBvs/black#78"]
-[Solution "b7b5 c5b6 a7c7 b6c7"]
-[SolutionSAN "b5 cxb6 Raxc7 bxc7"]
-[FEN "2r5/rpP2pkp/p2K2p1/2P1P3/8/4P3/6BP/8 b - - 2 39"]
+[Solution "c5b6 a7c7 b6c7"]
+[SolutionSAN "cxb6 Raxc7 bxc7"]
+[FEN "2r5/r1P2pkp/p2K2p1/1pP1P3/8/4P3/6BP/8 w - b6 0 40"]
 [SetUp "1"]
 
-39... b5 40. cxb6 Raxc7 41. bxc7 *
+40. cxb6 Raxc7 41. bxc7 *

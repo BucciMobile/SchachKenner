@@ -10,9 +10,9 @@
 [Rating "714"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/DA5KxGNN/black#76"]
-[Solution "a7a5 h5e8"]
-[SolutionSAN "a5 Qe8#"]
-[FEN "7k/p5p1/1p5b/5B1Q/1P3q1p/7P/5PP1/7K b - - 0 38"]
+[Solution "h5e8"]
+[SolutionSAN "Qe8#"]
+[FEN "7k/6p1/1p5b/p4B1Q/1P3q1p/7P/5PP1/7K w - - 0 39"]
 [SetUp "1"]
 
-38... a5 39. Qe8# *
+39. Qe8# *

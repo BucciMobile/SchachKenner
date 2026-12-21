@@ -10,9 +10,9 @@
 [Rating "1642"]
 [Themes "crushing kingsideAttack middlegame pin short"]
 [GameUrl "https://lichess.org/game/F5mGO08s/black#42"]
-[Solution "e8e4 g4g6 g8h8 g6h6"]
-[SolutionSAN "Re4 Qxg6+ Kh8 Qxh6+"]
-[FEN "r2qr1k1/pb3p2/1p4pp/2p5/2B3Q1/8/PPP1NPPP/R5K1 b - - 1 21"]
+[Solution "g4g6 g8h8 g6h6"]
+[SolutionSAN "Qxg6+ Kh8 Qxh6+"]
+[FEN "r2q2k1/pb3p2/1p4pp/2p5/2B1r1Q1/8/PPP1NPPP/R5K1 w - - 2 22"]
 [SetUp "1"]
 
-21... Re4 22. Qxg6+ Kh8 23. Qxh6+ *
+22. Qxg6+ Kh8 23. Qxh6+ *

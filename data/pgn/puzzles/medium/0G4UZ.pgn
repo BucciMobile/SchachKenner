@@ -10,9 +10,9 @@
 [Rating "1482"]
 [Themes "endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/rxRLSEfE/black#132"]
-[Solution "h7h6 e1h1 e3h3 h1h3"]
-[SolutionSAN "Kxh6 Rh1+ Rh3 Rxh3#"]
-[FEN "8/7k/5KPP/8/8/4r3/4p3/4R3 b - - 0 66"]
+[Solution "e1h1 e3h3 h1h3"]
+[SolutionSAN "Rh1+ Rh3 Rxh3#"]
+[FEN "8/8/5KPk/8/8/4r3/4p3/4R3 w - - 0 67"]
 [SetUp "1"]
 
-66... Kxh6 67. Rh1+ Rh3 68. Rxh3# *
+67. Rh1+ Rh3 68. Rxh3# *

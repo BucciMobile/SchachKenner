@@ -10,9 +10,9 @@
 [Rating "1250"]
 [Themes "advantage discoveredAttack endgame master short"]
 [GameUrl "https://lichess.org/game/fat2mJbh#65"]
-[Solution "d2e3 f6d4 e3d4 g6c6"]
-[SolutionSAN "Ke3 Bxd4+ Kxd4 Rxc6"]
-[FEN "8/p3k1p1/2R2br1/1p6/2pP1B2/2P3P1/PP1K4/8 w - - 0 33"]
+[Solution "f6d4 e3d4 g6c6"]
+[SolutionSAN "Bxd4+ Kxd4 Rxc6"]
+[FEN "8/p3k1p1/2R2br1/1p6/2pP1B2/2P1K1P1/PP6/8 b - - 1 33"]
 [SetUp "1"]
 
-33. Ke3 Bxd4+ 34. Kxd4 Rxc6 *
+33... Bxd4+ 34. Kxd4 Rxc6 *

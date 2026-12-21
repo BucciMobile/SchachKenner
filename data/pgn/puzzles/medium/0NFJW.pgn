@@ -10,9 +10,9 @@
 [Rating "1471"]
 [Themes "advantage opening pin short trappedPiece"]
 [GameUrl "https://lichess.org/game/STf4dTlv/black#22"]
-[Solution "c6d5 b3d5 g8f6 d5a8"]
-[SolutionSAN "cxd5 Qxd5 Nf6 Qxa8"]
-[FEN "rn2kbnr/p3qpp1/2pp3p/1p1Bp3/4P3/1Q1P3P/PPP2PP1/RNB2RK1 b kq - 1 11"]
+[Solution "b3d5 g8f6 d5a8"]
+[SolutionSAN "Qxd5 Nf6 Qxa8"]
+[FEN "rn2kbnr/p3qpp1/3p3p/1p1pp3/4P3/1Q1P3P/PPP2PP1/RNB2RK1 w kq - 0 12"]
 [SetUp "1"]
 
-11... cxd5 12. Qxd5 Nf6 13. Qxa8 *
+12. Qxd5 Nf6 13. Qxa8 *

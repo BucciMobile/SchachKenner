@@ -10,9 +10,9 @@
 [Rating "1651"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/QAXf07n7#41"]
-[Solution "f3e3 d6c5 h4f2 c5e3"]
-[SolutionSAN "Re3 Bc5 Bf2 Bxe3"]
-[FEN "r5k1/p1p3pp/2pb4/3p4/6bB/3B1R2/PnP1N3/R5K1 w - - 4 21"]
+[Solution "d6c5 h4f2 c5e3"]
+[SolutionSAN "Bc5 Bf2 Bxe3"]
+[FEN "r5k1/p1p3pp/2pb4/3p4/6bB/3BR3/PnP1N3/R5K1 b - - 5 21"]
 [SetUp "1"]
 
-21. Re3 Bc5 22. Bf2 Bxe3 *
+21... Bc5 22. Bf2 Bxe3 *

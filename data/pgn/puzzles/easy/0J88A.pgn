@@ -10,9 +10,9 @@
 [Rating "1149"]
 [Themes "advancedPawn crushing endgame long pawnEndgame quietMove"]
 [GameUrl "https://lichess.org/game/hToFqx2I/black#84"]
-[Solution "e4f3 d4d5 f3e4 d5d6 e4e5 d6d7"]
-[SolutionSAN "Kf3 d5 Ke4 d6 Ke5 d7"]
-[FEN "8/5p1p/5P2/p5p1/2pPk1P1/P2pP2P/3K4/8 b - - 2 42"]
+[Solution "d4d5 f3e4 d5d6 e4e5 d6d7"]
+[SolutionSAN "d5 Ke4 d6 Ke5 d7"]
+[FEN "8/5p1p/5P2/p5p1/2pP2P1/P2pPk1P/3K4/8 w - - 3 43"]
 [SetUp "1"]
 
-42... Kf3 43. d5 Ke4 44. d6 Ke5 45. d7 *
+43. d5 Ke4 44. d6 Ke5 45. d7 *

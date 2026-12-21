@@ -10,9 +10,9 @@
 [Rating "2071"]
 [Themes "advantage attraction endgame pin skewer veryLong"]
 [GameUrl "https://lichess.org/game/duGekynV/black#58"]
-[Solution "e7d6 f6f4 d6c5 f4c4 c5c4 f1f4 c4c3 d1c1 c3b2 c1c8"]
-[SolutionSAN "Kd6 Qf4+ Kc5 Qxc4+ Kxc4 Rf4+ Kxc3 Rc1+ Kb2 Rxc8"]
-[FEN "2r5/pp2k2p/4pQp1/8/2q5/2Pr2P1/P6P/3R1RK1 b - - 8 29"]
+[Solution "f6f4 d6c5 f4c4 c5c4 f1f4 c4c3 d1c1 c3b2 c1c8"]
+[SolutionSAN "Qf4+ Kc5 Qxc4+ Kxc4 Rf4+ Kxc3 Rc1+ Kb2 Rxc8"]
+[FEN "2r5/pp5p/3kpQp1/8/2q5/2Pr2P1/P6P/3R1RK1 w - - 9 30"]
 [SetUp "1"]
 
-29... Kd6 30. Qf4+ Kc5 31. Qxc4+ Kxc4 32. Rf4+ Kxc3 33. Rc1+ Kb2 34. Rxc8 *
+30. Qf4+ Kc5 31. Qxc4+ Kxc4 32. Rf4+ Kxc3 33. Rc1+ Kb2 34. Rxc8 *

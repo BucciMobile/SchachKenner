@@ -10,9 +10,9 @@
 [Rating "2601"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/Rk9dPdoT#27"]
-[Solution "d1d6 f6e4 d6c7 h8g8"]
-[SolutionSAN "Qxd6 Ne4 Qc7 Rg8+"]
-[FEN "q3k2r/p2n1p2/3pbn2/2p4p/7P/8/PPP1PP2/RNBQ1RK1 w k - 1 14"]
+[Solution "f6e4 d6c7 h8g8"]
+[SolutionSAN "Ne4 Qc7 Rg8+"]
+[FEN "q3k2r/p2n1p2/3Qbn2/2p4p/7P/8/PPP1PP2/RNB2RK1 b k - 0 14"]
 [SetUp "1"]
 
-14. Qxd6 Ne4 15. Qc7 Rg8+ *
+14... Ne4 15. Qc7 Rg8+ *

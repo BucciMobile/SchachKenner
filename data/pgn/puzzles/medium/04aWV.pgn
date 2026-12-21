@@ -10,9 +10,9 @@
 [Rating "1338"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/zlHdb50j#55"]
-[Solution "a6d6 d4e5 g3f3 e5d6"]
-[SolutionSAN "Rd6 Be5+ Kf3 Bxd6"]
-[FEN "5rk1/5ppp/R7/3N4/1P1bP3/3P2KP/1r4P1/3R4 w - - 3 28"]
+[Solution "d4e5 g3f3 e5d6"]
+[SolutionSAN "Be5+ Kf3 Bxd6"]
+[FEN "5rk1/5ppp/3R4/3N4/1P1bP3/3P2KP/1r4P1/3R4 b - - 4 28"]
 [SetUp "1"]
 
-28. Rd6 Be5+ 29. Kf3 Bxd6 *
+28... Be5+ 29. Kf3 Bxd6 *

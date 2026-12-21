@@ -10,9 +10,9 @@
 [Rating "1073"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/Mqb8JSDF/black#46"]
-[Solution "f7f6 g5h7 f8g7 e1e7"]
-[SolutionSAN "f6 Nxh7+ Kg7 Re7+"]
-[FEN "5k2/pp3p1p/1n4p1/5bN1/8/1BP4P/Pr3PP1/4R1K1 b - - 3 23"]
+[Solution "g5h7 f8g7 e1e7"]
+[SolutionSAN "Nxh7+ Kg7 Re7+"]
+[FEN "5k2/pp5p/1n3pp1/5bN1/8/1BP4P/Pr3PP1/4R1K1 w - - 0 24"]
 [SetUp "1"]
 
-23... f6 24. Nxh7+ Kg7 25. Re7+ *
+24. Nxh7+ Kg7 25. Re7+ *

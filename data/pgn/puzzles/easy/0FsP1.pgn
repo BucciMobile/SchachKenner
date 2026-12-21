@@ -10,9 +10,9 @@
 [Rating "1119"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/h3LIpdLf#83"]
-[Solution "e5f5 e7b7 f4f3 b7f3"]
-[SolutionSAN "Rxf5 Qb7+ Qf3 Qxf3+"]
-[FEN "3r4/4q2k/p3Pr2/1p2Rp1p/1P3Q2/P1P5/7P/6RK w - - 4 42"]
+[Solution "e7b7 f4f3 b7f3"]
+[SolutionSAN "Qb7+ Qf3 Qxf3+"]
+[FEN "3r4/4q2k/p3Pr2/1p3R1p/1P3Q2/P1P5/7P/6RK b - - 0 42"]
 [SetUp "1"]
 
-42. Rxf5 Qb7+ 43. Qf3 Qxf3+ *
+42... Qb7+ 43. Qf3 Qxf3+ *

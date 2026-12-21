@@ -10,9 +10,9 @@
 [Rating "968"]
 [Themes "dovetailMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/LGxLtRYJ/black#102"]
-[Solution "b6c6 b8b5"]
-[SolutionSAN "Kc6 Qb5#"]
-[FEN "1Q6/2p1r3/1k1p4/p5P1/Pb6/1KP1r3/8/8 b - - 4 51"]
+[Solution "b8b5"]
+[SolutionSAN "Qb5#"]
+[FEN "1Q6/2p1r3/2kp4/p5P1/Pb6/1KP1r3/8/8 w - - 5 52"]
 [SetUp "1"]
 
-51... Kc6 52. Qb5# *
+52. Qb5# *

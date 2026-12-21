@@ -10,9 +10,9 @@
 [Rating "2276"]
 [Themes "crushing endgame quietMove short"]
 [GameUrl "https://lichess.org/game/Av9qTkEn/black#82"]
-[Solution "d6e5 h4h5 f6h6 g3g6"]
-[SolutionSAN "Ke5 h5 Rh6 Rg6"]
-[FEN "6r1/6P1/3k1r2/p2p1P2/Pp5P/3B2R1/2P5/2K5 b - - 0 41"]
+[Solution "h4h5 f6h6 g3g6"]
+[SolutionSAN "h5 Rh6 Rg6"]
+[FEN "6r1/6P1/5r2/p2pkP2/Pp5P/3B2R1/2P5/2K5 w - - 1 42"]
 [SetUp "1"]
 
-41... Ke5 42. h5 Rh6 43. Rg6 *
+42. h5 Rh6 43. Rg6 *

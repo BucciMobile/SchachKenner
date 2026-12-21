@@ -10,9 +10,9 @@
 [Rating "1229"]
 [Themes "endgame exposedKing long mate mateIn3"]
 [GameUrl "https://lichess.org/game/7A59W11E/black#54"]
-[Solution "c7c8 b8d6 d8e8 c1e1 c4e2 e1e2"]
-[SolutionSAN "Rc8 Qxd6+ Ke8 Re1+ Qe2 Rxe2#"]
-[FEN "1Q1k3r/2r2ppp/3p4/3P4/2q5/P1P5/7P/K1R5 b - - 4 27"]
+[Solution "b8d6 d8e8 c1e1 c4e2 e1e2"]
+[SolutionSAN "Qxd6+ Ke8 Re1+ Qe2 Rxe2#"]
+[FEN "1Qrk3r/5ppp/3p4/3P4/2q5/P1P5/7P/K1R5 w - - 5 28"]
 [SetUp "1"]
 
-27... Rc8 28. Qxd6+ Ke8 29. Re1+ Qe2 30. Rxe2# *
+28. Qxd6+ Ke8 29. Re1+ Qe2 30. Rxe2# *

@@ -10,9 +10,9 @@
 [Rating "2079"]
 [Themes "advantage endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/7SCF7aiP#115"]
-[Solution "e4e5 g5g4 e5e7 f7f6"]
-[SolutionSAN "Rxe5 Rxg4 Re7+ Kf6"]
-[FEN "8/5k2/3K2p1/4p1r1/4R1P1/8/8/8 w - - 8 58"]
+[Solution "g5g4 e5e7 f7f6"]
+[SolutionSAN "Rxg4 Re7+ Kf6"]
+[FEN "8/5k2/3K2p1/4R1r1/6P1/8/8/8 b - - 0 58"]
 [SetUp "1"]
 
-58. Rxe5 Rxg4 59. Re7+ Kf6 *
+58... Rxg4 59. Re7+ Kf6 *

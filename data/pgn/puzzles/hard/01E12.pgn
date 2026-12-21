@@ -10,9 +10,9 @@
 [Rating "2118"]
 [Themes "crushing hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/H8ePJ8ba/black#50"]
-[Solution "g7d4 h7e7 d4b2 d3b2"]
-[SolutionSAN "Bxd4 Qxe7 Bxb2+ Nxb2"]
-[FEN "2k5/1pp1r1bQ/pr2p3/3p1p2/q2P4/P2NP3/1PP3PP/K3RR2 b - - 0 25"]
+[Solution "h7e7 d4b2 d3b2"]
+[SolutionSAN "Qxe7 Bxb2+ Nxb2"]
+[FEN "2k5/1pp1r2Q/pr2p3/3p1p2/q2b4/P2NP3/1PP3PP/K3RR2 w - - 0 26"]
 [SetUp "1"]
 
-25... Bxd4 26. Qxe7 Bxb2+ 27. Nxb2 *
+26. Qxe7 Bxb2+ 27. Nxb2 *

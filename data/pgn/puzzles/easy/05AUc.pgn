@@ -10,9 +10,9 @@
 [Rating "939"]
 [Themes "advantage master masterVsMaster middlegame short"]
 [GameUrl "https://lichess.org/game/Wfs4X4pO#101"]
-[Solution "g3f3 g4f2 f3f2 f1f2"]
-[SolutionSAN "Qxf3 Nf2+ Qxf2 Qxf2"]
-[FEN "7k/1p6/p5R1/P1pPb2p/2P1B1nP/5rQ1/1P6/5qNK w - - 0 51"]
+[Solution "g4f2 f3f2 f1f2"]
+[SolutionSAN "Nf2+ Qxf2 Qxf2"]
+[FEN "7k/1p6/p5R1/P1pPb2p/2P1B1nP/5Q2/1P6/5qNK b - - 0 51"]
 [SetUp "1"]
 
-51. Qxf3 Nf2+ 52. Qxf2 Qxf2 *
+51... Nf2+ 52. Qxf2 Qxf2 *

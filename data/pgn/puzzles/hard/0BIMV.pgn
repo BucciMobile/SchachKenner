@@ -10,9 +10,9 @@
 [Rating "2506"]
 [Themes "endgame"]
 [GameUrl "https://lichess.org/game/5urNK5VR#83"]
-[Solution "f3e3 e5e3 e2e3 h6g5 e3f3 g5h4"]
-[SolutionSAN "Rxe3 Rxe3+ Kxe3 Kg5 Kf3 Kh4"]
-[FEN "8/6p1/5p1k/4rP1p/6P1/4pR1P/4K3/8 w - - 1 42"]
+[Solution "e5e3 e2e3 h6g5 e3f3 g5h4"]
+[SolutionSAN "Rxe3+ Kxe3 Kg5 Kf3 Kh4"]
+[FEN "8/6p1/5p1k/4rP1p/6P1/4R2P/4K3/8 b - - 0 42"]
 [SetUp "1"]
 
-42. Rxe3 Rxe3+ 43. Kxe3 Kg5 44. Kf3 Kh4 *
+42... Rxe3+ 43. Kxe3 Kg5 44. Kf3 Kh4 *

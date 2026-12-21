@@ -10,9 +10,9 @@
 [Rating "1699"]
 [Themes "advantage master opening pin short"]
 [GameUrl "https://lichess.org/game/QsrqsR12/black#28"]
-[Solution "a8c8 e3h6 g7g6 h6h5"]
-[SolutionSAN "Rc8 Qh6 g6 Qxh5"]
-[FEN "r2q1rk1/1p3ppp/p1npb3/4p2n/4P3/2N1Q2P/PPP1NP2/2KR1BR1 b - - 4 14"]
+[Solution "e3h6 g7g6 h6h5"]
+[SolutionSAN "Qh6 g6 Qxh5"]
+[FEN "2rq1rk1/1p3ppp/p1npb3/4p2n/4P3/2N1Q2P/PPP1NP2/2KR1BR1 w - - 5 15"]
 [SetUp "1"]
 
-14... Rc8 15. Qh6 g6 16. Qxh5 *
+15. Qh6 g6 16. Qxh5 *

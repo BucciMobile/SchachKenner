@@ -10,9 +10,9 @@
 [Rating "1351"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/R7WzO3hM#51"]
-[Solution "b1b8 c3e1"]
-[SolutionSAN "Rb8 Qe1#"]
-[FEN "4r1k1/Q4pp1/7p/8/4p3/2q1B3/P1P3PP/1R4K1 w - - 0 26"]
+[Solution "c3e1"]
+[SolutionSAN "Qe1#"]
+[FEN "1R2r1k1/Q4pp1/7p/8/4p3/2q1B3/P1P3PP/6K1 b - - 1 26"]
 [SetUp "1"]
 
-26. Rb8 Qe1# *
+26... Qe1# *

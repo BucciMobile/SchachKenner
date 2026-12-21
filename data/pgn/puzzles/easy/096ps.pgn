@@ -10,9 +10,9 @@
 [Rating "757"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/fHBbsJh9#65"]
-[Solution "g1h2 a1h1"]
-[SolutionSAN "Kh2 Qh1#"]
-[FEN "3Rr1k1/1p3p1p/pQ4p1/8/P1P2N1P/5bP1/5P2/q5K1 w - - 5 33"]
+[Solution "a1h1"]
+[SolutionSAN "Qh1#"]
+[FEN "3Rr1k1/1p3p1p/pQ4p1/8/P1P2N1P/5bP1/5P1K/q7 b - - 6 33"]
 [SetUp "1"]
 
-33. Kh2 Qh1# *
+33... Qh1# *

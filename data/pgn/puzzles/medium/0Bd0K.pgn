@@ -10,9 +10,9 @@
 [Rating "1485"]
 [Themes "clearance killBoxMate mate mateIn2 middlegame queensideAttack short"]
 [GameUrl "https://lichess.org/game/cPwUQfC1/black#58"]
-[Solution "d6b8 a8c6 b8c7 a1a8"]
-[SolutionSAN "Qb8 Qc6+ Qc7 Ra8#"]
-[FEN "Q1kr4/4bp1p/1p1q4/2nP2r1/8/4PP2/3N3P/RR5K b - - 6 29"]
+[Solution "a8c6 b8c7 a1a8"]
+[SolutionSAN "Qc6+ Qc7 Ra8#"]
+[FEN "Qqkr4/4bp1p/1p6/2nP2r1/8/4PP2/3N3P/RR5K w - - 7 30"]
 [SetUp "1"]
 
-29... Qb8 30. Qc6+ Qc7 31. Ra8# *
+30. Qc6+ Qc7 31. Ra8# *

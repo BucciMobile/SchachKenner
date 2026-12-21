@@ -10,9 +10,9 @@
 [Rating "667"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/ny4qwkRK#61"]
-[Solution "b7a7 c3h3"]
-[SolutionSAN "Rxa7 Rxh3#"]
-[FEN "8/pR6/4p1k1/4p1pp/4P2n/P1r4P/8/6RK w - - 0 31"]
+[Solution "c3h3"]
+[SolutionSAN "Rxh3#"]
+[FEN "8/R7/4p1k1/4p1pp/4P2n/P1r4P/8/6RK b - - 0 31"]
 [SetUp "1"]
 
-31. Rxa7 Rxh3# *
+31... Rxh3# *

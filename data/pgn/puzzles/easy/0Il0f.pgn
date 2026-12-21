@@ -10,9 +10,9 @@
 [Rating "1064"]
 [Themes "endgame exposedKing kingsideAttack long mate mateIn3"]
 [GameUrl "https://lichess.org/game/YYpeDWFw#49"]
-[Solution "g4h5 a5d5 f2f3 d5f3 h1g1 f3g2"]
-[SolutionSAN "gxh5 Qd5+ f3 Qxf3+ Kg1 Qg2#"]
-[FEN "1Q6/pp1k3p/2p2p2/q5pb/3p2P1/P2P3P/P1P2P2/R3n2K w - - 0 25"]
+[Solution "a5d5 f2f3 d5f3 h1g1 f3g2"]
+[SolutionSAN "Qd5+ f3 Qxf3+ Kg1 Qg2#"]
+[FEN "1Q6/pp1k3p/2p2p2/q5pP/3p4/P2P3P/P1P2P2/R3n2K b - - 0 25"]
 [SetUp "1"]
 
-25. gxh5 Qd5+ 26. f3 Qxf3+ 27. Kg1 Qg2# *
+25... Qd5+ 26. f3 Qxf3+ 27. Kg1 Qg2# *

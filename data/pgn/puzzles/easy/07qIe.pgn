@@ -10,9 +10,9 @@
 [Rating "468"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/SBePwdKa/black#50"]
-[Solution "g6f5 g3g8"]
-[SolutionSAN "gxf5 Rg8#"]
-[FEN "4rk2/ppp1rp1p/6p1/5Q2/3p4/P2P2R1/KPP5/6R1 b - - 0 25"]
+[Solution "g3g8"]
+[SolutionSAN "Rg8#"]
+[FEN "4rk2/ppp1rp1p/8/5p2/3p4/P2P2R1/KPP5/6R1 w - - 0 26"]
 [SetUp "1"]
 
-25... gxf5 26. Rg8# *
+26. Rg8# *

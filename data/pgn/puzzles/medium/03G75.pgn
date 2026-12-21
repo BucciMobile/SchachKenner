@@ -10,9 +10,9 @@
 [Rating "1681"]
 [Themes "crushing endgame exposedKing long"]
 [GameUrl "https://lichess.org/game/KlOVKppM/black#66"]
-[Solution "a1a2 f5f8 g7h7 f2f7 a2f7 f8f7"]
-[SolutionSAN "Qxa2 Qf8+ Kh7 Rf7+ Qxf7 Qxf7+"]
-[FEN "8/p3p1k1/1p1p2r1/5Qb1/1P6/2P1P1Pp/P2BKR1P/q7 b - - 0 33"]
+[Solution "f5f8 g7h7 f2f7 a2f7 f8f7"]
+[SolutionSAN "Qf8+ Kh7 Rf7+ Qxf7 Qxf7+"]
+[FEN "8/p3p1k1/1p1p2r1/5Qb1/1P6/2P1P1Pp/q2BKR1P/8 w - - 0 34"]
 [SetUp "1"]
 
-33... Qxa2 34. Qf8+ Kh7 35. Rf7+ Qxf7 36. Qxf7+ *
+34. Qf8+ Kh7 35. Rf7+ Qxf7 36. Qxf7+ *

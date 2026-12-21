@@ -10,9 +10,9 @@
 [Rating "1450"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/QUOA7GKd#57"]
-[Solution "b7b6 e6b6 a5b6 a8a4"]
-[SolutionSAN "Rb6 Qxb6 Bxb6 Rxa4"]
-[FEN "r4n1k/1R1p2pp/4q3/B3Pr2/Q2P1p2/5P1P/P5PN/6K1 w - - 1 29"]
+[Solution "e6b6 a5b6 a8a4"]
+[SolutionSAN "Qxb6 Bxb6 Rxa4"]
+[FEN "r4n1k/3p2pp/1R2q3/B3Pr2/Q2P1p2/5P1P/P5PN/6K1 b - - 2 29"]
 [SetUp "1"]
 
-29. Rb6 Qxb6 30. Bxb6 Rxa4 *
+29... Qxb6 30. Bxb6 Rxa4 *

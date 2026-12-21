@@ -10,9 +10,9 @@
 [Rating "1649"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/98An8Xbf#47"]
-[Solution "f2f7 g8f7 c1c5 d4e3"]
-[SolutionSAN "Qxf7+ Kxf7 Rxc5 Bxe3+"]
-[FEN "3r2k1/pp3r2/6p1/2q1p3/3b2b1/4B3/P4QPP/1RR3K1 w - - 0 24"]
+[Solution "g8f7 c1c5 d4e3"]
+[SolutionSAN "Kxf7 Rxc5 Bxe3+"]
+[FEN "3r2k1/pp3Q2/6p1/2q1p3/3b2b1/4B3/P5PP/1RR3K1 b - - 0 24"]
 [SetUp "1"]
 
-24. Qxf7+ Kxf7 25. Rxc5 Bxe3+ *
+24... Kxf7 25. Rxc5 Bxe3+ *

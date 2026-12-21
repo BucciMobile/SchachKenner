@@ -10,9 +10,9 @@
 [Rating "589"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/FS9XxTx6/black#28"]
-[Solution "e7f6 d1d7"]
-[SolutionSAN "Qxf6 Qxd7#"]
-[FEN "r3kb1r/pbPpq2p/1p2pBp1/2p1N3/2P5/8/PP3PPP/R2QKB1R b KQkq - 0 14"]
+[Solution "d1d7"]
+[SolutionSAN "Qxd7#"]
+[FEN "r3kb1r/pbPp3p/1p2pqp1/2p1N3/2P5/8/PP3PPP/R2QKB1R w KQkq - 0 15"]
 [SetUp "1"]
 
-14... Qxf6 15. Qxd7# *
+15. Qxd7# *

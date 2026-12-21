@@ -10,9 +10,9 @@
 [Rating "1223"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/1qkV3giR/black#30"]
-[Solution "g4f3 e2f3 e4f3 g2f3"]
-[SolutionSAN "Bxf3 Bxf3 Qxf3 gxf3"]
-[FEN "2kr1b1r/ppp4p/2n1pp2/3P4/Q1P1q1b1/P3BN2/1P2BPP1/R4RK1 b - - 1 15"]
+[Solution "e2f3 e4f3 g2f3"]
+[SolutionSAN "Bxf3 Qxf3 gxf3"]
+[FEN "2kr1b1r/ppp4p/2n1pp2/3P4/Q1P1q3/P3Bb2/1P2BPP1/R4RK1 w - - 0 16"]
 [SetUp "1"]
 
-15... Bxf3 16. Bxf3 Qxf3 17. gxf3 *
+16. Bxf3 Qxf3 17. gxf3 *

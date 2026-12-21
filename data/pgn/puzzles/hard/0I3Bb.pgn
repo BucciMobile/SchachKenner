@@ -10,9 +10,9 @@
 [Rating "1799"]
 [Themes "advantage endgame fork veryLong"]
 [GameUrl "https://lichess.org/game/TVh2nGm9#79"]
-[Solution "d5c5 e5d3 c5d5 d3f2 h1g1 f2d1 d5d1 d8d6"]
-[SolutionSAN "Rxc5 Nd3 Rd5 Nxf2+ Kg1 Nxd1 Rxd1 Rxd6"]
-[FEN "3r4/8/p2Pk3/2pRnp1p/2P1p1p1/P5P1/5P1P/3R3K w - - 2 40"]
+[Solution "e5d3 c5d5 d3f2 h1g1 f2d1 d5d1 d8d6"]
+[SolutionSAN "Nd3 Rd5 Nxf2+ Kg1 Nxd1 Rxd1 Rxd6"]
+[FEN "3r4/8/p2Pk3/2R1np1p/2P1p1p1/P5P1/5P1P/3R3K b - - 0 40"]
 [SetUp "1"]
 
-40. Rxc5 Nd3 41. Rd5 Nxf2+ 42. Kg1 Nxd1 43. Rxd1 Rxd6 *
+40... Nd3 41. Rd5 Nxf2+ 42. Kg1 Nxd1 43. Rxd1 Rxd6 *

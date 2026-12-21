@@ -10,9 +10,9 @@
 [Rating "1000"]
 [Themes "kingsideAttack mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/9486REPZ/black#48"]
-[Solution "g7f6 h3h7 g8f8 h7f7"]
-[SolutionSAN "Bxf6 Qh7+ Kf8 Qxf7#"]
-[FEN "r3r1k1/pp3pb1/2b2R2/4pPN1/2P1P3/7Q/Pq4PP/5R1K b - - 0 24"]
+[Solution "h3h7 g8f8 h7f7"]
+[SolutionSAN "Qh7+ Kf8 Qxf7#"]
+[FEN "r3r1k1/pp3p2/2b2b2/4pPN1/2P1P3/7Q/Pq4PP/5R1K w - - 0 25"]
 [SetUp "1"]
 
-24... Bxf6 25. Qh7+ Kf8 26. Qxf7# *
+25. Qh7+ Kf8 26. Qxf7# *

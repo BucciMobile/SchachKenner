@@ -10,9 +10,9 @@
 [Rating "1037"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/vdkeIuSK/black#72"]
-[Solution "g5e3 c2c7 b8a8 c7b7"]
-[SolutionSAN "Qxe3 Qc7+ Ka8 Qxb7#"]
-[FEN "1k2r3/pp5R/5p2/3p1pq1/3P4/4P3/PPQ5/7K b - - 3 36"]
+[Solution "c2c7 b8a8 c7b7"]
+[SolutionSAN "Qc7+ Ka8 Qxb7#"]
+[FEN "1k2r3/pp5R/5p2/3p1p2/3P4/4q3/PPQ5/7K w - - 0 37"]
 [SetUp "1"]
 
-36... Qxe3 37. Qc7+ Ka8 38. Qxb7# *
+37. Qc7+ Ka8 38. Qxb7# *

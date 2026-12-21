@@ -10,9 +10,9 @@
 [Rating "995"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/F9x5hwQG#87"]
-[Solution "c4f7 h5g3 h1h2 g3f1"]
-[SolutionSAN "Bf7 Ng3+ Kh2 Nxf1+"]
-[FEN "3B3k/6p1/7p/2b4n/2B5/7P/1r4P1/5R1K w - - 3 44"]
+[Solution "h5g3 h1h2 g3f1"]
+[SolutionSAN "Ng3+ Kh2 Nxf1+"]
+[FEN "3B3k/5Bp1/7p/2b4n/8/7P/1r4P1/5R1K b - - 4 44"]
 [SetUp "1"]
 
-44. Bf7 Ng3+ 45. Kh2 Nxf1+ *
+44... Ng3+ 45. Kh2 Nxf1+ *

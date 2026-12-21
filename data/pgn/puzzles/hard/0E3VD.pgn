@@ -10,9 +10,9 @@
 [Rating "1968"]
 [Themes "crushing middlegame short skewer"]
 [GameUrl "https://lichess.org/game/u1VYcAJX/black#50"]
-[Solution "c8d8 d1d6 e4f3 e2e6"]
-[SolutionSAN "Kxd8 Rxd6 Bxf3 Qxe6"]
-[FEN "2kB3r/pq1n4/3bpp2/8/4b3/5NPp/1PP1QP1K/R2R4 b - - 1 25"]
+[Solution "d1d6 e4f3 e2e6"]
+[SolutionSAN "Rxd6 Bxf3 Qxe6"]
+[FEN "3k3r/pq1n4/3bpp2/8/4b3/5NPp/1PP1QP1K/R2R4 w - - 0 26"]
 [SetUp "1"]
 
-25... Kxd8 26. Rxd6 Bxf3 27. Qxe6 *
+26. Rxd6 Bxf3 27. Qxe6 *

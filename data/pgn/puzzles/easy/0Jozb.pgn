@@ -10,9 +10,9 @@
 [Rating "1014"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove operaMate"]
 [GameUrl "https://lichess.org/game/pPuyZjxk#43"]
-[Solution "d5e7 c1f1"]
-[SolutionSAN "Nxe7 Rxf1#"]
-[FEN "3k1b1r/3nq1pp/p7/1p1N4/3P1B2/1Q1bP2B/PP3PPP/2r2RK1 w - - 0 22"]
+[Solution "c1f1"]
+[SolutionSAN "Rxf1#"]
+[FEN "3k1b1r/3nN1pp/p7/1p6/3P1B2/1Q1bP2B/PP3PPP/2r2RK1 b - - 0 22"]
 [SetUp "1"]
 
-22. Nxe7 Rxf1# *
+22... Rxf1# *

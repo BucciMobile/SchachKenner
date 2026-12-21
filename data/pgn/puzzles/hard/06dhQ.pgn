@@ -10,9 +10,9 @@
 [Rating "1907"]
 [Themes "crushing defensiveMove fork long middlegame"]
 [GameUrl "https://lichess.org/game/4gLEDlVC/black#36"]
-[Solution "g7b2 c4b5 e8f7 b5b2 e6d4 b1c3"]
-[SolutionSAN "Bxb2 Qb5+ Kf7 Qxb2 Nd4 Nc3"]
-[FEN "3rk2r/ppp1q1b1/4n2n/6p1/2Q4p/7P/PP2BPPB/RN2K2R b KQk - 1 18"]
+[Solution "c4b5 e8f7 b5b2 e6d4 b1c3"]
+[SolutionSAN "Qb5+ Kf7 Qxb2 Nd4 Nc3"]
+[FEN "3rk2r/ppp1q3/4n2n/6p1/2Q4p/7P/Pb2BPPB/RN2K2R w KQk - 0 19"]
 [SetUp "1"]
 
-18... Bxb2 19. Qb5+ Kf7 20. Qxb2 Nd4 21. Nc3 *
+19. Qb5+ Kf7 20. Qxb2 Nd4 21. Nc3 *

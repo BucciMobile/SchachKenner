@@ -10,9 +10,9 @@
 [Rating "820"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/dqkDlyrg#81"]
-[Solution "d3d2 g5e3 d2e3 c3e3"]
-[SolutionSAN "Qd2 Qxe3+ Qxe3 Rxe3"]
-[FEN "8/8/4b1k1/3pPpq1/1p1P3p/2rQP1pP/6P1/1B3RK1 w - - 2 41"]
+[Solution "g5e3 d2e3 c3e3"]
+[SolutionSAN "Qxe3+ Qxe3 Rxe3"]
+[FEN "8/8/4b1k1/3pPpq1/1p1P3p/2r1P1pP/3Q2P1/1B3RK1 b - - 3 41"]
 [SetUp "1"]
 
-41. Qd2 Qxe3+ 42. Qxe3 Rxe3 *
+41... Qxe3+ 42. Qxe3 Rxe3 *

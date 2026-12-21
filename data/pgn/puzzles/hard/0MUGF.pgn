@@ -10,9 +10,9 @@
 [Rating "1703"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/Akl66YLS#51"]
-[Solution "g1h2 g5g3 h2g1 g3g2"]
-[SolutionSAN "Kxh2 Qxg3+ Kg1 Qxg2#"]
-[FEN "6r1/3bkp2/n1p1p3/3pQpq1/p2P1R2/P1NB2N1/2P3Pr/4R1K1 w - - 0 26"]
+[Solution "g5g3 h2g1 g3g2"]
+[SolutionSAN "Qxg3+ Kg1 Qxg2#"]
+[FEN "6r1/3bkp2/n1p1p3/3pQpq1/p2P1R2/P1NB2N1/2P3PK/4R3 b - - 0 26"]
 [SetUp "1"]
 
-26. Kxh2 Qxg3+ 27. Kg1 Qxg2# *
+26... Qxg3+ 27. Kg1 Qxg2# *

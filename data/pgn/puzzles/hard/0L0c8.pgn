@@ -10,9 +10,9 @@
 [Rating "1727"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/3S31hqXz#41"]
-[Solution "a1f1 g7f6 d5f6 f8f6"]
-[SolutionSAN "Raf1 gxf6 Nxf6+ Rxf6"]
-[FEN "r3kr2/pp1q2p1/3p1R1p/1P1Nn3/3QP3/7P/P1P3P1/R5K1 w q - 1 21"]
+[Solution "g7f6 d5f6 f8f6"]
+[SolutionSAN "gxf6 Nxf6+ Rxf6"]
+[FEN "r3kr2/pp1q2p1/3p1R1p/1P1Nn3/3QP3/7P/P1P3P1/5RK1 b q - 2 21"]
 [SetUp "1"]
 
-21. Raf1 gxf6 22. Nxf6+ Rxf6 *
+21... gxf6 22. Nxf6+ Rxf6 *

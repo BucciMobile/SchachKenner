@@ -10,9 +10,9 @@
 [Rating "915"]
 [Themes "advancedPawn endgame master mate mateIn1 oneMove promotion"]
 [GameUrl "https://lichess.org/game/8KJMNIVb#91"]
-[Solution "c5c8 f2f1q"]
-[SolutionSAN "Rc8 f1=Q#"]
-[FEN "8/8/8/2R5/P4pB1/6b1/1P3pK1/4k3 w - - 1 46"]
+[Solution "f2f1q"]
+[SolutionSAN "f1=Q#"]
+[FEN "2R5/8/8/8/P4pB1/6b1/1P3pK1/4k3 b - - 2 46"]
 [SetUp "1"]
 
-46. Rc8 f1=Q# *
+46... f1=Q# *

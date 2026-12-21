@@ -10,9 +10,9 @@
 [Rating "1759"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/RvSAFW9U/black#112"]
-[Solution "f7e6 d5f6 b7c7 d4e5"]
-[SolutionSAN "Be6 Nxf6 Kc7 Ke5"]
-[FEN "8/1k3b2/5p1p/3N4/3K2PP/8/8/8 b - - 0 56"]
+[Solution "d5f6 b7c7 d4e5"]
+[SolutionSAN "Nxf6 Kc7 Ke5"]
+[FEN "8/1k6/4bp1p/3N4/3K2PP/8/8/8 w - - 1 57"]
 [SetUp "1"]
 
-56... Be6 57. Nxf6 Kc7 58. Ke5 *
+57. Nxf6 Kc7 58. Ke5 *

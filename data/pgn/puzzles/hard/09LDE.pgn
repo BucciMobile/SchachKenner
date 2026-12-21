@@ -10,9 +10,9 @@
 [Rating "2177"]
 [Themes "crushing fork long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/RO64DYcx#43"]
-[Solution "h4h5 e4c3 h5g6 c3e2 g1h2 e2f4"]
-[SolutionSAN "h5 Nxc3 hxg6 Ne2+ Kh2 Nxf4"]
-[FEN "3r2k1/ppp3pp/2q3r1/8/4nQ1P/P1B1P3/1P3PP1/R4RK1 w - - 1 22"]
+[Solution "e4c3 h5g6 c3e2 g1h2 e2f4"]
+[SolutionSAN "Nxc3 hxg6 Ne2+ Kh2 Nxf4"]
+[FEN "3r2k1/ppp3pp/2q3r1/7P/4nQ2/P1B1P3/1P3PP1/R4RK1 b - - 0 22"]
 [SetUp "1"]
 
-22. h5 Nxc3 23. hxg6 Ne2+ 24. Kh2 Nxf4 *
+22... Nxc3 23. hxg6 Ne2+ 24. Kh2 Nxf4 *

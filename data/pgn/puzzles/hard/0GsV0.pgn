@@ -10,9 +10,9 @@
 [Rating "1845"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/C9Ksys9t/black#76"]
-[Solution "d7d6 c2a4 d5d4 c3d4 f6d5 b6b7"]
-[SolutionSAN "Kd6 Bxa4 d4 cxd4 Nd5+ Kxb7"]
-[FEN "8/1p1k1pp1/1K3n2/3p1Pp1/p1p3P1/2P4P/PPB5/8 b - - 8 38"]
+[Solution "c2a4 d5d4 c3d4 f6d5 b6b7"]
+[SolutionSAN "Bxa4 d4 cxd4 Nd5+ Kxb7"]
+[FEN "8/1p3pp1/1K1k1n2/3p1Pp1/p1p3P1/2P4P/PPB5/8 w - - 9 39"]
 [SetUp "1"]
 
-38... Kd6 39. Bxa4 d4 40. cxd4 Nd5+ 41. Kxb7 *
+39. Bxa4 d4 40. cxd4 Nd5+ 41. Kxb7 *

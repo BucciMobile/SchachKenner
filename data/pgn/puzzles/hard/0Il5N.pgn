@@ -10,9 +10,9 @@
 [Rating "2059"]
 [Themes "advantage attraction exposedKing fork long middlegame"]
 [GameUrl "https://lichess.org/game/fZEXMJ5W#37"]
-[Solution "f1f4 e5f3 g1f2 g4g2 f2g2 f3e1"]
-[SolutionSAN "Rf4 Nf3+ Kf2 Qxg2+ Kxg2 Nxe1+"]
-[FEN "r4rk1/pp3bpp/3p4/3Nn3/2P1p1q1/1P2P3/P5B1/R1B1QRK1 w - - 2 19"]
+[Solution "e5f3 g1f2 g4g2 f2g2 f3e1"]
+[SolutionSAN "Nf3+ Kf2 Qxg2+ Kxg2 Nxe1+"]
+[FEN "r4rk1/pp3bpp/3p4/3Nn3/2P1pRq1/1P2P3/P5B1/R1B1Q1K1 b - - 3 19"]
 [SetUp "1"]
 
-19. Rf4 Nf3+ 20. Kf2 Qxg2+ 21. Kxg2 Nxe1+ *
+19... Nf3+ 20. Kf2 Qxg2+ 21. Kxg2 Nxe1+ *

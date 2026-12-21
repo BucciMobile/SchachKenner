@@ -10,9 +10,9 @@
 [Rating "1255"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/KpICnAzw/black#48"]
-[Solution "e5g3 g4g3 h4g3 h1h8"]
-[SolutionSAN "Qg3 Qxg3 hxg3 Rxh8+"]
-[FEN "2r1k2r/pp1b2p1/2n1p3/3pq1P1/6Qp/1NNP4/PP4P1/1K1R3R b k - 1 24"]
+[Solution "g4g3 h4g3 h1h8"]
+[SolutionSAN "Qxg3 hxg3 Rxh8+"]
+[FEN "2r1k2r/pp1b2p1/2n1p3/3p2P1/6Qp/1NNP2q1/PP4P1/1K1R3R w k - 2 25"]
 [SetUp "1"]
 
-24... Qg3 25. Qxg3 hxg3 26. Rxh8+ *
+25. Qxg3 hxg3 26. Rxh8+ *

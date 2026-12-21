@@ -10,9 +10,9 @@
 [Rating "1610"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/wPLa7bjy#47"]
-[Solution "e3c4 c5d4 c3d4 c7c4"]
-[SolutionSAN "Nxc4 Bxd4 cxd4 Qxc4"]
-[FEN "3r2k1/1bqr1ppp/pp6/2b5/P1pB4/2P1N2P/1P3PP1/R2QR1K1 w - - 3 24"]
+[Solution "c5d4 c3d4 c7c4"]
+[SolutionSAN "Bxd4 cxd4 Qxc4"]
+[FEN "3r2k1/1bqr1ppp/pp6/2b5/P1NB4/2P4P/1P3PP1/R2QR1K1 b - - 0 24"]
 [SetUp "1"]
 
-24. Nxc4 Bxd4 25. cxd4 Qxc4 *
+24... Bxd4 25. cxd4 Qxc4 *

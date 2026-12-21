@@ -10,9 +10,9 @@
 [Rating "812"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/AKwLFh6N#27"]
-[Solution "e3c5 h4e1"]
-[SolutionSAN "Bxc5 Qe1#"]
-[FEN "r3k2N/ppp3pp/8/2bBp3/7q/3PB3/PPP1b1PP/RN4KR w q - 0 14"]
+[Solution "h4e1"]
+[SolutionSAN "Qe1#"]
+[FEN "r3k2N/ppp3pp/8/2BBp3/7q/3P4/PPP1b1PP/RN4KR b q - 0 14"]
 [SetUp "1"]
 
-14. Bxc5 Qe1# *
+14... Qe1# *

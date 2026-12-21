@@ -10,9 +10,9 @@
 [Rating "726"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/fGG4usrq/black#90"]
-[Solution "d2f2 e5g7"]
-[SolutionSAN "Rdf2 Qg7#"]
-[FEN "5rk1/7p/4p1pK/3bQ3/6P1/1P5P/3r4/8 b - - 9 45"]
+[Solution "e5g7"]
+[SolutionSAN "Qg7#"]
+[FEN "5rk1/7p/4p1pK/3bQ3/6P1/1P5P/5r2/8 w - - 10 46"]
 [SetUp "1"]
 
-45... Rdf2 46. Qg7# *
+46. Qg7# *

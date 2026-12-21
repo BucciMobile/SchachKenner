@@ -10,9 +10,9 @@
 [Rating "969"]
 [Themes "arabianMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/OIlABxP8#37"]
-[Solution "g2h3 f2h2"]
-[SolutionSAN "Bxh3 Rh2#"]
-[FEN "r3n2k/ppp3b1/3p2pp/8/4RB2/1QP2nPq/PP3rB1/RN5K w - - 0 19"]
+[Solution "f2h2"]
+[SolutionSAN "Rh2#"]
+[FEN "r3n2k/ppp3b1/3p2pp/8/4RB2/1QP2nPB/PP3r2/RN5K b - - 0 19"]
 [SetUp "1"]
 
-19. Bxh3 Rh2# *
+19... Rh2# *

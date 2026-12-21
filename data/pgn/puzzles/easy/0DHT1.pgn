@@ -10,9 +10,9 @@
 [Rating "791"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/yh5e0x9w#55"]
-[Solution "f2f4 d3f2 f1f2 f5c2"]
-[SolutionSAN "f4 Nf2+ Rxf2 Qxc2"]
-[FEN "r3r1k1/pp3pp1/4p2p/1P1pPq2/P1pP4/2PnR3/2Q1NPPP/5R1K w - - 14 28"]
+[Solution "d3f2 f1f2 f5c2"]
+[SolutionSAN "Nf2+ Rxf2 Qxc2"]
+[FEN "r3r1k1/pp3pp1/4p2p/1P1pPq2/P1pP1P2/2PnR3/2Q1N1PP/5R1K b - - 0 28"]
 [SetUp "1"]
 
-28. f4 Nf2+ 29. Rxf2 Qxc2 *
+28... Nf2+ 29. Rxf2 Qxc2 *

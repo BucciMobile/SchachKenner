@@ -10,9 +10,9 @@
 [Rating "576"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/kk1CPFcq/black#64"]
-[Solution "g7g2 a6h6"]
-[SolutionSAN "Rxg2 Qh6#"]
-[FEN "6rk/6r1/Q7/2p5/3q4/8/PP3NPP/5R1K b - - 0 32"]
+[Solution "a6h6"]
+[SolutionSAN "Qh6#"]
+[FEN "6rk/8/Q7/2p5/3q4/8/PP3NrP/5R1K w - - 0 33"]
 [SetUp "1"]
 
-32... Rxg2 33. Qh6# *
+33. Qh6# *

@@ -10,9 +10,9 @@
 [Rating "465"]
 [Themes "backRankMate endgame master mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/7bLOOk6f/black#84"]
-[Solution "h3d3 a4a8 d3d8 a8d8"]
-[SolutionSAN "Rd3 Ra8+ Rd8 Rxd8#"]
-[FEN "7k/6pp/8/8/R7/2P4r/1P4K1/8 b - - 1 42"]
+[Solution "a4a8 d3d8 a8d8"]
+[SolutionSAN "Ra8+ Rd8 Rxd8#"]
+[FEN "7k/6pp/8/8/R7/2Pr4/1P4K1/8 w - - 2 43"]
 [SetUp "1"]
 
-42... Rd3 43. Ra8+ Rd8 44. Rxd8# *
+43. Ra8+ Rd8 44. Rxd8# *

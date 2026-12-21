@@ -10,9 +10,9 @@
 [Rating "1135"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/hhqVQ91c#101"]
-[Solution "g8c8 g7a1"]
-[SolutionSAN "Qc8 Qa1#"]
-[FEN "6Q1/5pq1/4p1k1/6pp/1B6/KP6/8/8 w - - 4 51"]
+[Solution "g7a1"]
+[SolutionSAN "Qa1#"]
+[FEN "2Q5/5pq1/4p1k1/6pp/1B6/KP6/8/8 b - - 5 51"]
 [SetUp "1"]
 
-51. Qc8 Qa1# *
+51... Qa1# *

@@ -10,9 +10,9 @@
 [Rating "1077"]
 [Themes "backRankMate endgame long mate mateIn3 sacrifice"]
 [GameUrl "https://lichess.org/game/kelvfT7y#47"]
-[Solution "e7f8 f5f2 g1h1 f2f1 a1f1 f7f1"]
-[SolutionSAN "Bxf8 Qxf2+ Kh1 Qf1+ Rxf1 Rxf1#"]
-[FEN "3Q1b1k/1p2Br1p/p5p1/2P2q2/1P2R3/P7/5PPP/R5K1 w - - 3 24"]
+[Solution "f5f2 g1h1 f2f1 a1f1 f7f1"]
+[SolutionSAN "Qxf2+ Kh1 Qf1+ Rxf1 Rxf1#"]
+[FEN "3Q1B1k/1p3r1p/p5p1/2P2q2/1P2R3/P7/5PPP/R5K1 b - - 0 24"]
 [SetUp "1"]
 
-24. Bxf8 Qxf2+ 25. Kh1 Qf1+ 26. Rxf1 Rxf1# *
+24... Qxf2+ 25. Kh1 Qf1+ 26. Rxf1 Rxf1# *

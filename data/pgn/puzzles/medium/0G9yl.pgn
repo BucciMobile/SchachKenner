@@ -10,9 +10,9 @@
 [Rating "1422"]
 [Themes "crushing endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/bJh0bFPD/black#80"]
-[Solution "f5f4 g3f4 g5f4 d4e4"]
-[SolutionSAN "f4 gxf4 gxf4 Ke4"]
-[FEN "8/8/4k3/5ppp/2PK4/6PP/8/8 b - - 3 40"]
+[Solution "g3f4 g5f4 d4e4"]
+[SolutionSAN "gxf4 gxf4 Ke4"]
+[FEN "8/8/4k3/6pp/2PK1p2/6PP/8/8 w - - 0 41"]
 [SetUp "1"]
 
-40... f4 41. gxf4 gxf4 42. Ke4 *
+41. gxf4 gxf4 42. Ke4 *

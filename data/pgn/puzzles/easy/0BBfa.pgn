@@ -10,9 +10,9 @@
 [Rating "964"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/eiqNZQi1#49"]
-[Solution "f6h4 e2e1 d1e1 e8e1"]
-[SolutionSAN "Bh4 Re1+ Rxe1 Rxe1+"]
-[FEN "4r1k1/pp6/2nR1Bp1/5q2/8/2P5/PP2rPQP/3R2K1 w - - 2 25"]
+[Solution "e2e1 d1e1 e8e1"]
+[SolutionSAN "Re1+ Rxe1 Rxe1+"]
+[FEN "4r1k1/pp6/2nR2p1/5q2/7B/2P5/PP2rPQP/3R2K1 b - - 3 25"]
 [SetUp "1"]
 
-25. Bh4 Re1+ 26. Rxe1 Rxe1+ *
+25... Re1+ 26. Rxe1 Rxe1+ *

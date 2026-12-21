@@ -10,9 +10,9 @@
 [Rating "1032"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/r1ilkxvg#53"]
-[Solution "f1e1 h2e2"]
-[SolutionSAN "Ke1 Qe2#"]
-[FEN "r5k1/pp3ppp/8/1b2P3/3Q1R2/8/PP5q/5KR1 w - - 4 27"]
+[Solution "h2e2"]
+[SolutionSAN "Qe2#"]
+[FEN "r5k1/pp3ppp/8/1b2P3/3Q1R2/8/PP5q/4K1R1 b - - 5 27"]
 [SetUp "1"]
 
-27. Ke1 Qe2# *
+27... Qe2# *

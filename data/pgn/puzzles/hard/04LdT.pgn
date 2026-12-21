@@ -10,9 +10,9 @@
 [Rating "1985"]
 [Themes "crushing endgame rookEndgame short trappedPiece"]
 [GameUrl "https://lichess.org/game/0Ur7Z3dO#73"]
-[Solution "d3d4 d6d5 c4c7 e7c7"]
-[SolutionSAN "d4 Kd5 Rc7 Rxc7"]
-[FEN "5r2/4r3/pp1k2pp/4p3/1PR3PP/2PP4/3KR3/8 w - - 1 37"]
+[Solution "d6d5 c4c7 e7c7"]
+[SolutionSAN "Kd5 Rc7 Rxc7"]
+[FEN "5r2/4r3/pp1k2pp/4p3/1PRP2PP/2P5/3KR3/8 b - - 0 37"]
 [SetUp "1"]
 
-37. d4 Kd5 38. Rc7 Rxc7 *
+37... Kd5 38. Rc7 Rxc7 *

@@ -10,9 +10,9 @@
 [Rating "922"]
 [Themes "crushing endgame fork master short"]
 [GameUrl "https://lichess.org/game/mmJ0Jykx/black#108"]
-[Solution "e5e4 c6d4 e6e5 d4e2"]
-[SolutionSAN "e4 Nd4+ Ke5 Nxe2"]
-[FEN "8/8/2N1k3/4p1p1/7p/5P1P/4r1PK/8 b - - 7 54"]
+[Solution "c6d4 e6e5 d4e2"]
+[SolutionSAN "Nd4+ Ke5 Nxe2"]
+[FEN "8/8/2N1k3/6p1/4p2p/5P1P/4r1PK/8 w - - 0 55"]
 [SetUp "1"]
 
-54... e4 55. Nd4+ Ke5 56. Nxe2 *
+55. Nd4+ Ke5 56. Nxe2 *

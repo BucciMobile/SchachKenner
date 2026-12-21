@@ -10,9 +10,9 @@
 [Rating "1573"]
 [Themes "advantage endgame exposedKing long"]
 [GameUrl "https://lichess.org/game/AqbbzzSf#67"]
-[Solution "f2f3 g4e3 f1f2 d8d1 g1h2 e3g2"]
-[SolutionSAN "f3 Ne3 Qf2 Rd1+ Kh2 Nxg2"]
-[FEN "3rk3/1p2r3/p1p5/2P4p/1P4nP/P5P1/5PB1/5QK1 w - - 1 34"]
+[Solution "g4e3 f1f2 d8d1 g1h2 e3g2"]
+[SolutionSAN "Ne3 Qf2 Rd1+ Kh2 Nxg2"]
+[FEN "3rk3/1p2r3/p1p5/2P4p/1P4nP/P4PP1/6B1/5QK1 b - - 0 34"]
 [SetUp "1"]
 
-34. f3 Ne3 35. Qf2 Rd1+ 36. Kh2 Nxg2 *
+34... Ne3 35. Qf2 Rd1+ 36. Kh2 Nxg2 *

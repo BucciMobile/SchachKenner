@@ -10,9 +10,9 @@
 [Rating "1261"]
 [Themes "advancedPawn crushing endgame long quietMove"]
 [GameUrl "https://lichess.org/game/Quy6CTZk/black#96"]
-[Solution "b5b4 c6c7 b3c3 e6c5 c3c5 d4c5"]
-[SolutionSAN "b4 c7 Rc3 Nc5 Rxc5 Kxc5"]
-[FEN "6k1/8/2P1Npp1/1p5p/3K4/1r4PP/8/8 b - - 1 48"]
+[Solution "c6c7 b3c3 e6c5 c3c5 d4c5"]
+[SolutionSAN "c7 Rc3 Nc5 Rxc5 Kxc5"]
+[FEN "6k1/8/2P1Npp1/7p/1p1K4/1r4PP/8/8 w - - 0 49"]
 [SetUp "1"]
 
-48... b4 49. c7 Rc3 50. Nc5 Rxc5 51. Kxc5 *
+49. c7 Rc3 50. Nc5 Rxc5 51. Kxc5 *

@@ -10,9 +10,9 @@
 [Rating "645"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/DsmfAMHm#19"]
-[Solution "d4c6 e5h2"]
-[SolutionSAN "Nxc6 Qh2#"]
-[FEN "r1b1kb1r/ppp3pp/2np1p2/4q3/2BNP1nP/8/PPP2PP1/RNBQ1RK1 w kq - 1 10"]
+[Solution "e5h2"]
+[SolutionSAN "Qh2#"]
+[FEN "r1b1kb1r/ppp3pp/2Np1p2/4q3/2B1P1nP/8/PPP2PP1/RNBQ1RK1 b kq - 0 10"]
 [SetUp "1"]
 
-10. Nxc6 Qh2# *
+10... Qh2# *

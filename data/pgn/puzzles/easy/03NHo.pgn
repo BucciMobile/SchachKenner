@@ -10,9 +10,9 @@
 [Rating "1024"]
 [Themes "advantage endgame fork long"]
 [GameUrl "https://lichess.org/game/L9JW25Vd#85"]
-[Solution "b3e3 e5c4 d2e2 c4e3 e2e3 g4g3"]
-[SolutionSAN "Re3 Nc4+ Ke2 Nxe3 Kxe3 Kxg3"]
-[FEN "8/6p1/5p1p/4n3/6kP/1R4P1/2PK4/8 w - - 5 43"]
+[Solution "e5c4 d2e2 c4e3 e2e3 g4g3"]
+[SolutionSAN "Nc4+ Ke2 Nxe3 Kxe3 Kxg3"]
+[FEN "8/6p1/5p1p/4n3/6kP/4R1P1/2PK4/8 b - - 6 43"]
 [SetUp "1"]
 
-43. Re3 Nc4+ 44. Ke2 Nxe3 45. Kxe3 Kxg3 *
+43... Nc4+ 44. Ke2 Nxe3 45. Kxe3 Kxg3 *

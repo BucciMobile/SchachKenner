@@ -10,9 +10,9 @@
 [Rating "1323"]
 [Themes "advantage attraction endgame fork long sacrifice"]
 [GameUrl "https://lichess.org/game/dAL26HhI/black#58"]
-[Solution "f4d5 f3f8 g8f8 d4e6 f8f7 e6g5"]
-[SolutionSAN "Nd5 Qxf8+ Kxf8 Nxe6+ Kf7 Nxg5+"]
-[FEN "5rk1/1p4p1/p3p2p/6q1/3N1n2/P4Q1P/1PP3P1/4B2K b - - 0 29"]
+[Solution "f3f8 g8f8 d4e6 f8f7 e6g5"]
+[SolutionSAN "Qxf8+ Kxf8 Nxe6+ Kf7 Nxg5+"]
+[FEN "5rk1/1p4p1/p3p2p/3n2q1/3N4/P4Q1P/1PP3P1/4B2K w - - 1 30"]
 [SetUp "1"]
 
-29... Nd5 30. Qxf8+ Kxf8 31. Nxe6+ Kf7 32. Nxg5+ *
+30. Qxf8+ Kxf8 31. Nxe6+ Kf7 32. Nxg5+ *

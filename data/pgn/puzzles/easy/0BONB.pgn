@@ -10,9 +10,9 @@
 [Rating "1032"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/6om7mPQH/black#44"]
-[Solution "g8h7 f3f7 f8f7 e6f7"]
-[SolutionSAN "Kh7 Rxf7 Rxf7 Qxf7"]
-[FEN "5rk1/p4rp1/1p1pQ2p/2p3q1/4P3/1P3R2/PBP3PP/7K b - - 1 22"]
+[Solution "f3f7 f8f7 e6f7"]
+[SolutionSAN "Rxf7 Rxf7 Qxf7"]
+[FEN "5r2/p4rpk/1p1pQ2p/2p3q1/4P3/1P3R2/PBP3PP/7K w - - 2 23"]
 [SetUp "1"]
 
-22... Kh7 23. Rxf7 Rxf7 24. Qxf7 *
+23. Rxf7 Rxf7 24. Qxf7 *

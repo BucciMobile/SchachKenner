@@ -10,9 +10,9 @@
 [Rating "903"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/jWy4FrZ0#27"]
-[Solution "h2h3 b8h2"]
-[SolutionSAN "h3 Qh2#"]
-[FEN "rq2kb1r/1b1p1pp1/p3pn2/1p5p/4P1n1/1NN1BB2/PPP1QPPP/R4RK1 w kq - 2 14"]
+[Solution "b8h2"]
+[SolutionSAN "Qh2#"]
+[FEN "rq2kb1r/1b1p1pp1/p3pn2/1p5p/4P1n1/1NN1BB1P/PPP1QPP1/R4RK1 b kq - 0 14"]
 [SetUp "1"]
 
-14. h3 Qh2# *
+14... Qh2# *

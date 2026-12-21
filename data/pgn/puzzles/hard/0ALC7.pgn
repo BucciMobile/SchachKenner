@@ -10,9 +10,9 @@
 [Rating "2396"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/wYUhZPUH#39"]
-[Solution "c3a4 d4d3 c2d3 c6d4"]
-[SolutionSAN "Na4 d3 cxd3 Nd4"]
-[FEN "2kr3r/1pp4p/p1n1q3/4PR2/3p1Q2/P1N2P2/1PP2P1P/2K1R3 w - - 0 20"]
+[Solution "d4d3 c2d3 c6d4"]
+[SolutionSAN "d3 cxd3 Nd4"]
+[FEN "2kr3r/1pp4p/p1n1q3/4PR2/N2p1Q2/P4P2/1PP2P1P/2K1R3 b - - 1 20"]
 [SetUp "1"]
 
-20. Na4 d3 21. cxd3 Nd4 *
+20... d3 21. cxd3 Nd4 *

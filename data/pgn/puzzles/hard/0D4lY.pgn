@@ -10,9 +10,9 @@
 [Rating "1702"]
 [Themes "advantage discoveredAttack discoveredCheck endgame short"]
 [GameUrl "https://lichess.org/game/IHzg45ao/black#56"]
-[Solution "e6a2 f5e6 f6g7 e6a2"]
-[SolutionSAN "Bxa2 Be6+ Kg7 Bxa2"]
-[FEN "8/r6p/2prbk2/p4B2/3p2P1/5R2/P1P4P/4R1K1 b - - 0 28"]
+[Solution "f5e6 f6g7 e6a2"]
+[SolutionSAN "Be6+ Kg7 Bxa2"]
+[FEN "8/r6p/2pr1k2/p4B2/3p2P1/5R2/b1P4P/4R1K1 w - - 0 29"]
 [SetUp "1"]
 
-28... Bxa2 29. Be6+ Kg7 30. Bxa2 *
+29. Be6+ Kg7 30. Bxa2 *

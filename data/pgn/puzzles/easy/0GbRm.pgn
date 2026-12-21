@@ -10,9 +10,9 @@
 [Rating "1124"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/6Pg1KipO#65"]
-[Solution "d2d3 d4g1"]
-[SolutionSAN "Rxd3 Qg1#"]
-[FEN "2r3k1/p4p2/3p2p1/1p1P3p/2Pq1P2/3n2rP/P1QR3K/2R2B2 w - - 0 33"]
+[Solution "d4g1"]
+[SolutionSAN "Qg1#"]
+[FEN "2r3k1/p4p2/3p2p1/1p1P3p/2Pq1P2/3R2rP/P1Q4K/2R2B2 b - - 0 33"]
 [SetUp "1"]
 
-33. Rxd3 Qg1# *
+33... Qg1# *

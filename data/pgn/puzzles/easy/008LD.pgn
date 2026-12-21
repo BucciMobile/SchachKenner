@@ -10,9 +10,9 @@
 [Rating "403"]
 [Themes "endgame mate mateIn1 oneMove operaMate"]
 [GameUrl "https://lichess.org/game/jzHHsjDp#69"]
-[Solution "e6g5 f3f1"]
-[SolutionSAN "Ng5 Rf1#"]
-[FEN "8/6pp/4N1k1/5p2/5P2/5rPb/4R2P/6K1 w - - 0 35"]
+[Solution "f3f1"]
+[SolutionSAN "Rf1#"]
+[FEN "8/6pp/6k1/5pN1/5P2/5rPb/4R2P/6K1 b - - 1 35"]
 [SetUp "1"]
 
-35. Ng5 Rf1# *
+35... Rf1# *

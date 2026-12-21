@@ -10,9 +10,9 @@
 [Rating "1242"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/6RjmbFPX#53"]
-[Solution "h2h3 c3d3 d2d3 d4d3"]
-[SolutionSAN "h3 Rxd3 Qxd3 Qxd3"]
-[FEN "4r1k1/p2b1pp1/3P3p/Rp6/1P1q4/2rP2B1/3Q1PPP/5RK1 w - - 4 27"]
+[Solution "c3d3 d2d3 d4d3"]
+[SolutionSAN "Rxd3 Qxd3 Qxd3"]
+[FEN "4r1k1/p2b1pp1/3P3p/Rp6/1P1q4/2rP2BP/3Q1PP1/5RK1 b - - 0 27"]
 [SetUp "1"]
 
-27. h3 Rxd3 28. Qxd3 Qxd3 *
+27... Rxd3 28. Qxd3 Qxd3 *

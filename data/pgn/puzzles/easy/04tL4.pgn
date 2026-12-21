@@ -10,9 +10,9 @@
 [Rating "399"]
 [Themes "mate mateIn1 middlegame oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/Kk7jdxAI/black#50"]
-[Solution "a8e8 e2e8"]
-[SolutionSAN "Rxe8 Rxe8#"]
-[FEN "r3Q2k/pb4p1/1pp4p/5B2/3q1b2/7P/PP2RPP1/4R1K1 b - - 2 25"]
+[Solution "e2e8"]
+[SolutionSAN "Rxe8#"]
+[FEN "4r2k/pb4p1/1pp4p/5B2/3q1b2/7P/PP2RPP1/4R1K1 w - - 0 26"]
 [SetUp "1"]
 
-25... Rxe8 26. Rxe8# *
+26. Rxe8# *

@@ -10,9 +10,9 @@
 [Rating "1462"]
 [Themes "anastasiaMate attraction kingsideAttack mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/TGSt468i/black#50"]
-[Solution "e5f4 b1h7 h8h7 e3h3"]
-[SolutionSAN "exf4 Qxh7+ Kxh7 Rh3#"]
-[FEN "1r3r1k/1q1nN1pp/3P1p2/pPp1p3/Pn3B2/1P2R3/5PPP/1Q1R2K1 b - - 7 25"]
+[Solution "b1h7 h8h7 e3h3"]
+[SolutionSAN "Qxh7+ Kxh7 Rh3#"]
+[FEN "1r3r1k/1q1nN1pp/3P1p2/pPp5/Pn3p2/1P2R3/5PPP/1Q1R2K1 w - - 0 26"]
 [SetUp "1"]
 
-25... exf4 26. Qxh7+ Kxh7 27. Rh3# *
+26. Qxh7+ Kxh7 27. Rh3# *

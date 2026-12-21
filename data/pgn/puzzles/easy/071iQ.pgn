@@ -10,9 +10,9 @@
 [Rating "1157"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/LlVwuVeS#59"]
-[Solution "e2g3 f8f3"]
-[SolutionSAN "Ng3 Qf3#"]
-[FEN "5q1k/b1p5/p1p3Q1/4p3/4P3/1P1P4/P1P1N2P/7K w - - 3 30"]
+[Solution "f8f3"]
+[SolutionSAN "Qf3#"]
+[FEN "5q1k/b1p5/p1p3Q1/4p3/4P3/1P1P2N1/P1P4P/7K b - - 4 30"]
 [SetUp "1"]
 
-30. Ng3 Qf3# *
+30... Qf3# *

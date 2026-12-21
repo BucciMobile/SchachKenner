@@ -10,9 +10,9 @@
 [Rating "1480"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/P4mC3pAo#37"]
-[Solution "e2g4 f6f2"]
-[SolutionSAN "Bxg4 Qf2#"]
-[FEN "rn3rk1/pp6/3pbq1p/2p4P/2P3pP/2P1P3/P2NB3/R2QK2R w KQ - 0 19"]
+[Solution "f6f2"]
+[SolutionSAN "Qf2#"]
+[FEN "rn3rk1/pp6/3pbq1p/2p4P/2P3BP/2P1P3/P2N4/R2QK2R b KQ - 0 19"]
 [SetUp "1"]
 
-19. Bxg4 Qf2# *
+19... Qf2# *

@@ -10,9 +10,9 @@
 [Rating "2116"]
 [Themes "bishopEndgame crushing endgame short"]
 [GameUrl "https://lichess.org/game/z6QQm7bp#99"]
-[Solution "b4b5 b3c2 b5b6 d4d3"]
-[SolutionSAN "b5 Kc2 b6 d3+"]
-[FEN "8/8/6p1/2B2p1p/1P1p1P1P/1kb3P1/4K3/8 w - - 1 50"]
+[Solution "b3c2 b5b6 d4d3"]
+[SolutionSAN "Kc2 b6 d3+"]
+[FEN "8/8/6p1/1PB2p1p/3p1P1P/1kb3P1/4K3/8 b - - 0 50"]
 [SetUp "1"]
 
-50. b5 Kc2 51. b6 d3+ *
+50... Kc2 51. b6 d3+ *

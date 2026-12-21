@@ -10,9 +10,9 @@
 [Rating "1951"]
 [Themes "crushing deflection endgame exposedKing long queenRookEndgame skewer"]
 [GameUrl "https://lichess.org/game/l741qRwa/black#112"]
-[Solution "b7a6 d7c6 a6a5 c6a8 a5b6 a8a4"]
-[SolutionSAN "Ka6 Qc6+ Ka5 Qa8+ Kb6 Qxa4"]
-[FEN "8/1k1Q4/8/1r6/r7/2PK4/8/8 b - - 4 56"]
+[Solution "d7c6 a6a5 c6a8 a5b6 a8a4"]
+[SolutionSAN "Qc6+ Ka5 Qa8+ Kb6 Qxa4"]
+[FEN "8/3Q4/k7/1r6/r7/2PK4/8/8 w - - 5 57"]
 [SetUp "1"]
 
-56... Ka6 57. Qc6+ Ka5 58. Qa8+ Kb6 59. Qxa4 *
+57. Qc6+ Ka5 58. Qa8+ Kb6 59. Qxa4 *

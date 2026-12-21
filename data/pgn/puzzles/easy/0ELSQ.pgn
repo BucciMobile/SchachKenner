@@ -10,9 +10,9 @@
 [Rating "944"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/KFOjfbSC/black#44"]
-[Solution "h8f8 e2e4 e8e4 e1e4"]
-[SolutionSAN "Rhf8 Rxe4 Rxe4 Rxe4"]
-[FEN "2k1r2r/2p3p1/p6p/2bP4/4nB2/2P4P/PPK1R1P1/4R3 b - - 3 22"]
+[Solution "e2e4 e8e4 e1e4"]
+[SolutionSAN "Rxe4 Rxe4 Rxe4"]
+[FEN "2k1rr2/2p3p1/p6p/2bP4/4nB2/2P4P/PPK1R1P1/4R3 w - - 4 23"]
 [SetUp "1"]
 
-22... Rhf8 23. Rxe4 Rxe4 24. Rxe4 *
+23. Rxe4 Rxe4 24. Rxe4 *

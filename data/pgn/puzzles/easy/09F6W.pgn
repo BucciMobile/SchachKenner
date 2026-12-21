@@ -10,9 +10,9 @@
 [Rating "1111"]
 [Themes "crushing discoveredAttack discoveredCheck fork middlegame short"]
 [GameUrl "https://lichess.org/game/rPtmG5Tr#47"]
-[Solution "f3e5 g8g2 g1h1 g2e2"]
-[SolutionSAN "Nxe5 Rxg2+ Kh1 Rxe2+"]
-[FEN "r5rk/pb3p2/1p2p3/4n3/3p4/4PN2/PP2B1P1/R4RK1 w - - 0 24"]
+[Solution "g8g2 g1h1 g2e2"]
+[SolutionSAN "Rxg2+ Kh1 Rxe2+"]
+[FEN "r5rk/pb3p2/1p2p3/4N3/3p4/4P3/PP2B1P1/R4RK1 b - - 0 24"]
 [SetUp "1"]
 
-24. Nxe5 Rxg2+ 25. Kh1 Rxe2+ *
+24... Rxg2+ 25. Kh1 Rxe2+ *

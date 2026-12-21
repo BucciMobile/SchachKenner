@@ -10,9 +10,9 @@
 [Rating "888"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/6CsPo63t#111"]
-[Solution "f1e2 d1c3 d5e6 c3e2"]
-[SolutionSAN "Be2 Nc3+ Ke6 Nxe2"]
-[FEN "8/8/8/2pK4/1kP5/8/8/3n1B2 w - - 3 56"]
+[Solution "d1c3 d5e6 c3e2"]
+[SolutionSAN "Nc3+ Ke6 Nxe2"]
+[FEN "8/8/8/2pK4/1kP5/8/4B3/3n4 b - - 4 56"]
 [SetUp "1"]
 
-56. Be2 Nc3+ 57. Ke6 Nxe2 *
+56... Nc3+ 57. Ke6 Nxe2 *

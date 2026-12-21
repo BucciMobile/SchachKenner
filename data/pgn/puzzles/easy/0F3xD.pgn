@@ -10,9 +10,9 @@
 [Rating "1187"]
 [Themes "crushing long middlegame"]
 [GameUrl "https://lichess.org/game/Z6Yk22Ih#53"]
-[Solution "h3h5 c8b7 d3e4 b7e4 e1e4 d4e4"]
-[SolutionSAN "Qh5 Bb7+ Be4 Bxe4+ Rxe4 Qxe4+"]
-[FEN "r1b2k2/p5p1/4Pb1p/1p6/3q4/3B3Q/PP5P/R3R2K w - - 0 27"]
+[Solution "c8b7 d3e4 b7e4 e1e4 d4e4"]
+[SolutionSAN "Bb7+ Be4 Bxe4+ Rxe4 Qxe4+"]
+[FEN "r1b2k2/p5p1/4Pb1p/1p5Q/3q4/3B4/PP5P/R3R2K b - - 1 27"]
 [SetUp "1"]
 
-27. Qh5 Bb7+ 28. Be4 Bxe4+ 29. Rxe4 Qxe4+ *
+27... Bb7+ 28. Be4 Bxe4+ 29. Rxe4 Qxe4+ *

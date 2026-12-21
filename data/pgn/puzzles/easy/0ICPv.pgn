@@ -10,9 +10,9 @@
 [Rating "992"]
 [Themes "advantage master middlegame pin short"]
 [GameUrl "https://lichess.org/game/dzrZ1ffR/black#54"]
-[Solution "f6e4 b3c2 h7h8 c2e4"]
-[SolutionSAN "Ne4 Bc2 Kh8 Bxe4"]
-[FEN "r4n2/p2q2pk/1p3n1p/2pP4/2P5/1B4B1/PP3PPP/2RR2K1 b - - 0 27"]
+[Solution "b3c2 h7h8 c2e4"]
+[SolutionSAN "Bc2 Kh8 Bxe4"]
+[FEN "r4n2/p2q2pk/1p5p/2pP4/2P1n3/1B4B1/PP3PPP/2RR2K1 w - - 1 28"]
 [SetUp "1"]
 
-27... Ne4 28. Bc2 Kh8 29. Bxe4 *
+28. Bc2 Kh8 29. Bxe4 *

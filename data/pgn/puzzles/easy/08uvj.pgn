@@ -10,9 +10,9 @@
 [Rating "1007"]
 [Themes "attackingF2F7 mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/GhWSV3bz/black#18"]
-[Solution "b4c3 f3f7"]
-[SolutionSAN "Bxc3 Qxf7#"]
-[FEN "rn1qk1nr/pp3ppp/2p1p3/8/1b1P4/2NBBQ2/PPP3PP/R4RK1 b kq - 3 9"]
+[Solution "f3f7"]
+[SolutionSAN "Qxf7#"]
+[FEN "rn1qk1nr/pp3ppp/2p1p3/8/3P4/2bBBQ2/PPP3PP/R4RK1 w kq - 0 10"]
 [SetUp "1"]
 
-9... Bxc3 10. Qxf7# *
+10. Qxf7# *

@@ -10,9 +10,9 @@
 [Rating "1862"]
 [Themes "advantage capturingDefender kingsideAttack long master middlegame"]
 [GameUrl "https://lichess.org/game/BwAIAqMg/black#60"]
-[Solution "a5c4 d5e7 d6e7 h4e7 e8e7 d1d8"]
-[SolutionSAN "Nc4 Ne7+ Qxe7 Qxe7 Rxe7 Rxd8+"]
-[FEN "3rr1k1/5pb1/p2q2pp/nppN4/1P5Q/4PBP1/P4PK1/3R3R b - - 0 30"]
+[Solution "d5e7 d6e7 h4e7 e8e7 d1d8"]
+[SolutionSAN "Ne7+ Qxe7 Qxe7 Rxe7 Rxd8+"]
+[FEN "3rr1k1/5pb1/p2q2pp/1ppN4/1Pn4Q/4PBP1/P4PK1/3R3R w - - 1 31"]
 [SetUp "1"]
 
-30... Nc4 31. Ne7+ Qxe7 32. Qxe7 Rxe7 33. Rxd8+ *
+31. Ne7+ Qxe7 32. Qxe7 Rxe7 33. Rxd8+ *

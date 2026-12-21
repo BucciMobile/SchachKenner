@@ -10,9 +10,9 @@
 [Rating "1413"]
 [Themes "advancedPawn crushing middlegame short"]
 [GameUrl "https://lichess.org/game/Z9kxWf3j/black#36"]
-[Solution "f1h2 f5f6 g7g6 f6e7"]
-[SolutionSAN "Nxh2 f6 g6 fxe7"]
-[FEN "2r2rk1/pp2qppp/2pb4/3pNP2/3P4/1P3P2/PBQ3PP/1BR2nK1 b - - 0 18"]
+[Solution "f5f6 g7g6 f6e7"]
+[SolutionSAN "f6 g6 fxe7"]
+[FEN "2r2rk1/pp2qppp/2pb4/3pNP2/3P4/1P3P2/PBQ3Pn/1BR3K1 w - - 0 19"]
 [SetUp "1"]
 
-18... Nxh2 19. f6 g6 20. fxe7 *
+19. f6 g6 20. fxe7 *

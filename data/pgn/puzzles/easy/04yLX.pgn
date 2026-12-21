@@ -10,9 +10,9 @@
 [Rating "1181"]
 [Themes "crushing discoveredAttack endgame master short"]
 [GameUrl "https://lichess.org/game/lX0tP0zc/black#68"]
-[Solution "d4d1 e2e8 g8h7 f3d1"]
-[SolutionSAN "Rd1 Re8+ Kh7 Qxd1"]
-[FEN "6k1/5pp1/5q1p/2p2P2/1p1r4/1P3Q1P/2P1RKP1/8 b - - 2 34"]
+[Solution "e2e8 g8h7 f3d1"]
+[SolutionSAN "Re8+ Kh7 Qxd1"]
+[FEN "6k1/5pp1/5q1p/2p2P2/1p6/1P3Q1P/2P1RKP1/3r4 w - - 3 35"]
 [SetUp "1"]
 
-34... Rd1 35. Re8+ Kh7 36. Qxd1 *
+35. Re8+ Kh7 36. Qxd1 *

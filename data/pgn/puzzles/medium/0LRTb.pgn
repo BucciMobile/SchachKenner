@@ -10,9 +10,9 @@
 [Rating "1365"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/eCMStGWJ/black#74"]
-[Solution "g6h5 g3g4"]
-[SolutionSAN "Kxh5 g4#"]
-[FEN "4R3/1p6/p1p2Rkr/6pN/1P6/6PK/3r3P/8 b - - 2 37"]
+[Solution "g3g4"]
+[SolutionSAN "g4#"]
+[FEN "4R3/1p6/p1p2R1r/6pk/1P6/6PK/3r3P/8 w - - 0 38"]
 [SetUp "1"]
 
-37... Kxh5 38. g4# *
+38. g4# *

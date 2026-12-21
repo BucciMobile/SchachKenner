@@ -10,9 +10,9 @@
 [Rating "1367"]
 [Themes "advantage fork middlegame short trappedPiece"]
 [GameUrl "https://lichess.org/game/HJWKHCN6#45"]
-[Solution "d1d3 c8f5 h7f5 f6f5"]
-[SolutionSAN "Rd3 Bf5 Qxf5 Rxf5"]
-[FEN "r1b5/p3qkpQ/1p1p1r1p/4p3/2P5/P7/1P3PPP/1B1R1RK1 w - - 4 23"]
+[Solution "c8f5 h7f5 f6f5"]
+[SolutionSAN "Bf5 Qxf5 Rxf5"]
+[FEN "r1b5/p3qkpQ/1p1p1r1p/4p3/2P5/P2R4/1P3PPP/1B3RK1 b - - 5 23"]
 [SetUp "1"]
 
-23. Rd3 Bf5 24. Qxf5 Rxf5 *
+23... Bf5 24. Qxf5 Rxf5 *

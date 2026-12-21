@@ -10,9 +10,9 @@
 [Rating "1587"]
 [Themes "advantage attraction fork long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/kODNxX9A#35"]
-[Solution "e2d3 f6f3 g2f3 c6d4 f3g2 d4b5"]
-[SolutionSAN "exd3 Qxf3+ Kxf3 Nd4+ Kg2 Nxb5"]
-[FEN "3r1rk1/ppp2ppp/2n2q2/1QP5/8/P2p1NP1/1P2PPKP/3R1R2 w - - 0 18"]
+[Solution "f6f3 g2f3 c6d4 f3g2 d4b5"]
+[SolutionSAN "Qxf3+ Kxf3 Nd4+ Kg2 Nxb5"]
+[FEN "3r1rk1/ppp2ppp/2n2q2/1QP5/8/P2P1NP1/1P3PKP/3R1R2 b - - 0 18"]
 [SetUp "1"]
 
-18. exd3 Qxf3+ 19. Kxf3 Nd4+ 20. Kg2 Nxb5 *
+18... Qxf3+ 19. Kxf3 Nd4+ 20. Kg2 Nxb5 *

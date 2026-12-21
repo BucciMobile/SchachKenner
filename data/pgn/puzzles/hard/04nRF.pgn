@@ -10,9 +10,9 @@
 [Rating "1861"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/kgdZNqwH#69"]
-[Solution "e3c4 b4c4 a6c4 b6c4"]
-[SolutionSAN "Nc4 Qxc4 Qxc4 Nxc4"]
-[FEN "1k3r1r/2p5/Qn1p1P2/3P4/1q6/R3NRPp/2P2K1P/8 w - - 0 35"]
+[Solution "b4c4 a6c4 b6c4"]
+[SolutionSAN "Qxc4 Qxc4 Nxc4"]
+[FEN "1k3r1r/2p5/Qn1p1P2/3P4/1qN5/R4RPp/2P2K1P/8 b - - 1 35"]
 [SetUp "1"]
 
-35. Nc4 Qxc4 36. Qxc4 Nxc4 *
+35... Qxc4 36. Qxc4 Nxc4 *

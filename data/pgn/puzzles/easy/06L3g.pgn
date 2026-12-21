@@ -10,9 +10,9 @@
 [Rating "861"]
 [Themes "backRankMate endgame fork long mate mateIn3 sacrifice"]
 [GameUrl "https://lichess.org/game/JQmgJMtn/black#50"]
-[Solution "e2f3 e4a8 f3a8 c1c8 f6d8 c8d8"]
-[SolutionSAN "Bf3 Qxa8+ Bxa8 Rc8+ Qd8 Rxd8#"]
-[FEN "r5k1/5ppp/1p3q2/4p3/1P2Q3/6P1/4bP1P/2R1B1K1 b - - 1 25"]
+[Solution "e4a8 f3a8 c1c8 f6d8 c8d8"]
+[SolutionSAN "Qxa8+ Bxa8 Rc8+ Qd8 Rxd8#"]
+[FEN "r5k1/5ppp/1p3q2/4p3/1P2Q3/5bP1/5P1P/2R1B1K1 w - - 2 26"]
 [SetUp "1"]
 
-25... Bf3 26. Qxa8+ Bxa8 27. Rc8+ Qd8 28. Rxd8# *
+26. Qxa8+ Bxa8 27. Rc8+ Qd8 28. Rxd8# *

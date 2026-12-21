@@ -10,9 +10,9 @@
 [Rating "857"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/55eveABH/black#26"]
-[Solution "d8c7 b5c7 e6f7 c7a8"]
-[SolutionSAN "Bxc7 Nxc7 Bf7 Nxa8"]
-[FEN "r2b1rk1/ppB3pp/2n1bn2/1NPp1p2/8/5N1P/PP2PPP1/2KR1B1R b - - 0 13"]
+[Solution "b5c7 e6f7 c7a8"]
+[SolutionSAN "Nxc7 Bf7 Nxa8"]
+[FEN "r4rk1/ppb3pp/2n1bn2/1NPp1p2/8/5N1P/PP2PPP1/2KR1B1R w - - 0 14"]
 [SetUp "1"]
 
-13... Bxc7 14. Nxc7 Bf7 15. Nxa8 *
+14. Nxc7 Bf7 15. Nxa8 *

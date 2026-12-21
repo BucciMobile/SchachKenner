@@ -10,9 +10,9 @@
 [Rating "1442"]
 [Themes "attraction kingsideAttack mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/5jykGIoK#63"]
-[Solution "e6e7 h6h2 h1h2 f5h5"]
-[SolutionSAN "e7 Qxh2+ Kxh2 Rh5#"]
-[FEN "3r2k1/1p5p/1b2P1pq/pP1P1r2/P7/3Q2P1/6PN/R3R2K w - - 1 32"]
+[Solution "h6h2 h1h2 f5h5"]
+[SolutionSAN "Qxh2+ Kxh2 Rh5#"]
+[FEN "3r2k1/1p2P2p/1b4pq/pP1P1r2/P7/3Q2P1/6PN/R3R2K b - - 0 32"]
 [SetUp "1"]
 
-32. e7 Qxh2+ 33. Kxh2 Rh5# *
+32... Qxh2+ 33. Kxh2 Rh5# *

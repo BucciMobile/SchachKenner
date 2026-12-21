@@ -10,9 +10,9 @@
 [Rating "1190"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/cweMVx20#83"]
-[Solution "d6d7 a2f2 d4f2 f3f2 h2h1 f2f3"]
-[SolutionSAN "d7 Rxf2+ Qxf2 Qxf2+ Kh1 Qf3+"]
-[FEN "6k1/p4p2/3P4/6pp/P2Q4/5qPP/r4P1K/3R4 w - - 1 42"]
+[Solution "a2f2 d4f2 f3f2 h2h1 f2f3"]
+[SolutionSAN "Rxf2+ Qxf2 Qxf2+ Kh1 Qf3+"]
+[FEN "6k1/p2P1p2/8/6pp/P2Q4/5qPP/r4P1K/3R4 b - - 0 42"]
 [SetUp "1"]
 
-42. d7 Rxf2+ 43. Qxf2 Qxf2+ 44. Kh1 Qf3+ *
+42... Rxf2+ 43. Qxf2 Qxf2+ 44. Kh1 Qf3+ *

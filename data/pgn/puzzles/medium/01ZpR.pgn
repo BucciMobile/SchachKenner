@@ -10,9 +10,9 @@
 [Rating "1608"]
 [Themes "crushing opening short"]
 [GameUrl "https://lichess.org/game/DHFroHMk#35"]
-[Solution "f3d2 c8c1 d1c1 h5e2"]
-[SolutionSAN "Nd2 Rxc1 Qxc1 Bxe2"]
-[FEN "2rq1rk1/1p3ppp/p4b2/n6b/3Pp3/P3BN1P/1P2BPP1/2RQ1RK1 w - - 0 18"]
+[Solution "c8c1 d1c1 h5e2"]
+[SolutionSAN "Rxc1 Qxc1 Bxe2"]
+[FEN "2rq1rk1/1p3ppp/p4b2/n6b/3Pp3/P3B2P/1P1NBPP1/2RQ1RK1 b - - 1 18"]
 [SetUp "1"]
 
-18. Nd2 Rxc1 19. Qxc1 Bxe2 *
+18... Rxc1 19. Qxc1 Bxe2 *

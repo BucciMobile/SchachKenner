@@ -10,9 +10,9 @@
 [Rating "626"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/tYH48qGf/black#14"]
-[Solution "e7e5 d1d7"]
-[SolutionSAN "Qxe5 Qxd7#"]
-[FEN "r3kbnr/pbppqppp/1p6/1B2B3/8/2P1P3/PP3PPP/RN1QK1NR b KQkq - 0 7"]
+[Solution "d1d7"]
+[SolutionSAN "Qxd7#"]
+[FEN "r3kbnr/pbpp1ppp/1p6/1B2q3/8/2P1P3/PP3PPP/RN1QK1NR w KQkq - 0 8"]
 [SetUp "1"]
 
-7... Qxe5 8. Qxd7# *
+8. Qxd7# *

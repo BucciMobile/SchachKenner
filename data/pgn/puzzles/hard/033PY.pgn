@@ -10,9 +10,9 @@
 [Rating "1849"]
 [Themes "advantage middlegame sacrifice veryLong"]
 [GameUrl "https://lichess.org/game/PHC16TSA#53"]
-[Solution "a1e1 f6f4 g2g3 f3g3 f2g3 f4g3 g1h1 g3h3"]
-[SolutionSAN "Rae1 Qf4 g3 Rxg3+ fxg3 Qxg3+ Kh1 Qxh3+"]
-[FEN "5r1k/Q5pp/2pb1q2/8/P7/5r1P/BPP1RPP1/R5K1 w - - 1 27"]
+[Solution "f6f4 g2g3 f3g3 f2g3 f4g3 g1h1 g3h3"]
+[SolutionSAN "Qf4 g3 Rxg3+ fxg3 Qxg3+ Kh1 Qxh3+"]
+[FEN "5r1k/Q5pp/2pb1q2/8/P7/5r1P/BPP1RPP1/4R1K1 b - - 2 27"]
 [SetUp "1"]
 
-27. Rae1 Qf4 28. g3 Rxg3+ 29. fxg3 Qxg3+ 30. Kh1 Qxh3+ *
+27... Qf4 28. g3 Rxg3+ 29. fxg3 Qxg3+ 30. Kh1 Qxh3+ *

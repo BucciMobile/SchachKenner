@@ -10,9 +10,9 @@
 [Rating "520"]
 [Themes "backRankMate endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/x440xhoD#83"]
-[Solution "e4d6 e5e1 d1e1 e8e1"]
-[SolutionSAN "Nd6 Qe1+ Rxe1 Rxe1#"]
-[FEN "4r3/p5pk/7p/4qn2/2P1Np2/1P3P2/P1Q3PP/3R3K w - - 5 42"]
+[Solution "e5e1 d1e1 e8e1"]
+[SolutionSAN "Qe1+ Rxe1 Rxe1#"]
+[FEN "4r3/p5pk/3N3p/4qn2/2P2p2/1P3P2/P1Q3PP/3R3K b - - 6 42"]
 [SetUp "1"]
 
-42. Nd6 Qe1+ 43. Rxe1 Rxe1# *
+42... Qe1+ 43. Rxe1 Rxe1# *

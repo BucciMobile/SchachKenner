@@ -10,9 +10,9 @@
 [Rating "441"]
 [Themes "backRankMate endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/SPwOluet/black#52"]
-[Solution "d8d6 c1c8"]
-[SolutionSAN "Rxd6 Rc8#"]
-[FEN "k2r4/pp3ppp/3Qp3/8/8/8/P4PPP/2R3K1 b - - 0 26"]
+[Solution "c1c8"]
+[SolutionSAN "Rc8#"]
+[FEN "k7/pp3ppp/3rp3/8/8/8/P4PPP/2R3K1 w - - 0 27"]
 [SetUp "1"]
 
-26... Rxd6 27. Rc8# *
+27. Rc8# *

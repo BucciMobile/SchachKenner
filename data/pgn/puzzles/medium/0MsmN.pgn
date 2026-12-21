@@ -10,9 +10,9 @@
 [Rating "1284"]
 [Themes "equality hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/aleITzsK#49"]
-[Solution "c1c5 b6c5 g3e2 f4e2"]
-[SolutionSAN "Rxc5 Qxc5 Nxe2 Nxe2+"]
-[FEN "r4rk1/5ppp/pqP5/2bPN3/Q3Pn2/6N1/P3bPPP/2R1R1K1 w - - 3 25"]
+[Solution "b6c5 g3e2 f4e2"]
+[SolutionSAN "Qxc5 Nxe2 Nxe2+"]
+[FEN "r4rk1/5ppp/pqP5/2RPN3/Q3Pn2/6N1/P3bPPP/4R1K1 b - - 0 25"]
 [SetUp "1"]
 
-25. Rxc5 Qxc5 26. Nxe2 Nxe2+ *
+25... Qxc5 26. Nxe2 Nxe2+ *

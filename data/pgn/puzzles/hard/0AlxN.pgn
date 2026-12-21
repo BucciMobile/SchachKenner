@@ -10,9 +10,9 @@
 [Rating "1963"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/9rmsyljf#73"]
-[Solution "g2f2 f4d2 f2g1 h4h3 f1f2 d2e1"]
-[SolutionSAN "Kf2 Qd2+ Kg1 h3 Rf2 Qe1+"]
-[FEN "4Q3/5pk1/1p2p3/p5p1/P4q1p/5P2/6K1/5R2 w - - 2 37"]
+[Solution "f4d2 f2g1 h4h3 f1f2 d2e1"]
+[SolutionSAN "Qd2+ Kg1 h3 Rf2 Qe1+"]
+[FEN "4Q3/5pk1/1p2p3/p5p1/P4q1p/5P2/5K2/5R2 b - - 3 37"]
 [SetUp "1"]
 
-37. Kf2 Qd2+ 38. Kg1 h3 39. Rf2 Qe1+ *
+37... Qd2+ 38. Kg1 h3 39. Rf2 Qe1+ *

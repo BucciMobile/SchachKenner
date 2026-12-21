@@ -10,9 +10,9 @@
 [Rating "1264"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/0XcQGKAN/black#156"]
-[Solution "h7h6 a1h1"]
-[SolutionSAN "Kh6 Rh1#"]
-[FEN "5r2/5p1k/4nP2/4N1p1/8/6P1/6K1/R7 b - - 1 78"]
+[Solution "a1h1"]
+[SolutionSAN "Rh1#"]
+[FEN "5r2/5p2/4nP1k/4N1p1/8/6P1/6K1/R7 w - - 2 79"]
 [SetUp "1"]
 
-78... Kh6 79. Rh1# *
+79. Rh1# *

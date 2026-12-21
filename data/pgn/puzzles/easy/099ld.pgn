@@ -10,9 +10,9 @@
 [Rating "1008"]
 [Themes "crushing endgame fork master short"]
 [GameUrl "https://lichess.org/game/EnSTIbOI/black#94"]
-[Solution "e6f6 e3d5 f6g7 d5c3"]
-[SolutionSAN "Kf6 Nd5+ Kg7 Nxc3"]
-[FEN "8/p7/4k1P1/8/2p1K3/2b1N3/P7/8 b - - 0 47"]
+[Solution "e3d5 f6g7 d5c3"]
+[SolutionSAN "Nd5+ Kg7 Nxc3"]
+[FEN "8/p7/5kP1/8/2p1K3/2b1N3/P7/8 w - - 1 48"]
 [SetUp "1"]
 
-47... Kf6 48. Nd5+ Kg7 49. Nxc3 *
+48. Nd5+ Kg7 49. Nxc3 *

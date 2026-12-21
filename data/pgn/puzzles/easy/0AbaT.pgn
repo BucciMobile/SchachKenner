@@ -10,9 +10,9 @@
 [Rating "561"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/KUgDb86O/black#64"]
-[Solution "e5f4 e3e8"]
-[SolutionSAN "exf4 Qe8#"]
-[FEN "6k1/p4p1p/1pp2bpP/2Pqp3/5BP1/2P1Q3/P1B2P2/1K6 b - - 0 32"]
+[Solution "e3e8"]
+[SolutionSAN "Qe8#"]
+[FEN "6k1/p4p1p/1pp2bpP/2Pq4/5pP1/2P1Q3/P1B2P2/1K6 w - - 0 33"]
 [SetUp "1"]
 
-32... exf4 33. Qe8# *
+33. Qe8# *

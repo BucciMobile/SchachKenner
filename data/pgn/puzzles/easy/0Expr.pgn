@@ -10,9 +10,9 @@
 [Rating "666"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/dFLg5LgU/black#12"]
-[Solution "f7f6 f3h5"]
-[SolutionSAN "f6 Qh5#"]
-[FEN "rn1qkbnr/pbpppp1p/1p6/8/4P3/3P1QP1/PPP2PBP/RNB1K2R b KQkq - 0 6"]
+[Solution "f3h5"]
+[SolutionSAN "Qh5#"]
+[FEN "rn1qkbnr/pbppp2p/1p3p2/8/4P3/3P1QP1/PPP2PBP/RNB1K2R w KQkq - 0 7"]
 [SetUp "1"]
 
-6... f6 7. Qh5# *
+7. Qh5# *

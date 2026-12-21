@@ -10,9 +10,9 @@
 [Rating "745"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/ZbuTrTYp#115"]
-[Solution "h5h6 b4h4"]
-[SolutionSAN "Kh6 Rh4#"]
-[FEN "8/5k2/1P4R1/6PK/1r6/8/8/8 w - - 1 58"]
+[Solution "b4h4"]
+[SolutionSAN "Rh4#"]
+[FEN "8/5k2/1P4RK/6P1/1r6/8/8/8 b - - 2 58"]
 [SetUp "1"]
 
-58. Kh6 Rh4# *
+58... Rh4# *

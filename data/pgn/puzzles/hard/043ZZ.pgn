@@ -10,9 +10,9 @@
 [Rating "2173"]
 [Themes "crushing defensiveMove endgame hangingPiece long"]
 [GameUrl "https://lichess.org/game/vnCpuZPw/black#92"]
-[Solution "e2e1q d2e1 c4b3 e1d2 h7h6 d2d3"]
-[SolutionSAN "e1=Q+ Kxe1 Kb3 Kd2 h6 Kd3"]
-[FEN "8/7p/p7/7P/1Pk2p2/P7/3Kp1P1/8 b - - 1 46"]
+[Solution "d2e1 c4b3 e1d2 h7h6 d2d3"]
+[SolutionSAN "Kxe1 Kb3 Kd2 h6 Kd3"]
+[FEN "8/7p/p7/7P/1Pk2p2/P7/3K2P1/4q3 w - - 0 47"]
 [SetUp "1"]
 
-46... e1=Q+ 47. Kxe1 Kb3 48. Kd2 h6 49. Kd3 *
+47. Kxe1 Kb3 48. Kd2 h6 49. Kd3 *

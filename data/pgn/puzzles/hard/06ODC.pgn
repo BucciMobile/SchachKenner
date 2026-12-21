@@ -10,9 +10,9 @@
 [Rating "2028"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/UWYTI5V9/black#56"]
-[Solution "h5g4 d6f7 h8g8 f7g5"]
-[SolutionSAN "Bxg4 Ndf7+ Kg8 Nxg5"]
-[FEN "r6k/1p4rp/p1pNp3/2PnN1qb/1P1Pp1R1/4P3/3Q3P/4R2K b - - 0 28"]
+[Solution "d6f7 h8g8 f7g5"]
+[SolutionSAN "Ndf7+ Kg8 Nxg5"]
+[FEN "r6k/1p4rp/p1pNp3/2PnN1q1/1P1Pp1b1/4P3/3Q3P/4R2K w - - 0 29"]
 [SetUp "1"]
 
-28... Bxg4 29. Ndf7+ Kg8 30. Nxg5 *
+29. Ndf7+ Kg8 30. Nxg5 *

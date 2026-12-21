@@ -10,9 +10,9 @@
 [Rating "734"]
 [Themes "backRankMate mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/Czn4P9Jo#41"]
-[Solution "f4g5 e4e1 f2f1 e1f1"]
-[SolutionSAN "Qg5 Re1+ Rf1 Rxf1#"]
-[FEN "r5k1/pp3pbp/1qpp4/3p1N2/2P1rQ2/8/PP3RPP/1RB4K w - - 1 21"]
+[Solution "e4e1 f2f1 e1f1"]
+[SolutionSAN "Re1+ Rf1 Rxf1#"]
+[FEN "r5k1/pp3pbp/1qpp4/3p1NQ1/2P1r3/8/PP3RPP/1RB4K b - - 2 21"]
 [SetUp "1"]
 
-21. Qg5 Re1+ 22. Rf1 Rxf1# *
+21... Re1+ 22. Rf1 Rxf1# *

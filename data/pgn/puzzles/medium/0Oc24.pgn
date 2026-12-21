@@ -10,9 +10,9 @@
 [Rating "1218"]
 [Themes "endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/MAXLbxzg/black#68"]
-[Solution "g5c5 g6h6 g7h6 f7h7"]
-[SolutionSAN "Qc5 Rxh6+ gxh6 Rh7#"]
-[FEN "5rrk/p4Rp1/6Rp/6q1/4Q3/P6P/6PK/8 b - - 4 34"]
+[Solution "g6h6 g7h6 f7h7"]
+[SolutionSAN "Rxh6+ gxh6 Rh7#"]
+[FEN "5rrk/p4Rp1/6Rp/2q5/4Q3/P6P/6PK/8 w - - 5 35"]
 [SetUp "1"]
 
-34... Qc5 35. Rxh6+ gxh6 36. Rh7# *
+35. Rxh6+ gxh6 36. Rh7# *

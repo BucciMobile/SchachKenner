@@ -10,9 +10,9 @@
 [Rating "1346"]
 [Themes "endgame mate mateIn2 pin short"]
 [GameUrl "https://lichess.org/game/Lb2du96M/black#62"]
-[Solution "f5f2 e3h6 h8g8 h6g7"]
-[SolutionSAN "Rxf2 Qxh6+ Kg8 Qxg7#"]
-[FEN "5r1k/1p4p1/p1p1p2p/3qBr2/1P1P4/1R2Q2P/5PP1/6K1 b - - 13 31"]
+[Solution "e3h6 h8g8 h6g7"]
+[SolutionSAN "Qxh6+ Kg8 Qxg7#"]
+[FEN "5r1k/1p4p1/p1p1p2p/3qB3/1P1P4/1R2Q2P/5rP1/6K1 w - - 0 32"]
 [SetUp "1"]
 
-31... Rxf2 32. Qxh6+ Kg8 33. Qxg7# *
+32. Qxh6+ Kg8 33. Qxg7# *

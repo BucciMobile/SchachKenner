@@ -10,9 +10,9 @@
 [Rating "1184"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/JxY0XNjQ#27"]
-[Solution "e2e4 f8h6 c1b1 d8h8"]
-[SolutionSAN "e4 Bh6+ Kb1 Qxh8"]
-[FEN "rn1q1b1Q/pp1k3p/2p2n2/3p4/6pP/2N5/PPP1P1B1/2KR2NR w - - 2 14"]
+[Solution "f8h6 c1b1 d8h8"]
+[SolutionSAN "Bh6+ Kb1 Qxh8"]
+[FEN "rn1q1b1Q/pp1k3p/2p2n2/3p4/4P1pP/2N5/PPP3B1/2KR2NR b - - 0 14"]
 [SetUp "1"]
 
-14. e4 Bh6+ 15. Kb1 Qxh8 *
+14... Bh6+ 15. Kb1 Qxh8 *

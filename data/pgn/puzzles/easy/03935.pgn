@@ -10,9 +10,9 @@
 [Rating "504"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/nrKykyPi/black#46"]
-[Solution "h7h6 d3h7"]
-[SolutionSAN "h6 Qh7#"]
-[FEN "2r2rk1/6pp/1q2p3/p1ppP1N1/3P1p1P/2PQ2n1/PP4P1/R1B3K1 b - - 3 23"]
+[Solution "d3h7"]
+[SolutionSAN "Qh7#"]
+[FEN "2r2rk1/6p1/1q2p2p/p1ppP1N1/3P1p1P/2PQ2n1/PP4P1/R1B3K1 w - - 0 24"]
 [SetUp "1"]
 
-23... h6 24. Qh7# *
+24. Qh7# *

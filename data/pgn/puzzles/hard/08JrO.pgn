@@ -10,9 +10,9 @@
 [Rating "1725"]
 [Themes "crushing long middlegame trappedPiece"]
 [GameUrl "https://lichess.org/game/2nZqLra0#43"]
-[Solution "d1f3 d8f8 f3h5 f8f5 h5g6 h7g6"]
-[SolutionSAN "Qf3 Rf8 Qh5 Rf5 Qxg6 hxg6"]
-[FEN "3r2k1/ppq1b1pp/4p1r1/2p5/P1N5/1PnPB2P/2P2PP1/3QRRK1 w - - 6 22"]
+[Solution "d8f8 f3h5 f8f5 h5g6 h7g6"]
+[SolutionSAN "Rf8 Qh5 Rf5 Qxg6 hxg6"]
+[FEN "3r2k1/ppq1b1pp/4p1r1/2p5/P1N5/1PnPBQ1P/2P2PP1/4RRK1 b - - 7 22"]
 [SetUp "1"]
 
-22. Qf3 Rf8 23. Qh5 Rf5 24. Qxg6 hxg6 *
+22... Rf8 23. Qh5 Rf5 24. Qxg6 hxg6 *

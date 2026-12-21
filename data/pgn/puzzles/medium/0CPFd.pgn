@@ -10,9 +10,9 @@
 [Rating "1445"]
 [Themes "crushing defensiveMove endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/qK5TtUNN/black#124"]
-[Solution "g7f7 h5h6 a7a6 h6h7"]
-[SolutionSAN "Kf7 Kh6 a6 Kh7"]
-[FEN "8/p5k1/1p3p2/2p1pP1K/P1P1P3/3P4/8/8 b - - 4 62"]
+[Solution "h5h6 a7a6 h6h7"]
+[SolutionSAN "Kh6 a6 Kh7"]
+[FEN "8/p4k2/1p3p2/2p1pP1K/P1P1P3/3P4/8/8 w - - 5 63"]
 [SetUp "1"]
 
-62... Kf7 63. Kh6 a6 64. Kh7 *
+63. Kh6 a6 64. Kh7 *

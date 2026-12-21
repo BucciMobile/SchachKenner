@@ -10,9 +10,9 @@
 [Rating "775"]
 [Themes "endgame hangingPiece mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/XYsv0MDp#55"]
-[Solution "e1e7 c4f1"]
-[SolutionSAN "Re7 Qxf1#"]
-[FEN "5rk1/6pp/p4p2/1p3P2/2q5/P5Q1/1Pr3PP/4RR1K w - - 2 28"]
+[Solution "c4f1"]
+[SolutionSAN "Qxf1#"]
+[FEN "5rk1/4R1pp/p4p2/1p3P2/2q5/P5Q1/1Pr3PP/5R1K b - - 3 28"]
 [SetUp "1"]
 
-28. Re7 Qxf1# *
+28... Qxf1# *

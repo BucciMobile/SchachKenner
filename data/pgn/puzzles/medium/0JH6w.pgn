@@ -10,9 +10,9 @@
 [Rating "1354"]
 [Themes "crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/IovtShQb/black#120"]
-[Solution "d7e7 e6f4 e5f4 g6g7"]
-[SolutionSAN "Ke7 Nxf4 exf4 Kg7"]
-[FEN "8/3k1P2/3pN1K1/2bPp1p1/4Pq2/5P2/n7/8 b - - 2 60"]
+[Solution "e6f4 e5f4 g6g7"]
+[SolutionSAN "Nxf4 exf4 Kg7"]
+[FEN "8/4kP2/3pN1K1/2bPp1p1/4Pq2/5P2/n7/8 w - - 3 61"]
 [SetUp "1"]
 
-60... Ke7 61. Nxf4 exf4 62. Kg7 *
+61. Nxf4 exf4 62. Kg7 *

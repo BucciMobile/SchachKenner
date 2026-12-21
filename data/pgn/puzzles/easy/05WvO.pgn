@@ -10,9 +10,9 @@
 [Rating "741"]
 [Themes "hangingPiece master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/3SEtPz8z/black#52"]
-[Solution "d4f2 g1g8"]
-[SolutionSAN "Bxf2 Rxg8#"]
-[FEN "3rk1r1/pR2pp1p/2p5/3b1p2/N2b4/5P2/P1P1BP1P/6RK b - - 8 26"]
+[Solution "g1g8"]
+[SolutionSAN "Rxg8#"]
+[FEN "3rk1r1/pR2pp1p/2p5/3b1p2/N7/5P2/P1P1Bb1P/6RK w - - 0 27"]
 [SetUp "1"]
 
-26... Bxf2 27. Rxg8# *
+27. Rxg8# *

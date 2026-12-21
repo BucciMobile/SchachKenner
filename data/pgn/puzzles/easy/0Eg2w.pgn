@@ -10,9 +10,9 @@
 [Rating "545"]
 [Themes "backRankMate endgame mate mateIn1 oneMove queenEndgame"]
 [GameUrl "https://lichess.org/game/Rv2IJHbi/black#62"]
-[Solution "b2a1 g2a8"]
-[SolutionSAN "Qxa1 Qa8#"]
-[FEN "7k/p5pp/8/8/8/6PP/Pq4QK/R7 b - - 0 31"]
+[Solution "g2a8"]
+[SolutionSAN "Qa8#"]
+[FEN "7k/p5pp/8/8/8/6PP/P5QK/q7 w - - 0 32"]
 [SetUp "1"]
 
-31... Qxa1 32. Qa8# *
+32. Qa8# *

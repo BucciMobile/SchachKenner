@@ -10,9 +10,9 @@
 [Rating "1284"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/9uFPjRMC#53"]
-[Solution "d1f2 d8d2 c2d2 f4d2"]
-[SolutionSAN "Nf2 Rd2 Qxd2 Qxd2"]
-[FEN "3r2k1/4pp2/B1p3p1/7p/5q2/1PP5/P1Q3PP/3N1K2 w - - 1 27"]
+[Solution "d8d2 c2d2 f4d2"]
+[SolutionSAN "Rd2 Qxd2 Qxd2"]
+[FEN "3r2k1/4pp2/B1p3p1/7p/5q2/1PP5/P1Q2NPP/5K2 b - - 2 27"]
 [SetUp "1"]
 
-27. Nf2 Rd2 28. Qxd2 Qxd2 *
+27... Rd2 28. Qxd2 Qxd2 *

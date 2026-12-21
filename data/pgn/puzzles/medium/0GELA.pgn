@@ -10,9 +10,9 @@
 [Rating "1460"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/UpTmyIwj#59"]
-[Solution "e7c7 g6b6 d3d4 b6c7"]
-[SolutionSAN "Rxc7 Qb6+ d4 Qxc7"]
-[FEN "r5k1/2p1Rpr1/p5qp/1p6/4P3/2PP1Q1P/PP4P1/5RK1 w - - 2 30"]
+[Solution "g6b6 d3d4 b6c7"]
+[SolutionSAN "Qb6+ d4 Qxc7"]
+[FEN "r5k1/2R2pr1/p5qp/1p6/4P3/2PP1Q1P/PP4P1/5RK1 b - - 0 30"]
 [SetUp "1"]
 
-30. Rxc7 Qb6+ 31. d4 Qxc7 *
+30... Qb6+ 31. d4 Qxc7 *

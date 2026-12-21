@@ -10,9 +10,9 @@
 [Rating "1248"]
 [Themes "endgame master mate mateIn1 oneMove queenRookEndgame"]
 [GameUrl "https://lichess.org/game/CFrfjUur#159"]
-[Solution "c8c7 b4f8"]
-[SolutionSAN "Rcc7 Qf8#"]
-[FEN "2RK4/3R4/8/3P4/1q1k4/8/8/8 w - - 20 80"]
+[Solution "b4f8"]
+[SolutionSAN "Qf8#"]
+[FEN "3K4/2RR4/8/3P4/1q1k4/8/8/8 b - - 21 80"]
 [SetUp "1"]
 
-80. Rcc7 Qf8# *
+80... Qf8# *

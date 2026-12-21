@@ -10,9 +10,9 @@
 [Rating "690"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/XKk9akQz#91"]
-[Solution "e7d6 g5e4 d6e5 e4f2"]
-[SolutionSAN "Kd6 Ne4+ Ke5 Nxf2"]
-[FEN "8/4K1k1/6p1/5pnp/8/7P/5RP1/8 w - - 0 46"]
+[Solution "g5e4 d6e5 e4f2"]
+[SolutionSAN "Ne4+ Ke5 Nxf2"]
+[FEN "8/6k1/3K2p1/5pnp/8/7P/5RP1/8 b - - 1 46"]
 [SetUp "1"]
 
-46. Kd6 Ne4+ 47. Ke5 Nxf2 *
+46... Ne4+ 47. Ke5 Nxf2 *

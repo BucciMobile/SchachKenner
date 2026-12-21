@@ -10,9 +10,9 @@
 [Rating "609"]
 [Themes "kingsideAttack master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/OlBrghMq#47"]
-[Solution "h3h6 c6g2"]
-[SolutionSAN "Qh6 Qxg2#"]
-[FEN "1r3r1k/1b5p/p1qbBnp1/4pNB1/3p4/7Q/PP3PPP/R4RK1 w - - 12 24"]
+[Solution "c6g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "1r3r1k/1b5p/p1qbBnpQ/4pNB1/3p4/8/PP3PPP/R4RK1 b - - 13 24"]
 [SetUp "1"]
 
-24. Qh6 Qxg2# *
+24... Qxg2# *

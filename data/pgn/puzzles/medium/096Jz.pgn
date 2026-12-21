@@ -10,9 +10,9 @@
 [Rating "1218"]
 [Themes "bishopEndgame crushing deflection endgame master short"]
 [GameUrl "https://lichess.org/game/PawRYMII/black#72"]
-[Solution "f2c5 a4a5 b6a6 c4c5"]
-[SolutionSAN "Bc5 a5+ Ka6 Kxc5"]
-[FEN "4B3/8/1kp2p1p/4p1p1/P1K1P1P1/5P1P/5b2/8 b - - 2 36"]
+[Solution "a4a5 b6a6 c4c5"]
+[SolutionSAN "a5+ Ka6 Kxc5"]
+[FEN "4B3/8/1kp2p1p/2b1p1p1/P1K1P1P1/5P1P/8/8 w - - 3 37"]
 [SetUp "1"]
 
-36... Bc5 37. a5+ Ka6 38. Kxc5 *
+37. a5+ Ka6 38. Kxc5 *

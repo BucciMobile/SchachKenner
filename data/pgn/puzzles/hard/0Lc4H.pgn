@@ -10,9 +10,9 @@
 [Rating "2435"]
 [Themes "crushing defensiveMove endgame pawnEndgame quietMove short zugzwang"]
 [GameUrl "https://lichess.org/game/t4WpGbSj#51"]
-[Solution "f2f3 h5h4 b2b4 c7c6"]
-[SolutionSAN "f3 h4 b4 c6"]
-[FEN "8/1pp2pp1/1p6/4Pk1p/2P2P2/P3K2P/1P3P2/8 w - - 0 26"]
+[Solution "h5h4 b2b4 c7c6"]
+[SolutionSAN "h4 b4 c6"]
+[FEN "8/1pp2pp1/1p6/4Pk1p/2P2P2/P3KP1P/1P6/8 b - - 0 26"]
 [SetUp "1"]
 
-26. f3 h4 27. b4 c6 *
+26... h4 27. b4 c6 *

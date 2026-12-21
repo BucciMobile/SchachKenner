@@ -10,9 +10,9 @@
 [Rating "1619"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/lDeLVq7a/black#34"]
-[Solution "b6b2 f4e5 b2e5 g3e5"]
-[SolutionSAN "Qxb2 Be5 Qxe5 Qxe5"]
-[FEN "r4rk1/pp3ppp/1q2b3/2pp4/5B2/6QP/PPP2PP1/3R1RK1 b - - 2 17"]
+[Solution "f4e5 b2e5 g3e5"]
+[SolutionSAN "Be5 Qxe5 Qxe5"]
+[FEN "r4rk1/pp3ppp/4b3/2pp4/5B2/6QP/PqP2PP1/3R1RK1 w - - 0 18"]
 [SetUp "1"]
 
-17... Qxb2 18. Be5 Qxe5 19. Qxe5 *
+18. Be5 Qxe5 19. Qxe5 *

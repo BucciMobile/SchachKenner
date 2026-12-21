@@ -10,9 +10,9 @@
 [Rating "1215"]
 [Themes "epauletteMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/dTZ5uMWp/black#50"]
-[Solution "b7c8 f1f7"]
-[SolutionSAN "Bc8 Rxf7#"]
-[FEN "4rkr1/1b3pp1/p1npP2p/4b3/Np2P2P/1P5B/P1PB4/2K2RR1 b - - 2 25"]
+[Solution "f1f7"]
+[SolutionSAN "Rxf7#"]
+[FEN "2b1rkr1/5pp1/p1npP2p/4b3/Np2P2P/1P5B/P1PB4/2K2RR1 w - - 3 26"]
 [SetUp "1"]
 
-25... Bc8 26. Rxf7# *
+26. Rxf7# *

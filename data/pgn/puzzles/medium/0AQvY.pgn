@@ -10,9 +10,9 @@
 [Rating "1655"]
 [Themes "advantage attackingF2F7 deflection master middlegame short"]
 [GameUrl "https://lichess.org/game/uoQe84lU/black#28"]
-[Solution "h5g6 c4f7 g6f7 e1e4"]
-[SolutionSAN "Bg6 Bxf7+ Bxf7 Qxe4"]
-[FEN "r3k2r/ppq2ppp/2p5/4b2b/2BBn3/2P5/PP4PP/RN2QR1K b kq - 1 14"]
+[Solution "c4f7 g6f7 e1e4"]
+[SolutionSAN "Bxf7+ Bxf7 Qxe4"]
+[FEN "r3k2r/ppq2ppp/2p3b1/4b3/2BBn3/2P5/PP4PP/RN2QR1K w kq - 2 15"]
 [SetUp "1"]
 
-14... Bg6 15. Bxf7+ Bxf7 16. Qxe4 *
+15. Bxf7+ Bxf7 16. Qxe4 *

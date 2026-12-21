@@ -10,9 +10,9 @@
 [Rating "950"]
 [Themes "attackingF2F7 mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/nTaEIWWW/black#30"]
-[Solution "d7b5 a7f7"]
-[SolutionSAN "Bxb5 Qxf7#"]
-[FEN "2rqk1nr/Q2b1ppp/4p3/1B1pN3/3P4/2P1P3/P2K1PPP/n1B4R b k - 0 15"]
+[Solution "a7f7"]
+[SolutionSAN "Qxf7#"]
+[FEN "2rqk1nr/Q4ppp/4p3/1b1pN3/3P4/2P1P3/P2K1PPP/n1B4R w k - 0 16"]
 [SetUp "1"]
 
-15... Bxb5 16. Qxf7# *
+16. Qxf7# *

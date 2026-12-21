@@ -10,9 +10,9 @@
 [Rating "1439"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/qzxTOSsi#35"]
-[Solution "a1b1 e8e1"]
-[SolutionSAN "Rb1 Re1#"]
-[FEN "r3r1k1/p1pp1ppp/b1p5/8/1PPp4/P2Q4/5qPP/R1BK1B1R w - - 6 18"]
+[Solution "e8e1"]
+[SolutionSAN "Re1#"]
+[FEN "r3r1k1/p1pp1ppp/b1p5/8/1PPp4/P2Q4/5qPP/1RBK1B1R b - - 7 18"]
 [SetUp "1"]
 
-18. Rb1 Re1# *
+18... Re1# *

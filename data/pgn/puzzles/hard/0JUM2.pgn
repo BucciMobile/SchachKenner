@@ -10,9 +10,9 @@
 [Rating "2346"]
 [Themes "capturingDefender crushing endgame master rookEndgame veryLong"]
 [GameUrl "https://lichess.org/game/jZcsz9Yf/black#84"]
-[Solution "f4f6 e4e5 f6e6 d5e6 d7e7 e5d6 e7e6 e3f3"]
-[SolutionSAN "Rf6 e5 Rxe6 dxe6 Re7 exd6 Rxe6+ Kxf3"]
-[FEN "8/p2r4/R2pR1k1/2pP4/2P1Pr2/2P1Kp2/8/8 b - - 3 42"]
+[Solution "e4e5 f6e6 d5e6 d7e7 e5d6 e7e6 e3f3"]
+[SolutionSAN "e5 Rxe6 dxe6 Re7 exd6 Rxe6+ Kxf3"]
+[FEN "8/p2r4/R2pRrk1/2pP4/2P1P3/2P1Kp2/8/8 w - - 4 43"]
 [SetUp "1"]
 
-42... Rf6 43. e5 Rxe6 44. dxe6 Re7 45. exd6 Rxe6+ 46. Kxf3 *
+43. e5 Rxe6 44. dxe6 Re7 45. exd6 Rxe6+ 46. Kxf3 *

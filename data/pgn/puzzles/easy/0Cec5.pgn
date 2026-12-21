@@ -10,9 +10,9 @@
 [Rating "839"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/7lISxVwj#77"]
-[Solution "g4c8 d5g2"]
-[SolutionSAN "Qxc8 Qg2#"]
-[FEN "2r5/1p3k2/5p2/p2q4/Pn1P2Q1/4R1Pp/7K/8 w - - 2 39"]
+[Solution "d5g2"]
+[SolutionSAN "Qg2#"]
+[FEN "2Q5/1p3k2/5p2/p2q4/Pn1P4/4R1Pp/7K/8 b - - 0 39"]
 [SetUp "1"]
 
-39. Qxc8 Qg2# *
+39... Qg2# *

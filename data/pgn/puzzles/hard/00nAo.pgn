@@ -10,9 +10,9 @@
 [Rating "1909"]
 [Themes "advancedPawn crushing defensiveMove endgame long"]
 [GameUrl "https://lichess.org/game/r4wGrlgZ#79"]
-[Solution "d2d3 f2e2 d3d4 f3f2 a4a7 d7e6"]
-[SolutionSAN "Kd3 Qe2+ Kd4 f2 Qxa7+ Ke6"]
-[FEN "8/p2k4/2p5/8/Q7/2B2p2/PP1K1q2/8 w - - 0 40"]
+[Solution "f2e2 d3d4 f3f2 a4a7 d7e6"]
+[SolutionSAN "Qe2+ Kd4 f2 Qxa7+ Ke6"]
+[FEN "8/p2k4/2p5/8/Q7/2BK1p2/PP3q2/8 b - - 1 40"]
 [SetUp "1"]
 
-40. Kd3 Qe2+ 41. Kd4 f2 42. Qxa7+ Ke6 *
+40... Qe2+ 41. Kd4 f2 42. Qxa7+ Ke6 *

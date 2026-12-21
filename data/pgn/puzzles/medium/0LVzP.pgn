@@ -10,9 +10,9 @@
 [Rating "1683"]
 [Themes "advantage master middlegame pin sacrifice short"]
 [GameUrl "https://lichess.org/game/Aax6S4lb/black#56"]
-[Solution "g5g4 f5h6 g7h6 h1g1"]
-[SolutionSAN "Qxg4 Nxh6+ gxh6 Rg1"]
-[FEN "4r1k1/pp3pp1/2p2n1p/5NqP/2P3P1/1P3Q2/P2r1P2/R4K1R b - - 4 28"]
+[Solution "f5h6 g7h6 h1g1"]
+[SolutionSAN "Nxh6+ gxh6 Rg1"]
+[FEN "4r1k1/pp3pp1/2p2n1p/5N1P/2P3q1/1P3Q2/P2r1P2/R4K1R w - - 0 29"]
 [SetUp "1"]
 
-28... Qxg4 29. Nxh6+ gxh6 30. Rg1 *
+29. Nxh6+ gxh6 30. Rg1 *

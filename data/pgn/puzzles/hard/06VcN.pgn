@@ -10,9 +10,9 @@
 [Rating "2455"]
 [Themes "advancedPawn crushing endgame quietMove rookEndgame short"]
 [GameUrl "https://lichess.org/game/QBTbnjUM/black#110"]
-[Solution "g7g5 g1d1 g5g4 d6d7"]
-[SolutionSAN "g5 Rd1 g4 d7"]
-[FEN "3K4/6p1/3P3k/8/8/8/4r3/6R1 b - - 6 55"]
+[Solution "g1d1 g5g4 d6d7"]
+[SolutionSAN "Rd1 g4 d7"]
+[FEN "3K4/8/3P3k/6p1/8/8/4r3/6R1 w - - 0 56"]
 [SetUp "1"]
 
-55... g5 56. Rd1 g4 57. d7 *
+56. Rd1 g4 57. d7 *

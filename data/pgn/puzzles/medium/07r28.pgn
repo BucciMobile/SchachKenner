@@ -10,9 +10,9 @@
 [Rating "1520"]
 [Themes "advantage exposedKing fork long middlegame"]
 [GameUrl "https://lichess.org/game/8K3q39Zw/black#64"]
-[Solution "a8a7 f5f6 e7f6 f1f6 e6f6 g6f6"]
-[SolutionSAN "Ra7 Rxf6+ Bxf6 Rxf6+ Qxf6 Qxf6+"]
-[FEN "r2r1k2/4b3/3pqpQp/2p1pR2/p1P1P3/1P5P/P5P1/5RK1 b - - 3 32"]
+[Solution "f5f6 e7f6 f1f6 e6f6 g6f6"]
+[SolutionSAN "Rxf6+ Bxf6 Rxf6+ Qxf6 Qxf6+"]
+[FEN "3r1k2/r3b3/3pqpQp/2p1pR2/p1P1P3/1P5P/P5P1/5RK1 w - - 4 33"]
 [SetUp "1"]
 
-32... Ra7 33. Rxf6+ Bxf6 34. Rxf6+ Qxf6 35. Qxf6+ *
+33. Rxf6+ Bxf6 34. Rxf6+ Qxf6 35. Qxf6+ *

@@ -10,9 +10,9 @@
 [Rating "2135"]
 [Themes "advantage defensiveMove long opening trappedPiece"]
 [GameUrl "https://lichess.org/game/FYx2WT9o#23"]
-[Solution "c3g7 e7f6 e2b5 e8e7 g7f6 e7f6"]
-[SolutionSAN "Qxg7 Bf6 Bb5+ Ke7 Qxf6+ Kxf6"]
-[FEN "r1bqk2r/pn2bpp1/1p1p2np/8/4P3/2Q2N2/PPP1BPPP/RNB2RK1 w kq - 4 12"]
+[Solution "e7f6 e2b5 e8e7 g7f6 e7f6"]
+[SolutionSAN "Bf6 Bb5+ Ke7 Qxf6+ Kxf6"]
+[FEN "r1bqk2r/pn2bpQ1/1p1p2np/8/4P3/5N2/PPP1BPPP/RNB2RK1 b kq - 0 12"]
 [SetUp "1"]
 
-12. Qxg7 Bf6 13. Bb5+ Ke7 14. Qxf6+ Kxf6 *
+12... Bf6 13. Bb5+ Ke7 14. Qxf6+ Kxf6 *

@@ -10,9 +10,9 @@
 [Rating "1062"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/gKdKI1m2/black#68"]
-[Solution "f8f5 c7g7"]
-[SolutionSAN "Rf5 Qxg7#"]
-[FEN "5rk1/2Q3p1/p6p/2Ppp3/P2Pp3/4Pq2/5PRP/7K b - - 4 34"]
+[Solution "c7g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "6k1/2Q3p1/p6p/2Pppr2/P2Pp3/4Pq2/5PRP/7K w - - 5 35"]
 [SetUp "1"]
 
-34... Rf5 35. Qxg7# *
+35. Qxg7# *

@@ -10,9 +10,9 @@
 [Rating "1120"]
 [Themes "advantage endgame exposedKing veryLong"]
 [GameUrl "https://lichess.org/game/V765Ev8u/black#64"]
-[Solution "d8d3 e1e8 h8h7 f7g8 h7g6 e8e6 g4e6 g8e6"]
-[SolutionSAN "Rxd3 Re8+ Kh7 Qg8+ Kg6 Re6+ Qxe6 Qxe6+"]
-[FEN "3r3k/p4Qb1/1p6/7p/6q1/3P4/P4PP1/4R1K1 b - - 8 32"]
+[Solution "e1e8 h8h7 f7g8 h7g6 e8e6 g4e6 g8e6"]
+[SolutionSAN "Re8+ Kh7 Qg8+ Kg6 Re6+ Qxe6 Qxe6+"]
+[FEN "7k/p4Qb1/1p6/7p/6q1/3r4/P4PP1/4R1K1 w - - 0 33"]
 [SetUp "1"]
 
-32... Rxd3 33. Re8+ Kh7 34. Qg8+ Kg6 35. Re6+ Qxe6 36. Qxe6+ *
+33. Re8+ Kh7 34. Qg8+ Kg6 35. Re6+ Qxe6 36. Qxe6+ *

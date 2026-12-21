@@ -10,9 +10,9 @@
 [Rating "1863"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/Zga4F4y5/black#90"]
-[Solution "g8g7 d8f6 e5f6 g5f6 g7f6 f3e4"]
-[SolutionSAN "Kg7 Qf6+ Qxf6 gxf6+ Kxf6 Bxe4"]
-[FEN "3Q2k1/7p/2p3p1/1pP1q1P1/1P2b2P/5B2/6K1/8 b - - 3 45"]
+[Solution "d8f6 e5f6 g5f6 g7f6 f3e4"]
+[SolutionSAN "Qf6+ Qxf6 gxf6+ Kxf6 Bxe4"]
+[FEN "3Q4/6kp/2p3p1/1pP1q1P1/1P2b2P/5B2/6K1/8 w - - 4 46"]
 [SetUp "1"]
 
-45... Kg7 46. Qf6+ Qxf6 47. gxf6+ Kxf6 48. Bxe4 *
+46. Qf6+ Qxf6 47. gxf6+ Kxf6 48. Bxe4 *

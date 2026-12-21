@@ -10,9 +10,9 @@
 [Rating "1709"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/ipbfcWN9/black#28"]
-[Solution "f7f5 b3d5 e4d5 d1d5"]
-[SolutionSAN "f5 Bd5 Qxd5 Qxd5"]
-[FEN "r1b2r1k/1ppn1pp1/p2p3p/4p3/1P2q3/PBP2N1P/2P2PP1/R2Q1RK1 b - - 1 14"]
+[Solution "b3d5 e4d5 d1d5"]
+[SolutionSAN "Bd5 Qxd5 Qxd5"]
+[FEN "r1b2r1k/1ppn2p1/p2p3p/4pp2/1P2q3/PBP2N1P/2P2PP1/R2Q1RK1 w - - 0 15"]
 [SetUp "1"]
 
-14... f5 15. Bd5 Qxd5 16. Qxd5 *
+15. Bd5 Qxd5 16. Qxd5 *

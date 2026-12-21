@@ -10,9 +10,9 @@
 [Rating "1569"]
 [Themes "crushing endgame long trappedPiece"]
 [GameUrl "https://lichess.org/game/PpkgBgMQ/black#46"]
-[Solution "e5g6 f4d6 e7d6 g2g4 g6f4 g4h5"]
-[SolutionSAN "Ng6 Bxd6+ Kxd6 g4 Nf4 gxh5"]
-[FEN "8/ppp1kpp1/3b3p/3pn2b/3P1B2/2P4P/PPBN1PP1/5K2 b - - 0 23"]
+[Solution "f4d6 e7d6 g2g4 g6f4 g4h5"]
+[SolutionSAN "Bxd6+ Kxd6 g4 Nf4 gxh5"]
+[FEN "8/ppp1kpp1/3b2np/3p3b/3P1B2/2P4P/PPBN1PP1/5K2 w - - 1 24"]
 [SetUp "1"]
 
-23... Ng6 24. Bxd6+ Kxd6 25. g4 Nf4 26. gxh5 *
+24. Bxd6+ Kxd6 25. g4 Nf4 26. gxh5 *

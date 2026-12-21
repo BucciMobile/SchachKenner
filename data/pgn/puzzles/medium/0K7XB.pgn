@@ -10,9 +10,9 @@
 [Rating "1533"]
 [Themes "crushing endgame veryLong zugzwang"]
 [GameUrl "https://lichess.org/game/A6zlOl30#85"]
-[Solution "d6c4 d5c4 b2a2 g6f5 a2b2 f5e4 b2c3 e4d5"]
-[SolutionSAN "Nxc4 dxc4 Kxa2 Kf5 Kb2 Ke4 Kc3 Kd5"]
-[FEN "8/5p2/3Np1k1/3pP3/2bP4/8/pK6/8 w - - 2 43"]
+[Solution "d5c4 b2a2 g6f5 a2b2 f5e4 b2c3 e4d5"]
+[SolutionSAN "dxc4 Kxa2 Kf5 Kb2 Ke4 Kc3 Kd5"]
+[FEN "8/5p2/4p1k1/3pP3/2NP4/8/pK6/8 b - - 0 43"]
 [SetUp "1"]
 
-43. Nxc4 dxc4 44. Kxa2 Kf5 45. Kb2 Ke4 46. Kc3 Kd5 *
+43... dxc4 44. Kxa2 Kf5 45. Kb2 Ke4 46. Kc3 Kd5 *

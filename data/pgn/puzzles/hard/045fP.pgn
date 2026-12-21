@@ -10,9 +10,9 @@
 [Rating "1860"]
 [Themes "advantage clearance long middlegame"]
 [GameUrl "https://lichess.org/game/m7L1lDSS/black#36"]
-[Solution "e8b5 b1a1 a2b2 f1b1 d4f3 g2f3"]
-[SolutionSAN "Bb5 Ra1 Qb2 Rfb1 Nf3+ gxf3"]
-[FEN "r3bk1r/5pp1/p3pn1p/2Np4/3n1P2/3B3N/q1PQ2PP/1R3RK1 b - - 1 18"]
+[Solution "b1a1 a2b2 f1b1 d4f3 g2f3"]
+[SolutionSAN "Ra1 Qb2 Rfb1 Nf3+ gxf3"]
+[FEN "r4k1r/5pp1/p3pn1p/1bNp4/3n1P2/3B3N/q1PQ2PP/1R3RK1 w - - 2 19"]
 [SetUp "1"]
 
-18... Bb5 19. Ra1 Qb2 20. Rfb1 Nf3+ 21. gxf3 *
+19. Ra1 Qb2 20. Rfb1 Nf3+ 21. gxf3 *

@@ -10,9 +10,9 @@
 [Rating "1825"]
 [Themes "advantage kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/o9CPEZ3Y/black#34"]
-[Solution "f6h7 g5g6 f7g6 e5d7"]
-[SolutionSAN "Nh7 Qxg6+ fxg6 Nxd7"]
-[FEN "r3r1k1/pp1qbp2/2p2nn1/3pN1Q1/3P4/2N5/PPP2PPP/R3R1K1 b - - 2 17"]
+[Solution "g5g6 f7g6 e5d7"]
+[SolutionSAN "Qxg6+ fxg6 Nxd7"]
+[FEN "r3r1k1/pp1qbp1n/2p3n1/3pN1Q1/3P4/2N5/PPP2PPP/R3R1K1 w - - 3 18"]
 [SetUp "1"]
 
-17... Nh7 18. Qxg6+ fxg6 19. Nxd7 *
+18. Qxg6+ fxg6 19. Nxd7 *

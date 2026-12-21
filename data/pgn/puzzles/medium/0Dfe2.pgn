@@ -10,9 +10,9 @@
 [Rating "1469"]
 [Themes "advancedPawn crushing endgame master promotion short"]
 [GameUrl "https://lichess.org/game/iQiLvZ5e#111"]
-[Solution "f4e5 a2a1q a6a1 f1a1"]
-[SolutionSAN "Ke5 a1=Q+ Rxa1 Rxa1"]
-[FEN "6k1/8/R4B1p/1p4P1/5K1P/8/p7/5r2 w - - 3 56"]
+[Solution "a2a1q a6a1 f1a1"]
+[SolutionSAN "a1=Q+ Rxa1 Rxa1"]
+[FEN "6k1/8/R4B1p/1p2K1P1/7P/8/p7/5r2 b - - 4 56"]
 [SetUp "1"]
 
-56. Ke5 a1=Q+ 57. Rxa1 Rxa1 *
+56... a1=Q+ 57. Rxa1 Rxa1 *

@@ -10,9 +10,9 @@
 [Rating "1618"]
 [Themes "crushing discoveredAttack middlegame pin short"]
 [GameUrl "https://lichess.org/game/pHoqcurY/black#54"]
-[Solution "f8h7 f5h6 f6h6 g4d7"]
-[SolutionSAN "Nxh7 Nh6+ Rxh6 Qxd7"]
-[FEN "5nk1/p1bq2pP/5r2/1p1p1N1P/3P2Q1/P3B3/1r6/R4RK1 b - - 0 27"]
+[Solution "f5h6 f6h6 g4d7"]
+[SolutionSAN "Nh6+ Rxh6 Qxd7"]
+[FEN "6k1/p1bq2pn/5r2/1p1p1N1P/3P2Q1/P3B3/1r6/R4RK1 w - - 0 28"]
 [SetUp "1"]
 
-27... Nxh7 28. Nh6+ Rxh6 29. Qxd7 *
+28. Nh6+ Rxh6 29. Qxd7 *

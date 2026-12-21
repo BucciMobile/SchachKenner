@@ -10,9 +10,9 @@
 [Rating "1225"]
 [Themes "crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/Tah8ZZNj#47"]
-[Solution "c7c6 e6d5 g2f1 d5c6 f1e1 d2d3"]
-[SolutionSAN "Rxc6 Bd5+ Kf1 Bxc6 Ke1 Rxd3"]
-[FEN "6k1/2R3pp/2p1b3/p4p2/8/3B2P1/P1Pr1PKP/8 w - - 2 24"]
+[Solution "e6d5 g2f1 d5c6 f1e1 d2d3"]
+[SolutionSAN "Bd5+ Kf1 Bxc6 Ke1 Rxd3"]
+[FEN "6k1/6pp/2R1b3/p4p2/8/3B2P1/P1Pr1PKP/8 b - - 0 24"]
 [SetUp "1"]
 
-24. Rxc6 Bd5+ 25. Kf1 Bxc6 26. Ke1 Rxd3 *
+24... Bd5+ 25. Kf1 Bxc6 26. Ke1 Rxd3 *

@@ -10,9 +10,9 @@
 [Rating "824"]
 [Themes "mate mateIn1 middlegame oneMove smotheredMate"]
 [GameUrl "https://lichess.org/game/qUszrwVo/black#38"]
-[Solution "d8g8 g5f7"]
-[SolutionSAN "Rxg8 Nf7#"]
-[FEN "r2r2Qk/pp4pp/2n5/q3p1N1/2B3b1/bRP1B3/P4PPP/5K1R b - - 4 19"]
+[Solution "g5f7"]
+[SolutionSAN "Nf7#"]
+[FEN "r5rk/pp4pp/2n5/q3p1N1/2B3b1/bRP1B3/P4PPP/5K1R w - - 0 20"]
 [SetUp "1"]
 
-19... Rxg8 20. Nf7# *
+20. Nf7# *

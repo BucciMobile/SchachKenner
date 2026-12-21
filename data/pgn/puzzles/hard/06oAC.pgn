@@ -10,9 +10,9 @@
 [Rating "1744"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/uITPFvnO/black#30"]
-[Solution "g8e7 d5f6 e8f8 c1h6"]
-[SolutionSAN "Ne7 Nf6+ Kf8 Bh6#"]
-[FEN "rn1qk1nr/p1b2p1p/1pp3p1/3N4/B2P4/8/PP3PQP/R1B1K3 b Qkq - 0 15"]
+[Solution "d5f6 e8f8 c1h6"]
+[SolutionSAN "Nf6+ Kf8 Bh6#"]
+[FEN "rn1qk2r/p1b1np1p/1pp3p1/3N4/B2P4/8/PP3PQP/R1B1K3 w Qkq - 1 16"]
 [SetUp "1"]
 
-15... Ne7 16. Nf6+ Kf8 17. Bh6# *
+16. Nf6+ Kf8 17. Bh6# *

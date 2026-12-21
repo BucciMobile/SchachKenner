@@ -10,9 +10,9 @@
 [Rating "2638"]
 [Themes "crushing defensiveMove endgame intermezzo long pawnEndgame"]
 [GameUrl "https://lichess.org/game/Ca7JHEHf/black#64"]
-[Solution "f5g4 e5f6 e7f6 h3g4 f6e6 d3d4"]
-[SolutionSAN "fxg4 exf6+ Kxf6 hxg4 Ke6 Kd4"]
-[FEN "8/pp2k2p/5p2/4Pp2/5PP1/3K3P/P7/8 b - - 0 32"]
+[Solution "e5f6 e7f6 h3g4 f6e6 d3d4"]
+[SolutionSAN "exf6+ Kxf6 hxg4 Ke6 Kd4"]
+[FEN "8/pp2k2p/5p2/4P3/5Pp1/3K3P/P7/8 w - - 0 33"]
 [SetUp "1"]
 
-32... fxg4 33. exf6+ Kxf6 34. hxg4 Ke6 35. Kd4 *
+33. exf6+ Kxf6 34. hxg4 Ke6 35. Kd4 *

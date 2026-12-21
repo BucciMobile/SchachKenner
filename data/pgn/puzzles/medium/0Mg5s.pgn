@@ -10,9 +10,9 @@
 [Rating "1451"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/JYXMNmet/black#64"]
-[Solution "f6e4 g5f7 f8f7 b3f7"]
-[SolutionSAN "Ne4 Nf7+ Rxf7 Qxf7"]
-[FEN "5r1k/p5bp/5np1/6N1/P2q4/1Q5P/1P3PP1/R5K1 b - - 4 32"]
+[Solution "g5f7 f8f7 b3f7"]
+[SolutionSAN "Nf7+ Rxf7 Qxf7"]
+[FEN "5r1k/p5bp/6p1/6N1/P2qn3/1Q5P/1P3PP1/R5K1 w - - 5 33"]
 [SetUp "1"]
 
-32... Ne4 33. Nf7+ Rxf7 34. Qxf7 *
+33. Nf7+ Rxf7 34. Qxf7 *

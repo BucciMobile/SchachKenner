@@ -10,9 +10,9 @@
 [Rating "730"]
 [Themes "backRankMate endgame hangingPiece mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/1tMt62e1#35"]
-[Solution "d1d8 a2b1 d8d1 b1d1"]
-[SolutionSAN "Rd8 Qxb1+ Rd1 Qxd1#"]
-[FEN "5bkr/p5pp/8/5Q2/8/4P3/q1P2PPP/1N1R2K1 w - - 3 18"]
+[Solution "a2b1 d8d1 b1d1"]
+[SolutionSAN "Qxb1+ Rd1 Qxd1#"]
+[FEN "3R1bkr/p5pp/8/5Q2/8/4P3/q1P2PPP/1N4K1 b - - 4 18"]
 [SetUp "1"]
 
-18. Rd8 Qxb1+ 19. Rd1 Qxd1# *
+18... Qxb1+ 19. Rd1 Qxd1# *

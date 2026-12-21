@@ -10,9 +10,9 @@
 [Rating "935"]
 [Themes "advantage endgame fork master short"]
 [GameUrl "https://lichess.org/game/ceMttq1m#81"]
-[Solution "g1a1 g8g3 f3g3 e5g3"]
-[SolutionSAN "Ra1 Rxg3+ Qxg3 Bxg3"]
-[FEN "6rk/1p6/3p1p1q/P1p1bP1p/2Pp3P/P2P1QPK/7N/6R1 w - - 1 41"]
+[Solution "g8g3 f3g3 e5g3"]
+[SolutionSAN "Rxg3+ Qxg3 Bxg3"]
+[FEN "6rk/1p6/3p1p1q/P1p1bP1p/2Pp3P/P2P1QPK/7N/R7 b - - 2 41"]
 [SetUp "1"]
 
-41. Ra1 Rxg3+ 42. Qxg3 Bxg3 *
+41... Rxg3+ 42. Qxg3 Bxg3 *

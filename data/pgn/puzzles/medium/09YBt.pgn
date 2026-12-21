@@ -10,9 +10,9 @@
 [Rating "1449"]
 [Themes "advantage attraction endgame fork long"]
 [GameUrl "https://lichess.org/game/0OH551Xr#67"]
-[Solution "f4d2 c2d2 e2d2 h4f3 d2e3 f3g1"]
-[SolutionSAN "Qd2 Qxd2+ Kxd2 Nxf3+ Ke3 Nxg1"]
-[FEN "6k1/5p2/p3p1p1/1p1pB3/3P1Q1n/P4P1P/2q1K3/6R1 w - - 0 34"]
+[Solution "c2d2 e2d2 h4f3 d2e3 f3g1"]
+[SolutionSAN "Qxd2+ Kxd2 Nxf3+ Ke3 Nxg1"]
+[FEN "6k1/5p2/p3p1p1/1p1pB3/3P3n/P4P1P/2qQK3/6R1 b - - 1 34"]
 [SetUp "1"]
 
-34. Qd2 Qxd2+ 35. Kxd2 Nxf3+ 36. Ke3 Nxg1 *
+34... Qxd2+ 35. Kxd2 Nxf3+ 36. Ke3 Nxg1 *

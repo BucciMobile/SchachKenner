@@ -10,9 +10,9 @@
 [Rating "2497"]
 [Themes "opening"]
 [GameUrl "https://lichess.org/game/KD52Tu2O/black#30"]
-[Solution "e7f5 h6g5 c5f2 e1f2 f6e4 d3e4"]
-[SolutionSAN "Nf5 Bg5 Bxf2+ Kxf2 Ne4+ dxe4"]
-[FEN "r2qr1k1/pbp1np2/1p3n1B/2b1p2N/P1B5/3P3P/1PP2PP1/R2QK2R b KQ - 2 15"]
+[Solution "h6g5 c5f2 e1f2 f6e4 d3e4"]
+[SolutionSAN "Bg5 Bxf2+ Kxf2 Ne4+ dxe4"]
+[FEN "r2qr1k1/pbp2p2/1p3n1B/2b1pn1N/P1B5/3P3P/1PP2PP1/R2QK2R w KQ - 3 16"]
 [SetUp "1"]
 
-15... Nf5 16. Bg5 Bxf2+ 17. Kxf2 Ne4+ 18. dxe4 *
+16. Bg5 Bxf2+ 17. Kxf2 Ne4+ 18. dxe4 *

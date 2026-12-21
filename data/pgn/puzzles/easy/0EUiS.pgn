@@ -10,9 +10,9 @@
 [Rating "717"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/EF6uad1i#33"]
-[Solution "a1a2 b4b2"]
-[SolutionSAN "Kxa2 Qb2#"]
-[FEN "2b1k2r/p1pp1pp1/2p1P2p/8/1q6/b1NQ2P1/r1P4P/K2R1B1R w k - 1 17"]
+[Solution "b4b2"]
+[SolutionSAN "Qb2#"]
+[FEN "2b1k2r/p1pp1pp1/2p1P2p/8/1q6/b1NQ2P1/K1P4P/3R1B1R b k - 0 17"]
 [SetUp "1"]
 
-17. Kxa2 Qb2# *
+17... Qb2# *

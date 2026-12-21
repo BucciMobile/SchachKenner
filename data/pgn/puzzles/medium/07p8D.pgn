@@ -10,9 +10,9 @@
 [Rating "1456"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/KxZQsdS9/black#66"]
-[Solution "g7h6 e7f8"]
-[SolutionSAN "Kh6 Qf8#"]
-[FEN "8/pp2Q1k1/2p2n2/3p3p/3P1qpP/2P5/PPB3K1/8 b - - 4 33"]
+[Solution "e7f8"]
+[SolutionSAN "Qf8#"]
+[FEN "8/pp2Q3/2p2n1k/3p3p/3P1qpP/2P5/PPB3K1/8 w - - 5 34"]
 [SetUp "1"]
 
-33... Kh6 34. Qf8# *
+34. Qf8# *

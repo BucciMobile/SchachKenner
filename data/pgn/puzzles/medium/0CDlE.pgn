@@ -10,9 +10,9 @@
 [Rating "1471"]
 [Themes "bishopEndgame crushing endgame short"]
 [GameUrl "https://lichess.org/game/pevttXiC#101"]
-[Solution "e2e3 d6c5 e3e2 f5g4"]
-[SolutionSAN "Ke3 Bc5+ Ke2 Kg4"]
-[FEN "8/8/3b2p1/5kBp/4pP1P/8/4KP2/8 w - - 1 51"]
+[Solution "d6c5 e3e2 f5g4"]
+[SolutionSAN "Bc5+ Ke2 Kg4"]
+[FEN "8/8/3b2p1/5kBp/4pP1P/4K3/5P2/8 b - - 2 51"]
 [SetUp "1"]
 
-51. Ke3 Bc5+ 52. Ke2 Kg4 *
+51... Bc5+ 52. Ke2 Kg4 *

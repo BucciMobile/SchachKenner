@@ -10,9 +10,9 @@
 [Rating "2334"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/h5kRRHrz/black#78"]
-[Solution "g7g6 f7b7 h7g8 d5e4"]
-[SolutionSAN "Kg6 Rxb7 Bg8 Be4+"]
-[FEN "8/1p3Rkb/pP1r4/3Bp1pp/2P5/8/1P4PP/7K b - - 1 39"]
+[Solution "f7b7 h7g8 d5e4"]
+[SolutionSAN "Rxb7 Bg8 Be4+"]
+[FEN "8/1p3R1b/pP1r2k1/3Bp1pp/2P5/8/1P4PP/7K w - - 2 40"]
 [SetUp "1"]
 
-39... Kg6 40. Rxb7 Bg8 41. Be4+ *
+40. Rxb7 Bg8 41. Be4+ *

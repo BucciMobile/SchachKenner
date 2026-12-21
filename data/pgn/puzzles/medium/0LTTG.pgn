@@ -10,9 +10,9 @@
 [Rating "1306"]
 [Themes "crushing endgame fork queenRookEndgame short"]
 [GameUrl "https://lichess.org/game/Wvkry9Di#85"]
-[Solution "e7f7 a3a2 e1e2 a2f7"]
-[SolutionSAN "Rxf7 Qa2+ Re2 Qxf7"]
-[FEN "8/p3Rppk/3p4/7p/7P/q4PP1/5K2/4R3 w - - 0 43"]
+[Solution "a3a2 e1e2 a2f7"]
+[SolutionSAN "Qa2+ Re2 Qxf7"]
+[FEN "8/p4Rpk/3p4/7p/7P/q4PP1/5K2/4R3 b - - 0 43"]
 [SetUp "1"]
 
-43. Rxf7 Qa2+ 44. Re2 Qxf7 *
+43... Qa2+ 44. Re2 Qxf7 *

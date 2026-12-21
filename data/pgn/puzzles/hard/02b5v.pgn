@@ -10,9 +10,9 @@
 [Rating "1926"]
 [Themes "crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/nWUooxiG/black#108"]
-[Solution "h4h3 b5g5 g2h1 g5f5 f1f5 e6f5"]
-[SolutionSAN "h3 Rg5+ Kh1 Rf5 Rxf5 Kxf5"]
-[FEN "8/5P2/4K3/1R6/7p/8/6k1/5r2 b - - 5 54"]
+[Solution "b5g5 g2h1 g5f5 f1f5 e6f5"]
+[SolutionSAN "Rg5+ Kh1 Rf5 Rxf5 Kxf5"]
+[FEN "8/5P2/4K3/1R6/8/7p/6k1/5r2 w - - 0 55"]
 [SetUp "1"]
 
-54... h3 55. Rg5+ Kh1 56. Rf5 Rxf5 57. Kxf5 *
+55. Rg5+ Kh1 56. Rf5 Rxf5 57. Kxf5 *

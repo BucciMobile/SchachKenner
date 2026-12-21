@@ -10,9 +10,9 @@
 [Rating "2371"]
 [Themes "advantage deflection middlegame short"]
 [GameUrl "https://lichess.org/game/rGvK8tJt#75"]
-[Solution "g2f2 f6e5 e1e5 h6c1"]
-[SolutionSAN "Qf2 Bxe5 Rxe5 Qxc1+"]
-[FEN "7k/p6r/bp1n1b1q/P1pPP3/2P3p1/1B3pP1/6QP/2R1R1K1 w - - 0 38"]
+[Solution "f6e5 e1e5 h6c1"]
+[SolutionSAN "Bxe5 Rxe5 Qxc1+"]
+[FEN "7k/p6r/bp1n1b1q/P1pPP3/2P3p1/1B3pP1/5Q1P/2R1R1K1 b - - 1 38"]
 [SetUp "1"]
 
-38. Qf2 Bxe5 39. Rxe5 Qxc1+ *
+38... Bxe5 39. Rxe5 Qxc1+ *

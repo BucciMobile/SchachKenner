@@ -10,9 +10,9 @@
 [Rating "1030"]
 [Themes "crushing endgame short skewer"]
 [GameUrl "https://lichess.org/game/zeIGJC8x/black#58"]
-[Solution "d7e6 d1d6 e6f7 d6h6"]
-[SolutionSAN "Ke6 Rd6+ Kf7 Rxh6"]
-[FEN "8/pp1kr2p/2p4b/4P3/4K3/1PP5/P4P1P/3R4 b - - 3 29"]
+[Solution "d1d6 e6f7 d6h6"]
+[SolutionSAN "Rd6+ Kf7 Rxh6"]
+[FEN "8/pp2r2p/2p1k2b/4P3/4K3/1PP5/P4P1P/3R4 w - - 4 30"]
 [SetUp "1"]
 
-29... Ke6 30. Rd6+ Kf7 31. Rxh6 *
+30. Rd6+ Kf7 31. Rxh6 *

@@ -10,9 +10,9 @@
 [Rating "1371"]
 [Themes "advantage endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/PPjW52yc/black#90"]
-[Solution "d5c5 e8c8 d6c6 d4c4"]
-[SolutionSAN "Kc5 Rc8+ Rc6 Rc4+"]
-[FEN "4R3/r4p2/p2r4/3k2p1/3R4/3K4/8/8 b - - 1 45"]
+[Solution "e8c8 d6c6 d4c4"]
+[SolutionSAN "Rc8+ Rc6 Rc4+"]
+[FEN "4R3/r4p2/p2r4/2k3p1/3R4/3K4/8/8 w - - 2 46"]
 [SetUp "1"]
 
-45... Kc5 46. Rc8+ Rc6 47. Rc4+ *
+46. Rc8+ Rc6 47. Rc4+ *

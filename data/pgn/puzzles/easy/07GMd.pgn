@@ -10,9 +10,9 @@
 [Rating "702"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/wXbSFhIX#97"]
-[Solution "d1d6 e7e1 b2c1 e1c1"]
-[SolutionSAN "Rd6 Re1+ Bc1 Rxc1+"]
-[FEN "r7/4r3/5pk1/6p1/8/1P4P1/PBP2P1P/K2R4 w - - 0 49"]
+[Solution "e7e1 b2c1 e1c1"]
+[SolutionSAN "Re1+ Bc1 Rxc1+"]
+[FEN "r7/4r3/3R1pk1/6p1/8/1P4P1/PBP2P1P/K7 b - - 1 49"]
 [SetUp "1"]
 
-49. Rd6 Re1+ 50. Bc1 Rxc1+ *
+49... Re1+ 50. Bc1 Rxc1+ *

@@ -10,9 +10,9 @@
 [Rating "1301"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/B9crqiCK#69"]
-[Solution "h4f5 g3e1 h1h2 e1g1"]
-[SolutionSAN "Nf5 Qe1+ Kh2 Qg1#"]
-[FEN "5rk1/R4p2/5Q2/p3p3/4P2N/2P3qP/4n1P1/7K w - - 3 35"]
+[Solution "g3e1 h1h2 e1g1"]
+[SolutionSAN "Qe1+ Kh2 Qg1#"]
+[FEN "5rk1/R4p2/5Q2/p3pN2/4P3/2P3qP/4n1P1/7K b - - 4 35"]
 [SetUp "1"]
 
-35. Nf5 Qe1+ 36. Kh2 Qg1# *
+35... Qe1+ 36. Kh2 Qg1# *

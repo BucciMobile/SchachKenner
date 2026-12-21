@@ -10,9 +10,9 @@
 [Rating "1222"]
 [Themes "advancedPawn advantage master middlegame pin short"]
 [GameUrl "https://lichess.org/game/TsSnBR0S/black#54"]
-[Solution "h5h4 c5b6 e8c7 d6c7"]
-[SolutionSAN "h4 Qb6+ Nc7 dxc7+"]
-[FEN "2rknb2/3q1pp1/p1pP3r/1pQ1P2p/5P2/1P4P1/PB4K1/3R4 b - - 0 27"]
+[Solution "c5b6 e8c7 d6c7"]
+[SolutionSAN "Qb6+ Nc7 dxc7+"]
+[FEN "2rknb2/3q1pp1/p1pP3r/1pQ1P3/5P1p/1P4P1/PB4K1/3R4 w - - 0 28"]
 [SetUp "1"]
 
-27... h4 28. Qb6+ Nc7 29. dxc7+ *
+28. Qb6+ Nc7 29. dxc7+ *

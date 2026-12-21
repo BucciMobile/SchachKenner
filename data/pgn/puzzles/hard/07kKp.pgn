@@ -10,9 +10,9 @@
 [Rating "2015"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/3fSN4OlX/black#50"]
-[Solution "d6d5 c4b4 f8g8 b4e7 d5e6 e7e6"]
-[SolutionSAN "Qd5 Qb4+ Kg8 Qe7 Qxe6 Qxe6+"]
-[FEN "3r1k2/pp6/3qR2p/6p1/2Qp1p2/2P5/PP3P1P/6K1 b - - 3 25"]
+[Solution "c4b4 f8g8 b4e7 d5e6 e7e6"]
+[SolutionSAN "Qb4+ Kg8 Qe7 Qxe6 Qxe6+"]
+[FEN "3r1k2/pp6/4R2p/3q2p1/2Qp1p2/2P5/PP3P1P/6K1 w - - 4 26"]
 [SetUp "1"]
 
-25... Qd5 26. Qb4+ Kg8 27. Qe7 Qxe6 28. Qxe6+ *
+26. Qb4+ Kg8 27. Qe7 Qxe6 28. Qxe6+ *

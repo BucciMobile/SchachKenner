@@ -10,9 +10,9 @@
 [Rating "1800"]
 [Themes "advantage middlegame short trappedPiece"]
 [GameUrl "https://lichess.org/game/EYqBVIFg#35"]
-[Solution "c1e3 b8b7 a7b7 c5b7"]
-[SolutionSAN "Be3 Rb7 Qxb7 Nxb7"]
-[FEN "1r1q1rk1/Q3ppbp/1p1pb1p1/1Nn5/P1P1P3/1P3PP1/6BP/1RBR2K1 w - - 1 18"]
+[Solution "b8b7 a7b7 c5b7"]
+[SolutionSAN "Rb7 Qxb7 Nxb7"]
+[FEN "1r1q1rk1/Q3ppbp/1p1pb1p1/1Nn5/P1P1P3/1P2BPP1/6BP/1R1R2K1 b - - 2 18"]
 [SetUp "1"]
 
-18. Be3 Rb7 19. Qxb7 Nxb7 *
+18... Rb7 19. Qxb7 Nxb7 *

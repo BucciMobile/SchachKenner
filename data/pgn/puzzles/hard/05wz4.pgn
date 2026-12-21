@@ -10,9 +10,9 @@
 [Rating "1953"]
 [Themes "crushing endgame exposedKing long"]
 [GameUrl "https://lichess.org/game/seza6MzG/black#90"]
-[Solution "c7d8 c6d6 d8c8 d6f8 c8c7 f8g7"]
-[SolutionSAN "Kd8 Qxd6+ Kc8 Qf8+ Kc7 Qg7+"]
-[FEN "8/p1k5/bpQp4/2pP4/2P3pP/2r3P1/P3r3/6K1 b - - 1 45"]
+[Solution "c6d6 d8c8 d6f8 c8c7 f8g7"]
+[SolutionSAN "Qxd6+ Kc8 Qf8+ Kc7 Qg7+"]
+[FEN "3k4/p7/bpQp4/2pP4/2P3pP/2r3P1/P3r3/6K1 w - - 2 46"]
 [SetUp "1"]
 
-45... Kd8 46. Qxd6+ Kc8 47. Qf8+ Kc7 48. Qg7+ *
+46. Qxd6+ Kc8 47. Qf8+ Kc7 48. Qg7+ *

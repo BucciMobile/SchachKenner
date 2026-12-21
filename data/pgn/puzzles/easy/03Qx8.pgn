@@ -10,9 +10,9 @@
 [Rating "1137"]
 [Themes "crushing endgame master rookEndgame short skewer"]
 [GameUrl "https://lichess.org/game/78dTYpfP#95"]
-[Solution "e2e3 g1g3 e3f4 g3a3"]
-[SolutionSAN "Ke3 Rg3+ Kf4 Rxa3"]
-[FEN "8/6k1/6p1/8/3Pp1P1/R7/4K3/6r1 w - - 1 48"]
+[Solution "g1g3 e3f4 g3a3"]
+[SolutionSAN "Rg3+ Kf4 Rxa3"]
+[FEN "8/6k1/6p1/8/3Pp1P1/R3K3/8/6r1 b - - 2 48"]
 [SetUp "1"]
 
-48. Ke3 Rg3+ 49. Kf4 Rxa3 *
+48... Rg3+ 49. Kf4 Rxa3 *

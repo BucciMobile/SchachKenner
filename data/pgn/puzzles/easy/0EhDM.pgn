@@ -10,9 +10,9 @@
 [Rating "842"]
 [Themes "bodenMate kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/sfayr7Kj#47"]
-[Solution "h4f3 h6e3"]
-[SolutionSAN "Nxf3 Bxe3#"]
-[FEN "r4rk1/2p1q1np/pp1p3b/3Ppp2/2P4N/4PpPb/PPQ1N2P/1R2R1KB w - - 0 24"]
+[Solution "h6e3"]
+[SolutionSAN "Bxe3#"]
+[FEN "r4rk1/2p1q1np/pp1p3b/3Ppp2/2P5/4PNPb/PPQ1N2P/1R2R1KB b - - 0 24"]
 [SetUp "1"]
 
-24. Nxf3 Bxe3# *
+24... Bxe3# *

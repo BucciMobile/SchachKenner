@@ -10,9 +10,9 @@
 [Rating "2374"]
 [Themes "advantage exposedKing long middlegame"]
 [GameUrl "https://lichess.org/game/FI1W5yLw/black#38"]
-[Solution "f8g8 f4h6 d8f6 h6f6 f7f6 g1g8"]
-[SolutionSAN "Rg8 Qh6 Qxf6 Qxf6+ Kxf6 Rxg8"]
-[FEN "r1bq1r2/ppp2k1p/5P2/5p1P/3PpQ2/8/PPP2P2/2KR2R1 b - - 0 19"]
+[Solution "f4h6 d8f6 h6f6 f7f6 g1g8"]
+[SolutionSAN "Qh6 Qxf6 Qxf6+ Kxf6 Rxg8"]
+[FEN "r1bq2r1/ppp2k1p/5P2/5p1P/3PpQ2/8/PPP2P2/2KR2R1 w - - 1 20"]
 [SetUp "1"]
 
-19... Rg8 20. Qh6 Qxf6 21. Qxf6+ Kxf6 22. Rxg8 *
+20. Qh6 Qxf6 21. Qxf6+ Kxf6 22. Rxg8 *

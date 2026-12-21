@@ -10,9 +10,9 @@
 [Rating "1056"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/6wsLff59#57"]
-[Solution "f3g5 e8e1"]
-[SolutionSAN "Ng5 Re1#"]
-[FEN "4r2k/2Rb3p/1n1q2pQ/pp3p2/7P/1B3N2/PP3PP1/6K1 w - - 0 29"]
+[Solution "e8e1"]
+[SolutionSAN "Re1#"]
+[FEN "4r2k/2Rb3p/1n1q2pQ/pp3pN1/7P/1B6/PP3PP1/6K1 b - - 1 29"]
 [SetUp "1"]
 
-29. Ng5 Re1# *
+29... Re1# *

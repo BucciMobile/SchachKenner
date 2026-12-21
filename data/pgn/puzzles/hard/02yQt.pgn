@@ -10,9 +10,9 @@
 [Rating "1960"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/FrKfTFNV/black#48"]
-[Solution "c3e4 c1c7 c8c7 d4c6"]
-[SolutionSAN "Nce4 Rxc7+ Rxc7 Ndc6+"]
-[FEN "2r5/2r1kppp/p3pn2/1p2N3/3N4/PPn1P3/3R1PPP/2R2K2 b - - 0 24"]
+[Solution "c1c7 c8c7 d4c6"]
+[SolutionSAN "Rxc7+ Rxc7 Ndc6+"]
+[FEN "2r5/2r1kppp/p3pn2/1p2N3/3Nn3/PP2P3/3R1PPP/2R2K2 w - - 1 25"]
 [SetUp "1"]
 
-24... Nce4 25. Rxc7+ Rxc7 26. Ndc6+ *
+25. Rxc7+ Rxc7 26. Ndc6+ *

@@ -10,9 +10,9 @@
 [Rating "835"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/H2RwyLsN#91"]
-[Solution "a3a4 e5c4 b6b7 c4d2"]
-[SolutionSAN "a4 Nc4+ Kb7 Nxd2"]
-[FEN "8/7p/1K1p4/3kn1P1/8/P7/3B4/8 w - - 2 46"]
+[Solution "e5c4 b6b7 c4d2"]
+[SolutionSAN "Nc4+ Kb7 Nxd2"]
+[FEN "8/7p/1K1p4/3kn1P1/P7/8/3B4/8 b - - 0 46"]
 [SetUp "1"]
 
-46. a4 Nc4+ 47. Kb7 Nxd2 *
+46... Nc4+ 47. Kb7 Nxd2 *

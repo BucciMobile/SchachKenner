@@ -10,9 +10,9 @@
 [Rating "1145"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/0jLQmHYu#93"]
-[Solution "f2f3 g6g5"]
-[SolutionSAN "f3 g5#"]
-[FEN "8/8/3Rpkp1/7p/5K2/6BP/5P2/4r3 w - - 8 47"]
+[Solution "g6g5"]
+[SolutionSAN "g5#"]
+[FEN "8/8/3Rpkp1/7p/5K2/5PBP/8/4r3 b - - 0 47"]
 [SetUp "1"]
 
-47. f3 g5# *
+47... g5# *

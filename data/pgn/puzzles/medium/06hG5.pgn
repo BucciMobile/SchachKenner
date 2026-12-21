@@ -10,9 +10,9 @@
 [Rating "1275"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/rdXU6Tlc#71"]
-[Solution "a6a7 f4d4 e2d3 d4a1"]
-[SolutionSAN "a7 Qxd4+ Qd3 Qxa1"]
-[FEN "2r2k2/5pp1/P3p1p1/3pP3/3P1q2/1P2N3/3KQ3/R7 w - - 2 36"]
+[Solution "f4d4 e2d3 d4a1"]
+[SolutionSAN "Qxd4+ Qd3 Qxa1"]
+[FEN "2r2k2/P4pp1/4p1p1/3pP3/3P1q2/1P2N3/3KQ3/R7 b - - 0 36"]
 [SetUp "1"]
 
-36. a7 Qxd4+ 37. Qd3 Qxa1 *
+36... Qxd4+ 37. Qd3 Qxa1 *

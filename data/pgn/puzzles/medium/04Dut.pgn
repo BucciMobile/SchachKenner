@@ -10,9 +10,9 @@
 [Rating "1499"]
 [Themes "bishopEndgame crushing discoveredAttack endgame master short"]
 [GameUrl "https://lichess.org/game/HlKnMqQU#73"]
-[Solution "a7c5 d4d3 e2d3 e3c5"]
-[SolutionSAN "Bxc5 d3+ Kxd3 Bxc5"]
-[FEN "8/B7/p1p5/2p1k2p/3p1p2/1P2b2P/P1P1K1P1/8 w - - 0 37"]
+[Solution "d4d3 e2d3 e3c5"]
+[SolutionSAN "d3+ Kxd3 Bxc5"]
+[FEN "8/8/p1p5/2B1k2p/3p1p2/1P2b2P/P1P1K1P1/8 b - - 0 37"]
 [SetUp "1"]
 
-37. Bxc5 d3+ 38. Kxd3 Bxc5 *
+37... d3+ 38. Kxd3 Bxc5 *

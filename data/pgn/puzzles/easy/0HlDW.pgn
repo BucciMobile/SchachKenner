@@ -10,9 +10,9 @@
 [Rating "1088"]
 [Themes "advancedPawn crushing endgame fork long promotion"]
 [GameUrl "https://lichess.org/game/rn95RuoL/black#88"]
-[Solution "a2a6 c6b4 d3e3 b4a6 f4f3 a7a8q"]
-[SolutionSAN "Ra6 Nb4+ Ke3 Nxa6 f3 a8=Q"]
-[FEN "8/P5pp/2N5/8/5p2/3k3P/r7/1K6 b - - 1 44"]
+[Solution "c6b4 d3e3 b4a6 f4f3 a7a8q"]
+[SolutionSAN "Nb4+ Ke3 Nxa6 f3 a8=Q"]
+[FEN "8/P5pp/r1N5/8/5p2/3k3P/8/1K6 w - - 2 45"]
 [SetUp "1"]
 
-44... Ra6 45. Nb4+ Ke3 46. Nxa6 f3 47. a8=Q *
+45. Nb4+ Ke3 46. Nxa6 f3 47. a8=Q *

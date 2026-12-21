@@ -10,9 +10,9 @@
 [Rating "1607"]
 [Themes "advantage capturingDefender middlegame queensideAttack short"]
 [GameUrl "https://lichess.org/game/UStgobPO#53"]
-[Solution "c4e5 e7e5 d4e5 b5d3"]
-[SolutionSAN "Ne5 Rxe5 dxe5 Bxd3+"]
-[FEN "1k5r/1pp1r3/p5p1/1b3pnp/2NP3R/P2BP1P1/1P3P2/1KR5 w - - 3 27"]
+[Solution "e7e5 d4e5 b5d3"]
+[SolutionSAN "Rxe5 dxe5 Bxd3+"]
+[FEN "1k5r/1pp1r3/p5p1/1b2Npnp/3P3R/P2BP1P1/1P3P2/1KR5 b - - 4 27"]
 [SetUp "1"]
 
-27. Ne5 Rxe5 28. dxe5 Bxd3+ *
+27... Rxe5 28. dxe5 Bxd3+ *

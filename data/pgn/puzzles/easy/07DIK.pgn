@@ -10,9 +10,9 @@
 [Rating "1172"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/UUGBJNBD/black#24"]
-[Solution "c5b4 g2c6 b7c6 d2b4"]
-[SolutionSAN "Bb4 Bxc6+ bxc6 Qxb4"]
-[FEN "r2qk2r/1pp2ppp/p1n5/2b2nPb/N2p1B1P/3P4/PPPQP1B1/2KR2NR b kq - 1 12"]
+[Solution "g2c6 b7c6 d2b4"]
+[SolutionSAN "Bxc6+ bxc6 Qxb4"]
+[FEN "r2qk2r/1pp2ppp/p1n5/5nPb/Nb1p1B1P/3P4/PPPQP1B1/2KR2NR w kq - 2 13"]
 [SetUp "1"]
 
-12... Bb4 13. Bxc6+ bxc6 14. Qxb4 *
+13. Bxc6+ bxc6 14. Qxb4 *

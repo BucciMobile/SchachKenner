@@ -10,9 +10,9 @@
 [Rating "2611"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/ismljjoN#43"]
-[Solution "g1h1 d4f2 e1g1 a8g8"]
-[SolutionSAN "Kh1 Qf2 Rg1 Rg8"]
-[FEN "r6k/pp3Q1p/2b1pp2/8/3q4/8/PPP3PP/R3R1K1 w - - 1 22"]
+[Solution "d4f2 e1g1 a8g8"]
+[SolutionSAN "Qf2 Rg1 Rg8"]
+[FEN "r6k/pp3Q1p/2b1pp2/8/3q4/8/PPP3PP/R3R2K b - - 2 22"]
 [SetUp "1"]
 
-22. Kh1 Qf2 23. Rg1 Rg8 *
+22... Qf2 23. Rg1 Rg8 *

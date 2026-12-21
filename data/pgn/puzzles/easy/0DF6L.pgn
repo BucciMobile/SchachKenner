@@ -10,9 +10,9 @@
 [Rating "1179"]
 [Themes "attackingF2F7 mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/xzKy5teE#55"]
-[Solution "g2e4 h2f2 e1d1 f2f1"]
-[SolutionSAN "Bxe4 Qxf2+ Kd1 Qf1#"]
-[FEN "4r1k1/p4pp1/8/2pN4/2P1p1Pp/4P2P/PBQP1PBq/4K1b1 w - - 3 28"]
+[Solution "h2f2 e1d1 f2f1"]
+[SolutionSAN "Qxf2+ Kd1 Qf1#"]
+[FEN "4r1k1/p4pp1/8/2pN4/2P1B1Pp/4P2P/PBQP1P1q/4K1b1 b - - 0 28"]
 [SetUp "1"]
 
-28. Bxe4 Qxf2+ 29. Kd1 Qf1# *
+28... Qxf2+ 29. Kd1 Qf1# *

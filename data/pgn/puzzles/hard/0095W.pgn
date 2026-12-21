@@ -10,9 +10,9 @@
 [Rating "1858"]
 [Themes "advantage endgame hangingPiece short"]
 [GameUrl "https://lichess.org/game/CaL8Bl7F#63"]
-[Solution "c4e5 f6e5 c2c7 a6d6"]
-[SolutionSAN "Nxe5 fxe5 Rc7 Qxd6"]
-[FEN "8/pp1r2kp/q2P1ppb/4p3/2N1P3/1Q5P/PPR2PP1/6K1 w - - 3 32"]
+[Solution "f6e5 c2c7 a6d6"]
+[SolutionSAN "fxe5 Rc7 Qxd6"]
+[FEN "8/pp1r2kp/q2P1ppb/4N3/4P3/1Q5P/PPR2PP1/6K1 b - - 0 32"]
 [SetUp "1"]
 
-32. Nxe5 fxe5 33. Rc7 Qxd6 *
+32... fxe5 33. Rc7 Qxd6 *

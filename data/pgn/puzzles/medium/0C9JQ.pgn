@@ -10,9 +10,9 @@
 [Rating "1340"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/ng4l03WI#107"]
-[Solution "d7d8 c1c7"]
-[SolutionSAN "Kd8 Qc7#"]
-[FEN "4Q3/1P1K3r/8/8/3p4/8/1k6/2q3R1 w - - 1 54"]
+[Solution "c1c7"]
+[SolutionSAN "Qc7#"]
+[FEN "3KQ3/1P5r/8/8/3p4/8/1k6/2q3R1 b - - 2 54"]
 [SetUp "1"]
 
-54. Kd8 Qc7# *
+54... Qc7# *

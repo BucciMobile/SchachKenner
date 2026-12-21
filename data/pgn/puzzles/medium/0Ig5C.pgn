@@ -10,9 +10,9 @@
 [Rating "1470"]
 [Themes "advantage fork middlegame short trappedPiece"]
 [GameUrl "https://lichess.org/game/6EsKIHVV/black#42"]
-[Solution "h7h5 e3b6 a5b6 b7b6"]
-[SolutionSAN "h5 Bb6 Qxb6 Qxb6"]
-[FEN "3r2k1/1Q3pbp/p3pnp1/qp6/8/P1N1B2P/1P3PP1/2R3K1 b - - 1 21"]
+[Solution "e3b6 a5b6 b7b6"]
+[SolutionSAN "Bb6 Qxb6 Qxb6"]
+[FEN "3r2k1/1Q3pb1/p3pnp1/qp5p/8/P1N1B2P/1P3PP1/2R3K1 w - - 0 22"]
 [SetUp "1"]
 
-21... h5 22. Bb6 Qxb6 23. Qxb6 *
+22. Bb6 Qxb6 23. Qxb6 *

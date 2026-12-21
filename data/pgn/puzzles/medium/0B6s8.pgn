@@ -10,9 +10,9 @@
 [Rating "1693"]
 [Themes "advantage hangingPiece intermezzo middlegame short"]
 [GameUrl "https://lichess.org/game/8q1FqRsV#37"]
-[Solution "f5e7 g5h4 g3h3 d7e7"]
-[SolutionSAN "Nxe7 gxh4 Rh3 Qxe7"]
-[FEN "r4r2/1ppqnp1k/p2p1n1p/4pNp1/P3P2N/2PP2R1/2Q2PPP/R5K1 w - - 0 19"]
+[Solution "g5h4 g3h3 d7e7"]
+[SolutionSAN "gxh4 Rh3 Qxe7"]
+[FEN "r4r2/1ppqNp1k/p2p1n1p/4p1p1/P3P2N/2PP2R1/2Q2PPP/R5K1 b - - 0 19"]
 [SetUp "1"]
 
-19. Nxe7 gxh4 20. Rh3 Qxe7 *
+19... gxh4 20. Rh3 Qxe7 *

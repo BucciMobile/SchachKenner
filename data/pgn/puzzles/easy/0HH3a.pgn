@@ -10,9 +10,9 @@
 [Rating "1073"]
 [Themes "backRankMate endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/q3olRotC#87"]
-[Solution "f1d3 b2c1 d3d1 c1d1"]
-[SolutionSAN "Qd3 Qc1+ Qd1 Qxd1#"]
-[FEN "8/1p4kp/p4pp1/2P5/1P3P2/P7/1q4PP/1B3Q1K w - - 4 44"]
+[Solution "b2c1 d3d1 c1d1"]
+[SolutionSAN "Qc1+ Qd1 Qxd1#"]
+[FEN "8/1p4kp/p4pp1/2P5/1P3P2/P2Q4/1q4PP/1B5K b - - 5 44"]
 [SetUp "1"]
 
-44. Qd3 Qc1+ 45. Qd1 Qxd1# *
+44... Qc1+ 45. Qd1 Qxd1# *

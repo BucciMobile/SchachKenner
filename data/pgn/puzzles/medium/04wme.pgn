@@ -10,9 +10,9 @@
 [Rating "1215"]
 [Themes "master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/K2uJjjc9#57"]
-[Solution "d5d7 c3a1"]
-[SolutionSAN "Rxd7 Qa1#"]
-[FEN "2k5/1p1n1p1r/p3n1p1/3Rb1P1/4P3/1Pq1B2P/P1PQ2B1/2K5 w - - 6 29"]
+[Solution "c3a1"]
+[SolutionSAN "Qa1#"]
+[FEN "2k5/1p1R1p1r/p3n1p1/4b1P1/4P3/1Pq1B2P/P1PQ2B1/2K5 b - - 0 29"]
 [SetUp "1"]
 
-29. Rxd7 Qa1# *
+29... Qa1# *

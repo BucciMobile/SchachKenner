@@ -10,9 +10,9 @@
 [Rating "1612"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/oyTzOI2q/black#42"]
-[Solution "a8e8 a3c1 g6g5 f1f6"]
-[SolutionSAN "Qe8 Bc1+ g5 R1f6#"]
-[FEN "q6r/p4R1p/1b4pk/2ppP3/6P1/B1P5/P1P1K2P/5R2 b - - 0 21"]
+[Solution "a3c1 g6g5 f1f6"]
+[SolutionSAN "Bc1+ g5 R1f6#"]
+[FEN "4q2r/p4R1p/1b4pk/2ppP3/6P1/B1P5/P1P1K2P/5R2 w - - 1 22"]
 [SetUp "1"]
 
-21... Qe8 22. Bc1+ g5 23. R1f6# *
+22. Bc1+ g5 23. R1f6# *

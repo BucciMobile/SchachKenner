@@ -10,9 +10,9 @@
 [Rating "961"]
 [Themes "crushing endgame fork master short"]
 [GameUrl "https://lichess.org/game/RMlSLy6S/black#62"]
-[Solution "a6a5 b8d7 f8e7 d7f6"]
-[SolutionSAN "a5 Nd7+ Ke7 Nxf6"]
-[FEN "1N3kn1/2p2b2/p2p1qp1/3P3p/2PQ4/4P3/PP4PP/6K1 b - - 6 31"]
+[Solution "b8d7 f8e7 d7f6"]
+[SolutionSAN "Nd7+ Ke7 Nxf6"]
+[FEN "1N3kn1/2p2b2/3p1qp1/p2P3p/2PQ4/4P3/PP4PP/6K1 w - - 0 32"]
 [SetUp "1"]
 
-31... a5 32. Nd7+ Ke7 33. Nxf6 *
+32. Nd7+ Ke7 33. Nxf6 *

@@ -10,9 +10,9 @@
 [Rating "1047"]
 [Themes "mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/SUaRSzY7#53"]
-[Solution "e6e7 f6b2"]
-[SolutionSAN "Qxe7 Qxb2#"]
-[FEN "2r2r1k/4p1bp/3pQqp1/p2P4/Pp2R3/1B6/1PP3P1/1K5R w - - 1 27"]
+[Solution "f6b2"]
+[SolutionSAN "Qxb2#"]
+[FEN "2r2r1k/4Q1bp/3p1qp1/p2P4/Pp2R3/1B6/1PP3P1/1K5R b - - 0 27"]
 [SetUp "1"]
 
-27. Qxe7 Qxb2# *
+27... Qxb2# *

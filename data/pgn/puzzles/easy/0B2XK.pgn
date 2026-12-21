@@ -10,9 +10,9 @@
 [Rating "400"]
 [Themes "endgame mate mateIn1 oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/z7XNzvI1/black#92"]
-[Solution "e1d1 c6c8"]
-[SolutionSAN "Qxd1 Rc8#"]
-[FEN "6k1/5p1p/2Rp2p1/3P4/3BPP2/1p1K3P/1r1p2P1/3Bq3 b - - 7 46"]
+[Solution "c6c8"]
+[SolutionSAN "Rc8#"]
+[FEN "6k1/5p1p/2Rp2p1/3P4/3BPP2/1p1K3P/1r1p2P1/3q4 w - - 0 47"]
 [SetUp "1"]
 
-46... Qxd1 47. Rc8# *
+47. Rc8# *

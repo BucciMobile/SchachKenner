@@ -10,9 +10,9 @@
 [Rating "535"]
 [Themes "arabianMate kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/gklPG3o2/black#52"]
-[Solution "g7h6 g4g8"]
-[SolutionSAN "gxh6 Rxg8#"]
-[FEN "6rk/1bq1rpp1/p3pN1Q/1p2P3/3N2R1/2P5/PP4nP/R5K1 b - - 0 26"]
+[Solution "g4g8"]
+[SolutionSAN "Rxg8#"]
+[FEN "6rk/1bq1rp2/p3pN1p/1p2P3/3N2R1/2P5/PP4nP/R5K1 w - - 0 27"]
 [SetUp "1"]
 
-26... gxh6 27. Rxg8# *
+27. Rxg8# *

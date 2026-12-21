@@ -10,9 +10,9 @@
 [Rating "1498"]
 [Themes "advantage capturingDefender opening short"]
 [GameUrl "https://lichess.org/game/aLiwvw3V/black#30"]
-[Solution "d7e5 e4d6 c8d7 c6e5"]
-[SolutionSAN "Ne5 Nxd6 Qd7 Nxe5"]
-[FEN "r1q2rk1/2pn1ppp/1nNbp3/pB6/4N3/8/1PPP1PPP/2BQ1RK1 b - - 7 15"]
+[Solution "e4d6 c8d7 c6e5"]
+[SolutionSAN "Nxd6 Qd7 Nxe5"]
+[FEN "r1q2rk1/2p2ppp/1nNbp3/pB2n3/4N3/8/1PPP1PPP/2BQ1RK1 w - - 8 16"]
 [SetUp "1"]
 
-15... Ne5 16. Nxd6 Qd7 17. Nxe5 *
+16. Nxd6 Qd7 17. Nxe5 *

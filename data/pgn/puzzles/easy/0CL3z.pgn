@@ -10,9 +10,9 @@
 [Rating "1019"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/lHUEyE8Q/black#52"]
-[Solution "g8f8 g3b8 a6c8 b8c8"]
-[SolutionSAN "Kxf8 Qb8+ Qc8 Qxc8#"]
-[FEN "5Rk1/5p1p/q3pBp1/1pP5/1Pp5/6Q1/r4PPP/6K1 b - - 0 26"]
+[Solution "g3b8 a6c8 b8c8"]
+[SolutionSAN "Qb8+ Qc8 Qxc8#"]
+[FEN "5k2/5p1p/q3pBp1/1pP5/1Pp5/6Q1/r4PPP/6K1 w - - 0 27"]
 [SetUp "1"]
 
-26... Kxf8 27. Qb8+ Qc8 28. Qxc8# *
+27. Qb8+ Qc8 28. Qxc8# *

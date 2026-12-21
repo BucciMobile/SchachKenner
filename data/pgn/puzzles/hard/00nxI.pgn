@@ -10,9 +10,9 @@
 [Rating "1939"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/37X7my2n/black#42"]
-[Solution "d7e5 f3e5 g6g1 e1d2 g1d1 e2d1"]
-[SolutionSAN "Nxe5 Nxe5 Qg1+ Kd2 Qxd1+ Bxd1"]
-[FEN "r3kbnr/p2n2pp/2pp2q1/4P2b/2P1Pp2/P1N2N1P/4BP1R/1RBQK3 b kq - 0 21"]
+[Solution "f3e5 g6g1 e1d2 g1d1 e2d1"]
+[SolutionSAN "Nxe5 Qg1+ Kd2 Qxd1+ Bxd1"]
+[FEN "r3kbnr/p5pp/2pp2q1/4n2b/2P1Pp2/P1N2N1P/4BP1R/1RBQK3 w kq - 0 22"]
 [SetUp "1"]
 
-21... Nxe5 22. Nxe5 Qg1+ 23. Kd2 Qxd1+ 24. Bxd1 *
+22. Nxe5 Qg1+ 23. Kd2 Qxd1+ 24. Bxd1 *

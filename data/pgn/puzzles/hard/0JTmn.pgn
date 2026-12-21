@@ -10,9 +10,9 @@
 [Rating "1811"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/GsmJHzHZ/black#56"]
-[Solution "b7a8 c7f7 f6f7 b3f7"]
-[SolutionSAN "Ba8 Rxf7 Qxf7 Bxf7+"]
-[FEN "3r2k1/1bR2ppp/p4q2/1p6/3p4/1B1Q1PP1/PP4KP/8 b - - 5 28"]
+[Solution "c7f7 f6f7 b3f7"]
+[SolutionSAN "Rxf7 Qxf7 Bxf7+"]
+[FEN "b2r2k1/2R2ppp/p4q2/1p6/3p4/1B1Q1PP1/PP4KP/8 w - - 6 29"]
 [SetUp "1"]
 
-28... Ba8 29. Rxf7 Qxf7 30. Bxf7+ *
+29. Rxf7 Qxf7 30. Bxf7+ *

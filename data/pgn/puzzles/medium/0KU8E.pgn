@@ -10,9 +10,9 @@
 [Rating "1319"]
 [Themes "blindSwineMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/4n1U3btz#69"]
-[Solution "d5c3 e5e3"]
-[SolutionSAN "Nc3 R5e3#"]
-[FEN "8/5pk1/p7/1p1NrBp1/6P1/5K2/PP2r3/1R6 w - - 7 35"]
+[Solution "e5e3"]
+[SolutionSAN "R5e3#"]
+[FEN "8/5pk1/p7/1p2rBp1/6P1/2N2K2/PP2r3/1R6 b - - 8 35"]
 [SetUp "1"]
 
-35. Nc3 R5e3# *
+35... R5e3# *

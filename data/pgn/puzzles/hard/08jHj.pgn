@@ -10,9 +10,9 @@
 [Rating "1933"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/y4CfOBMc/black#102"]
-[Solution "a6a3 b7b6 g6h5 b6a6"]
-[SolutionSAN "Ra3 Rb6+ Kh5 Ra6"]
-[FEN "8/PR6/r5kp/5p2/1pB2b1P/8/8/1Kb5 b - - 2 51"]
+[Solution "b7b6 g6h5 b6a6"]
+[SolutionSAN "Rb6+ Kh5 Ra6"]
+[FEN "8/PR6/6kp/5p2/1pB2b1P/r7/8/1Kb5 w - - 3 52"]
 [SetUp "1"]
 
-51... Ra3 52. Rb6+ Kh5 53. Ra6 *
+52. Rb6+ Kh5 53. Ra6 *

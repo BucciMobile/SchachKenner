@@ -10,9 +10,9 @@
 [Rating "696"]
 [Themes "backRankMate endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/KwSKHUCY/black#66"]
-[Solution "d8d2 a1a8 d2d8 a8d8"]
-[SolutionSAN "Rxd2 Ra8+ Rd8 Rxd8#"]
-[FEN "3r2k1/5ppp/6b1/8/4p3/2n3NP/3RB1P1/R5K1 b - - 0 33"]
+[Solution "a1a8 d2d8 a8d8"]
+[SolutionSAN "Ra8+ Rd8 Rxd8#"]
+[FEN "6k1/5ppp/6b1/8/4p3/2n3NP/3rB1P1/R5K1 w - - 0 34"]
 [SetUp "1"]
 
-33... Rxd2 34. Ra8+ Rd8 35. Rxd8# *
+34. Ra8+ Rd8 35. Rxd8# *

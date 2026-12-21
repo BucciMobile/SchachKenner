@@ -10,9 +10,9 @@
 [Rating "1157"]
 [Themes "crushing discoveredAttack discoveredCheck endgame master short"]
 [GameUrl "https://lichess.org/game/WGVBGEJ5/black#74"]
-[Solution "g6c6 f5f6 h7g8 d3d8"]
-[SolutionSAN "Qc6 f6+ Kg8 Qd8+"]
-[FEN "8/5ppk/p5qp/2r1PP2/8/3Q3P/2p3PK/2B5 b - - 0 37"]
+[Solution "f5f6 h7g8 d3d8"]
+[SolutionSAN "f6+ Kg8 Qd8+"]
+[FEN "8/5ppk/p1q4p/2r1PP2/8/3Q3P/2p3PK/2B5 w - - 1 38"]
 [SetUp "1"]
 
-37... Qc6 38. f6+ Kg8 39. Qd8+ *
+38. f6+ Kg8 39. Qd8+ *

@@ -10,9 +10,9 @@
 [Rating "1016"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/qQiSg3WW#33"]
-[Solution "e2c3 d6f4 c1b1 f4e3"]
-[SolutionSAN "Nc3 Bf4 Kb1 Bxe3"]
-[FEN "q4rk1/p5pp/np1b4/2p5/8/4Q3/PPP1NP1P/2KR2R1 w - - 0 17"]
+[Solution "d6f4 c1b1 f4e3"]
+[SolutionSAN "Bf4 Kb1 Bxe3"]
+[FEN "q4rk1/p5pp/np1b4/2p5/8/2N1Q3/PPP2P1P/2KR2R1 b - - 1 17"]
 [SetUp "1"]
 
-17. Nc3 Bf4 18. Kb1 Bxe3 *
+17... Bf4 18. Kb1 Bxe3 *

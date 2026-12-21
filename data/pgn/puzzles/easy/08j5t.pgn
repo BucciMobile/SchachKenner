@@ -10,9 +10,9 @@
 [Rating "448"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/79kD6hEc/black#34"]
-[Solution "e7f6 c2h7"]
-[SolutionSAN "Bxf6 Qxh7#"]
-[FEN "2rq1rk1/4bppp/p1b1pB2/1p6/2pP4/P1N1P3/1PQ2PPP/1BR1R1K1 b - - 0 17"]
+[Solution "c2h7"]
+[SolutionSAN "Qxh7#"]
+[FEN "2rq1rk1/5ppp/p1b1pb2/1p6/2pP4/P1N1P3/1PQ2PPP/1BR1R1K1 w - - 0 18"]
 [SetUp "1"]
 
-17... Bxf6 18. Qxh7# *
+18. Qxh7# *

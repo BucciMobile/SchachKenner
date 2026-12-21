@@ -10,9 +10,9 @@
 [Rating "751"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/SufauvwE/black#58"]
-[Solution "c8c4 c3g7"]
-[SolutionSAN "Rxc4 Qg7#"]
-[FEN "2r2rk1/pp3p1p/q2p2pP/6P1/2R5/2Q1P3/4KP2/3R1B2 b - - 0 29"]
+[Solution "c3g7"]
+[SolutionSAN "Qg7#"]
+[FEN "5rk1/pp3p1p/q2p2pP/6P1/2r5/2Q1P3/4KP2/3R1B2 w - - 0 30"]
 [SetUp "1"]
 
-29... Rxc4 30. Qg7# *
+30. Qg7# *

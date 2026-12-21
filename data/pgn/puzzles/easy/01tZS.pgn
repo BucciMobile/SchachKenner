@@ -10,9 +10,9 @@
 [Rating "907"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/YimAxyBC#51"]
-[Solution "a2c4 g4e3 f1f2 e3c4"]
-[SolutionSAN "Bxc4 Ne3+ Kf2 Nxc4"]
-[FEN "r5k1/p4pp1/2pB4/6P1/2p3np/P1N5/BPP5/5K2 w - - 0 26"]
+[Solution "g4e3 f1f2 e3c4"]
+[SolutionSAN "Ne3+ Kf2 Nxc4"]
+[FEN "r5k1/p4pp1/2pB4/6P1/2B3np/P1N5/1PP5/5K2 b - - 0 26"]
 [SetUp "1"]
 
-26. Bxc4 Ne3+ 27. Kf2 Nxc4 *
+26... Ne3+ 27. Kf2 Nxc4 *

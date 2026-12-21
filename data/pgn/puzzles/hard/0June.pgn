@@ -10,9 +10,9 @@
 [Rating "2511"]
 [Themes "crushing endgame long pawnEndgame"]
 [GameUrl "https://lichess.org/game/NqVX6I9t/black#74"]
-[Solution "c6d5 f4f5 c7c6 f5f4 d5e6 f4g5"]
-[SolutionSAN "Kd5 Kxf5 c6 Kf4 Ke6 Kg5"]
-[FEN "8/2p5/1pk5/5p1p/1PpP1K1P/2P5/8/8 b - - 3 37"]
+[Solution "f4f5 c7c6 f5f4 d5e6 f4g5"]
+[SolutionSAN "Kxf5 c6 Kf4 Ke6 Kg5"]
+[FEN "8/2p5/1p6/3k1p1p/1PpP1K1P/2P5/8/8 w - - 4 38"]
 [SetUp "1"]
 
-37... Kd5 38. Kxf5 c6 39. Kf4 Ke6 40. Kg5 *
+38. Kxf5 c6 39. Kf4 Ke6 40. Kg5 *

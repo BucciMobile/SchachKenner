@@ -10,9 +10,9 @@
 [Rating "1713"]
 [Themes "advancedPawn crushing long middlegame"]
 [GameUrl "https://lichess.org/game/dM7HrtLP#43"]
-[Solution "e3f4 e4e3 e6d5 f3f2 g1h1 e3e2"]
-[SolutionSAN "Bf4 e3 Bxd5 Qf2+ Kh1 e2"]
-[FEN "r6k/p2Qb1pp/1p2B3/3pP3/3Pp3/1PPbBqP1/P6P/R5K1 w - - 1 22"]
+[Solution "e4e3 e6d5 f3f2 g1h1 e3e2"]
+[SolutionSAN "e3 Bxd5 Qf2+ Kh1 e2"]
+[FEN "r6k/p2Qb1pp/1p2B3/3pP3/3PpB2/1PPb1qP1/P6P/R5K1 b - - 2 22"]
 [SetUp "1"]
 
-22. Bf4 e3 23. Bxd5 Qf2+ 24. Kh1 e2 *
+22... e3 23. Bxd5 Qf2+ 24. Kh1 e2 *

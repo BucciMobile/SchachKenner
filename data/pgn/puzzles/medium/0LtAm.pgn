@@ -10,9 +10,9 @@
 [Rating "1562"]
 [Themes "advantage endgame long"]
 [GameUrl "https://lichess.org/game/moouJNOU/black#68"]
-[Solution "d3d5 c7c8 d8c8 c1c8 e8c8 g2d5"]
-[SolutionSAN "Qxd5 Rc8+ Rxc8 Rxc8+ Rxc8 Qxd5"]
-[FEN "1k1rr3/ppR5/7p/3Pp1p1/8/3q4/P5QP/2R4K b - - 4 34"]
+[Solution "c7c8 d8c8 c1c8 e8c8 g2d5"]
+[SolutionSAN "Rc8+ Rxc8 Rxc8+ Rxc8 Qxd5"]
+[FEN "1k1rr3/ppR5/7p/3qp1p1/8/8/P5QP/2R4K w - - 0 35"]
 [SetUp "1"]
 
-34... Qxd5 35. Rc8+ Rxc8 36. Rxc8+ Rxc8 37. Qxd5 *
+35. Rc8+ Rxc8 36. Rxc8+ Rxc8 37. Qxd5 *

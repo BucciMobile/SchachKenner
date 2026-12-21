@@ -10,9 +10,9 @@
 [Rating "1711"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/UyL4Q8J3/black#52"]
-[Solution "f7f6 e5c6"]
-[SolutionSAN "f6 Nc6#"]
-[FEN "3kr3/BBpn1pp1/1p6/2b1N2q/5Pb1/3Qn3/PPP2R1P/6K1 b - - 1 26"]
+[Solution "e5c6"]
+[SolutionSAN "Nc6#"]
+[FEN "3kr3/BBpn2p1/1p3p2/2b1N2q/5Pb1/3Qn3/PPP2R1P/6K1 w - - 0 27"]
 [SetUp "1"]
 
-26... f6 27. Nc6# *
+27. Nc6# *

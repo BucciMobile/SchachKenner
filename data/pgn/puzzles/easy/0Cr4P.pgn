@@ -10,9 +10,9 @@
 [Rating "423"]
 [Themes "backRankMate endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/oIjXCc21/black#40"]
-[Solution "a8a2 c3c8"]
-[SolutionSAN "Rxa2 Rc8#"]
-[FEN "r5k1/1p3ppp/1p2p3/1B1pP3/4bP2/1PR1P3/R5PP/6K1 b - - 0 20"]
+[Solution "c3c8"]
+[SolutionSAN "Rc8#"]
+[FEN "6k1/1p3ppp/1p2p3/1B1pP3/4bP2/1PR1P3/r5PP/6K1 w - - 0 21"]
 [SetUp "1"]
 
-20... Rxa2 21. Rc8# *
+21. Rc8# *

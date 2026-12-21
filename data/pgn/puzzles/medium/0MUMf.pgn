@@ -10,9 +10,9 @@
 [Rating "1366"]
 [Themes "endgame epauletteMate hookMate mate mateIn2 queensideAttack short"]
 [GameUrl "https://lichess.org/game/j7tXR7ky/black#70"]
-[Solution "g8d8 d1d8 c8b7 d8b8"]
-[SolutionSAN "Rxd8 Rxd8+ Kb7 Rb8#"]
-[FEN "2kQ2r1/p1p5/1pN2Bp1/1P3b1p/P7/8/2q2PPP/3R2K1 b - - 5 35"]
+[Solution "d1d8 c8b7 d8b8"]
+[SolutionSAN "Rxd8+ Kb7 Rb8#"]
+[FEN "2kr4/p1p5/1pN2Bp1/1P3b1p/P7/8/2q2PPP/3R2K1 w - - 0 36"]
 [SetUp "1"]
 
-35... Rxd8 36. Rxd8+ Kb7 37. Rb8# *
+36. Rxd8+ Kb7 37. Rb8# *

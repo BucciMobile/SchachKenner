@@ -10,9 +10,9 @@
 [Rating "1306"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/HWBYCt9j#67"]
-[Solution "c7g7 b1g1 g3h4 g1g7"]
-[SolutionSAN "Rxg7 Rg1+ Kh4 Rxg7"]
-[FEN "5r1k/R1R3pp/7N/8/1p6/5PK1/5P2/1r6 w - - 5 34"]
+[Solution "b1g1 g3h4 g1g7"]
+[SolutionSAN "Rg1+ Kh4 Rxg7"]
+[FEN "5r1k/R5Rp/7N/8/1p6/5PK1/5P2/1r6 b - - 0 34"]
 [SetUp "1"]
 
-34. Rxg7 Rg1+ 35. Kh4 Rxg7 *
+34... Rg1+ 35. Kh4 Rxg7 *

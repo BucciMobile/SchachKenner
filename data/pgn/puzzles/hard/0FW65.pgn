@@ -10,9 +10,9 @@
 [Rating "2065"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/VjMTZ86Y/black#100"]
-[Solution "e6d7 e3e8 d7c7 e8f7"]
-[SolutionSAN "Kd7 Qe8+ Kc7 Qxf7+"]
-[FEN "6R1/5r2/3qk3/6p1/P1p3P1/3bQP1P/8/6K1 b - - 4 50"]
+[Solution "e3e8 d7c7 e8f7"]
+[SolutionSAN "Qe8+ Kc7 Qxf7+"]
+[FEN "6R1/3k1r2/3q4/6p1/P1p3P1/3bQP1P/8/6K1 w - - 5 51"]
 [SetUp "1"]
 
-50... Kd7 51. Qe8+ Kc7 52. Qxf7+ *
+51. Qe8+ Kc7 52. Qxf7+ *

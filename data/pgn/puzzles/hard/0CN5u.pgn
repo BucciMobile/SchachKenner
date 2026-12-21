@@ -10,9 +10,9 @@
 [Rating "1962"]
 [Themes "crushing fork middlegame short"]
 [GameUrl "https://lichess.org/game/j9VSasDs/black#52"]
-[Solution "b6b5 f7f3 a8g8 f3c3"]
-[SolutionSAN "Qb5 Qf3 Rg8 Qxc3"]
-[FEN "r6k/p4Qpp/1q4n1/2B5/1P6/2b4P/P4PP1/R5K1 b - - 0 26"]
+[Solution "f7f3 a8g8 f3c3"]
+[SolutionSAN "Qf3 Rg8 Qxc3"]
+[FEN "r6k/p4Qpp/6n1/1qB5/1P6/2b4P/P4PP1/R5K1 w - - 1 27"]
 [SetUp "1"]
 
-26... Qb5 27. Qf3 Rg8 28. Qxc3 *
+27. Qf3 Rg8 28. Qxc3 *

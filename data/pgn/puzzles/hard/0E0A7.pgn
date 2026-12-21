@@ -10,9 +10,9 @@
 [Rating "2183"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/ZU4BGZR6#55"]
-[Solution "d2d3 h1e4"]
-[SolutionSAN "Kd3 Qe4#"]
-[FEN "6k1/P6p/Q2pr1pb/5p2/7P/R1B5/2PK1P2/7q w - - 4 28"]
+[Solution "h1e4"]
+[SolutionSAN "Qe4#"]
+[FEN "6k1/P6p/Q2pr1pb/5p2/7P/R1BK4/2P2P2/7q b - - 5 28"]
 [SetUp "1"]
 
-28. Kd3 Qe4# *
+28... Qe4# *

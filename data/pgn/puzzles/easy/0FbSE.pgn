@@ -10,9 +10,9 @@
 [Rating "1109"]
 [Themes "endgame mate mateIn1 oneMove pin"]
 [GameUrl "https://lichess.org/game/J2dCWLyL#67"]
-[Solution "f1f2 c8c1"]
-[SolutionSAN "Rxf2 Rc1#"]
-[FEN "k1r5/q2N4/p2Q4/P2P1pp1/4p3/6Pp/1P3b1P/5RK1 w - - 0 34"]
+[Solution "c8c1"]
+[SolutionSAN "Rc1#"]
+[FEN "k1r5/q2N4/p2Q4/P2P1pp1/4p3/6Pp/1P3R1P/6K1 b - - 0 34"]
 [SetUp "1"]
 
-34. Rxf2 Rc1# *
+34... Rc1# *

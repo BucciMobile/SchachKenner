@@ -10,9 +10,9 @@
 [Rating "862"]
 [Themes "backRankMate endgame long mate mateIn3"]
 [GameUrl "https://lichess.org/game/k3TJRara/black#64"]
-[Solution "d2e2 b1b8 e6c8 b8c8 e2e8 c8e8"]
-[SolutionSAN "Rxe2 Rb8+ Bc8 Rxc8+ Re8 Rxe8#"]
-[FEN "6k1/5ppp/4b3/3p4/p5P1/K6P/3rP1B1/1R6 b - - 3 32"]
+[Solution "b1b8 e6c8 b8c8 e2e8 c8e8"]
+[SolutionSAN "Rb8+ Bc8 Rxc8+ Re8 Rxe8#"]
+[FEN "6k1/5ppp/4b3/3p4/p5P1/K6P/4r1B1/1R6 w - - 0 33"]
 [SetUp "1"]
 
-32... Rxe2 33. Rb8+ Bc8 34. Rxc8+ Re8 35. Rxe8# *
+33. Rb8+ Bc8 34. Rxc8+ Re8 35. Rxe8# *

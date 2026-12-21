@@ -10,9 +10,9 @@
 [Rating "1604"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/rRazLc0h/black#46"]
-[Solution "c7b6 e4f6 g7f6 d4d7 d8d7 d1d7"]
-[SolutionSAN "Kb6 Nxf6 gxf6 Rxd7 Rxd7 Rxd7"]
-[FEN "r2r1b2/2kn1bpp/2p2n2/1p3P2/3RNB2/1PN4P/PP4P1/2KR4 b - - 4 23"]
+[Solution "e4f6 g7f6 d4d7 d8d7 d1d7"]
+[SolutionSAN "Nxf6 gxf6 Rxd7 Rxd7 Rxd7"]
+[FEN "r2r1b2/3n1bpp/1kp2n2/1p3P2/3RNB2/1PN4P/PP4P1/2KR4 w - - 5 24"]
 [SetUp "1"]
 
-23... Kb6 24. Nxf6 gxf6 25. Rxd7 Rxd7 26. Rxd7 *
+24. Nxf6 gxf6 25. Rxd7 Rxd7 26. Rxd7 *

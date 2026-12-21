@@ -10,9 +10,9 @@
 [Rating "1922"]
 [Themes "crushing deflection discoveredAttack endgame long"]
 [GameUrl "https://lichess.org/game/8u5udA84/black#58"]
-[Solution "d8e8 f3h5 f7f8 e7g6 f8g7 e1e8"]
-[SolutionSAN "Re8 Bh5+ Kf8 Ng6+ Kg7 Rxe8"]
-[FEN "b2r4/p3Nk2/5p1p/3p4/2p2P2/5BK1/1r4PP/4R3 b - - 1 29"]
+[Solution "f3h5 f7f8 e7g6 f8g7 e1e8"]
+[SolutionSAN "Bh5+ Kf8 Ng6+ Kg7 Rxe8"]
+[FEN "b3r3/p3Nk2/5p1p/3p4/2p2P2/5BK1/1r4PP/4R3 w - - 2 30"]
 [SetUp "1"]
 
-29... Re8 30. Bh5+ Kf8 31. Ng6+ Kg7 32. Rxe8 *
+30. Bh5+ Kf8 31. Ng6+ Kg7 32. Rxe8 *

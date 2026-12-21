@@ -10,9 +10,9 @@
 [Rating "1786"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/8nNBGJbN/black#44"]
-[Solution "f6b2 d5e7 c8e8 e7f5"]
-[SolutionSAN "Bxb2 Ne7 Re8 Nxf5"]
-[FEN "2r2k1r/pp3pp1/3R1b1p/3N1b2/8/5N2/PP3PPP/4R1K1 b - - 2 22"]
+[Solution "d5e7 c8e8 e7f5"]
+[SolutionSAN "Ne7 Re8 Nxf5"]
+[FEN "2r2k1r/pp3pp1/3R3p/3N1b2/8/5N2/Pb3PPP/4R1K1 w - - 0 23"]
 [SetUp "1"]
 
-22... Bxb2 23. Ne7 Re8 24. Nxf5 *
+23. Ne7 Re8 24. Nxf5 *

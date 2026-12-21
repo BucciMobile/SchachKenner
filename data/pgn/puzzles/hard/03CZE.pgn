@@ -10,9 +10,9 @@
 [Rating "1779"]
 [Themes "attraction kingsideAttack mate mateIn4 middlegame sacrifice veryLong"]
 [GameUrl "https://lichess.org/game/M6jpbGRG/black#30"]
-[Solution "e5f4 h1h7 h8h7 f3h1 c8h3 h1h3 h7g7 h3h6"]
-[SolutionSAN "exf4 Rxh7+ Kxh7 Qh1+ Bh3 Qxh3+ Kg7 Qh6#"]
-[FEN "r1bq1r1k/2p1b2p/p1np2p1/1p2p1P1/n3PN2/P1PP1Q2/BP3P2/RNB1K2R b KQ - 1 15"]
+[Solution "h1h7 h8h7 f3h1 c8h3 h1h3 h7g7 h3h6"]
+[SolutionSAN "Rxh7+ Kxh7 Qh1+ Bh3 Qxh3+ Kg7 Qh6#"]
+[FEN "r1bq1r1k/2p1b2p/p1np2p1/1p4P1/n3Pp2/P1PP1Q2/BP3P2/RNB1K2R w KQ - 0 16"]
 [SetUp "1"]
 
-15... exf4 16. Rxh7+ Kxh7 17. Qh1+ Bh3 18. Qxh3+ Kg7 19. Qh6# *
+16. Rxh7+ Kxh7 17. Qh1+ Bh3 18. Qxh3+ Kg7 19. Qh6# *

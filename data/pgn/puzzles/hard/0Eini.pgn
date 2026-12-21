@@ -10,9 +10,9 @@
 [Rating "2324"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/qeXkmL88/black#72"]
-[Solution "g4g3 d2f4 g3h3 h1g2"]
-[SolutionSAN "Rg3 Bf4 Rxh3+ Kg2"]
-[FEN "5k2/5P2/1pp1p3/p6p/2Pb2r1/1P5P/3B4/5R1K b - - 0 36"]
+[Solution "d2f4 g3h3 h1g2"]
+[SolutionSAN "Bf4 Rxh3+ Kg2"]
+[FEN "5k2/5P2/1pp1p3/p6p/2Pb4/1P4rP/3B4/5R1K w - - 1 37"]
 [SetUp "1"]
 
-36... Rg3 37. Bf4 Rxh3+ 38. Kg2 *
+37. Bf4 Rxh3+ 38. Kg2 *

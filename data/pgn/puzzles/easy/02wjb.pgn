@@ -10,9 +10,9 @@
 [Rating "543"]
 [Themes "backRankMate master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/GLXoRamV#59"]
-[Solution "d1f1 f8f1"]
-[SolutionSAN "Qxf1 Rxf1#"]
-[FEN "2r2rk1/1R4pp/p7/2Np4/8/4b3/P1R3PP/3Q1q1K w - - 2 30"]
+[Solution "f8f1"]
+[SolutionSAN "Rxf1#"]
+[FEN "2r2rk1/1R4pp/p7/2Np4/8/4b3/P1R3PP/5Q1K b - - 0 30"]
 [SetUp "1"]
 
-30. Qxf1 Rxf1# *
+30... Rxf1# *

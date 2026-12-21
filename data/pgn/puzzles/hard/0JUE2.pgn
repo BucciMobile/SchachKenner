@@ -10,9 +10,9 @@
 [Rating "2752"]
 [Themes "bishopEndgame crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/tbfJVDoP#105"]
-[Solution "f5f6 d5e4 b2a1 h6h5"]
-[SolutionSAN "Kxf6 Ke4 Ba1 h5"]
-[FEN "8/7p/5p1p/3k1K2/p7/Pp6/1B4P1/8 w - - 0 53"]
+[Solution "d5e4 b2a1 h6h5"]
+[SolutionSAN "Ke4 Ba1 h5"]
+[FEN "8/7p/5K1p/3k4/p7/Pp6/1B4P1/8 b - - 0 53"]
 [SetUp "1"]
 
-53. Kxf6 Ke4 54. Ba1 h5 *
+53... Ke4 54. Ba1 h5 *

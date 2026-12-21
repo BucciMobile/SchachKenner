@@ -10,9 +10,9 @@
 [Rating "1127"]
 [Themes "arabianMate master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/lsr6AQWU/black#64"]
-[Solution "c8g8 g1g8"]
-[SolutionSAN "Rxg8 Rxg8#"]
-[FEN "2r3Qk/1p3r2/3p1N1P/2q1np2/p7/P7/1PP5/1K1R2R1 b - - 9 32"]
+[Solution "g1g8"]
+[SolutionSAN "Rxg8#"]
+[FEN "6rk/1p3r2/3p1N1P/2q1np2/p7/P7/1PP5/1K1R2R1 w - - 0 33"]
 [SetUp "1"]
 
-32... Rxg8 33. Rxg8# *
+33. Rxg8# *

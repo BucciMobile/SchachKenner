@@ -10,9 +10,9 @@
 [Rating "1768"]
 [Themes "advantage kingsideAttack long middlegame"]
 [GameUrl "https://lichess.org/game/75FfXmz9/black#32"]
-[Solution "a5c6 d5f6 d8f6 e5f6 c6d4 f6d4"]
-[SolutionSAN "Nc6 Nxf6+ Qxf6 Bxf6 Nxd4 Bxd4"]
-[FEN "r1bq1rk1/p4pb1/1p3n1p/n2NB1p1/3Q4/5N2/PP2BPPP/3R1RK1 b - - 0 16"]
+[Solution "d5f6 d8f6 e5f6 c6d4 f6d4"]
+[SolutionSAN "Nxf6+ Qxf6 Bxf6 Nxd4 Bxd4"]
+[FEN "r1bq1rk1/p4pb1/1pn2n1p/3NB1p1/3Q4/5N2/PP2BPPP/3R1RK1 w - - 1 17"]
 [SetUp "1"]
 
-16... Nc6 17. Nxf6+ Qxf6 18. Bxf6 Nxd4 19. Bxd4 *
+17. Nxf6+ Qxf6 18. Bxf6 Nxd4 19. Bxd4 *

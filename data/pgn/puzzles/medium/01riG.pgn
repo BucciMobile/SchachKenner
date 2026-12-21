@@ -10,9 +10,9 @@
 [Rating "1466"]
 [Themes "cornerMate endgame exposedKing long master mate mateIn3"]
 [GameUrl "https://lichess.org/game/XCT1rd46#69"]
-[Solution "e5e6 a2g2 g3h3 g5g4 h3h4 e1f3"]
-[SolutionSAN "e6 Rg2+ Kh3 g4+ Kh4 Nf3#"]
-[FEN "8/8/6kp/2R1PNp1/2P5/1P4K1/r7/4n3 w - - 5 35"]
+[Solution "a2g2 g3h3 g5g4 h3h4 e1f3"]
+[SolutionSAN "Rg2+ Kh3 g4+ Kh4 Nf3#"]
+[FEN "8/8/4P1kp/2R2Np1/2P5/1P4K1/r7/4n3 b - - 0 35"]
 [SetUp "1"]
 
-35. e6 Rg2+ 36. Kh3 g4+ 37. Kh4 Nf3# *
+35... Rg2+ 36. Kh3 g4+ 37. Kh4 Nf3# *

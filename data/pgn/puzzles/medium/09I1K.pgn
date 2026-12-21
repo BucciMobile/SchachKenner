@@ -10,9 +10,9 @@
 [Rating "1614"]
 [Themes "crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/bTL7xJzv#47"]
-[Solution "e1f1 b6f6 f1g1 f6a1 g1h2 a1e5"]
-[SolutionSAN "Kf1 Qf6+ Kg1 Qxa1+ Kh2 Qe5+"]
-[FEN "2k5/p5p1/1q6/7p/4r1P1/1P6/P1PQ2P1/R3K2R w KQ - 0 24"]
+[Solution "b6f6 f1g1 f6a1 g1h2 a1e5"]
+[SolutionSAN "Qf6+ Kg1 Qxa1+ Kh2 Qe5+"]
+[FEN "2k5/p5p1/1q6/7p/4r1P1/1P6/P1PQ2P1/R4K1R b - - 1 24"]
 [SetUp "1"]
 
-24. Kf1 Qf6+ 25. Kg1 Qxa1+ 26. Kh2 Qe5+ *
+24... Qf6+ 25. Kg1 Qxa1+ 26. Kh2 Qe5+ *

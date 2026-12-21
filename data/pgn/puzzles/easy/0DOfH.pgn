@@ -10,9 +10,9 @@
 [Rating "848"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/UShbvtvT/black#56"]
-[Solution "b1h1 g5g6"]
-[SolutionSAN "Qxh1 g6#"]
-[FEN "2R5/p2nN1pk/1p2p2p/3p2P1/5P2/4P3/PP3KP1/1q5R b - - 3 28"]
+[Solution "g5g6"]
+[SolutionSAN "g6#"]
+[FEN "2R5/p2nN1pk/1p2p2p/3p2P1/5P2/4P3/PP3KP1/7q w - - 0 29"]
 [SetUp "1"]
 
-28... Qxh1 29. g6# *
+29. g6# *

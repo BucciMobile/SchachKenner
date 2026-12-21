@@ -10,9 +10,9 @@
 [Rating "1825"]
 [Themes "crushing defensiveMove exposedKing fork long middlegame"]
 [GameUrl "https://lichess.org/game/xEzxOOCC/black#32"]
-[Solution "h8g8 d1h5 e8e7 f5f6 g7f6 g1h1"]
-[SolutionSAN "Rg8 Qh5+ Ke7 f6+ Bxf6+ Kh1"]
-[FEN "rnbqk2r/pp4bp/2p1p3/2PnPP2/1PB5/8/PB5P/RN1Q1RK1 b kq - 0 16"]
+[Solution "d1h5 e8e7 f5f6 g7f6 g1h1"]
+[SolutionSAN "Qh5+ Ke7 f6+ Bxf6+ Kh1"]
+[FEN "rnbqk1r1/pp4bp/2p1p3/2PnPP2/1PB5/8/PB5P/RN1Q1RK1 w q - 1 17"]
 [SetUp "1"]
 
-16... Rg8 17. Qh5+ Ke7 18. f6+ Bxf6+ 19. Kh1 *
+17. Qh5+ Ke7 18. f6+ Bxf6+ 19. Kh1 *

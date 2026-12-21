@@ -10,9 +10,9 @@
 [Rating "1404"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/xg5S5S2w/black#58"]
-[Solution "e3g1 e7g7 h6h5 g7g5"]
-[SolutionSAN "Bxg1 Qg7+ Kh5 Qg5#"]
-[FEN "8/1pp1Q3/p2p1r1k/4n3/4P3/4bq1P/PPP3R1/6RK b - - 15 29"]
+[Solution "e7g7 h6h5 g7g5"]
+[SolutionSAN "Qg7+ Kh5 Qg5#"]
+[FEN "8/1pp1Q3/p2p1r1k/4n3/4P3/5q1P/PPP3R1/6bK w - - 0 30"]
 [SetUp "1"]
 
-29... Bxg1 30. Qg7+ Kh5 31. Qg5# *
+30. Qg7+ Kh5 31. Qg5# *

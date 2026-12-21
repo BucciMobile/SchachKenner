@@ -10,9 +10,9 @@
 [Rating "926"]
 [Themes "bishopEndgame endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/Fgxh5KVR/black#82"]
-[Solution "f7f6 g3g4"]
-[SolutionSAN "f6 g4#"]
-[FEN "3B4/5p2/4p1pp/3b1k2/3P3P/4KPP1/8/8 b - - 1 41"]
+[Solution "g3g4"]
+[SolutionSAN "g4#"]
+[FEN "3B4/8/4pppp/3b1k2/3P3P/4KPP1/8/8 w - - 0 42"]
 [SetUp "1"]
 
-41... f6 42. g4# *
+42. g4# *

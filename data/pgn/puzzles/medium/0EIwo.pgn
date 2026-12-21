@@ -10,9 +10,9 @@
 [Rating "1372"]
 [Themes "crushing hangingPiece middlegame pin short"]
 [GameUrl "https://lichess.org/game/R9IMco8Q/black#40"]
-[Solution "e5d3 d4d3 e8g8 e1e6"]
-[SolutionSAN "Nd3+ Qxd3 O-O Rxe6"]
-[FEN "r3k2r/1b4pp/p3q3/4n3/1b1Q4/1PN2PPn/PB5P/2KRR3 b kq - 1 20"]
+[Solution "d4d3 e8g8 e1e6"]
+[SolutionSAN "Qxd3 O-O Rxe6"]
+[FEN "r3k2r/1b4pp/p3q3/8/1b1Q4/1PNn1PPn/PB5P/2KRR3 w kq - 2 21"]
 [SetUp "1"]
 
-20... Nd3+ 21. Qxd3 O-O 22. Rxe6 *
+21. Qxd3 O-O 22. Rxe6 *

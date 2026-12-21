@@ -10,9 +10,9 @@
 [Rating "1021"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/QwjKokHl#67"]
-[Solution "d2f3 h2f2"]
-[SolutionSAN "Nf3 Qf2#"]
-[FEN "8/5ppk/6p1/3Q4/6P1/2P1b2P/PP1N3q/5K2 w - - 0 34"]
+[Solution "h2f2"]
+[SolutionSAN "Qf2#"]
+[FEN "8/5ppk/6p1/3Q4/6P1/2P1bN1P/PP5q/5K2 b - - 1 34"]
 [SetUp "1"]
 
-34. Nf3 Qf2# *
+34... Qf2# *

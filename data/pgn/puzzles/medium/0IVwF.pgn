@@ -10,9 +10,9 @@
 [Rating "1400"]
 [Themes "crushing middlegame pin short"]
 [GameUrl "https://lichess.org/game/P5H5nuuS#37"]
-[Solution "d5e6 f5d3 e2d3 c5d3"]
-[SolutionSAN "Bxe6 Bd3 Qxd3 Nxd3"]
-[FEN "r6N/pp2k2p/4p1p1/q1nB1b2/8/8/PP2QPPP/R4K1R w - - 0 19"]
+[Solution "f5d3 e2d3 c5d3"]
+[SolutionSAN "Bd3 Qxd3 Nxd3"]
+[FEN "r6N/pp2k2p/4B1p1/q1n2b2/8/8/PP2QPPP/R4K1R b - - 0 19"]
 [SetUp "1"]
 
-19. Bxe6 Bd3 20. Qxd3 Nxd3 *
+19... Bd3 20. Qxd3 Nxd3 *

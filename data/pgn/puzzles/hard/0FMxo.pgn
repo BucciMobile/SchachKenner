@@ -10,9 +10,9 @@
 [Rating "2112"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/dxg916Fo#55"]
-[Solution "f6c6 a6c4 e2e1 e4e3 f2e3 b3e3"]
-[SolutionSAN "Qxc6 Bxc4+ Ke1 e3 fxe3 Qxe3+"]
-[FEN "5rk1/5p2/b1p2Qp1/4P3/2P1p1BP/1q6/3RKPP1/8 w - - 0 28"]
+[Solution "a6c4 e2e1 e4e3 f2e3 b3e3"]
+[SolutionSAN "Bxc4+ Ke1 e3 fxe3 Qxe3+"]
+[FEN "5rk1/5p2/b1Q3p1/4P3/2P1p1BP/1q6/3RKPP1/8 b - - 0 28"]
 [SetUp "1"]
 
-28. Qxc6 Bxc4+ 29. Ke1 e3 30. fxe3 Qxe3+ *
+28... Bxc4+ 29. Ke1 e3 30. fxe3 Qxe3+ *

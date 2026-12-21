@@ -10,9 +10,9 @@
 [Rating "1934"]
 [Themes "crushing defensiveMove long middlegame quietMove"]
 [GameUrl "https://lichess.org/game/jdtXPhAp/black#60"]
-[Solution "g8h8 e1e7 a4d1 g1h2 d1d4 e7e8"]
-[SolutionSAN "Kh8 Re7 Qd1+ Kh2 Qxd4 Re8+"]
-[FEN "1r4k1/5Qp1/7p/p7/q1BP4/7P/1r3PP1/2n1R1K1 b - - 0 30"]
+[Solution "e1e7 a4d1 g1h2 d1d4 e7e8"]
+[SolutionSAN "Re7 Qd1+ Kh2 Qxd4 Re8+"]
+[FEN "1r5k/5Qp1/7p/p7/q1BP4/7P/1r3PP1/2n1R1K1 w - - 1 31"]
 [SetUp "1"]
 
-30... Kh8 31. Re7 Qd1+ 32. Kh2 Qxd4 33. Re8+ *
+31. Re7 Qd1+ 32. Kh2 Qxd4 33. Re8+ *

@@ -10,9 +10,9 @@
 [Rating "964"]
 [Themes "master mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/MOTbhVp9#37"]
-[Solution "e2f3 a5b3 a2b3 b7a6"]
-[SolutionSAN "Bf3 Nb3+ axb3 Qa6#"]
-[FEN "3rk2r/pq3pp1/4pb1p/np2Nb2/2pP1B2/2P1Q2P/PP2BPP1/K2R3R w k - 4 19"]
+[Solution "a5b3 a2b3 b7a6"]
+[SolutionSAN "Nb3+ axb3 Qa6#"]
+[FEN "3rk2r/pq3pp1/4pb1p/np2Nb2/2pP1B2/2P1QB1P/PP3PP1/K2R3R b k - 5 19"]
 [SetUp "1"]
 
-19. Bf3 Nb3+ 20. axb3 Qa6# *
+19... Nb3+ 20. axb3 Qa6# *

@@ -10,9 +10,9 @@
 [Rating "1208"]
 [Themes "advantage discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/CPPCIK0N#61"]
-[Solution "c2d2 d4f3 g2f3 d8d2"]
-[SolutionSAN "Rd2 Nf3+ gxf3 Rxd2"]
-[FEN "3r2k1/5ppp/1N2p3/8/3n4/1P5P/2R2PP1/6K1 w - - 0 31"]
+[Solution "d4f3 g2f3 d8d2"]
+[SolutionSAN "Nf3+ gxf3 Rxd2"]
+[FEN "3r2k1/5ppp/1N2p3/8/3n4/1P5P/3R1PP1/6K1 b - - 1 31"]
 [SetUp "1"]
 
-31. Rd2 Nf3+ 32. gxf3 Rxd2 *
+31... Nf3+ 32. gxf3 Rxd2 *

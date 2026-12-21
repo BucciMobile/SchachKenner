@@ -10,9 +10,9 @@
 [Rating "963"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/yxGZs9S9/black#90"]
-[Solution "a2a1q e8g6"]
-[SolutionSAN "a1=Q Bg6#"]
-[FEN "4BR2/6pk/7p/2P2P2/1p2K3/r4P1P/p7/8 b - - 0 45"]
+[Solution "e8g6"]
+[SolutionSAN "Bg6#"]
+[FEN "4BR2/6pk/7p/2P2P2/1p2K3/r4P1P/8/q7 w - - 0 46"]
 [SetUp "1"]
 
-45... a1=Q 46. Bg6# *
+46. Bg6# *

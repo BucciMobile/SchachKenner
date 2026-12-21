@@ -10,9 +10,9 @@
 [Rating "831"]
 [Themes "master mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/ncLeftGm#31"]
-[Solution "f3e5 f6f2"]
-[SolutionSAN "Nxe5 Qxf2#"]
-[FEN "r1b1r1k1/pp1p1ppn/1b1P1q1p/4n3/2B4P/P1NQ1N2/1P3PP1/R1B2K1R w - - 3 16"]
+[Solution "f6f2"]
+[SolutionSAN "Qxf2#"]
+[FEN "r1b1r1k1/pp1p1ppn/1b1P1q1p/4N3/2B4P/P1NQ4/1P3PP1/R1B2K1R b - - 0 16"]
 [SetUp "1"]
 
-16. Nxe5 Qxf2# *
+16... Qxf2# *

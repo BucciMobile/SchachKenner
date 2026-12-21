@@ -10,9 +10,9 @@
 [Rating "1068"]
 [Themes "advancedPawn crushing endgame knightEndgame promotion short"]
 [GameUrl "https://lichess.org/game/9nD6ewNR/black#100"]
-[Solution "f5g7 h6h7 g7e6 h7h8q"]
-[SolutionSAN "Nxg7 h7 Ne6 h8=Q"]
-[FEN "8/5kB1/5p1P/5n2/1K6/8/8/8 b - - 0 50"]
+[Solution "h6h7 g7e6 h7h8q"]
+[SolutionSAN "h7 Ne6 h8=Q"]
+[FEN "8/5kn1/5p1P/8/1K6/8/8/8 w - - 0 51"]
 [SetUp "1"]
 
-50... Nxg7 51. h7 Ne6 52. h8=Q *
+51. h7 Ne6 52. h8=Q *

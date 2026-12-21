@@ -10,9 +10,9 @@
 [Rating "1272"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/aaOLUEEZ/black#70"]
-[Solution "d7f8 f5h6"]
-[SolutionSAN "Nf8 Nh6#"]
-[FEN "6k1/3n3p/8/3p1N2/2bBp1P1/r7/7P/4R1K1 b - - 1 35"]
+[Solution "f5h6"]
+[SolutionSAN "Nh6#"]
+[FEN "5nk1/7p/8/3p1N2/2bBp1P1/r7/7P/4R1K1 w - - 2 36"]
 [SetUp "1"]
 
-35... Nf8 36. Nh6# *
+36. Nh6# *

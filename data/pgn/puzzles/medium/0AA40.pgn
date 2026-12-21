@@ -10,9 +10,9 @@
 [Rating "1613"]
 [Themes "capturingDefender crushing middlegame short"]
 [GameUrl "https://lichess.org/game/AziAZ7QI/black#20"]
-[Solution "f6f5 g4f5 e6f5 c4d5"]
-[SolutionSAN "Qf5 Qxf5 exf5 Bxd5"]
-[FEN "rn2kbnN/p1p3pp/1p2pq2/3b2B1/2BP2Q1/8/PPP2P1P/R3K1N1 b Qq - 2 10"]
+[Solution "g4f5 e6f5 c4d5"]
+[SolutionSAN "Qxf5 exf5 Bxd5"]
+[FEN "rn2kbnN/p1p3pp/1p2p3/3b1qB1/2BP2Q1/8/PPP2P1P/R3K1N1 w Qq - 3 11"]
 [SetUp "1"]
 
-10... Qf5 11. Qxf5 exf5 12. Bxd5 *
+11. Qxf5 exf5 12. Bxd5 *

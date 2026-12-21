@@ -10,9 +10,9 @@
 [Rating "1989"]
 [Themes "mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/YDapWTRT#39"]
-[Solution "h5f3 d8d4 c3d4 f8b4"]
-[SolutionSAN "Bf3 Rxd4+ cxd4 Bb4#"]
-[FEN "3r1b1r/pp4pk/2p1p2p/5b1B/3Pq3/2P3P1/PP1K3P/R1BQ3R w - - 3 20"]
+[Solution "d8d4 c3d4 f8b4"]
+[SolutionSAN "Rxd4+ cxd4 Bb4#"]
+[FEN "3r1b1r/pp4pk/2p1p2p/5b2/3Pq3/2P2BP1/PP1K3P/R1BQ3R b - - 4 20"]
 [SetUp "1"]
 
-20. Bf3 Rxd4+ 21. cxd4 Bb4# *
+20... Rxd4+ 21. cxd4 Bb4# *

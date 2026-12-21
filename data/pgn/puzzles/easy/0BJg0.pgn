@@ -10,9 +10,9 @@
 [Rating "767"]
 [Themes "hangingPiece kingsideAttack mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/xqke5C87/black#22"]
-[Solution "d8f6 e4e8"]
-[SolutionSAN "Qxf6 Qxe8#"]
-[FEN "r1bqr1k1/ppp2ppp/2np1N2/8/4Q1n1/5NP1/PPP1PPBP/R1B2RK1 b - - 0 11"]
+[Solution "e4e8"]
+[SolutionSAN "Qxe8#"]
+[FEN "r1b1r1k1/ppp2ppp/2np1q2/8/4Q1n1/5NP1/PPP1PPBP/R1B2RK1 w - - 0 12"]
 [SetUp "1"]
 
-11... Qxf6 12. Qxe8# *
+12. Qxe8# *

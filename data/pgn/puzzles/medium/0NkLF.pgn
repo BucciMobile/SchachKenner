@@ -10,9 +10,9 @@
 [Rating "1413"]
 [Themes "crushing middlegame pin short"]
 [GameUrl "https://lichess.org/game/debea73I/black#36"]
-[Solution "f8f6 g3h5 g7g8 h5f6"]
-[SolutionSAN "Rxf6 Nh5+ Kg8 Nxf6+"]
-[FEN "r4r2/pp1qn1kp/3p1Rp1/3pp1Q1/2P1P3/3P2NP/PP4P1/R5K1 b - - 0 18"]
+[Solution "g3h5 g7g8 h5f6"]
+[SolutionSAN "Nh5+ Kg8 Nxf6+"]
+[FEN "r7/pp1qn1kp/3p1rp1/3pp1Q1/2P1P3/3P2NP/PP4P1/R5K1 w - - 0 19"]
 [SetUp "1"]
 
-18... Rxf6 19. Nh5+ Kg8 20. Nxf6+ *
+19. Nh5+ Kg8 20. Nxf6+ *

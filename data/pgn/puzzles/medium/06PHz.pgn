@@ -10,9 +10,9 @@
 [Rating "1457"]
 [Themes "advancedPawn endgame mate mateIn2 pawnEndgame short"]
 [GameUrl "https://lichess.org/game/TRKE6TxS#85"]
-[Solution "a6a7 f4g3 e4e5 h3h2"]
-[SolutionSAN "a7 Kg3 e5 h2#"]
-[FEN "8/8/P1p5/2P5/2P1Pk1p/7p/6p1/6K1 w - - 1 43"]
+[Solution "f4g3 e4e5 h3h2"]
+[SolutionSAN "Kg3 e5 h2#"]
+[FEN "8/P7/2p5/2P5/2P1Pk1p/7p/6p1/6K1 b - - 0 43"]
 [SetUp "1"]
 
-43. a7 Kg3 44. e5 h2# *
+43... Kg3 44. e5 h2# *

@@ -10,9 +10,9 @@
 [Rating "979"]
 [Themes "crushing fork middlegame short"]
 [GameUrl "https://lichess.org/game/ppE9yTN1/black#44"]
-[Solution "g7f6 d4c6 b8b7 c6e5"]
-[SolutionSAN "Bf6 Nc6+ Kxb7 Nxe5"]
-[FEN "1k2r2r/1Pp2pb1/1n1p3p/3Pq1p1/1Q1NP3/2P2P2/P4R1P/R3K3 b Q - 0 22"]
+[Solution "d4c6 b8b7 c6e5"]
+[SolutionSAN "Nc6+ Kxb7 Nxe5"]
+[FEN "1k2r2r/1Pp2p2/1n1p1b1p/3Pq1p1/1Q1NP3/2P2P2/P4R1P/R3K3 w Q - 1 23"]
 [SetUp "1"]
 
-22... Bf6 23. Nc6+ Kxb7 24. Nxe5 *
+23. Nc6+ Kxb7 24. Nxe5 *

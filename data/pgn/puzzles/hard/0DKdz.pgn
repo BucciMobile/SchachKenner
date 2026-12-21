@@ -10,9 +10,9 @@
 [Rating "2060"]
 [Themes "endgame"]
 [GameUrl "https://lichess.org/game/iUshvQQC#85"]
-[Solution "e1e3 c3e3 f3e3 g6g5"]
-[SolutionSAN "Re3 Rxe3+ Kxe3 g5"]
-[FEN "8/5p1p/6p1/4k3/4P1P1/2r2K1P/8/4R3 w - - 7 43"]
+[Solution "c3e3 f3e3 g6g5"]
+[SolutionSAN "Rxe3+ Kxe3 g5"]
+[FEN "8/5p1p/6p1/4k3/4P1P1/2r1RK1P/8/8 b - - 8 43"]
 [SetUp "1"]
 
-43. Re3 Rxe3+ 44. Kxe3 g5 *
+43... Rxe3+ 44. Kxe3 g5 *

@@ -10,9 +10,9 @@
 [Rating "599"]
 [Themes "crushing endgame master rookEndgame short skewer"]
 [GameUrl "https://lichess.org/game/iQWxl5pz#129"]
-[Solution "c3d3 a4a3 d3e4 a3g3"]
-[SolutionSAN "Kd3 Ra3+ Ke4 Rxg3"]
-[FEN "8/8/8/2k5/r7/2K3R1/8/8 w - - 30 65"]
+[Solution "a4a3 d3e4 a3g3"]
+[SolutionSAN "Ra3+ Ke4 Rxg3"]
+[FEN "8/8/8/2k5/r7/3K2R1/8/8 b - - 31 65"]
 [SetUp "1"]
 
-65. Kd3 Ra3+ 66. Ke4 Rxg3 *
+65... Ra3+ 66. Ke4 Rxg3 *

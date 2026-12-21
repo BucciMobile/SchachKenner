@@ -10,9 +10,9 @@
 [Rating "2382"]
 [Themes "crushing endgame long pawnEndgame"]
 [GameUrl "https://lichess.org/game/Hpzrek8G/black#92"]
-[Solution "d5d4 f3e4 d4d3 e4e3 e6d5 b2b3"]
-[SolutionSAN "d4 Ke4 d3 Ke3 Kd5 b3"]
-[FEN "8/p7/4k2p/3p2p1/1Pp3P1/2P2K1P/1P6/8 b - - 0 46"]
+[Solution "f3e4 d4d3 e4e3 e6d5 b2b3"]
+[SolutionSAN "Ke4 d3 Ke3 Kd5 b3"]
+[FEN "8/p7/4k2p/6p1/1Ppp2P1/2P2K1P/1P6/8 w - - 0 47"]
 [SetUp "1"]
 
-46... d4 47. Ke4 d3 48. Ke3 Kd5 49. b3 *
+47. Ke4 d3 48. Ke3 Kd5 49. b3 *

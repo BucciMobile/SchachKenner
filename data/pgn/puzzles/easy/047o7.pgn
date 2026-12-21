@@ -10,9 +10,9 @@
 [Rating "1136"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/1uWmuPMM/black#50"]
-[Solution "c2a4 d6d8 e8d8 b6d8"]
-[SolutionSAN "Qxa4 Rxd8 Rxd8 Qxd8"]
-[FEN "3rr3/5pkp/1Q1R2p1/pPp5/P7/4P2P/2q2PP1/4R1K1 b - - 0 25"]
+[Solution "d6d8 e8d8 b6d8"]
+[SolutionSAN "Rxd8 Rxd8 Qxd8"]
+[FEN "3rr3/5pkp/1Q1R2p1/pPp5/q7/4P2P/5PP1/4R1K1 w - - 0 26"]
 [SetUp "1"]
 
-25... Qxa4 26. Rxd8 Rxd8 27. Qxd8 *
+26. Rxd8 Rxd8 27. Qxd8 *

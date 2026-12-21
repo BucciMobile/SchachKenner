@@ -10,9 +10,9 @@
 [Rating "1100"]
 [Themes "blindSwineMate endgame master mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/k1M6zrVr#61"]
-[Solution "g1c1 d7d3"]
-[SolutionSAN "Rc1 R7d3#"]
-[FEN "8/p2r1p1p/R3p3/5kp1/8/1P2KP2/P2r1P1P/6R1 w - - 1 31"]
+[Solution "d7d3"]
+[SolutionSAN "R7d3#"]
+[FEN "8/p2r1p1p/R3p3/5kp1/8/1P2KP2/P2r1P1P/2R5 b - - 2 31"]
 [SetUp "1"]
 
-31. Rc1 R7d3# *
+31... R7d3# *

@@ -10,9 +10,9 @@
 [Rating "1380"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/EfRCCVaz#63"]
-[Solution "e7g6 h7g6 g1g6 g7h7"]
-[SolutionSAN "Nxg6 hxg6 Rxg6+ Kh7"]
-[FEN "b4r2/3pN1kp/p3p1p1/4Pp1P/2P5/3n4/P2K4/1R4R1 w - - 0 32"]
+[Solution "h7g6 g1g6 g7h7"]
+[SolutionSAN "hxg6 Rxg6+ Kh7"]
+[FEN "b4r2/3p2kp/p3p1N1/4Pp1P/2P5/3n4/P2K4/1R4R1 b - - 0 32"]
 [SetUp "1"]
 
-32. Nxg6 hxg6 33. Rxg6+ Kh7 *
+32... hxg6 33. Rxg6+ Kh7 *

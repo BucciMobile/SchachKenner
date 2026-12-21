@@ -10,9 +10,9 @@
 [Rating "1151"]
 [Themes "crushing fork long opening"]
 [GameUrl "https://lichess.org/game/hZwhxR1s#29"]
-[Solution "d2g5 d6f4 g5f4 c7f4 e1d2 f4c4"]
-[SolutionSAN "Bg5 Bf4+ Bxf4 Qxf4+ Qd2 Qxc4"]
-[FEN "r1b2rk1/1pq2ppp/p2b1n2/2p5/2B5/2N4P/PPPB1PP1/2KRQ2R w - - 3 15"]
+[Solution "d6f4 g5f4 c7f4 e1d2 f4c4"]
+[SolutionSAN "Bf4+ Bxf4 Qxf4+ Qd2 Qxc4"]
+[FEN "r1b2rk1/1pq2ppp/p2b1n2/2p3B1/2B5/2N4P/PPP2PP1/2KRQ2R b - - 4 15"]
 [SetUp "1"]
 
-15. Bg5 Bf4+ 16. Bxf4 Qxf4+ 17. Qd2 Qxc4 *
+15... Bf4+ 16. Bxf4 Qxf4+ 17. Qd2 Qxc4 *

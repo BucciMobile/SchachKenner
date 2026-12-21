@@ -10,9 +10,9 @@
 [Rating "657"]
 [Themes "endgame mate mateIn1 oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/SqcHKf5i#69"]
-[Solution "c1c3 d4d1"]
-[SolutionSAN "Rc3 Rd1#"]
-[FEN "8/p2k2p1/2p2p2/8/1B1r4/P4b1P/5P1P/2R3K1 w - - 1 35"]
+[Solution "d4d1"]
+[SolutionSAN "Rd1#"]
+[FEN "8/p2k2p1/2p2p2/8/1B1r4/P1R2b1P/5P1P/6K1 b - - 2 35"]
 [SetUp "1"]
 
-35. Rc3 Rd1# *
+35... Rd1# *

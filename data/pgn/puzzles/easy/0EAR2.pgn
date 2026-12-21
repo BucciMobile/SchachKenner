@@ -10,9 +10,9 @@
 [Rating "799"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/Ct3kwGLX/black#100"]
-[Solution "h8g6 e8a8"]
-[SolutionSAN "Ng6 Ra8#"]
-[FEN "4R2n/8/kpK5/2p5/p7/7P/r5r1/8 b - - 1 50"]
+[Solution "e8a8"]
+[SolutionSAN "Ra8#"]
+[FEN "4R3/8/kpK3n1/2p5/p7/7P/r5r1/8 w - - 2 51"]
 [SetUp "1"]
 
-50... Ng6 51. Ra8# *
+51. Ra8# *

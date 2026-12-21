@@ -10,9 +10,9 @@
 [Rating "1840"]
 [Themes "endgame master"]
 [GameUrl "https://lichess.org/game/f9CR6chP#77"]
-[Solution "d1d5 b6b1 d5f5 f6f5 a4f4 f5g5 f4f3 g4f3"]
-[SolutionSAN "Rd5 Rb1 Rxf5+ Kxf5 Rf4+ Kg5 Rxf3 gxf3+"]
-[FEN "8/8/1r3k2/5p2/R5p1/5nP1/P4PK1/3R4 w - - 1 39"]
+[Solution "b6b1 d5f5 f6f5 a4f4 f5g5 f4f3 g4f3"]
+[SolutionSAN "Rb1 Rxf5+ Kxf5 Rf4+ Kg5 Rxf3 gxf3+"]
+[FEN "8/8/1r3k2/3R1p2/R5p1/5nP1/P4PK1/8 b - - 2 39"]
 [SetUp "1"]
 
-39. Rd5 Rb1 40. Rxf5+ Kxf5 41. Rf4+ Kg5 42. Rxf3 gxf3+ *
+39... Rb1 40. Rxf5+ Kxf5 41. Rf4+ Kg5 42. Rxf3 gxf3+ *

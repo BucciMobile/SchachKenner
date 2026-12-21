@@ -10,9 +10,9 @@
 [Rating "1557"]
 [Themes "crushing defensiveMove endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/8wtaAXDN/black#88"]
-[Solution "g2d2 c7d7 d4c3 d7d2 c3d2 c2c4"]
-[SolutionSAN "Rd2 Rd7+ Kc3 Rxd2 Kxd2 c4"]
-[FEN "8/2R5/8/6p1/3k4/8/2P3r1/5K2 b - - 1 44"]
+[Solution "c7d7 d4c3 d7d2 c3d2 c2c4"]
+[SolutionSAN "Rd7+ Kc3 Rxd2 Kxd2 c4"]
+[FEN "8/2R5/8/6p1/3k4/8/2Pr4/5K2 w - - 2 45"]
 [SetUp "1"]
 
-44... Rd2 45. Rd7+ Kc3 46. Rxd2 Kxd2 47. c4 *
+45. Rd7+ Kc3 46. Rxd2 Kxd2 47. c4 *

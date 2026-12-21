@@ -10,9 +10,9 @@
 [Rating "2105"]
 [Themes "doubleCheck kingsideAttack long mate mateIn3 middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/i5hagOqZ/black#44"]
-[Solution "b8d8 e7f7 d8d4 f7g7 g8h8 g7h7"]
-[SolutionSAN "Rbd8 Rxf7 Rxd4 Rxg7+ Kh8 Rxh7#"]
-[FEN "1r3rk1/2R1Rppp/1p6/pq6/2BQ4/P5Pb/1P3P1P/6K1 b - - 3 22"]
+[Solution "e7f7 d8d4 f7g7 g8h8 g7h7"]
+[SolutionSAN "Rxf7 Rxd4 Rxg7+ Kh8 Rxh7#"]
+[FEN "3r1rk1/2R1Rppp/1p6/pq6/2BQ4/P5Pb/1P3P1P/6K1 w - - 4 23"]
 [SetUp "1"]
 
-22... Rbd8 23. Rxf7 Rxd4 24. Rxg7+ Kh8 25. Rxh7# *
+23. Rxf7 Rxd4 24. Rxg7+ Kh8 25. Rxh7# *

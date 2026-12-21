@@ -10,9 +10,9 @@
 [Rating "1231"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/PcJtHt49/black#98"]
-[Solution "h4h3 b5h5"]
-[SolutionSAN "Kh3 Rxh5#"]
-[FEN "8/8/8/PR5p/6pk/5p2/2r2P2/6K1 b - - 3 49"]
+[Solution "b5h5"]
+[SolutionSAN "Rxh5#"]
+[FEN "8/8/8/PR5p/6p1/5p1k/2r2P2/6K1 w - - 4 50"]
 [SetUp "1"]
 
-49... Kh3 50. Rxh5# *
+50. Rxh5# *

@@ -10,9 +10,9 @@
 [Rating "1556"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/FWK2TQrq/black#42"]
-[Solution "e6d5 g6e7"]
-[SolutionSAN "exd5 Ne7#"]
-[FEN "r4rk1/pp4p1/1q2p1N1/1b1B2pQ/8/6P1/PPP2b1P/R6K b - - 3 21"]
+[Solution "g6e7"]
+[SolutionSAN "Ne7#"]
+[FEN "r4rk1/pp4p1/1q4N1/1b1p2pQ/8/6P1/PPP2b1P/R6K w - - 0 22"]
 [SetUp "1"]
 
-21... exd5 22. Ne7# *
+22. Ne7# *

@@ -10,9 +10,9 @@
 [Rating "1438"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/R1TpHOUo#65"]
-[Solution "e2a6 e5f3 g5d8 f8d8"]
-[SolutionSAN "Bxa6 Nf3 Qxd8 Rxd8"]
-[FEN "3r1r2/5qk1/p5p1/2PpnpQ1/1P2p3/P3P1P1/3RBPK1/3R4 w - - 2 33"]
+[Solution "e5f3 g5d8 f8d8"]
+[SolutionSAN "Nf3 Qxd8 Rxd8"]
+[FEN "3r1r2/5qk1/B5p1/2PpnpQ1/1P2p3/P3P1P1/3R1PK1/3R4 b - - 0 33"]
 [SetUp "1"]
 
-33. Bxa6 Nf3 34. Qxd8 Rxd8 *
+33... Nf3 34. Qxd8 Rxd8 *

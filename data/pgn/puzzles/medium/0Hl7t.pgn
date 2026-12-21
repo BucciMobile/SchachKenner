@@ -10,9 +10,9 @@
 [Rating "1226"]
 [Themes "arabianMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/Mpzz8XDo#95"]
-[Solution "d6d7 d2h2"]
-[SolutionSAN "d7 Rh2#"]
-[FEN "8/4R3/3P4/p2k4/7p/B4n1P/PP1r4/7K w - - 4 48"]
+[Solution "d2h2"]
+[SolutionSAN "Rh2#"]
+[FEN "8/3PR3/8/p2k4/7p/B4n1P/PP1r4/7K b - - 0 48"]
 [SetUp "1"]
 
-48. d7 Rh2# *
+48... Rh2# *

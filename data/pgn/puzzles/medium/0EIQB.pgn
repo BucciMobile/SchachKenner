@@ -10,9 +10,9 @@
 [Rating "1596"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/2ByKXzx4#61"]
-[Solution "g6e6 g7h6 e6d6 d4d6 b3f7 g8f7"]
-[SolutionSAN "Rxe6 gxh6 Rxd6 Rxd6 Bxf7+ Kxf7"]
-[FEN "6k1/5rp1/p2qp1RQ/1p3p2/3rb3/PB5P/1P3PP1/4R1K1 w - - 0 31"]
+[Solution "g7h6 e6d6 d4d6 b3f7 g8f7"]
+[SolutionSAN "gxh6 Rxd6 Rxd6 Bxf7+ Kxf7"]
+[FEN "6k1/5rp1/p2qR2Q/1p3p2/3rb3/PB5P/1P3PP1/4R1K1 b - - 0 31"]
 [SetUp "1"]
 
-31. Rxe6 gxh6 32. Rxd6 Rxd6 33. Bxf7+ Kxf7 *
+31... gxh6 32. Rxd6 Rxd6 33. Bxf7+ Kxf7 *

@@ -10,9 +10,9 @@
 [Rating "1039"]
 [Themes "anastasiaMate master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/AihoAmU6#59"]
-[Solution "g1h2 e7h4"]
-[SolutionSAN "Kh2 Qxh4#"]
-[FEN "r7/pp2qk2/2pR4/2P4p/6NP/8/PP2n1P1/R2Q2K1 w - - 1 30"]
+[Solution "e7h4"]
+[SolutionSAN "Qxh4#"]
+[FEN "r7/pp2qk2/2pR4/2P4p/6NP/8/PP2n1PK/R2Q4 b - - 2 30"]
 [SetUp "1"]
 
-30. Kh2 Qxh4# *
+30... Qxh4# *

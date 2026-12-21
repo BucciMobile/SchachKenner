@@ -10,9 +10,9 @@
 [Rating "2291"]
 [Themes "clearance crushing defensiveMove middlegame short"]
 [GameUrl "https://lichess.org/game/qF9pXAgX#29"]
-[Solution "c2c3 d8e7 d1f3 a8e8"]
-[SolutionSAN "c3 Qe7 Qf3 Rae8"]
-[FEN "r2q1rk1/pp3pbp/1np3p1/8/3PB3/4B1P1/PPP4P/R2Q1RK1 w - - 3 15"]
+[Solution "d8e7 d1f3 a8e8"]
+[SolutionSAN "Qe7 Qf3 Rae8"]
+[FEN "r2q1rk1/pp3pbp/1np3p1/8/3PB3/2P1B1P1/PP5P/R2Q1RK1 b - - 0 15"]
 [SetUp "1"]
 
-15. c3 Qe7 16. Qf3 Rae8 *
+15... Qe7 16. Qf3 Rae8 *

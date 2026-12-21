@@ -10,9 +10,9 @@
 [Rating "2315"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/dy8rumVV/black#70"]
-[Solution "a6e2 g5g7 f8b8 g7e7"]
-[SolutionSAN "Qe2 Qg7 Rb8 Qxe7"]
-[FEN "k4r2/1p2b3/q4n2/6Q1/3Bp2p/1P6/P4PPP/2R3K1 b - - 0 35"]
+[Solution "g5g7 f8b8 g7e7"]
+[SolutionSAN "Qg7 Rb8 Qxe7"]
+[FEN "k4r2/1p2b3/5n2/6Q1/3Bp2p/1P6/P3qPPP/2R3K1 w - - 1 36"]
 [SetUp "1"]
 
-35... Qe2 36. Qg7 Rb8 37. Qxe7 *
+36. Qg7 Rb8 37. Qxe7 *

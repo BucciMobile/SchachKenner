@@ -10,9 +10,9 @@
 [Rating "2191"]
 [Themes "crushing endgame master quietMove short"]
 [GameUrl "https://lichess.org/game/jp7hjfOl#101"]
-[Solution "g2f2 h5h4 f3f4 e5f4"]
-[SolutionSAN "Kf2 h4 f4 Bxf4"]
-[FEN "8/3k4/2R5/pP2b2p/P2p4/2p2P2/6K1/8 w - - 0 51"]
+[Solution "h5h4 f3f4 e5f4"]
+[SolutionSAN "h4 f4 Bxf4"]
+[FEN "8/3k4/2R5/pP2b2p/P2p4/2p2P2/5K2/8 b - - 1 51"]
 [SetUp "1"]
 
-51. Kf2 h4 52. f4 Bxf4 *
+51... h4 52. f4 Bxf4 *

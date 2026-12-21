@@ -10,9 +10,9 @@
 [Rating "1990"]
 [Themes "crushing endgame long master rookEndgame"]
 [GameUrl "https://lichess.org/game/IEYU8CBE/black#70"]
-[Solution "b5b6 e6b6 c7b6 c4b5 f7e7 b5c6"]
-[SolutionSAN "Rb6 Rxb6 cxb6 Kb5 Ke7 Kc6"]
-[FEN "8/2p2k2/4R2p/1r1P2p1/2K3P1/8/7P/8 b - - 2 35"]
+[Solution "e6b6 c7b6 c4b5 f7e7 b5c6"]
+[SolutionSAN "Rxb6 cxb6 Kb5 Ke7 Kc6"]
+[FEN "8/2p2k2/1r2R2p/3P2p1/2K3P1/8/7P/8 w - - 3 36"]
 [SetUp "1"]
 
-35... Rb6 36. Rxb6 cxb6 37. Kb5 Ke7 38. Kc6 *
+36. Rxb6 cxb6 37. Kb5 Ke7 38. Kc6 *

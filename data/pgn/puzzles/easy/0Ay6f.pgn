@@ -10,9 +10,9 @@
 [Rating "1060"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/Sd7DKWWT/black#30"]
-[Solution "e7f5 f2g4 f5e3 g4e3"]
-[SolutionSAN "Nf5 Nxg4 Nxe3 Nxe3"]
-[FEN "rn2k2r/pp2n1p1/2p1p3/3pP2p/3P2q1/2N1Q1P1/PPP2N2/R3K2R b KQkq - 7 15"]
+[Solution "f2g4 f5e3 g4e3"]
+[SolutionSAN "Nxg4 Nxe3 Nxe3"]
+[FEN "rn2k2r/pp4p1/2p1p3/3pPn1p/3P2q1/2N1Q1P1/PPP2N2/R3K2R w KQkq - 8 16"]
 [SetUp "1"]
 
-15... Nf5 16. Nxg4 Nxe3 17. Nxe3 *
+16. Nxg4 Nxe3 17. Nxe3 *

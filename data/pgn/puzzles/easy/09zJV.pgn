@@ -10,9 +10,9 @@
 [Rating "686"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/OhrqPhag/black#86"]
-[Solution "h6h5 e7h7"]
-[SolutionSAN "Kh5 Rxh7#"]
-[FEN "8/4R2p/p5pk/1p4P1/1P3P2/2P3K1/1P2r2P/3r4 b - - 0 43"]
+[Solution "e7h7"]
+[SolutionSAN "Rxh7#"]
+[FEN "8/4R2p/p5p1/1p4Pk/1P3P2/2P3K1/1P2r2P/3r4 w - - 1 44"]
 [SetUp "1"]
 
-43... Kh5 44. Rxh7# *
+44. Rxh7# *

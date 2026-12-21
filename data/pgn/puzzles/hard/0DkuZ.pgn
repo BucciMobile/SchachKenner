@@ -10,9 +10,9 @@
 [Rating "1708"]
 [Themes "advantage deflection discoveredCheck doubleCheck middlegame short"]
 [GameUrl "https://lichess.org/game/fd9b6gHf#25"]
-[Solution "c1e3 f6g4 f2g1 g4e3"]
-[SolutionSAN "Be3 Ng4+ Kg1 Nxe3"]
-[FEN "r4rk1/pp4pp/1qB1pn2/3p4/8/8/PPP2KPP/RNBQR3 w - - 1 13"]
+[Solution "f6g4 f2g1 g4e3"]
+[SolutionSAN "Ng4+ Kg1 Nxe3"]
+[FEN "r4rk1/pp4pp/1qB1pn2/3p4/8/4B3/PPP2KPP/RN1QR3 b - - 2 13"]
 [SetUp "1"]
 
-13. Be3 Ng4+ 14. Kg1 Nxe3 *
+13... Ng4+ 14. Kg1 Nxe3 *

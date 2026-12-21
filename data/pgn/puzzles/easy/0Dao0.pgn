@@ -10,9 +10,9 @@
 [Rating "999"]
 [Themes "attraction endgame kingsideAttack mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/mAX9Cws2/black#40"]
-[Solution "d7e5 h4h7 h8h7 d1h5"]
-[SolutionSAN "Ne5 Rxh7+ Kxh7 Qh5#"]
-[FEN "r6k/pp1nq1pp/2p2p2/8/2B1P2R/2P5/PP4PP/3Q2K1 b - - 2 20"]
+[Solution "h4h7 h8h7 d1h5"]
+[SolutionSAN "Rxh7+ Kxh7 Qh5#"]
+[FEN "r6k/pp2q1pp/2p2p2/4n3/2B1P2R/2P5/PP4PP/3Q2K1 w - - 3 21"]
 [SetUp "1"]
 
-20... Ne5 21. Rxh7+ Kxh7 22. Qh5# *
+21. Rxh7+ Kxh7 22. Qh5# *

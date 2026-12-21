@@ -10,9 +10,9 @@
 [Rating "965"]
 [Themes "mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/CVuRSpp6/black#48"]
-[Solution "c7d6 f4d6"]
-[SolutionSAN "Bxd6 Bxd6#"]
-[FEN "rk2q3/ppb4p/2nN1p2/5Q2/1P1P1B2/5N2/P4PPP/6K1 b - - 0 24"]
+[Solution "f4d6"]
+[SolutionSAN "Bxd6#"]
+[FEN "rk2q3/pp5p/2nb1p2/5Q2/1P1P1B2/5N2/P4PPP/6K1 w - - 0 25"]
 [SetUp "1"]
 
-24... Bxd6 25. Bxd6# *
+25. Bxd6# *

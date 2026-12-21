@@ -10,9 +10,9 @@
 [Rating "1027"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/rDfkyj1W#51"]
-[Solution "f2g3 b2e5 f3f4 e5d6"]
-[SolutionSAN "Kg3 Be5+ f4 Bxd6"]
-[FEN "4r3/p1kn4/1ppR4/5PN1/8/3R1P1B/PbP1rK2/8 w - - 1 26"]
+[Solution "b2e5 f3f4 e5d6"]
+[SolutionSAN "Be5+ f4 Bxd6"]
+[FEN "4r3/p1kn4/1ppR4/5PN1/8/3R1PKB/PbP1r3/8 b - - 2 26"]
 [SetUp "1"]
 
-26. Kg3 Be5+ 27. f4 Bxd6 *
+26... Be5+ 27. f4 Bxd6 *

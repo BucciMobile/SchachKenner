@@ -10,9 +10,9 @@
 [Rating "908"]
 [Themes "crushing defensiveMove endgame master pawnEndgame short"]
 [GameUrl "https://lichess.org/game/feAeF1cc#121"]
-[Solution "f3f4 h4g4 e3e4 h5h4"]
-[SolutionSAN "f4 Kg4 Ke4 h4"]
-[FEN "8/8/8/1p5p/1P5k/4KP2/8/8 w - - 0 61"]
+[Solution "h4g4 e3e4 h5h4"]
+[SolutionSAN "Kg4 Ke4 h4"]
+[FEN "8/8/8/1p5p/1P3P1k/4K3/8/8 b - - 0 61"]
 [SetUp "1"]
 
-61. f4 Kg4 62. Ke4 h4 *
+61... Kg4 62. Ke4 h4 *

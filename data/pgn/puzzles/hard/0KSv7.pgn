@@ -10,9 +10,9 @@
 [Rating "1979"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/JZot5YC9#65"]
-[Solution "c2c3 b6b4 c3d3 b4c4 d3d2 b8b2"]
-[SolutionSAN "Kxc3 Qxb4+ Kd3 Qc4+ Kd2 Rb2+"]
-[FEN "1r3k2/p4p2/1q2p1p1/3p2P1/1P1P4/2p1P3/2K4Q/3B3R w - - 1 33"]
+[Solution "b6b4 c3d3 b4c4 d3d2 b8b2"]
+[SolutionSAN "Qxb4+ Kd3 Qc4+ Kd2 Rb2+"]
+[FEN "1r3k2/p4p2/1q2p1p1/3p2P1/1P1P4/2K1P3/7Q/3B3R b - - 0 33"]
 [SetUp "1"]
 
-33. Kxc3 Qxb4+ 34. Kd3 Qc4+ 35. Kd2 Rb2+ *
+33... Qxb4+ 34. Kd3 Qc4+ 35. Kd2 Rb2+ *

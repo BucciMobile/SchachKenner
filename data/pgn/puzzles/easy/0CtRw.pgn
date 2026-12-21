@@ -10,9 +10,9 @@
 [Rating "970"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/8pRyCyLo/black#44"]
-[Solution "f8f4 h3g3 f4g4 g3g4"]
-[SolutionSAN "Rxf4 Qg3+ Rg4 Qxg4+"]
-[FEN "r2q1r2/p5kp/1p2p3/3bP3/3PpB1P/7Q/PP2P1B1/R5K1 b - - 0 22"]
+[Solution "h3g3 f4g4 g3g4"]
+[SolutionSAN "Qg3+ Rg4 Qxg4+"]
+[FEN "r2q4/p5kp/1p2p3/3bP3/3Ppr1P/7Q/PP2P1B1/R5K1 w - - 0 23"]
 [SetUp "1"]
 
-22... Rxf4 23. Qg3+ Rg4 24. Qxg4+ *
+23. Qg3+ Rg4 24. Qxg4+ *

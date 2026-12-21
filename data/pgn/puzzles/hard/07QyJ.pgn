@@ -10,9 +10,9 @@
 [Rating "2228"]
 [Themes "advancedPawn advantage clearance endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/XSnq5qH1/black#60"]
-[Solution "c7c6 d5c6 d8c8 d1d7 f7e8 c6b7"]
-[SolutionSAN "c6 dxc6 Rc8 Rd7+ Ke8 cxb7"]
-[FEN "3r4/1pp2kp1/p4p2/2PP3P/8/8/P1K5/3R4 b - - 4 30"]
+[Solution "d5c6 d8c8 d1d7 f7e8 c6b7"]
+[SolutionSAN "dxc6 Rc8 Rd7+ Ke8 cxb7"]
+[FEN "3r4/1p3kp1/p1p2p2/2PP3P/8/8/P1K5/3R4 w - - 0 31"]
 [SetUp "1"]
 
-30... c6 31. dxc6 Rc8 32. Rd7+ Ke8 33. cxb7 *
+31. dxc6 Rc8 32. Rd7+ Ke8 33. cxb7 *

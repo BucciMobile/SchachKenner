@@ -10,9 +10,9 @@
 [Rating "985"]
 [Themes "endgame exposedKing long mate mateIn3"]
 [GameUrl "https://lichess.org/game/RzR5zfnZ/black#56"]
-[Solution "g5h6 g6h6 h8g8 d6g6 f7g7 g6g7"]
-[SolutionSAN "Bxh6 Qxh6+ Kg8 Rg6+ Rg7 Rxg7#"]
-[FEN "5r1k/p4r2/3R2QR/1P2p1b1/8/1Pq2P2/P4P2/5K2 b - - 0 28"]
+[Solution "g6h6 h8g8 d6g6 f7g7 g6g7"]
+[SolutionSAN "Qxh6+ Kg8 Rg6+ Rg7 Rxg7#"]
+[FEN "5r1k/p4r2/3R2Qb/1P2p3/8/1Pq2P2/P4P2/5K2 w - - 0 29"]
 [SetUp "1"]
 
-28... Bxh6 29. Qxh6+ Kg8 30. Rg6+ Rg7 31. Rxg7# *
+29. Qxh6+ Kg8 30. Rg6+ Rg7 31. Rxg7# *

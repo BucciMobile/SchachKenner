@@ -10,9 +10,9 @@
 [Rating "723"]
 [Themes "backRankMate mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/CciCUn3l#63"]
-[Solution "f1b1 c6c1 b1c1 c8c1"]
-[SolutionSAN "Rfb1 Qc1+ Rxc1 Rxc1#"]
-[FEN "2r5/QR2bkpp/2qp4/3n1p2/3Bp3/8/P4PPP/5RK1 w - - 1 32"]
+[Solution "c6c1 b1c1 c8c1"]
+[SolutionSAN "Qc1+ Rxc1 Rxc1#"]
+[FEN "2r5/QR2bkpp/2qp4/3n1p2/3Bp3/8/P4PPP/1R4K1 b - - 2 32"]
 [SetUp "1"]
 
-32. Rfb1 Qc1+ 33. Rxc1 Rxc1# *
+32... Qc1+ 33. Rxc1 Rxc1# *

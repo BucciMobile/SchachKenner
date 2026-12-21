@@ -10,9 +10,9 @@
 [Rating "2384"]
 [Themes "crushing endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/wGrAi4mg#65"]
-[Solution "e3f3 d5d4 f3e2 d4c3"]
-[SolutionSAN "Kf3 d4 Ke2 dxc3"]
-[FEN "8/8/8/p1ppk1pp/8/PPP1K1PP/8/8 w - - 1 33"]
+[Solution "d5d4 f3e2 d4c3"]
+[SolutionSAN "d4 Ke2 dxc3"]
+[FEN "8/8/8/p1ppk1pp/8/PPP2KPP/8/8 b - - 2 33"]
 [SetUp "1"]
 
-33. Kf3 d4 34. Ke2 dxc3 *
+33... d4 34. Ke2 dxc3 *

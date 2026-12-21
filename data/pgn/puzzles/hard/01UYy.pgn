@@ -10,9 +10,9 @@
 [Rating "2236"]
 [Themes "crushing defensiveMove endgame long master"]
 [GameUrl "https://lichess.org/game/Cr2bsbhv#101"]
-[Solution "a4d7 f4d3 d7b5 d3c5 b7c6 c5e4"]
-[SolutionSAN "Bxd7 Nd3 Bb5 Nxc5+ Kc6 Ne4"]
-[FEN "3k4/1K1p4/4p2p/2P1Pp2/B4n2/8/7P/8 w - - 0 51"]
+[Solution "f4d3 d7b5 d3c5 b7c6 c5e4"]
+[SolutionSAN "Nd3 Bb5 Nxc5+ Kc6 Ne4"]
+[FEN "3k4/1K1B4/4p2p/2P1Pp2/5n2/8/7P/8 b - - 0 51"]
 [SetUp "1"]
 
-51. Bxd7 Nd3 52. Bb5 Nxc5+ 53. Kc6 Ne4 *
+51... Nd3 52. Bb5 Nxc5+ 53. Kc6 Ne4 *

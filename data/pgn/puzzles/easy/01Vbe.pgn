@@ -10,9 +10,9 @@
 [Rating "645"]
 [Themes "advantage endgame fork long"]
 [GameUrl "https://lichess.org/game/b334W1Ga#63"]
-[Solution "d1d6 c8c1 d6d1 c1d1 d7d1 h5d1"]
-[SolutionSAN "Rd6 Rc1+ Rd1 Rxd1+ Qxd1 Bxd1"]
-[FEN "2r5/3Qnk1p/8/4B2b/Pp2p3/1P2P3/5PPP/3R2K1 w - - 3 32"]
+[Solution "c8c1 d6d1 c1d1 d7d1 h5d1"]
+[SolutionSAN "Rc1+ Rd1 Rxd1+ Qxd1 Bxd1"]
+[FEN "2r5/3Qnk1p/3R4/4B2b/Pp2p3/1P2P3/5PPP/6K1 b - - 4 32"]
 [SetUp "1"]
 
-32. Rd6 Rc1+ 33. Rd1 Rxd1+ 34. Qxd1 Bxd1 *
+32... Rc1+ 33. Rd1 Rxd1+ 34. Qxd1 Bxd1 *

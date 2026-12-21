@@ -10,9 +10,9 @@
 [Rating "1318"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/sMXrgFNZ/black#110"]
-[Solution "h5g4 h2h3"]
-[SolutionSAN "Kg4 Qh3#"]
-[FEN "8/1b5p/p7/6pk/4p3/PP1pP3/6KQ/2q5 b - - 1 55"]
+[Solution "h2h3"]
+[SolutionSAN "Qh3#"]
+[FEN "8/1b5p/p7/6p1/4p1k1/PP1pP3/6KQ/2q5 w - - 2 56"]
 [SetUp "1"]
 
-55... Kg4 56. Qh3# *
+56. Qh3# *

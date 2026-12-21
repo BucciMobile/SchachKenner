@@ -10,9 +10,9 @@
 [Rating "1127"]
 [Themes "advantage discoveredAttack opening short"]
 [GameUrl "https://lichess.org/game/e9ToQqeC/black#18"]
-[Solution "c8g4 f3d5 f6d5 e2g4"]
-[SolutionSAN "Bg4 Qxd5 Nxd5 Bxg4"]
-[FEN "rnb1kb1r/4pppp/p4n2/1p1q4/2pP4/4PQ2/1P2BPPP/RNB1K1NR b KQkq - 3 9"]
+[Solution "f3d5 f6d5 e2g4"]
+[SolutionSAN "Qxd5 Nxd5 Bxg4"]
+[FEN "rn2kb1r/4pppp/p4n2/1p1q4/2pP2b1/4PQ2/1P2BPPP/RNB1K1NR w KQkq - 4 10"]
 [SetUp "1"]
 
-9... Bg4 10. Qxd5 Nxd5 11. Bxg4 *
+10. Qxd5 Nxd5 11. Bxg4 *

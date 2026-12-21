@@ -10,9 +10,9 @@
 [Rating "1879"]
 [Themes "crushing opening short"]
 [GameUrl "https://lichess.org/game/z6EaD3I9/black#26"]
-[Solution "c5b3 d2c2 g7g6 c2b3"]
-[SolutionSAN "Nb3 Qc2 g6 Qxb3"]
-[FEN "r2q1rk1/pb3ppp/1p2p3/2nn4/8/P1N1PN2/1P1Q1PPP/1BR1K2R b K - 1 13"]
+[Solution "d2c2 g7g6 c2b3"]
+[SolutionSAN "Qc2 g6 Qxb3"]
+[FEN "r2q1rk1/pb3ppp/1p2p3/3n4/8/PnN1PN2/1P1Q1PPP/1BR1K2R w K - 2 14"]
 [SetUp "1"]
 
-13... Nb3 14. Qc2 g6 15. Qxb3 *
+14. Qc2 g6 15. Qxb3 *

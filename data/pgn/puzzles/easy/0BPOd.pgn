@@ -10,9 +10,9 @@
 [Rating "824"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/ezfitEj4/black#94"]
-[Solution "e5e4 c4d6 e4d4 d6f7"]
-[SolutionSAN "Ke4 Nd6+ Kd4 Nxf7"]
-[FEN "8/5r2/7p/4k3/2N2pK1/8/5PP1/8 b - - 14 47"]
+[Solution "c4d6 e4d4 d6f7"]
+[SolutionSAN "Nd6+ Kd4 Nxf7"]
+[FEN "8/5r2/7p/8/2N1kpK1/8/5PP1/8 w - - 15 48"]
 [SetUp "1"]
 
-47... Ke4 48. Nd6+ Kd4 49. Nxf7 *
+48. Nd6+ Kd4 49. Nxf7 *

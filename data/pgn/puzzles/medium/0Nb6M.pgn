@@ -10,9 +10,9 @@
 [Rating "1355"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/jTyskZIX/black#28"]
-[Solution "d8d1 b8e5 d1a1 f1a1"]
-[SolutionSAN "Rxd1 Bxe5 Rxa1 Rxa1"]
-[FEN "1Bbr2k1/4bppp/p1p1pn2/1p2q3/8/P1N2B2/1PP2PPP/R2Q1RK1 b - - 0 14"]
+[Solution "b8e5 d1a1 f1a1"]
+[SolutionSAN "Bxe5 Rxa1 Rxa1"]
+[FEN "1Bb3k1/4bppp/p1p1pn2/1p2q3/8/P1N2B2/1PP2PPP/R2r1RK1 w - - 0 15"]
 [SetUp "1"]
 
-14... Rxd1 15. Bxe5 Rxa1 16. Rxa1 *
+15. Bxe5 Rxa1 16. Rxa1 *

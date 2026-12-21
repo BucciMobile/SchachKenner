@@ -10,9 +10,9 @@
 [Rating "789"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/fa6ZbuA8/black#30"]
-[Solution "f7e6 c4e6"]
-[SolutionSAN "fxe6 Bxe6#"]
-[FEN "r1k2bnr/pp3pp1/2p1N2p/8/2B2B2/2K2P2/PP3PPP/n2R4 b - - 0 15"]
+[Solution "c4e6"]
+[SolutionSAN "Bxe6#"]
+[FEN "r1k2bnr/pp4p1/2p1p2p/8/2B2B2/2K2P2/PP3PPP/n2R4 w - - 0 16"]
 [SetUp "1"]
 
-15... fxe6 16. Bxe6# *
+16. Bxe6# *

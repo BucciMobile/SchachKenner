@@ -10,9 +10,9 @@
 [Rating "1574"]
 [Themes "crushing endgame pawnEndgame quietMove short zugzwang"]
 [GameUrl "https://lichess.org/game/CleDTYpC#105"]
-[Solution "f2e2 a5a4 b2b3 a4b3"]
-[SolutionSAN "Ke2 a4 b3 axb3"]
-[FEN "8/8/8/pp6/4k1p1/P1P3P1/1P3K2/8 w - - 2 53"]
+[Solution "a5a4 b2b3 a4b3"]
+[SolutionSAN "a4 b3 axb3"]
+[FEN "8/8/8/pp6/4k1p1/P1P3P1/1P2K3/8 b - - 3 53"]
 [SetUp "1"]
 
-53. Ke2 a4 54. b3 axb3 *
+53... a4 54. b3 axb3 *

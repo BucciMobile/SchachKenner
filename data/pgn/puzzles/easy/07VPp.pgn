@@ -10,9 +10,9 @@
 [Rating "1134"]
 [Themes "mate mateIn2 middlegame operaMate sacrifice short"]
 [GameUrl "https://lichess.org/game/4k6fKXWO#69"]
-[Solution "e5e1 d1e1 f2e1 f6f1"]
-[SolutionSAN "Re1 Qxe1+ Bxe1 Rf1#"]
-[FEN "6k1/p5p1/1p3r1p/1N1pR3/PP6/6Pb/5B1Q/3q2K1 w - - 1 35"]
+[Solution "d1e1 f2e1 f6f1"]
+[SolutionSAN "Qxe1+ Bxe1 Rf1#"]
+[FEN "6k1/p5p1/1p3r1p/1N1p4/PP6/6Pb/5B1Q/3qR1K1 b - - 2 35"]
 [SetUp "1"]
 
-35. Re1 Qxe1+ 36. Bxe1 Rf1# *
+35... Qxe1+ 36. Bxe1 Rf1# *

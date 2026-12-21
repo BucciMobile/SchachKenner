@@ -10,9 +10,9 @@
 [Rating "1596"]
 [Themes "advantage discoveredAttack endgame fork long"]
 [GameUrl "https://lichess.org/game/hH8qwFYM/black#74"]
-[Solution "g7g6 h5e5 h8g8 e4d5 e7d5 e5e1"]
-[SolutionSAN "g6 Qe5+ Kg8 Bd5+ Nxd5 Qxe1"]
-[FEN "5r1k/4n1pp/1p6/pP5Q/P2pB2K/6P1/2P4P/4q3 b - - 4 37"]
+[Solution "h5e5 h8g8 e4d5 e7d5 e5e1"]
+[SolutionSAN "Qe5+ Kg8 Bd5+ Nxd5 Qxe1"]
+[FEN "5r1k/4n2p/1p4p1/pP5Q/P2pB2K/6P1/2P4P/4q3 w - - 0 38"]
 [SetUp "1"]
 
-37... g6 38. Qe5+ Kg8 39. Bd5+ Nxd5 40. Qxe1 *
+38. Qe5+ Kg8 39. Bd5+ Nxd5 40. Qxe1 *

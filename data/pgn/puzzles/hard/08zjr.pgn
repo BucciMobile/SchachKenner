@@ -10,9 +10,9 @@
 [Rating "2261"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/vrHvypFu#75"]
-[Solution "b6b3 e5b2 b3b2 f2b2"]
-[SolutionSAN "Rb3 Bxb2 Rxb2 Rxb2+"]
-[FEN "2R5/kp1Bp3/1R2P3/4b3/8/8/PP3rr1/1K6 w - - 5 38"]
+[Solution "e5b2 b3b2 f2b2"]
+[SolutionSAN "Bxb2 Rxb2 Rxb2+"]
+[FEN "2R5/kp1Bp3/4P3/4b3/8/1R6/PP3rr1/1K6 b - - 6 38"]
 [SetUp "1"]
 
-38. Rb3 Bxb2 39. Rxb2 Rxb2+ *
+38... Bxb2 39. Rxb2 Rxb2+ *

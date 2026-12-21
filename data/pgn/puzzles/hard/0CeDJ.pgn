@@ -10,9 +10,9 @@
 [Rating "1775"]
 [Themes "advantage deflection opening short"]
 [GameUrl "https://lichess.org/game/9lpjK0uo#15"]
-[Solution "c1e3 c6e5 d3c3 f2e3"]
-[SolutionSAN "Be3 Nxe5+ Kc3 Qxe3+"]
-[FEN "r1b1kb1r/pppp1ppp/2n1p3/2P1P3/8/3K1P2/PPP2qPP/RNBQ1BNR w kq - 1 8"]
+[Solution "c6e5 d3c3 f2e3"]
+[SolutionSAN "Nxe5+ Kc3 Qxe3+"]
+[FEN "r1b1kb1r/pppp1ppp/2n1p3/2P1P3/8/3KBP2/PPP2qPP/RN1Q1BNR b kq - 2 8"]
 [SetUp "1"]
 
-8. Be3 Nxe5+ 9. Kc3 Qxe3+ *
+8... Nxe5+ 9. Kc3 Qxe3+ *

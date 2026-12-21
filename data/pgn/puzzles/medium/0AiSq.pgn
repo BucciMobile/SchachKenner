@@ -10,9 +10,9 @@
 [Rating "1298"]
 [Themes "advantage endgame fork master short"]
 [GameUrl "https://lichess.org/game/tME1Cv35/black#64"]
-[Solution "g8f7 h4e7 f7g8 e7d8"]
-[SolutionSAN "Kxf7 Qe7+ Kg8 Qxd8+"]
-[FEN "3r2k1/pp3R1p/6p1/7n/7Q/2q2P2/5P1P/4R1K1 b - - 0 32"]
+[Solution "h4e7 f7g8 e7d8"]
+[SolutionSAN "Qe7+ Kg8 Qxd8+"]
+[FEN "3r4/pp3k1p/6p1/7n/7Q/2q2P2/5P1P/4R1K1 w - - 0 33"]
 [SetUp "1"]
 
-32... Kxf7 33. Qe7+ Kg8 34. Qxd8+ *
+33. Qe7+ Kg8 34. Qxd8+ *

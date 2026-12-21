@@ -10,9 +10,9 @@
 [Rating "1392"]
 [Themes "crushing endgame master pawnEndgame short zugzwang"]
 [GameUrl "https://lichess.org/game/NII3aIN0#109"]
-[Solution "e4f3 e6f5 f3e3 f5g4"]
-[SolutionSAN "Kf3 Kf5 Ke3 Kg4"]
-[FEN "8/8/4k1p1/6P1/4KP1p/8/8/8 w - - 0 55"]
+[Solution "e6f5 f3e3 f5g4"]
+[SolutionSAN "Kf5 Ke3 Kg4"]
+[FEN "8/8/4k1p1/6P1/5P1p/5K2/8/8 b - - 1 55"]
 [SetUp "1"]
 
-55. Kf3 Kf5 56. Ke3 Kg4 *
+55... Kf5 56. Ke3 Kg4 *

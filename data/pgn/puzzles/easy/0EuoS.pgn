@@ -10,9 +10,9 @@
 [Rating "1157"]
 [Themes "dovetailMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/FQ4g3o0h#59"]
-[Solution "f3e4 b3d5"]
-[SolutionSAN "Kxe4 Qd5#"]
-[FEN "3r2k1/1p3ppp/p7/8/1P2nP2/Pq2PK2/2R1Q1PP/2B5 w - - 7 30"]
+[Solution "b3d5"]
+[SolutionSAN "Qd5#"]
+[FEN "3r2k1/1p3ppp/p7/8/1P2KP2/Pq2P3/2R1Q1PP/2B5 b - - 0 30"]
 [SetUp "1"]
 
-30. Kxe4 Qd5# *
+30... Qd5# *

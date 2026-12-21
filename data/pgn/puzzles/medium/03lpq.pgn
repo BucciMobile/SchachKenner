@@ -10,9 +10,9 @@
 [Rating "1280"]
 [Themes "crushing opening short"]
 [GameUrl "https://lichess.org/game/WGfVu1cr/black#30"]
-[Solution "h7h6 g5e6 f7e6 d3g6"]
-[SolutionSAN "h6 Nxe6 fxe6 Qxg6"]
-[FEN "r2q1rk1/ppb2ppp/2p1b1n1/6N1/3P1PP1/3Q3P/PP4B1/R1B2RK1 b - - 0 15"]
+[Solution "g5e6 f7e6 d3g6"]
+[SolutionSAN "Nxe6 fxe6 Qxg6"]
+[FEN "r2q1rk1/ppb2pp1/2p1b1np/6N1/3P1PP1/3Q3P/PP4B1/R1B2RK1 w - - 0 16"]
 [SetUp "1"]
 
-15... h6 16. Nxe6 fxe6 17. Qxg6 *
+16. Nxe6 fxe6 17. Qxg6 *

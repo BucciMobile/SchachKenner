@@ -10,9 +10,9 @@
 [Rating "1472"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/x5NWsTd1#77"]
-[Solution "f4e5 e8e5 d4e5 f7b3"]
-[SolutionSAN "Be5+ Rxe5 dxe5 Bxb3"]
-[FEN "3qr2k/pp3b2/2p4p/7P/P2P1BQ1/1BP5/1P3P2/6K1 w - - 2 39"]
+[Solution "e8e5 d4e5 f7b3"]
+[SolutionSAN "Rxe5 dxe5 Bxb3"]
+[FEN "3qr2k/pp3b2/2p4p/4B2P/P2P2Q1/1BP5/1P3P2/6K1 b - - 3 39"]
 [SetUp "1"]
 
-39. Be5+ Rxe5 40. dxe5 Bxb3 *
+39... Rxe5 40. dxe5 Bxb3 *

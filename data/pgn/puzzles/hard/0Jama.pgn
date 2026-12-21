@@ -10,9 +10,9 @@
 [Rating "2395"]
 [Themes "advantage bishopEndgame endgame long master"]
 [GameUrl "https://lichess.org/game/OtuqAfo5/black#84"]
-[Solution "a3b2 e3f4 g5f4 e6d5 d3f1 f3e4"]
-[SolutionSAN "Kb2 exf4 gxf4 Bd5 Bf1 fxe4"]
-[FEN "8/8/4B2p/p1p3p1/P3pp2/kPPbPP2/3K3P/8 b - - 0 42"]
+[Solution "e3f4 g5f4 e6d5 d3f1 f3e4"]
+[SolutionSAN "exf4 gxf4 Bd5 Bf1 fxe4"]
+[FEN "8/8/4B2p/p1p3p1/P3pp2/1PPbPP2/1k1K3P/8 w - - 1 43"]
 [SetUp "1"]
 
-42... Kb2 43. exf4 gxf4 44. Bd5 Bf1 45. fxe4 *
+43. exf4 gxf4 44. Bd5 Bf1 45. fxe4 *

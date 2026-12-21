@@ -10,9 +10,9 @@
 [Rating "1292"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/IRGoa5er/black#46"]
-[Solution "g7h6 d3h7"]
-[SolutionSAN "gxh6 Qh7#"]
-[FEN "5rk1/bbqp2p1/p6N/1p1P4/1P3n2/P2Q1N2/5PPP/1B2R1K1 b - - 0 23"]
+[Solution "d3h7"]
+[SolutionSAN "Qh7#"]
+[FEN "5rk1/bbqp4/p6p/1p1P4/1P3n2/P2Q1N2/5PPP/1B2R1K1 w - - 0 24"]
 [SetUp "1"]
 
-23... gxh6 24. Qh7# *
+24. Qh7# *

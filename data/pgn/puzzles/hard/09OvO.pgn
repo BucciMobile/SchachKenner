@@ -10,9 +10,9 @@
 [Rating "2419"]
 [Themes "clearance crushing master masterVsMaster middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/cYtDLMRp/black#66"]
-[Solution "b5b4 e5e6 f7e6 c5e5"]
-[SolutionSAN "b4 Rxe6 fxe6 Qe5"]
-[FEN "1r1r2k1/R4pp1/4b2p/1pQ1R2P/2pP1P2/2P3P1/6BK/3q4 b - - 2 33"]
+[Solution "e5e6 f7e6 c5e5"]
+[SolutionSAN "Rxe6 fxe6 Qe5"]
+[FEN "1r1r2k1/R4pp1/4b2p/2Q1R2P/1ppP1P2/2P3P1/6BK/3q4 w - - 0 34"]
 [SetUp "1"]
 
-33... b4 34. Rxe6 fxe6 35. Qe5 *
+34. Rxe6 fxe6 35. Qe5 *

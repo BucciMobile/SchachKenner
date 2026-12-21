@@ -10,9 +10,9 @@
 [Rating "2426"]
 [Themes "crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/c1Yo3KH0/black#72"]
-[Solution "f7f5 f3d5 e6d5 a2a4"]
-[SolutionSAN "f5 Bxd5 exd5 a4"]
-[FEN "8/3k1p2/1p2p3/p2n4/3P4/2P2B2/PP2K3/8 b - - 1 36"]
+[Solution "f3d5 e6d5 a2a4"]
+[SolutionSAN "Bxd5 exd5 a4"]
+[FEN "8/3k4/1p2p3/p2n1p2/3P4/2P2B2/PP2K3/8 w - - 0 37"]
 [SetUp "1"]
 
-36... f5 37. Bxd5 exd5 38. a4 *
+37. Bxd5 exd5 38. a4 *

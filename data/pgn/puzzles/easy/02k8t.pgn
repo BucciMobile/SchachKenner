@@ -10,9 +10,9 @@
 [Rating "692"]
 [Themes "backRankMate endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/fAUXyP2G#47"]
-[Solution "d5d7 e5e1 d1e1 e8e1"]
-[SolutionSAN "Qd7 Qe1+ Rxe1 Rxe1#"]
-[FEN "4r1k1/5pp1/p4b1p/1pBQq3/1P6/P7/5PPP/3R2K1 w - - 0 24"]
+[Solution "e5e1 d1e1 e8e1"]
+[SolutionSAN "Qe1+ Rxe1 Rxe1#"]
+[FEN "4r1k1/3Q1pp1/p4b1p/1pB1q3/1P6/P7/5PPP/3R2K1 b - - 1 24"]
 [SetUp "1"]
 
-24. Qd7 Qe1+ 25. Rxe1 Rxe1# *
+24... Qe1+ 25. Rxe1 Rxe1# *

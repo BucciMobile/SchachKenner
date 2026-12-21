@@ -10,9 +10,9 @@
 [Rating "728"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/jEXLXkVk#53"]
-[Solution "b4d5 c7h2"]
-[SolutionSAN "Nd5 Qh2#"]
-[FEN "4R3/kpq3p1/p7/5P1p/1N4n1/2P2Q2/PP4P1/2b4K w - - 3 27"]
+[Solution "c7h2"]
+[SolutionSAN "Qh2#"]
+[FEN "4R3/kpq3p1/p7/3N1P1p/6n1/2P2Q2/PP4P1/2b4K b - - 4 27"]
 [SetUp "1"]
 
-27. Nd5 Qh2# *
+27... Qh2# *

@@ -10,9 +10,9 @@
 [Rating "2409"]
 [Themes "advantage defensiveMove middlegame short"]
 [GameUrl "https://lichess.org/game/sSt4IpBv/black#28"]
-[Solution "e5f3 g2f3 g4e6 d1c1"]
-[SolutionSAN "Nxf3+ gxf3 Be6 Qc1"]
-[FEN "r4rk1/ppp2ppp/3b4/1q2n1B1/2N3b1/1B3N2/PP3PPP/R2QR1K1 b - - 0 14"]
+[Solution "g2f3 g4e6 d1c1"]
+[SolutionSAN "gxf3 Be6 Qc1"]
+[FEN "r4rk1/ppp2ppp/3b4/1q4B1/2N3b1/1B3n2/PP3PPP/R2QR1K1 w - - 0 15"]
 [SetUp "1"]
 
-14... Nxf3+ 15. gxf3 Be6 16. Qc1 *
+15. gxf3 Be6 16. Qc1 *

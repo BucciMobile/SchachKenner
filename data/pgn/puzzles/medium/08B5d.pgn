@@ -10,9 +10,9 @@
 [Rating "1470"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/ZqYRn9sy/black#86"]
-[Solution "c6b5 a5d2 e3f3 g4f3"]
-[SolutionSAN "Kb5 Bd2 Rxf3 Kxf3"]
-[FEN "8/8/p1k1p1R1/B1pp2Pn/3b1PK1/4rB1P/8/8 b - - 0 43"]
+[Solution "a5d2 e3f3 g4f3"]
+[SolutionSAN "Bd2 Rxf3 Kxf3"]
+[FEN "8/8/p3p1R1/Bkpp2Pn/3b1PK1/4rB1P/8/8 w - - 1 44"]
 [SetUp "1"]
 
-43... Kb5 44. Bd2 Rxf3 45. Kxf3 *
+44. Bd2 Rxf3 45. Kxf3 *

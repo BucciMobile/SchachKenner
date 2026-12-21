@@ -10,9 +10,9 @@
 [Rating "2562"]
 [Themes "crushing endgame queenEndgame short"]
 [GameUrl "https://lichess.org/game/Y16zMiun/black#78"]
-[Solution "a5a4 h1g2 d6f6 d5d6"]
-[SolutionSAN "a4 Kg2 Qf6 d6"]
-[FEN "8/6p1/1p1q3p/p2P4/2P3Pk/4Q2P/8/7K b - - 2 39"]
+[Solution "h1g2 d6f6 d5d6"]
+[SolutionSAN "Kg2 Qf6 d6"]
+[FEN "8/6p1/1p1q3p/3P4/p1P3Pk/4Q2P/8/7K w - - 0 40"]
 [SetUp "1"]
 
-39... a4 40. Kg2 Qf6 41. d6 *
+40. Kg2 Qf6 41. d6 *

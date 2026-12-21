@@ -10,9 +10,9 @@
 [Rating "1114"]
 [Themes "advantage defensiveMove long master middlegame"]
 [GameUrl "https://lichess.org/game/FGTRXeic#41"]
-[Solution "f1f6 e7f6 h6g7 f8g7 h5g4 g7f7"]
-[SolutionSAN "Rxf6+ exf6 Bxg7+ Kxg7 Qg4+ Kf7"]
-[FEN "2r2k1r/pp2p1bp/5n1B/1q1N3Q/1P1p4/8/P6P/R3KR2 w Q - 1 21"]
+[Solution "e7f6 h6g7 f8g7 h5g4 g7f7"]
+[SolutionSAN "exf6 Bxg7+ Kxg7 Qg4+ Kf7"]
+[FEN "2r2k1r/pp2p1bp/5R1B/1q1N3Q/1P1p4/8/P6P/R3K3 b Q - 0 21"]
 [SetUp "1"]
 
-21. Rxf6+ exf6 22. Bxg7+ Kxg7 23. Qg4+ Kf7 *
+21... exf6 22. Bxg7+ Kxg7 23. Qg4+ Kf7 *

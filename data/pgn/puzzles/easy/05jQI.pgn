@@ -10,9 +10,9 @@
 [Rating "939"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/y0YuHUuk#137"]
-[Solution "h2h3 a1h1"]
-[SolutionSAN "Kh3 Rh1#"]
-[FEN "R7/P7/8/5p2/5k1p/8/6PK/r7 w - - 10 69"]
+[Solution "a1h1"]
+[SolutionSAN "Rh1#"]
+[FEN "R7/P7/8/5p2/5k1p/7K/6P1/r7 b - - 11 69"]
 [SetUp "1"]
 
-69. Kh3 Rh1# *
+69... Rh1# *

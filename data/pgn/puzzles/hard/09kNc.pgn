@@ -10,9 +10,9 @@
 [Rating "1732"]
 [Themes "advancedPawn crushing endgame long"]
 [GameUrl "https://lichess.org/game/qKn2Npnd#79"]
-[Solution "c2c7 b3b2 d5c3 b1c1 c7b7 c1c3"]
-[SolutionSAN "Rc7 b2 Nc3 Rc1 Rb7 Rxc3+"]
-[FEN "8/5ppk/5p2/3N4/8/1p3KP1/2R4P/1r6 w - - 0 40"]
+[Solution "b3b2 d5c3 b1c1 c7b7 c1c3"]
+[SolutionSAN "b2 Nc3 Rc1 Rb7 Rxc3+"]
+[FEN "8/2R2ppk/5p2/3N4/8/1p3KP1/7P/1r6 b - - 1 40"]
 [SetUp "1"]
 
-40. Rc7 b2 41. Nc3 Rc1 42. Rb7 Rxc3+ *
+40... b2 41. Nc3 Rc1 42. Rb7 Rxc3+ *

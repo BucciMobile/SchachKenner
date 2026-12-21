@@ -10,9 +10,9 @@
 [Rating "1563"]
 [Themes "advantage discoveredAttack middlegame pin short"]
 [GameUrl "https://lichess.org/game/EAFAHkMP#39"]
-[Solution "f3e5 c6d4 e3d4 b6e6"]
-[SolutionSAN "Ne5 Nd4+ exd4 Qxe6"]
-[FEN "r5k1/5r2/pqn1Q2p/1pb3p1/8/4PNB1/PP2KPPP/R6R w - - 1 20"]
+[Solution "c6d4 e3d4 b6e6"]
+[SolutionSAN "Nd4+ exd4 Qxe6"]
+[FEN "r5k1/5r2/pqn1Q2p/1pb1N1p1/8/4P1B1/PP2KPPP/R6R b - - 2 20"]
 [SetUp "1"]
 
-20. Ne5 Nd4+ 21. exd4 Qxe6 *
+20... Nd4+ 21. exd4 Qxe6 *

@@ -10,9 +10,9 @@
 [Rating "758"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/JSGEi80E#57"]
-[Solution "b5d4 b4c5 g1f2 c5d4"]
-[SolutionSAN "Nxd4 Bc5 Kf2 Bxd4+"]
-[FEN "6k1/5p1p/6p1/1N6/1b1p1P2/7P/1P4P1/6K1 w - - 0 29"]
+[Solution "b4c5 g1f2 c5d4"]
+[SolutionSAN "Bc5 Kf2 Bxd4+"]
+[FEN "6k1/5p1p/6p1/8/1b1N1P2/7P/1P4P1/6K1 b - - 0 29"]
 [SetUp "1"]
 
-29. Nxd4 Bc5 30. Kf2 Bxd4+ *
+29... Bc5 30. Kf2 Bxd4+ *

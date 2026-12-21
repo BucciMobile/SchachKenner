@@ -10,9 +10,9 @@
 [Rating "1391"]
 [Themes "crushing endgame fork master short"]
 [GameUrl "https://lichess.org/game/sM4tFtZa/black#70"]
-[Solution "b2b3 f1d2 b3e3 d2e4"]
-[SolutionSAN "Rxb3 Nd2 Rbe3 Nxe4"]
-[FEN "8/3R2pk/4p3/8/4r2p/1P5P/1r2n1PK/4RN2 b - - 1 35"]
+[Solution "f1d2 b3e3 d2e4"]
+[SolutionSAN "Nd2 Rbe3 Nxe4"]
+[FEN "8/3R2pk/4p3/8/4r2p/1r5P/4n1PK/4RN2 w - - 0 36"]
 [SetUp "1"]
 
-35... Rxb3 36. Nd2 Rbe3 37. Nxe4 *
+36. Nd2 Rbe3 37. Nxe4 *

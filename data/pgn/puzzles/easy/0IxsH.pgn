@@ -10,9 +10,9 @@
 [Rating "934"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/8y22nwZm#63"]
-[Solution "d7d8q d4f2 g1h1 f2f3"]
-[SolutionSAN "d8=Q Qxf2+ Kh1 Qf3#"]
-[FEN "4R3/pp1P1pkp/6p1/2b5/3q4/P5P1/5P1P/6K1 w - - 2 32"]
+[Solution "d4f2 g1h1 f2f3"]
+[SolutionSAN "Qxf2+ Kh1 Qf3#"]
+[FEN "3QR3/pp3pkp/6p1/2b5/3q4/P5P1/5P1P/6K1 b - - 0 32"]
 [SetUp "1"]
 
-32. d8=Q Qxf2+ 33. Kh1 Qf3# *
+32... Qxf2+ 33. Kh1 Qf3# *

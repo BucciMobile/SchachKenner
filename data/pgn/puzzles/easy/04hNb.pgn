@@ -10,9 +10,9 @@
 [Rating "1132"]
 [Themes "backRankMate long mate mateIn3 middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/M613vZ3D#35"]
-[Solution "f3e5 f6f2 g1h1 f2f1 d1f1 f8f1"]
-[SolutionSAN "Ne5 Qxf2+ Kh1 Qf1+ Rxf1 Rxf1#"]
-[FEN "r1b2r2/pp4k1/1n2pq2/3n3Q/Pb1N4/4PN2/1P3PPP/R1BR2K1 w - - 3 18"]
+[Solution "f6f2 g1h1 f2f1 d1f1 f8f1"]
+[SolutionSAN "Qxf2+ Kh1 Qf1+ Rxf1 Rxf1#"]
+[FEN "r1b2r2/pp4k1/1n2pq2/3nN2Q/Pb1N4/4P3/1P3PPP/R1BR2K1 b - - 4 18"]
 [SetUp "1"]
 
-18. Ne5 Qxf2+ 19. Kh1 Qf1+ 20. Rxf1 Rxf1# *
+18... Qxf2+ 19. Kh1 Qf1+ 20. Rxf1 Rxf1# *

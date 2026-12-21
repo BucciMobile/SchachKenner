@@ -10,9 +10,9 @@
 [Rating "1336"]
 [Themes "crushing fork middlegame short"]
 [GameUrl "https://lichess.org/game/xTbShjTI#41"]
-[Solution "e1e2 h3g4 h5g4 g1g4"]
-[SolutionSAN "Ke2 Bg4+ Qxg4 Rxg4"]
-[FEN "8/p1p2p1k/2q2p1p/7Q/1b6/2NPB2b/PP3P1P/2R1K1r1 w - - 2 21"]
+[Solution "h3g4 h5g4 g1g4"]
+[SolutionSAN "Bg4+ Qxg4 Rxg4"]
+[FEN "8/p1p2p1k/2q2p1p/7Q/1b6/2NPB2b/PP2KP1P/2R3r1 b - - 3 21"]
 [SetUp "1"]
 
-21. Ke2 Bg4+ 22. Qxg4 Rxg4 *
+21... Bg4+ 22. Qxg4 Rxg4 *

@@ -10,9 +10,9 @@
 [Rating "640"]
 [Themes "endgame epauletteMate mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/PYTajfWR#87"]
-[Solution "f3e4 h2h4"]
-[SolutionSAN "Ke4 Rh4#"]
-[FEN "8/8/4k3/1R2n2p/P7/1PP1PK2/7r/8 w - - 1 44"]
+[Solution "h2h4"]
+[SolutionSAN "Rh4#"]
+[FEN "8/8/4k3/1R2n2p/P3K3/1PP1P3/7r/8 b - - 2 44"]
 [SetUp "1"]
 
-44. Ke4 Rh4# *
+44... Rh4# *

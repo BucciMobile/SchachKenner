@@ -10,9 +10,9 @@
 [Rating "856"]
 [Themes "endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/O7OlrfG1/black#78"]
-[Solution "c8c2 b7b8 c2c8 b8c8"]
-[SolutionSAN "Rcc2 Rb8+ Rc8 Rxc8#"]
-[FEN "2r2k2/1R3p1p/6pP/P2p4/1p6/1P2RPP1/3r4/1K6 b - - 2 39"]
+[Solution "b7b8 c2c8 b8c8"]
+[SolutionSAN "Rb8+ Rc8 Rxc8#"]
+[FEN "5k2/1R3p1p/6pP/P2p4/1p6/1P2RPP1/2rr4/1K6 w - - 3 40"]
 [SetUp "1"]
 
-39... Rcc2 40. Rb8+ Rc8 41. Rxc8# *
+40. Rb8+ Rc8 41. Rxc8# *

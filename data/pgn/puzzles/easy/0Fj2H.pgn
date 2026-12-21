@@ -10,9 +10,9 @@
 [Rating "765"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/fa9w5MPk#65"]
-[Solution "g2a8 g3g1"]
-[SolutionSAN "Bxa8 Rg1#"]
-[FEN "b7/p1k3r1/1p6/8/PPP5/4p1r1/4RRB1/5K2 w - - 0 33"]
+[Solution "g3g1"]
+[SolutionSAN "Rg1#"]
+[FEN "B7/p1k3r1/1p6/8/PPP5/4p1r1/4RR2/5K2 b - - 0 33"]
 [SetUp "1"]
 
-33. Bxa8 Rg1# *
+33... Rg1# *

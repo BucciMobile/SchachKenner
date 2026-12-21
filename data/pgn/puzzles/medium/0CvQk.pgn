@@ -10,9 +10,9 @@
 [Rating "1540"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/AFKtBeEg/black#32"]
-[Solution "f6f2 h1f1 f2f1 d3f1"]
-[SolutionSAN "Qxf2 Rf1 Qxf1+ Bxf1"]
-[FEN "r3k2r/ppQ2p1p/2p1pqp1/3p3n/3P3P/2NBP3/PPP2PP1/3K3R b kq - 2 16"]
+[Solution "h1f1 f2f1 d3f1"]
+[SolutionSAN "Rf1 Qxf1+ Bxf1"]
+[FEN "r3k2r/ppQ2p1p/2p1p1p1/3p3n/3P3P/2NBP3/PPP2qP1/3K3R w kq - 0 17"]
 [SetUp "1"]
 
-16... Qxf2 17. Rf1 Qxf1+ 18. Bxf1 *
+17. Rf1 Qxf1+ 18. Bxf1 *

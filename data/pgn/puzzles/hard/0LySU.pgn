@@ -10,9 +10,9 @@
 [Rating "1955"]
 [Themes "advantage kingsideAttack long middlegame"]
 [GameUrl "https://lichess.org/game/BbpnCo3W/black#44"]
-[Solution "f6d4 g2g8 e8g8 g1g8 a8g8 e2d4"]
-[SolutionSAN "Qxd4 Qxg8+ Rxg8 Rxg8+ Rxg8 Nxd4"]
-[FEN "r3r1nk/ppp2p1p/3b1q2/3N3P/2pP4/P2b4/1P2NPQ1/3RKBR1 b - - 6 22"]
+[Solution "g2g8 e8g8 g1g8 a8g8 e2d4"]
+[SolutionSAN "Qxg8+ Rxg8 Rxg8+ Rxg8 Nxd4"]
+[FEN "r3r1nk/ppp2p1p/3b4/3N3P/2pq4/P2b4/1P2NPQ1/3RKBR1 w - - 0 23"]
 [SetUp "1"]
 
-22... Qxd4 23. Qxg8+ Rxg8 24. Rxg8+ Rxg8 25. Nxd4 *
+23. Qxg8+ Rxg8 24. Rxg8+ Rxg8 25. Nxd4 *

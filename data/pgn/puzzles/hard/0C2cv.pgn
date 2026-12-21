@@ -10,9 +10,9 @@
 [Rating "1969"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/zdAv5o4b#57"]
-[Solution "b1b5 f7f2 c2f2 f8f2"]
-[SolutionSAN "Rb5 Rxf2 Qxf2 Rxf2"]
-[FEN "5r1k/1p3rqp/3p2b1/6p1/2Pb4/3PN1P1/2Q2PBP/1R3RK1 w - - 8 29"]
+[Solution "f7f2 c2f2 f8f2"]
+[SolutionSAN "Rxf2 Qxf2 Rxf2"]
+[FEN "5r1k/1p3rqp/3p2b1/1R4p1/2Pb4/3PN1P1/2Q2PBP/5RK1 b - - 9 29"]
 [SetUp "1"]
 
-29. Rb5 Rxf2 30. Qxf2 Rxf2 *
+29... Rxf2 30. Qxf2 Rxf2 *

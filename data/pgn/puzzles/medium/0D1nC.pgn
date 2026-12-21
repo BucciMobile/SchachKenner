@@ -10,9 +10,9 @@
 [Rating "1567"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/V3FSbe9x#39"]
-[Solution "g1f2 f6e4 f4e4 e1e4"]
-[SolutionSAN "Kf2 Ne4+ Rxe4 Rxe4"]
-[FEN "r5k1/p4pp1/3Q1n1p/q7/2P2R2/8/PBP3PP/3Rr1K1 w - - 3 20"]
+[Solution "f6e4 f4e4 e1e4"]
+[SolutionSAN "Ne4+ Rxe4 Rxe4"]
+[FEN "r5k1/p4pp1/3Q1n1p/q7/2P2R2/8/PBP2KPP/3Rr3 b - - 4 20"]
 [SetUp "1"]
 
-20. Kf2 Ne4+ 21. Rxe4 Rxe4 *
+20... Ne4+ 21. Rxe4 Rxe4 *

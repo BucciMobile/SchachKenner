@@ -10,9 +10,9 @@
 [Rating "1408"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/RL2ecxAl#35"]
-[Solution "e7c5 e8e1 a1e1 d7f5 e1e8 g8f7"]
-[SolutionSAN "Bc5 Rxe1+ Rxe1 Qxf5 Re8+ Kf7"]
-[FEN "rn2r1k1/pb1qB1pp/8/1p1p1Q2/3P4/1B6/PPP2PPP/R3R1K1 w - - 1 18"]
+[Solution "e8e1 a1e1 d7f5 e1e8 g8f7"]
+[SolutionSAN "Rxe1+ Rxe1 Qxf5 Re8+ Kf7"]
+[FEN "rn2r1k1/pb1q2pp/8/1pBp1Q2/3P4/1B6/PPP2PPP/R3R1K1 b - - 2 18"]
 [SetUp "1"]
 
-18. Bc5 Rxe1+ 19. Rxe1 Qxf5 20. Re8+ Kf7 *
+18... Rxe1+ 19. Rxe1 Qxf5 20. Re8+ Kf7 *

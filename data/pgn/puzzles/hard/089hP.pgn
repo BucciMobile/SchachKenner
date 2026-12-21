@@ -10,9 +10,9 @@
 [Rating "2141"]
 [Themes "advantage long opening"]
 [GameUrl "https://lichess.org/game/spQf5TEf#25"]
-[Solution "c3d5 d8d5 d2d5 f6d5 g5e7 d5e7"]
-[SolutionSAN "Nxd5 Qxd5 Qxd5 Nxd5 Bxe7 Nxe7"]
-[FEN "r1bq1rk1/p3bppp/5n2/3pp1B1/8/2N5/PPPQ1PPP/2KR1B1R w - - 0 13"]
+[Solution "d8d5 d2d5 f6d5 g5e7 d5e7"]
+[SolutionSAN "Qxd5 Qxd5 Nxd5 Bxe7 Nxe7"]
+[FEN "r1bq1rk1/p3bppp/5n2/3Np1B1/8/8/PPPQ1PPP/2KR1B1R b - - 0 13"]
 [SetUp "1"]
 
-13. Nxd5 Qxd5 14. Qxd5 Nxd5 15. Bxe7 Nxe7 *
+13... Qxd5 14. Qxd5 Nxd5 15. Bxe7 Nxe7 *

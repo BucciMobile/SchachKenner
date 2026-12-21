@@ -10,9 +10,9 @@
 [Rating "1074"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/LghtmEuf#99"]
-[Solution "g2h3 f2g3"]
-[SolutionSAN "Kh3 Qg3#"]
-[FEN "4Q3/6k1/8/p4Bp1/P2PQ3/4P3/5qK1/4b3 w - - 5 50"]
+[Solution "f2g3"]
+[SolutionSAN "Qg3#"]
+[FEN "4Q3/6k1/8/p4Bp1/P2PQ3/4P2K/5q2/4b3 b - - 6 50"]
 [SetUp "1"]
 
-50. Kh3 Qg3# *
+50... Qg3# *

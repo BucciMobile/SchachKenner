@@ -10,9 +10,9 @@
 [Rating "1779"]
 [Themes "crushing opening short"]
 [GameUrl "https://lichess.org/game/Nq7bBmli/black#18"]
-[Solution "f6e4 e2h5 e8f8 h4g6"]
-[SolutionSAN "Nxe4 Bh5+ Kf8 Ng6+"]
-[FEN "r1bqk2r/ppp1b1p1/2np1n1p/4p3/4Pp1N/2NP4/PPPBBPPP/R2Q1RK1 b kq - 3 9"]
+[Solution "e2h5 e8f8 h4g6"]
+[SolutionSAN "Bh5+ Kf8 Ng6+"]
+[FEN "r1bqk2r/ppp1b1p1/2np3p/4p3/4np1N/2NP4/PPPBBPPP/R2Q1RK1 w kq - 0 10"]
 [SetUp "1"]
 
-9... Nxe4 10. Bh5+ Kf8 11. Ng6+ *
+10. Bh5+ Kf8 11. Ng6+ *

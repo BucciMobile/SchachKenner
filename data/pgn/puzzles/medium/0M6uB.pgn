@@ -10,9 +10,9 @@
 [Rating "1257"]
 [Themes "advantage endgame intermezzo master short"]
 [GameUrl "https://lichess.org/game/UVCcAQIQ/black#58"]
-[Solution "d4f2 d2d6 d8d6 e2f2"]
-[SolutionSAN "Bxf2 Rxd6 Rxd6 Kxf2"]
-[FEN "3r1k2/pp4p1/3r2p1/4pp2/3b4/PB4R1/1P1RKPPP/8 b - - 1 29"]
+[Solution "d2d6 d8d6 e2f2"]
+[SolutionSAN "Rxd6 Rxd6 Kxf2"]
+[FEN "3r1k2/pp4p1/3r2p1/4pp2/8/PB4R1/1P1RKbPP/8 w - - 0 30"]
 [SetUp "1"]
 
-29... Bxf2 30. Rxd6 Rxd6 31. Kxf2 *
+30. Rxd6 Rxd6 31. Kxf2 *

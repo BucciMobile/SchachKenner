@@ -10,9 +10,9 @@
 [Rating "1780"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/VMopw41D#37"]
-[Solution "e1c1 h8c8 b2b3 b7b5"]
-[SolutionSAN "O-O-O Rc8 b3 b5"]
-[FEN "1k5r/1p2bppp/p3p1b1/3q2Pn/2NP4/2Q2P2/PPPB3P/R3K2R w KQ - 2 19"]
+[Solution "h8c8 b2b3 b7b5"]
+[SolutionSAN "Rc8 b3 b5"]
+[FEN "1k5r/1p2bppp/p3p1b1/3q2Pn/2NP4/2Q2P2/PPPB3P/2KR3R b - - 3 19"]
 [SetUp "1"]
 
-19. O-O-O Rc8 20. b3 b5 *
+19... Rc8 20. b3 b5 *

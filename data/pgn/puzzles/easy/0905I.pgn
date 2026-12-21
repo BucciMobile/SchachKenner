@@ -10,9 +10,9 @@
 [Rating "471"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/332HyVHV#29"]
-[Solution "d4e5 d5g2"]
-[SolutionSAN "dxe5 Qxg2#"]
-[FEN "r4rk1/pbp2ppp/1p2pn2/3qn3/3P4/P1BBP3/1P2QPPP/3R1RK1 w - - 0 15"]
+[Solution "d5g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "r4rk1/pbp2ppp/1p2pn2/3qP3/8/P1BBP3/1P2QPPP/3R1RK1 b - - 0 15"]
 [SetUp "1"]
 
-15. dxe5 Qxg2# *
+15... Qxg2# *

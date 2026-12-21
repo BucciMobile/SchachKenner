@@ -10,9 +10,9 @@
 [Rating "816"]
 [Themes "backRankMate endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/xdxiwXfG/black#48"]
-[Solution "a6b5 a5a8 e6e8 a8e8"]
-[SolutionSAN "axb5 Ra8+ Re8 Rxe8#"]
-[FEN "6k1/2p2ppp/p3r3/RP6/8/P3P3/5PPP/b5K1 b - - 0 24"]
+[Solution "a5a8 e6e8 a8e8"]
+[SolutionSAN "Ra8+ Re8 Rxe8#"]
+[FEN "6k1/2p2ppp/4r3/Rp6/8/P3P3/5PPP/b5K1 w - - 0 25"]
 [SetUp "1"]
 
-24... axb5 25. Ra8+ Re8 26. Rxe8# *
+25. Ra8+ Re8 26. Rxe8# *

@@ -10,9 +10,9 @@
 [Rating "618"]
 [Themes "endgame master mate mateIn1 oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/A8AXspNE#69"]
-[Solution "d6d2 f8f1"]
-[SolutionSAN "Rxd2 Rf1#"]
-[FEN "5rk1/1p6/2pRp2p/p3R1p1/P7/6Pb/1PPr3P/7K w - - 0 35"]
+[Solution "f8f1"]
+[SolutionSAN "Rf1#"]
+[FEN "5rk1/1p6/2p1p2p/p3R1p1/P7/6Pb/1PPR3P/7K b - - 0 35"]
 [SetUp "1"]
 
-35. Rxd2 Rf1# *
+35... Rf1# *

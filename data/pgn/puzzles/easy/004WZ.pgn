@@ -10,9 +10,9 @@
 [Rating "866"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/BQIdXPOM#51"]
-[Solution "f1g1 c6h1"]
-[SolutionSAN "Kxg1 Qh1#"]
-[FEN "r6k/1b3pp1/p1q1pn1p/2p5/P1B5/1PN4Q/2P1RP1P/R4Kr1 w - - 2 26"]
+[Solution "c6h1"]
+[SolutionSAN "Qh1#"]
+[FEN "r6k/1b3pp1/p1q1pn1p/2p5/P1B5/1PN4Q/2P1RP1P/R5K1 b - - 0 26"]
 [SetUp "1"]
 
-26. Kxg1 Qh1# *
+26... Qh1# *

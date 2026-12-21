@@ -10,9 +10,9 @@
 [Rating "2001"]
 [Themes "advancedPawn crushing endgame quietMove short"]
 [GameUrl "https://lichess.org/game/do0rWX8Z/black#88"]
-[Solution "a3b5 f6e5 b4c5 e6e7"]
-[SolutionSAN "Nb5 Be5 Kc5 e7"]
-[FEN "8/7p/4PBp1/8/1k6/n5P1/5K2/8 b - - 0 44"]
+[Solution "f6e5 b4c5 e6e7"]
+[SolutionSAN "Be5 Kc5 e7"]
+[FEN "8/7p/4PBp1/1n6/1k6/6P1/5K2/8 w - - 1 45"]
 [SetUp "1"]
 
-44... Nb5 45. Be5 Kc5 46. e7 *
+45. Be5 Kc5 46. e7 *

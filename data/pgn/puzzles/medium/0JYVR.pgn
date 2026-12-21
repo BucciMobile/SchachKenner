@@ -10,9 +10,9 @@
 [Rating "1203"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/MyJib1gj/black#26"]
-[Solution "e8d7 d1g4"]
-[SolutionSAN "Kd7 Qg4#"]
-[FEN "1rbqk2r/2N2ppp/2np1b2/3Np3/4P3/8/PPP2PPP/R2QK2R b KQk - 2 13"]
+[Solution "d1g4"]
+[SolutionSAN "Qg4#"]
+[FEN "1rbq3r/2Nk1ppp/2np1b2/3Np3/4P3/8/PPP2PPP/R2QK2R w KQ - 3 14"]
 [SetUp "1"]
 
-13... Kd7 14. Qg4# *
+14. Qg4# *

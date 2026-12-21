@@ -10,9 +10,9 @@
 [Rating "1743"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/QTeGpCws#49"]
-[Solution "d8c6 a5f5 b1a2 b8b3"]
-[SolutionSAN "Nc6 Qf5+ Ka2 Rxb3"]
-[FEN "1r1N4/p3p3/b4ppk/q7/8/1Qp2P2/1P4PP/1K1R3R w - - 1 25"]
+[Solution "a5f5 b1a2 b8b3"]
+[SolutionSAN "Qf5+ Ka2 Rxb3"]
+[FEN "1r6/p3p3/b1N2ppk/q7/8/1Qp2P2/1P4PP/1K1R3R b - - 2 25"]
 [SetUp "1"]
 
-25. Nc6 Qf5+ 26. Ka2 Rxb3 *
+25... Qf5+ 26. Ka2 Rxb3 *

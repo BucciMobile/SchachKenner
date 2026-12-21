@@ -10,9 +10,9 @@
 [Rating "1705"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/1kukm0JD#61"]
-[Solution "g5e6 f5a5 a3b4 f6c3"]
-[SolutionSAN "Nxe6 Ra5+ Kb4 Bc3#"]
-[FEN "2r3k1/6p1/p3bb2/5rNP/8/KP6/P1p5/2B3RR w - - 3 31"]
+[Solution "f5a5 a3b4 f6c3"]
+[SolutionSAN "Ra5+ Kb4 Bc3#"]
+[FEN "2r3k1/6p1/p3Nb2/5r1P/8/KP6/P1p5/2B3RR b - - 0 31"]
 [SetUp "1"]
 
-31. Nxe6 Ra5+ 32. Kb4 Bc3# *
+31... Ra5+ 32. Kb4 Bc3# *

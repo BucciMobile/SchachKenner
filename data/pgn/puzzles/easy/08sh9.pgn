@@ -10,9 +10,9 @@
 [Rating "1193"]
 [Themes "advantage deflection endgame short"]
 [GameUrl "https://lichess.org/game/qQSouQ4B/black#66"]
-[Solution "e8a4 f8h8 h7h8 f5g6"]
-[SolutionSAN "Bxa4 Rh8+ Kxh8 Qxg6"]
-[FEN "4bR2/4r1pk/1p4q1/5Q1p/P7/6P1/1P5P/6K1 b - - 1 33"]
+[Solution "f8h8 h7h8 f5g6"]
+[SolutionSAN "Rh8+ Kxh8 Qxg6"]
+[FEN "5R2/4r1pk/1p4q1/5Q1p/b7/6P1/1P5P/6K1 w - - 0 34"]
 [SetUp "1"]
 
-33... Bxa4 34. Rh8+ Kxh8 35. Qxg6 *
+34. Rh8+ Kxh8 35. Qxg6 *

@@ -10,9 +10,9 @@
 [Rating "423"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/nDYv1h2K#95"]
-[Solution "d3h3 c2c1"]
-[SolutionSAN "Rh3 Rc1#"]
-[FEN "8/8/1R6/p7/P7/3R4/k1r1r2P/7K w - - 4 48"]
+[Solution "c2c1"]
+[SolutionSAN "Rc1#"]
+[FEN "8/8/1R6/p7/P7/7R/k1r1r2P/7K b - - 5 48"]
 [SetUp "1"]
 
-48. Rh3 Rc1# *
+48... Rc1# *

@@ -10,9 +10,9 @@
 [Rating "1191"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/vcXGrhxI#21"]
-[Solution "g1e2 d4f3"]
-[SolutionSAN "Nge2 Nf3#"]
-[FEN "r1bqk1n1/pp3pb1/4p3/2pp2P1/3nP3/2NP2P1/PPP2P2/R1BQKBN1 w Qq - 0 11"]
+[Solution "d4f3"]
+[SolutionSAN "Nf3#"]
+[FEN "r1bqk1n1/pp3pb1/4p3/2pp2P1/3nP3/2NP2P1/PPP1NP2/R1BQKB2 b Qq - 1 11"]
 [SetUp "1"]
 
-11. Nge2 Nf3# *
+11... Nf3# *

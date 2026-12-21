@@ -10,9 +10,9 @@
 [Rating "928"]
 [Themes "mate mateIn1 middlegame oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/VdfAwAOE/black#32"]
-[Solution "f6f3 d1d8"]
-[SolutionSAN "Qxf3 Rd8#"]
-[FEN "r1b2k1r/pp2p1bp/5qp1/8/4P3/1B3Q1P/P4PP1/R1BR2K1 b - - 3 16"]
+[Solution "d1d8"]
+[SolutionSAN "Rd8#"]
+[FEN "r1b2k1r/pp2p1bp/6p1/8/4P3/1B3q1P/P4PP1/R1BR2K1 w - - 0 17"]
 [SetUp "1"]
 
-16... Qxf3 17. Rd8# *
+17. Rd8# *

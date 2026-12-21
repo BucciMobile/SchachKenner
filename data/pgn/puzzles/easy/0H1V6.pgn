@@ -10,9 +10,9 @@
 [Rating "1153"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/tHf2mKN4/black#88"]
-[Solution "a7a5 b7b8"]
-[SolutionSAN "a5 Rb8#"]
-[FEN "4k3/pR6/3pK3/4b3/r7/8/8/8 b - - 3 44"]
+[Solution "b7b8"]
+[SolutionSAN "Rb8#"]
+[FEN "4k3/1R6/3pK3/p3b3/r7/8/8/8 w - - 0 45"]
 [SetUp "1"]
 
-44... a5 45. Rb8# *
+45. Rb8# *

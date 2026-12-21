@@ -10,9 +10,9 @@
 [Rating "1598"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/OH2IdbAe#107"]
-[Solution "g3g2 f6e5 h2g1 e2e1"]
-[SolutionSAN "Qg2 Be5+ Kg1 Qe1+"]
-[FEN "8/3R2pk/1pP2bp1/1P6/8/3p2Q1/4q2K/8 w - - 6 54"]
+[Solution "f6e5 h2g1 e2e1"]
+[SolutionSAN "Be5+ Kg1 Qe1+"]
+[FEN "8/3R2pk/1pP2bp1/1P6/8/3p4/4q1QK/8 b - - 7 54"]
 [SetUp "1"]
 
-54. Qg2 Be5+ 55. Kg1 Qe1+ *
+54... Be5+ 55. Kg1 Qe1+ *

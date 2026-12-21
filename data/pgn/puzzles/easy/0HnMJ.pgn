@@ -10,9 +10,9 @@
 [Rating "802"]
 [Themes "bodenMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/78kMQxM9#31"]
-[Solution "e1c1 e7a3"]
-[SolutionSAN "O-O-O Ba3#"]
-[FEN "2kr3r/pp1qbp2/1np4p/3p1b2/3P2p1/1PN1P1P1/P2BQPBP/R3K2R w KQ - 2 16"]
+[Solution "e7a3"]
+[SolutionSAN "Ba3#"]
+[FEN "2kr3r/pp1qbp2/1np4p/3p1b2/3P2p1/1PN1P1P1/P2BQPBP/2KR3R b - - 3 16"]
 [SetUp "1"]
 
-16. O-O-O Ba3# *
+16... Ba3# *

@@ -10,9 +10,9 @@
 [Rating "947"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/N1rdAOpi/black#66"]
-[Solution "f5g6 f8g7"]
-[SolutionSAN "Bg6 Qxg7#"]
-[FEN "5Q2/5ppk/4p2p/3q1b2/2pB4/2P5/rP3PPP/4R1K1 b - - 3 33"]
+[Solution "f8g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "5Q2/5ppk/4p1bp/3q4/2pB4/2P5/rP3PPP/4R1K1 w - - 4 34"]
 [SetUp "1"]
 
-33... Bg6 34. Qxg7# *
+34. Qxg7# *

@@ -10,9 +10,9 @@
 [Rating "870"]
 [Themes "endgame master"]
 [GameUrl "https://lichess.org/game/Uj7gOE51/black#94"]
-[Solution "e6e5 g5g6 f5f4 g3f4 e5f4 h4h5"]
-[SolutionSAN "Ke5 Kxg6 f4 gxf4+ Kxf4 h5"]
-[FEN "8/8/4k1p1/5pK1/7P/6P1/8/8 b - - 8 47"]
+[Solution "g5g6 f5f4 g3f4 e5f4 h4h5"]
+[SolutionSAN "Kxg6 f4 gxf4+ Kxf4 h5"]
+[FEN "8/8/6p1/4kpK1/7P/6P1/8/8 w - - 9 48"]
 [SetUp "1"]
 
-47... Ke5 48. Kxg6 f4 49. gxf4+ Kxf4 50. h5 *
+48. Kxg6 f4 49. gxf4+ Kxf4 50. h5 *

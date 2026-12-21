@@ -10,9 +10,9 @@
 [Rating "1624"]
 [Themes "crushing deflection endgame long master pawnEndgame"]
 [GameUrl "https://lichess.org/game/wq0dxT3z/black#84"]
-[Solution "f7g6 e3f4 c5c4 h4h5 g6f7 f4f5"]
-[SolutionSAN "Kg6 Kf4 c4 h5+ Kf7 Kxf5"]
-[FEN "8/5k2/8/ppp2pP1/7P/4K3/PP6/8 b - - 0 42"]
+[Solution "e3f4 c5c4 h4h5 g6f7 f4f5"]
+[SolutionSAN "Kf4 c4 h5+ Kf7 Kxf5"]
+[FEN "8/8/6k1/ppp2pP1/7P/4K3/PP6/8 w - - 1 43"]
 [SetUp "1"]
 
-42... Kg6 43. Kf4 c4 44. h5+ Kf7 45. Kxf5 *
+43. Kf4 c4 44. h5+ Kf7 45. Kxf5 *

@@ -10,9 +10,9 @@
 [Rating "1849"]
 [Themes "attraction deflection mate mateIn4 middlegame sacrifice veryLong"]
 [GameUrl "https://lichess.org/game/Vi6UCQbN/black#62"]
-[Solution "e8e3 h6h7 g7h7 a2f7 h7h8 g1h1 e3h3 h1h3"]
-[SolutionSAN "Rxe3 Rh7+ Kxh7 Qxf7+ Kh8 Rh1+ Rh3 Rxh3#"]
-[FEN "2r1r3/p4pk1/1n1q2pR/1P4P1/1P3p2/P3P3/Q1b1B3/4K1R1 b - - 1 31"]
+[Solution "h6h7 g7h7 a2f7 h7h8 g1h1 e3h3 h1h3"]
+[SolutionSAN "Rh7+ Kxh7 Qxf7+ Kh8 Rh1+ Rh3 Rxh3#"]
+[FEN "2r5/p4pk1/1n1q2pR/1P4P1/1P3p2/P3r3/Q1b1B3/4K1R1 w - - 0 32"]
 [SetUp "1"]
 
-31... Rxe3 32. Rh7+ Kxh7 33. Qxf7+ Kh8 34. Rh1+ Rh3 35. Rxh3# *
+32. Rh7+ Kxh7 33. Qxf7+ Kh8 34. Rh1+ Rh3 35. Rxh3# *

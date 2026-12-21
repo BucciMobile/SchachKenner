@@ -10,9 +10,9 @@
 [Rating "1047"]
 [Themes "crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/RCdbperr#95"]
-[Solution "b8d6 f2f1 h1h2 e3f4 d6f4 g5f4"]
-[SolutionSAN "Qd6 Rf1+ Kh2 Bf4+ Qxf4 gxf4"]
-[FEN "1Q6/7k/8/p1r3p1/8/2P1bB1P/PP3rP1/7K w - - 0 48"]
+[Solution "f2f1 h1h2 e3f4 d6f4 g5f4"]
+[SolutionSAN "Rf1+ Kh2 Bf4+ Qxf4 gxf4"]
+[FEN "8/7k/3Q4/p1r3p1/8/2P1bB1P/PP3rP1/7K b - - 1 48"]
 [SetUp "1"]
 
-48. Qd6 Rf1+ 49. Kh2 Bf4+ 50. Qxf4 gxf4 *
+48... Rf1+ 49. Kh2 Bf4+ 50. Qxf4 gxf4 *

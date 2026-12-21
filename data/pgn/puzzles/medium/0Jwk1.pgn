@@ -10,9 +10,9 @@
 [Rating "1643"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/9KpS4dcW/black#34"]
-[Solution "h7g7 d5f6 f8h8 f6e8"]
-[SolutionSAN "Kg7 Nf6 Rh8 Nxe8+"]
-[FEN "r3qr2/ppp2p1k/1bn1b2p/3NP3/8/3Q1N1P/PP3PP1/R4RK1 b - - 1 17"]
+[Solution "d5f6 f8h8 f6e8"]
+[SolutionSAN "Nf6 Rh8 Nxe8+"]
+[FEN "r3qr2/ppp2pk1/1bn1b2p/3NP3/8/3Q1N1P/PP3PP1/R4RK1 w - - 2 18"]
 [SetUp "1"]
 
-17... Kg7 18. Nf6 Rh8 19. Nxe8+ *
+18. Nf6 Rh8 19. Nxe8+ *

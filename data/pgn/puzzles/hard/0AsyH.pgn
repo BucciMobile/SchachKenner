@@ -10,9 +10,9 @@
 [Rating "1799"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/0Pis8MHk/black#40"]
-[Solution "d8c8 d3a6 c8c2 e2c2"]
-[SolutionSAN "Rxc8 Ba6 Rc2 Qxc2"]
-[FEN "2Rr2k1/pq1n1ppp/1p2p3/3bP3/5P2/P2BB2P/1P2Q1P1/5RK1 b - - 0 20"]
+[Solution "d3a6 c8c2 e2c2"]
+[SolutionSAN "Ba6 Rc2 Qxc2"]
+[FEN "2r3k1/pq1n1ppp/1p2p3/3bP3/5P2/P2BB2P/1P2Q1P1/5RK1 w - - 0 21"]
 [SetUp "1"]
 
-20... Rxc8 21. Ba6 Rc2 22. Qxc2 *
+21. Ba6 Rc2 22. Qxc2 *

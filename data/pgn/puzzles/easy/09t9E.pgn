@@ -10,9 +10,9 @@
 [Rating "654"]
 [Themes "endgame mate mateIn1 oneMove operaMate"]
 [GameUrl "https://lichess.org/game/CybliMf6#87"]
-[Solution "g4h5 d4h4"]
-[SolutionSAN "Kh5 Rh4#"]
-[FEN "8/5k2/4pb2/5P2/2Br2K1/1P2R3/8/8 w - - 1 44"]
+[Solution "d4h4"]
+[SolutionSAN "Rh4#"]
+[FEN "8/5k2/4pb2/5P1K/2Br4/1P2R3/8/8 b - - 2 44"]
 [SetUp "1"]
 
-44. Kh5 Rh4# *
+44... Rh4# *

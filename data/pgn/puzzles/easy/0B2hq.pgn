@@ -10,9 +10,9 @@
 [Rating "817"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/pOmfZLZx#89"]
-[Solution "g4h3 b1h1"]
-[SolutionSAN "Kxh3 Rh1#"]
-[FEN "6rk/8/P1B5/2N5/6K1/7p/6N1/1r6 w - - 1 45"]
+[Solution "b1h1"]
+[SolutionSAN "Rh1#"]
+[FEN "6rk/8/P1B5/2N5/8/7K/6N1/1r6 b - - 0 45"]
 [SetUp "1"]
 
-45. Kxh3 Rh1# *
+45... Rh1# *

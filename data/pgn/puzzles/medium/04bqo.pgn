@@ -10,9 +10,9 @@
 [Rating "1390"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/hnj49vhu/black#40"]
-[Solution "d8d7 e2h5 g7g6 h5h7"]
-[SolutionSAN "Qd7 Qh5+ g6 Qh7+"]
-[FEN "r2qr3/pp3kp1/2n1Rb2/2p2p2/5P1P/2PP2P1/PP1BQ3/4R1K1 b - - 6 20"]
+[Solution "e2h5 g7g6 h5h7"]
+[SolutionSAN "Qh5+ g6 Qh7+"]
+[FEN "r3r3/pp1q1kp1/2n1Rb2/2p2p2/5P1P/2PP2P1/PP1BQ3/4R1K1 w - - 7 21"]
 [SetUp "1"]
 
-20... Qd7 21. Qh5+ g6 22. Qh7+ *
+21. Qh5+ g6 22. Qh7+ *

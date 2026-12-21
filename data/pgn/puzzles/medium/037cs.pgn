@@ -10,9 +10,9 @@
 [Rating "1322"]
 [Themes "crushing defensiveMove endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/JIkvU0fZ#87"]
-[Solution "h2h4 h7h5 g4g5 f6f5"]
-[SolutionSAN "h4 h5 g5+ Kf5"]
-[FEN "8/5p1p/3p1kp1/3P4/5PP1/8/3K3P/8 w - - 1 44"]
+[Solution "h7h5 g4g5 f6f5"]
+[SolutionSAN "h5 g5+ Kf5"]
+[FEN "8/5p1p/3p1kp1/3P4/5PPP/8/3K4/8 b - - 0 44"]
 [SetUp "1"]
 
-44. h4 h5 45. g5+ Kf5 *
+44... h5 45. g5+ Kf5 *

@@ -10,9 +10,9 @@
 [Rating "2277"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/AI5JOyc3#49"]
-[Solution "b7d5 a7d7 f5f6 g7f6"]
-[SolutionSAN "Bd5 Rd7 f6 gxf6"]
-[FEN "5r1k/rB2b1pp/p7/4pP2/b7/8/1P1B2PP/2R2R1K w - - 1 25"]
+[Solution "a7d7 f5f6 g7f6"]
+[SolutionSAN "Rd7 f6 gxf6"]
+[FEN "5r1k/r3b1pp/p7/3BpP2/b7/8/1P1B2PP/2R2R1K b - - 2 25"]
 [SetUp "1"]
 
-25. Bd5 Rd7 26. f6 gxf6 *
+25... Rd7 26. f6 gxf6 *

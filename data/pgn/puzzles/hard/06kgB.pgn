@@ -10,9 +10,9 @@
 [Rating "2349"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/gupGnZAi#83"]
-[Solution "c8f5 g4f5 d4d3 f5e5 e3e4 e5f4"]
-[SolutionSAN "Qxf5+ Kxf5 Kd3 Ke5 e4 Kf4"]
-[FEN "2Q5/8/2p2p2/2P2q2/3K2kp/4P3/6P1/8 w - - 2 42"]
+[Solution "g4f5 d4d3 f5e5 e3e4 e5f4"]
+[SolutionSAN "Kxf5 Kd3 Ke5 e4 Kf4"]
+[FEN "8/8/2p2p2/2P2Q2/3K2kp/4P3/6P1/8 b - - 0 42"]
 [SetUp "1"]
 
-42. Qxf5+ Kxf5 43. Kd3 Ke5 44. e4 Kf4 *
+42... Kxf5 43. Kd3 Ke5 44. e4 Kf4 *

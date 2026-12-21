@@ -10,9 +10,9 @@
 [Rating "1226"]
 [Themes "advancedPawn crushing kingsideAttack middlegame promotion short"]
 [GameUrl "https://lichess.org/game/kQUg1Hn3/black#54"]
-[Solution "g7h6 e7e8q b8e8 e1e8"]
-[SolutionSAN "Bh6 e8=Q+ Rxe8 Rxe8+"]
-[FEN "1r4k1/4Ppbp/p5p1/2q5/p2n4/P2Q2B1/r2N1PPP/3KR2R b - - 0 27"]
+[Solution "e7e8q b8e8 e1e8"]
+[SolutionSAN "e8=Q+ Rxe8 Rxe8+"]
+[FEN "1r4k1/4Pp1p/p5pb/2q5/p2n4/P2Q2B1/r2N1PPP/3KR2R w - - 1 28"]
 [SetUp "1"]
 
-27... Bh6 28. e8=Q+ Rxe8 29. Rxe8+ *
+28. e8=Q+ Rxe8 29. Rxe8+ *

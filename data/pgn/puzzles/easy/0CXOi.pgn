@@ -10,9 +10,9 @@
 [Rating "1105"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/J82uhJqx#45"]
-[Solution "f7f2 c6h1"]
-[SolutionSAN "Qf2 Qh1#"]
-[FEN "r7/1b1p1Q1p/p1qkp3/1p6/PP4P1/3B2P1/2P4P/R4RK1 w - - 1 23"]
+[Solution "c6h1"]
+[SolutionSAN "Qh1#"]
+[FEN "r7/1b1p3p/p1qkp3/1p6/PP4P1/3B2P1/2P2Q1P/R4RK1 b - - 2 23"]
 [SetUp "1"]
 
-23. Qf2 Qh1# *
+23... Qh1# *

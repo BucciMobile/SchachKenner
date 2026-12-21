@@ -10,9 +10,9 @@
 [Rating "1532"]
 [Themes "attraction crushing endgame fork long pin sacrifice"]
 [GameUrl "https://lichess.org/game/DayTTBPV/black#84"]
-[Solution "f6e6 c2b3 d5b3 e2d4 e6d5 d4b3"]
-[SolutionSAN "Ke6 Bb3 Qxb3 Nd4+ Kd5 Nxb3"]
-[FEN "8/8/5k2/p2q1p2/P4Pp1/6P1/2B1N3/4K3 b - - 3 42"]
+[Solution "c2b3 d5b3 e2d4 e6d5 d4b3"]
+[SolutionSAN "Bb3 Qxb3 Nd4+ Kd5 Nxb3"]
+[FEN "8/8/4k3/p2q1p2/P4Pp1/6P1/2B1N3/4K3 w - - 4 43"]
 [SetUp "1"]
 
-42... Ke6 43. Bb3 Qxb3 44. Nd4+ Kd5 45. Nxb3 *
+43. Bb3 Qxb3 44. Nd4+ Kd5 45. Nxb3 *

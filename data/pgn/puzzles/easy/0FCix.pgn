@@ -10,9 +10,9 @@
 [Rating "1038"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/W2SQaovx#67"]
-[Solution "f2e2 e6c4 a6c4 d2c4"]
-[SolutionSAN "Ke2 Bc4+ Qxc4 Nxc4"]
-[FEN "6k1/5pp1/Q3b2p/8/3B4/4P2P/3n1KP1/1r6 w - - 5 34"]
+[Solution "e6c4 a6c4 d2c4"]
+[SolutionSAN "Bc4+ Qxc4 Nxc4"]
+[FEN "6k1/5pp1/Q3b2p/8/3B4/4P2P/3nK1P1/1r6 b - - 6 34"]
 [SetUp "1"]
 
-34. Ke2 Bc4+ 35. Qxc4 Nxc4 *
+34... Bc4+ 35. Qxc4 Nxc4 *

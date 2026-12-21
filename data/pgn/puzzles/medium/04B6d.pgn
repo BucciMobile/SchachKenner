@@ -10,9 +10,9 @@
 [Rating "1392"]
 [Themes "advancedPawn crushing endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/13dKHgH1#83"]
-[Solution "d4d5 a3a2 h5h1 b2b1"]
-[SolutionSAN "d5 a2 Rh1 Rb1"]
-[FEN "8/8/8/7R/3P4/pP1kP1K1/1r6/8 w - - 1 42"]
+[Solution "a3a2 h5h1 b2b1"]
+[SolutionSAN "a2 Rh1 Rb1"]
+[FEN "8/8/8/3P3R/8/pP1kP1K1/1r6/8 b - - 0 42"]
 [SetUp "1"]
 
-42. d5 a2 43. Rh1 Rb1 *
+42... a2 43. Rh1 Rb1 *

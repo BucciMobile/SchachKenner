@@ -10,9 +10,9 @@
 [Rating "1351"]
 [Themes "advantage fork master opening short"]
 [GameUrl "https://lichess.org/game/WCceioiA/black#10"]
-[Solution "d8d4 e2b5 f5d7 b5b7"]
-[SolutionSAN "Qxd4 Qb5+ Bd7 Qxb7"]
-[FEN "rn1qkb1r/ppp1pppp/5n2/5b2/3Pp3/2N2P2/PPP1Q1PP/R1B1KBNR b KQkq - 1 5"]
+[Solution "e2b5 f5d7 b5b7"]
+[SolutionSAN "Qb5+ Bd7 Qxb7"]
+[FEN "rn2kb1r/ppp1pppp/5n2/5b2/3qp3/2N2P2/PPP1Q1PP/R1B1KBNR w KQkq - 0 6"]
 [SetUp "1"]
 
-5... Qxd4 6. Qb5+ Bd7 7. Qxb7 *
+6. Qb5+ Bd7 7. Qxb7 *

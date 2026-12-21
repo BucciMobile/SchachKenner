@@ -10,9 +10,9 @@
 [Rating "2207"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/6adFwZEl#63"]
-[Solution "e1a1 c7c5 a1a2 c5d4"]
-[SolutionSAN "Ra1 Qc5 Rxa2 Qxd4"]
-[FEN "6k1/1bq1pp1p/3p2p1/3P4/1pPQ4/1P1B3P/r4PP1/4R1K1 w - - 0 32"]
+[Solution "c7c5 a1a2 c5d4"]
+[SolutionSAN "Qc5 Rxa2 Qxd4"]
+[FEN "6k1/1bq1pp1p/3p2p1/3P4/1pPQ4/1P1B3P/r4PP1/R5K1 b - - 1 32"]
 [SetUp "1"]
 
-32. Ra1 Qc5 33. Rxa2 Qxd4 *
+32... Qc5 33. Rxa2 Qxd4 *

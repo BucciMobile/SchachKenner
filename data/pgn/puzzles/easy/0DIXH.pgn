@@ -10,9 +10,9 @@
 [Rating "1166"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/wHHZUB0r/black#90"]
-[Solution "d2g2 a7a8"]
-[SolutionSAN "Rxg2 Ra8#"]
-[FEN "5k2/R7/5K1p/p7/1p6/5P1P/2Pr2P1/8 b - - 7 45"]
+[Solution "a7a8"]
+[SolutionSAN "Ra8#"]
+[FEN "5k2/R7/5K1p/p7/1p6/5P1P/2P3r1/8 w - - 0 46"]
 [SetUp "1"]
 
-45... Rxg2 46. Ra8# *
+46. Ra8# *

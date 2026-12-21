@@ -10,9 +10,9 @@
 [Rating "1190"]
 [Themes "endgame mate mateIn1 oneMove queenRookEndgame"]
 [GameUrl "https://lichess.org/game/1AXJfQzR/black#98"]
-[Solution "b2b1q e7e8"]
-[SolutionSAN "b1=Q Re8#"]
-[FEN "1rk5/4R3/2PK1p2/p5p1/P7/7P/1p6/8 b - - 9 49"]
+[Solution "e7e8"]
+[SolutionSAN "Re8#"]
+[FEN "1rk5/4R3/2PK1p2/p5p1/P7/7P/8/1q6 w - - 0 50"]
 [SetUp "1"]
 
-49... b1=Q 50. Re8# *
+50. Re8# *

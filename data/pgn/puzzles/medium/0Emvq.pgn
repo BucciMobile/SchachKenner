@@ -10,9 +10,9 @@
 [Rating "1341"]
 [Themes "advantage discoveredAttack kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/DxOenRXv/black#52"]
-[Solution "e7c5 f5h6 g7h6 g4e6"]
-[SolutionSAN "Bc5 Nh6+ gxh6 Qxe6"]
-[FEN "6k1/4brpp/p3qpn1/1p3N2/6QP/1P6/PBP2PP1/6K1 b - - 2 26"]
+[Solution "f5h6 g7h6 g4e6"]
+[SolutionSAN "Nh6+ gxh6 Qxe6"]
+[FEN "6k1/5rpp/p3qpn1/1pb2N2/6QP/1P6/PBP2PP1/6K1 w - - 3 27"]
 [SetUp "1"]
 
-26... Bc5 27. Nh6+ gxh6 28. Qxe6 *
+27. Nh6+ gxh6 28. Qxe6 *

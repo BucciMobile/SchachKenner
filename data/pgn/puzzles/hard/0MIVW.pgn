@@ -10,9 +10,9 @@
 [Rating "2235"]
 [Themes "advantage defensiveMove long middlegame"]
 [GameUrl "https://lichess.org/game/alGoXDLk#65"]
-[Solution "c3e2 d4e3 d3h7 f8h7 d1d8 h7f8"]
-[SolutionSAN "Ne2 dxe3 Qh7+ Nxh7 Rxd8+ Nf8"]
-[FEN "3r1n1k/pb3qp1/1p5p/8/3p4/2NQP1P1/PP3P1P/1B1R2K1 w - - 0 33"]
+[Solution "d4e3 d3h7 f8h7 d1d8 h7f8"]
+[SolutionSAN "dxe3 Qh7+ Nxh7 Rxd8+ Nf8"]
+[FEN "3r1n1k/pb3qp1/1p5p/8/3p4/3QP1P1/PP2NP1P/1B1R2K1 b - - 1 33"]
 [SetUp "1"]
 
-33. Ne2 dxe3 34. Qh7+ Nxh7 35. Rxd8+ Nf8 *
+33... dxe3 34. Qh7+ Nxh7 35. Rxd8+ Nf8 *

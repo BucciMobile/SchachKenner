@@ -10,9 +10,9 @@
 [Rating "663"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/HUu8W08K#51"]
-[Solution "c3b1 c1e2 g1f1 e2f4"]
-[SolutionSAN "Nxb1 Ne2+ Kf1 Nxf4"]
-[FEN "5rk1/3R1pbp/4p1p1/4P3/2p2B2/P1N4P/1P3PP1/1bn3K1 w - - 0 26"]
+[Solution "c1e2 g1f1 e2f4"]
+[SolutionSAN "Ne2+ Kf1 Nxf4"]
+[FEN "5rk1/3R1pbp/4p1p1/4P3/2p2B2/P6P/1P3PP1/1Nn3K1 b - - 0 26"]
 [SetUp "1"]
 
-26. Nxb1 Ne2+ 27. Kf1 Nxf4 *
+26... Ne2+ 27. Kf1 Nxf4 *

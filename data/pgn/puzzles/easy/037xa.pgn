@@ -10,9 +10,9 @@
 [Rating "942"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/r15372Je/black#58"]
-[Solution "e8d6 f2d4"]
-[SolutionSAN "Nd6 Bd4#"]
-[FEN "1r1Rn1rk/2p1P2p/pp4p1/8/1PP2p2/b6P/5BP1/5RK1 b - - 2 29"]
+[Solution "f2d4"]
+[SolutionSAN "Bd4#"]
+[FEN "1r1R2rk/2p1P2p/pp1n2p1/8/1PP2p2/b6P/5BP1/5RK1 w - - 3 30"]
 [SetUp "1"]
 
-29... Nd6 30. Bd4# *
+30. Bd4# *

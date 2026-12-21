@@ -10,9 +10,9 @@
 [Rating "1196"]
 [Themes "advantage discoveredAttack endgame master short"]
 [GameUrl "https://lichess.org/game/dtlfIbte/black#70"]
-[Solution "e4g3 d1g4 d7d6 f1b1"]
-[SolutionSAN "Ng3 Bg4+ Kd6 Rxb1"]
-[FEN "5r2/2pk3p/p5pP/3Pp3/P3np2/2pK4/2P5/1r1B1RR1 b - - 1 35"]
+[Solution "d1g4 d7d6 f1b1"]
+[SolutionSAN "Bg4+ Kd6 Rxb1"]
+[FEN "5r2/2pk3p/p5pP/3Pp3/P4p2/2pK2n1/2P5/1r1B1RR1 w - - 2 36"]
 [SetUp "1"]
 
-35... Ng3 36. Bg4+ Kd6 37. Rxb1 *
+36. Bg4+ Kd6 37. Rxb1 *

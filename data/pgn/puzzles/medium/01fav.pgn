@@ -10,9 +10,9 @@
 [Rating "1385"]
 [Themes "crushing fork master middlegame short"]
 [GameUrl "https://lichess.org/game/J58OiqSW/black#32"]
-[Solution "e8g8 d5d6 e4d6 c4d6"]
-[SolutionSAN "O-O d6 Nxd6 Nxd6"]
-[FEN "r1b1k2r/ppb1qp2/2p3p1/3P1p1p/2N1nN1P/PB2PQ2/1P3PP1/2KR3R b kq - 0 16"]
+[Solution "d5d6 e4d6 c4d6"]
+[SolutionSAN "d6 Nxd6 Nxd6"]
+[FEN "r1b2rk1/ppb1qp2/2p3p1/3P1p1p/2N1nN1P/PB2PQ2/1P3PP1/2KR3R w - - 1 17"]
 [SetUp "1"]
 
-16... O-O 17. d6 Nxd6 18. Nxd6 *
+17. d6 Nxd6 18. Nxd6 *

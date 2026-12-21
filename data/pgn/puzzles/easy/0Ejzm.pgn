@@ -10,9 +10,9 @@
 [Rating "1135"]
 [Themes "crushing endgame exposedKing fork long"]
 [GameUrl "https://lichess.org/game/KlLsSkna#113"]
-[Solution "b7b5 g8g1 c1c2 c4a3 c2b2 a3b5"]
-[SolutionSAN "Rxb5 Rg1+ Kc2 Na3+ Kb2 Nxb5"]
-[FEN "k5r1/1R5R/4p3/1p1pP3/pPnP1p2/5P2/8/2K5 w - - 10 57"]
+[Solution "g8g1 c1c2 c4a3 c2b2 a3b5"]
+[SolutionSAN "Rg1+ Kc2 Na3+ Kb2 Nxb5"]
+[FEN "k5r1/7R/4p3/1R1pP3/pPnP1p2/5P2/8/2K5 b - - 0 57"]
 [SetUp "1"]
 
-57. Rxb5 Rg1+ 58. Kc2 Na3+ 59. Kb2 Nxb5 *
+57... Rg1+ 58. Kc2 Na3+ 59. Kb2 Nxb5 *

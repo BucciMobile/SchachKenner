@@ -10,9 +10,9 @@
 [Rating "1661"]
 [Themes "crushing endgame long pawnEndgame quietMove"]
 [GameUrl "https://lichess.org/game/bH0aHOmb/black#98"]
-[Solution "b5b4 h2h4 f7f5 f2f3 a5b5 g3g4"]
-[SolutionSAN "b4 h4 f5 f3 Kb5 g4"]
-[FEN "8/5p2/p5p1/kp6/8/1K4P1/5P1P/8 b - - 1 49"]
+[Solution "h2h4 f7f5 f2f3 a5b5 g3g4"]
+[SolutionSAN "h4 f5 f3 Kb5 g4"]
+[FEN "8/5p2/p5p1/k7/1p6/1K4P1/5P1P/8 w - - 0 50"]
 [SetUp "1"]
 
-49... b4 50. h4 f5 51. f3 Kb5 52. g4 *
+50. h4 f5 51. f3 Kb5 52. g4 *

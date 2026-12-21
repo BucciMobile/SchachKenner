@@ -10,9 +10,9 @@
 [Rating "1941"]
 [Themes "advantage fork long middlegame"]
 [GameUrl "https://lichess.org/game/rmvz6G4A/black#36"]
-[Solution "b6c5 a3b4 c5c8 c4b6 a8a1 b6c8"]
-[SolutionSAN "Qc5 axb4 Qc8 Nb6 Rxa1 Nxc8"]
-[FEN "r3k2r/1p1bbppp/1q2p3/8/1pNp1B2/PQ3P2/5P1P/R4RK1 b kq - 3 18"]
+[Solution "a3b4 c5c8 c4b6 a8a1 b6c8"]
+[SolutionSAN "axb4 Qc8 Nb6 Rxa1 Nxc8"]
+[FEN "r3k2r/1p1bbppp/4p3/2q5/1pNp1B2/PQ3P2/5P1P/R4RK1 w kq - 4 19"]
 [SetUp "1"]
 
-18... Qc5 19. axb4 Qc8 20. Nb6 Rxa1 21. Nxc8 *
+19. axb4 Qc8 20. Nb6 Rxa1 21. Nxc8 *

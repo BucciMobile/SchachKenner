@@ -10,9 +10,9 @@
 [Rating "2341"]
 [Themes "crushing endgame pawnEndgame short zugzwang"]
 [GameUrl "https://lichess.org/game/awEIw8I6#115"]
-[Solution "h5g6 h7g6 g3g2 e3e2"]
-[SolutionSAN "hxg6 hxg6 Kg2 Ke2"]
-[FEN "8/7p/6p1/5pPP/5P2/4kPK1/8/8 w - - 1 58"]
+[Solution "h7g6 g3g2 e3e2"]
+[SolutionSAN "hxg6 Kg2 Ke2"]
+[FEN "8/7p/6P1/5pP1/5P2/4kPK1/8/8 b - - 0 58"]
 [SetUp "1"]
 
-58. hxg6 hxg6 59. Kg2 Ke2 *
+58... hxg6 59. Kg2 Ke2 *

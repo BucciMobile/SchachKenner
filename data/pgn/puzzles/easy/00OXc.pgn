@@ -10,9 +10,9 @@
 [Rating "841"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/Dp1LJyaZ/black#100"]
-[Solution "g6g5 f3h3"]
-[SolutionSAN "g5 Rh3#"]
-[FEN "8/5K1p/1p4pk/8/3brp2/5R2/8/8 b - - 5 50"]
+[Solution "f3h3"]
+[SolutionSAN "Rh3#"]
+[FEN "8/5K1p/1p5k/6p1/3brp2/5R2/8/8 w - - 0 51"]
 [SetUp "1"]
 
-50... g5 51. Rh3# *
+51. Rh3# *

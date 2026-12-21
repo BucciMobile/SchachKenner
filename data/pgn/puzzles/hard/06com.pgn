@@ -10,9 +10,9 @@
 [Rating "1948"]
 [Themes "crushing long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/1xuI4Oqy/black#46"]
-[Solution "a7a5 d3c3 f6c3 e3d4 c3d4 g4d4"]
-[SolutionSAN "a5 Rxc3 Qxc3 Bd4 Qxd4 Qxd4"]
-[FEN "r4rk1/pp3pp1/2p2q1p/8/6Q1/1PbRB2P/P4PP1/5RK1 b - - 7 23"]
+[Solution "d3c3 f6c3 e3d4 c3d4 g4d4"]
+[SolutionSAN "Rxc3 Qxc3 Bd4 Qxd4 Qxd4"]
+[FEN "r4rk1/1p3pp1/2p2q1p/p7/6Q1/1PbRB2P/P4PP1/5RK1 w - - 0 24"]
 [SetUp "1"]
 
-23... a5 24. Rxc3 Qxc3 25. Bd4 Qxd4 26. Qxd4 *
+24. Rxc3 Qxc3 25. Bd4 Qxd4 26. Qxd4 *

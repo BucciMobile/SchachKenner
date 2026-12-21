@@ -10,9 +10,9 @@
 [Rating "1603"]
 [Themes "kingsideAttack mate mateIn2 middlegame operaMate sacrifice short"]
 [GameUrl "https://lichess.org/game/N4lE2j7Y/black#36"]
-[Solution "f7e6 f2f8 e8f8 f1f8"]
-[SolutionSAN "fxe6 Qf8+ Rxf8 Rxf8#"]
-[FEN "rn2r1k1/ppq2ppp/2p1B3/2B4N/4P3/P2P4/2P2QPP/b4RK1 b - - 0 18"]
+[Solution "f2f8 e8f8 f1f8"]
+[SolutionSAN "Qf8+ Rxf8 Rxf8#"]
+[FEN "rn2r1k1/ppq3pp/2p1p3/2B4N/4P3/P2P4/2P2QPP/b4RK1 w - - 0 19"]
 [SetUp "1"]
 
-18... fxe6 19. Qf8+ Rxf8 20. Rxf8# *
+19. Qf8+ Rxf8 20. Rxf8# *

@@ -10,9 +10,9 @@
 [Rating "1316"]
 [Themes "master mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/7MNUSDtT/black#54"]
-[Solution "c5d7 g4h6 g8f8 f6f7"]
-[SolutionSAN "Nd7 Nh6+ Kf8 Qxf7#"]
-[FEN "2r3k1/p1r2p1p/1q2pQp1/2n5/2R3N1/4P2P/5PP1/5RK1 b - - 10 27"]
+[Solution "g4h6 g8f8 f6f7"]
+[SolutionSAN "Nh6+ Kf8 Qxf7#"]
+[FEN "2r3k1/p1rn1p1p/1q2pQp1/8/2R3N1/4P2P/5PP1/5RK1 w - - 11 28"]
 [SetUp "1"]
 
-27... Nd7 28. Nh6+ Kf8 29. Qxf7# *
+28. Nh6+ Kf8 29. Qxf7# *

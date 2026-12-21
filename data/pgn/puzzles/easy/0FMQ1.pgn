@@ -10,9 +10,9 @@
 [Rating "994"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/OM3WSlOo#77"]
-[Solution "g6g5 e3e1"]
-[SolutionSAN "Rxg5 Re1#"]
-[FEN "5r2/p4p1k/1p4R1/3Q1ppp/1N4n1/4r1P1/PP4P1/6K1 w - - 2 39"]
+[Solution "e3e1"]
+[SolutionSAN "Re1#"]
+[FEN "5r2/p4p1k/1p6/3Q1pRp/1N4n1/4r1P1/PP4P1/6K1 b - - 0 39"]
 [SetUp "1"]
 
-39. Rxg5 Re1# *
+39... Re1# *

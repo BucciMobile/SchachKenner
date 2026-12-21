@@ -10,9 +10,9 @@
 [Rating "1008"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/RbHPnvwj/black#18"]
-[Solution "b8c6 d5f7"]
-[SolutionSAN "Nc6 Qxf7#"]
-[FEN "rn1qkbnr/pp3ppp/3p4/2pQ4/2B1P3/2N2P1P/PPP2P2/R1B1K2R b KQkq - 1 9"]
+[Solution "d5f7"]
+[SolutionSAN "Qxf7#"]
+[FEN "r2qkbnr/pp3ppp/2np4/2pQ4/2B1P3/2N2P1P/PPP2P2/R1B1K2R w KQkq - 2 10"]
 [SetUp "1"]
 
-9... Nc6 10. Qxf7# *
+10. Qxf7# *

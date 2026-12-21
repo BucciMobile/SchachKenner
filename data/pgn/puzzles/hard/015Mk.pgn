@@ -10,9 +10,9 @@
 [Rating "1961"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/Osk8Y30x/black#28"]
-[Solution "g4f3 a4c6 e8e7 c6b7"]
-[SolutionSAN "Bxf3 Qxc6+ Ke7 Qb7+"]
-[FEN "r3k2r/p4ppp/2p1p3/q2pPn2/Qb1P1Pb1/2N2N2/PP1B2PP/R4RK1 b kq - 5 14"]
+[Solution "a4c6 e8e7 c6b7"]
+[SolutionSAN "Qxc6+ Ke7 Qb7+"]
+[FEN "r3k2r/p4ppp/2p1p3/q2pPn2/Qb1P1P2/2N2b2/PP1B2PP/R4RK1 w kq - 0 15"]
 [SetUp "1"]
 
-14... Bxf3 15. Qxc6+ Ke7 16. Qb7+ *
+15. Qxc6+ Ke7 16. Qb7+ *

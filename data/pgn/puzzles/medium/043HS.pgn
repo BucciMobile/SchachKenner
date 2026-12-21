@@ -10,9 +10,9 @@
 [Rating "1239"]
 [Themes "advantage deflection endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/FvlJcvzW#87"]
-[Solution "d1d5 b7b4 c4b4 c6d5"]
-[SolutionSAN "Rd5 Rxb4+ Kxb4 Kxd5"]
-[FEN "8/1r3p2/2k3p1/4p2p/1PK5/8/5PPP/3R4 w - - 2 44"]
+[Solution "b7b4 c4b4 c6d5"]
+[SolutionSAN "Rxb4+ Kxb4 Kxd5"]
+[FEN "8/1r3p2/2k3p1/3Rp2p/1PK5/8/5PPP/8 b - - 3 44"]
 [SetUp "1"]
 
-44. Rd5 Rxb4+ 45. Kxb4 Kxd5 *
+44... Rxb4+ 45. Kxb4 Kxd5 *

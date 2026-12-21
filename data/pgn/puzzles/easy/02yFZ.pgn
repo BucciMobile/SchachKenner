@@ -10,9 +10,9 @@
 [Rating "1076"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/iktTKtGe/black#36"]
-[Solution "d7h3 e2f4 h3f5 d1d2"]
-[SolutionSAN "Qh3 Nf4 Qf5 Rxd2"]
-[FEN "r3kr2/pppq1pQp/3p4/3P4/8/2P1n1P1/PB1nN2P/R2R3K b q - 1 18"]
+[Solution "e2f4 h3f5 d1d2"]
+[SolutionSAN "Nf4 Qf5 Rxd2"]
+[FEN "r3kr2/ppp2pQp/3p4/3P4/8/2P1n1Pq/PB1nN2P/R2R3K w q - 2 19"]
 [SetUp "1"]
 
-18... Qh3 19. Nf4 Qf5 20. Rxd2 *
+19. Nf4 Qf5 20. Rxd2 *

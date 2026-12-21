@@ -10,9 +10,9 @@
 [Rating "1521"]
 [Themes "advantage fork opening short"]
 [GameUrl "https://lichess.org/game/jWad0JfS/black#28"]
-[Solution "e8g8 e2e6 f8f7 e6d5"]
-[SolutionSAN "O-O Qe6+ Rf7 Qxd5"]
-[FEN "r2qk2r/pppnb1pp/3p1p2/3n4/7B/5N1P/PP2QPP1/RN2R1K1 b kq - 1 14"]
+[Solution "e2e6 f8f7 e6d5"]
+[SolutionSAN "Qe6+ Rf7 Qxd5"]
+[FEN "r2q1rk1/pppnb1pp/3p1p2/3n4/7B/5N1P/PP2QPP1/RN2R1K1 w - - 2 15"]
 [SetUp "1"]
 
-14... O-O 15. Qe6+ Rf7 16. Qxd5 *
+15. Qe6+ Rf7 16. Qxd5 *

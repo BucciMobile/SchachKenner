@@ -10,9 +10,9 @@
 [Rating "1085"]
 [Themes "advantage endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/rYtQ79vc/black#60"]
-[Solution "e8e7 c7e7 f7e7 d4e5"]
-[SolutionSAN "Re7 Rxe7+ Kxe7 Ke5"]
-[FEN "4r3/p1R2k1p/1p6/5p2/3Kp2P/4P3/P4P2/8 b - - 3 30"]
+[Solution "c7e7 f7e7 d4e5"]
+[SolutionSAN "Rxe7+ Kxe7 Ke5"]
+[FEN "8/p1R1rk1p/1p6/5p2/3Kp2P/4P3/P4P2/8 w - - 4 31"]
 [SetUp "1"]
 
-30... Re7 31. Rxe7+ Kxe7 32. Ke5 *
+31. Rxe7+ Kxe7 32. Ke5 *

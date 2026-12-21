@@ -10,9 +10,9 @@
 [Rating "1826"]
 [Themes "mate mateIn1 middlegame oneMove pin"]
 [GameUrl "https://lichess.org/game/EURKTOGv/black#54"]
-[Solution "c5c4 h2h7"]
-[SolutionSAN "c4 Qh7#"]
-[FEN "3r1rk1/pp6/5pb1/2p2q2/8/P2P4/1PP4Q/2K3RR b - - 1 27"]
+[Solution "h2h7"]
+[SolutionSAN "Qh7#"]
+[FEN "3r1rk1/pp6/5pb1/5q2/2p5/P2P4/1PP4Q/2K3RR w - - 0 28"]
 [SetUp "1"]
 
-27... c4 28. Qh7# *
+28. Qh7# *

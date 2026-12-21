@@ -10,9 +10,9 @@
 [Rating "2123"]
 [Themes "crushing defensiveMove endgame long pawnEndgame quietMove"]
 [GameUrl "https://lichess.org/game/kG3m2tAh#89"]
-[Solution "g2g4 a5a4 h3h4 g5h4 h5h4 g7g6"]
-[SolutionSAN "g4 a4 h4 gxh4 Kxh4 Kg6"]
-[FEN "8/1p4k1/7p/p5pK/8/P6P/1P4P1/8 w - - 2 45"]
+[Solution "a5a4 h3h4 g5h4 h5h4 g7g6"]
+[SolutionSAN "a4 h4 gxh4 Kxh4 Kg6"]
+[FEN "8/1p4k1/7p/p5pK/6P1/P6P/1P6/8 b - - 0 45"]
 [SetUp "1"]
 
-45. g4 a4 46. h4 gxh4 47. Kxh4 Kg6 *
+45... a4 46. h4 gxh4 47. Kxh4 Kg6 *

@@ -10,9 +10,9 @@
 [Rating "1318"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/ZiBcPIRN/black#122"]
-[Solution "g4f3 c6h6"]
-[SolutionSAN "gxf3 Rh6#"]
-[FEN "8/8/2R5/8/5Kpk/5N2/5rP1/8 b - - 2 61"]
+[Solution "c6h6"]
+[SolutionSAN "Rh6#"]
+[FEN "8/8/2R5/8/5K1k/5p2/5rP1/8 w - - 0 62"]
 [SetUp "1"]
 
-61... gxf3 62. Rh6# *
+62. Rh6# *

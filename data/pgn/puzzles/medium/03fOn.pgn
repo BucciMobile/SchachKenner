@@ -10,9 +10,9 @@
 [Rating "1371"]
 [Themes "advantage endgame pin short"]
 [GameUrl "https://lichess.org/game/xG8hawaa/black#54"]
-[Solution "g7g6 h5h8 c7d8 e1e8"]
-[SolutionSAN "g6 Qh8+ Qd8 Re8"]
-[FEN "2k5/ppq2rp1/3p4/2pP1bpQ/2P5/6PP/PP6/4R1K1 b - - 1 27"]
+[Solution "h5h8 c7d8 e1e8"]
+[SolutionSAN "Qh8+ Qd8 Re8"]
+[FEN "2k5/ppq2r2/3p2p1/2pP1bpQ/2P5/6PP/PP6/4R1K1 w - - 0 28"]
 [SetUp "1"]
 
-27... g6 28. Qh8+ Qd8 29. Re8 *
+28. Qh8+ Qd8 29. Re8 *

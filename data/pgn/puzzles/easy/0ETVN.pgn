@@ -10,9 +10,9 @@
 [Rating "692"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/eTmh83z6#37"]
-[Solution "f3b7 b8b7 d4d7 b7d7"]
-[SolutionSAN "Qxb7 Rxb7 Rxd7 Rxd7"]
-[FEN "1r3rk1/pq1n1ppp/1p6/4p3/1bPR1B2/5Q2/PP3PPP/3R2K1 w - - 0 19"]
+[Solution "b8b7 d4d7 b7d7"]
+[SolutionSAN "Rxb7 Rxd7 Rxd7"]
+[FEN "1r3rk1/pQ1n1ppp/1p6/4p3/1bPR1B2/8/PP3PPP/3R2K1 b - - 0 19"]
 [SetUp "1"]
 
-19. Qxb7 Rxb7 20. Rxd7 Rxd7 *
+19... Rxb7 20. Rxd7 Rxd7 *

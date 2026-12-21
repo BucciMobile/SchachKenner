@@ -10,9 +10,9 @@
 [Rating "894"]
 [Themes "crushing defensiveMove endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/ROGXECAH#101"]
-[Solution "g4f5 g6f5 c4d4 f5f4"]
-[SolutionSAN "gxf5 gxf5 Kd4 f4"]
-[FEN "8/8/p1k3p1/P1P2p2/2K3Pp/7P/8/8 w - - 0 51"]
+[Solution "g6f5 c4d4 f5f4"]
+[SolutionSAN "gxf5 Kd4 f4"]
+[FEN "8/8/p1k3p1/P1P2P2/2K4p/7P/8/8 b - - 0 51"]
 [SetUp "1"]
 
-51. gxf5 gxf5 52. Kd4 f4 *
+51... gxf5 52. Kd4 f4 *

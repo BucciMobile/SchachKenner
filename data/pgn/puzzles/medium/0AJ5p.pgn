@@ -10,9 +10,9 @@
 [Rating "1222"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/fqb3Il0D#93"]
-[Solution "d5d4 g8g4 d4d5 g4c4"]
-[SolutionSAN "Kxd4 Rg4+ Kd5 Rxc4"]
-[FEN "6r1/1kB1b3/p7/3K4/P1Rp4/3P4/8/8 w - - 2 47"]
+[Solution "g8g4 d4d5 g4c4"]
+[SolutionSAN "Rg4+ Kd5 Rxc4"]
+[FEN "6r1/1kB1b3/p7/8/P1RK4/3P4/8/8 b - - 0 47"]
 [SetUp "1"]
 
-47. Kxd4 Rg4+ 48. Kd5 Rxc4 *
+47... Rg4+ 48. Kd5 Rxc4 *

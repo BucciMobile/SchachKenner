@@ -10,9 +10,9 @@
 [Rating "1379"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/mkYrFksi/black#52"]
-[Solution "e7f8 e2c4 d7d5 c4d5"]
-[SolutionSAN "Bf8 Qc4+ Qd5 Qxd5#"]
-[FEN "7r/p2qbk1p/2n2ppB/8/8/7P/P1P1QPP1/4R1K1 b - - 3 26"]
+[Solution "e2c4 d7d5 c4d5"]
+[SolutionSAN "Qc4+ Qd5 Qxd5#"]
+[FEN "5b1r/p2q1k1p/2n2ppB/8/8/7P/P1P1QPP1/4R1K1 w - - 4 27"]
 [SetUp "1"]
 
-26... Bf8 27. Qc4+ Qd5 28. Qxd5# *
+27. Qc4+ Qd5 28. Qxd5# *

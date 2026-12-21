@@ -10,9 +10,9 @@
 [Rating "1187"]
 [Themes "mate mateIn2 middlegame queensideAttack sacrifice short"]
 [GameUrl "https://lichess.org/game/kcUnWeDs#53"]
-[Solution "c2c3 c8c3 b2c3 b8b1"]
-[SolutionSAN "c3 Rxc3+ bxc3 Rb1#"]
-[FEN "1rr3k1/5p1p/p5pQ/4p3/4q3/B3P3/PPPR1PPP/2KR4 w - - 6 27"]
+[Solution "c8c3 b2c3 b8b1"]
+[SolutionSAN "Rxc3+ bxc3 Rb1#"]
+[FEN "1rr3k1/5p1p/p5pQ/4p3/4q3/B1P1P3/PP1R1PPP/2KR4 b - - 0 27"]
 [SetUp "1"]
 
-27. c3 Rxc3+ 28. bxc3 Rb1# *
+27... Rxc3+ 28. bxc3 Rb1# *

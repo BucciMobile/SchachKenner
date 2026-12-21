@@ -10,9 +10,9 @@
 [Rating "859"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/1IrlIpen/black#22"]
-[Solution "c5c4 b3c4"]
-[SolutionSAN "c4 Qxc4#"]
-[FEN "r1bq2kr/pp1nb1pp/2n5/2p1p1N1/4P3/1QPP4/PP4PP/RNB2RK1 b - - 2 11"]
+[Solution "b3c4"]
+[SolutionSAN "Qxc4#"]
+[FEN "r1bq2kr/pp1nb1pp/2n5/4p1N1/2p1P3/1QPP4/PP4PP/RNB2RK1 w - - 0 12"]
 [SetUp "1"]
 
-11... c4 12. Qxc4# *
+12. Qxc4# *

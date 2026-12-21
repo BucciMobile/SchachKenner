@@ -10,9 +10,9 @@
 [Rating "1036"]
 [Themes "endgame mate mateIn2 pillsburysMate short"]
 [GameUrl "https://lichess.org/game/fkqo0wJG#61"]
-[Solution "b7f7 d3b2 a4a5 e3a3"]
-[SolutionSAN "Rbf7 Nxb2+ Ka5 Ra3#"]
-[FEN "k7/1R5R/p4p2/2b5/K1P5/3nrP2/PP5P/8 w - - 1 31"]
+[Solution "d3b2 a4a5 e3a3"]
+[SolutionSAN "Nxb2+ Ka5 Ra3#"]
+[FEN "k7/5R1R/p4p2/2b5/K1P5/3nrP2/PP5P/8 b - - 2 31"]
 [SetUp "1"]
 
-31. Rbf7 Nxb2+ 32. Ka5 Ra3# *
+31... Nxb2+ 32. Ka5 Ra3# *

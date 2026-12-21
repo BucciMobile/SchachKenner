@@ -10,9 +10,9 @@
 [Rating "1623"]
 [Themes "advancedPawn crushing endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/Rp4NzUZ2#115"]
-[Solution "e1e5 f3f2 e5e2 g2g1"]
-[SolutionSAN "Rxe5 f2 Re2 Kg1"]
-[FEN "8/8/7p/4p1p1/8/5p2/3K2kP/4R3 w - - 2 58"]
+[Solution "f3f2 e5e2 g2g1"]
+[SolutionSAN "f2 Re2 Kg1"]
+[FEN "8/8/7p/4R1p1/8/5p2/3K2kP/8 b - - 0 58"]
 [SetUp "1"]
 
-58. Rxe5 f2 59. Re2 Kg1 *
+58... f2 59. Re2 Kg1 *

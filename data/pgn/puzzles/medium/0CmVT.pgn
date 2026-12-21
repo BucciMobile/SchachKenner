@@ -10,9 +10,9 @@
 [Rating "1445"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/w0MpMqS7#73"]
-[Solution "d1d4 f4c1 d4d1 c1d1"]
-[SolutionSAN "Rxd4 Qc1+ Rd1 Qxd1#"]
-[FEN "8/3Qnk2/2pb1p2/1p6/1P1pPq2/7P/2P2PP1/3R2K1 w - - 1 37"]
+[Solution "f4c1 d4d1 c1d1"]
+[SolutionSAN "Qc1+ Rd1 Qxd1#"]
+[FEN "8/3Qnk2/2pb1p2/1p6/1P1RPq2/7P/2P2PP1/6K1 b - - 0 37"]
 [SetUp "1"]
 
-37. Rxd4 Qc1+ 38. Rd1 Qxd1# *
+37... Qc1+ 38. Rd1 Qxd1# *

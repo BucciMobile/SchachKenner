@@ -10,9 +10,9 @@
 [Rating "1181"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/dMLxg076/black#36"]
-[Solution "h8h7 f3h5"]
-[SolutionSAN "Kxh7 Qh5#"]
-[FEN "r2q1r1k/1p4pR/p3B3/2bp4/4n3/4BQ2/PPP2PPP/2K4R b - - 0 18"]
+[Solution "f3h5"]
+[SolutionSAN "Qh5#"]
+[FEN "r2q1r2/1p4pk/p3B3/2bp4/4n3/4BQ2/PPP2PPP/2K4R w - - 0 19"]
 [SetUp "1"]
 
-18... Kxh7 19. Qh5# *
+19. Qh5# *

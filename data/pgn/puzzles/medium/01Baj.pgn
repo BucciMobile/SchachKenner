@@ -10,9 +10,9 @@
 [Rating "1322"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/SV0DvAns#29"]
-[Solution "e1c1 e4e2 d2e2 e8e2"]
-[SolutionSAN "O-O-O Qxe2 Qxe2 Rxe2"]
-[FEN "r1b1r1k1/ppp2ppp/2n5/8/2P1q3/P4N1P/1P1QBPP1/R3K2R w KQ - 2 15"]
+[Solution "e4e2 d2e2 e8e2"]
+[SolutionSAN "Qxe2 Qxe2 Rxe2"]
+[FEN "r1b1r1k1/ppp2ppp/2n5/8/2P1q3/P4N1P/1P1QBPP1/2KR3R b - - 3 15"]
 [SetUp "1"]
 
-15. O-O-O Qxe2 16. Qxe2 Rxe2 *
+15... Qxe2 16. Qxe2 Rxe2 *

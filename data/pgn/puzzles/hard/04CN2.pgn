@@ -10,9 +10,9 @@
 [Rating "1826"]
 [Themes "advantage discoveredAttack intermezzo long middlegame"]
 [GameUrl "https://lichess.org/game/bNinMFDx/black#52"]
-[Solution "c7c6 c1f4 g3f4 a1e1 e8e1 d4f4"]
-[SolutionSAN "c6 Bf4+ Bxf4 Rxe1 Rxe1 Qxf4+"]
-[FEN "1k1rr3/ppp2p1p/8/3B4/3Q4/2NK2b1/PPP3P1/R1B1q3 b - - 8 26"]
+[Solution "c1f4 g3f4 a1e1 e8e1 d4f4"]
+[SolutionSAN "Bf4+ Bxf4 Rxe1 Rxe1 Qxf4+"]
+[FEN "1k1rr3/pp3p1p/2p5/3B4/3Q4/2NK2b1/PPP3P1/R1B1q3 w - - 0 27"]
 [SetUp "1"]
 
-26... c6 27. Bf4+ Bxf4 28. Rxe1 Rxe1 29. Qxf4+ *
+27. Bf4+ Bxf4 28. Rxe1 Rxe1 29. Qxf4+ *

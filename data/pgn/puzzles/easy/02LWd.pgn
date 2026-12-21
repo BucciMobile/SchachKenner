@@ -10,9 +10,9 @@
 [Rating "1075"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/50cilP80#75"]
-[Solution "f5f3 d2h2"]
-[SolutionSAN "Qf3 Qh2#"]
-[FEN "8/8/3p4/2pPbQ2/P5Pk/1P5P/3q4/5B1K w - - 5 38"]
+[Solution "d2h2"]
+[SolutionSAN "Qh2#"]
+[FEN "8/8/3p4/2pPb3/P5Pk/1P3Q1P/3q4/5B1K b - - 6 38"]
 [SetUp "1"]
 
-38. Qf3 Qh2# *
+38... Qh2# *

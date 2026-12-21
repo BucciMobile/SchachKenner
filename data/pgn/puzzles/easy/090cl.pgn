@@ -10,9 +10,9 @@
 [Rating "1033"]
 [Themes "endgame mate mateIn2 queenRookEndgame short"]
 [GameUrl "https://lichess.org/game/f7Adiebf#101"]
-[Solution "e7e8q h2h1 e8e1 h1e1"]
-[SolutionSAN "e8=Q Rh1+ Qe1 Rxe1#"]
-[FEN "8/4P3/5R2/3p4/1p3P2/1k6/7r/1K6 w - - 3 51"]
+[Solution "h2h1 e8e1 h1e1"]
+[SolutionSAN "Rh1+ Qe1 Rxe1#"]
+[FEN "4Q3/8/5R2/3p4/1p3P2/1k6/7r/1K6 b - - 0 51"]
 [SetUp "1"]
 
-51. e8=Q Rh1+ 52. Qe1 Rxe1# *
+51... Rh1+ 52. Qe1 Rxe1# *

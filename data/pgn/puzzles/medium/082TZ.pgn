@@ -10,9 +10,9 @@
 [Rating "1213"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/NPDifaoi#53"]
-[Solution "a1e1 e4c3 e1e7 c3b5"]
-[SolutionSAN "Re1 Nxc3 Rxe7 Nxb5"]
-[FEN "3r1bk1/4qpp1/3p3p/1QpP4/4nBP1/1PN4P/2P2P2/R5K1 w - - 5 27"]
+[Solution "e4c3 e1e7 c3b5"]
+[SolutionSAN "Nxc3 Rxe7 Nxb5"]
+[FEN "3r1bk1/4qpp1/3p3p/1QpP4/4nBP1/1PN4P/2P2P2/4R1K1 b - - 6 27"]
 [SetUp "1"]
 
-27. Re1 Nxc3 28. Rxe7 Nxb5 *
+27... Nxc3 28. Rxe7 Nxb5 *

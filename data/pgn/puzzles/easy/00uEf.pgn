@@ -10,9 +10,9 @@
 [Rating "659"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/Z4qC2LvJ/black#68"]
-[Solution "f6d5 b7b8 c4c8 b8c8"]
-[SolutionSAN "Nd5 Rb8+ Rc8 Rxc8#"]
-[FEN "7k/1R5p/4Nnp1/8/1pr5/5PP1/7P/7K b - - 1 34"]
+[Solution "b7b8 c4c8 b8c8"]
+[SolutionSAN "Rb8+ Rc8 Rxc8#"]
+[FEN "7k/1R5p/4N1p1/3n4/1pr5/5PP1/7P/7K w - - 2 35"]
 [SetUp "1"]
 
-34... Nd5 35. Rb8+ Rc8 36. Rxc8# *
+35. Rb8+ Rc8 36. Rxc8# *

@@ -10,9 +10,9 @@
 [Rating "959"]
 [Themes "advancedPawn mate mateIn1 middlegame oneMove pin"]
 [GameUrl "https://lichess.org/game/VaVjNCMn#65"]
-[Solution "e2c2 e3e2"]
-[SolutionSAN "Qc2 e2#"]
-[FEN "4r1k1/6P1/8/2P5/q4p1p/P1bPpP2/4Q3/1RBK3R w - - 1 33"]
+[Solution "e3e2"]
+[SolutionSAN "e2#"]
+[FEN "4r1k1/6P1/8/2P5/q4p1p/P1bPpP2/2Q5/1RBK3R b - - 2 33"]
 [SetUp "1"]
 
-33. Qc2 e2# *
+33... e2# *

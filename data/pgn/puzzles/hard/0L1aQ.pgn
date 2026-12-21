@@ -10,9 +10,9 @@
 [Rating "1722"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/hPbEaruI/black#42"]
-[Solution "h7f5 c6e7 f7e7 d7e7"]
-[SolutionSAN "Bf5 Ne7+ Rxe7 Rxe7"]
-[FEN "r5k1/p2R1rpb/1pN2p1p/2p5/2P5/7P/PP3PP1/3R2K1 b - - 3 21"]
+[Solution "c6e7 f7e7 d7e7"]
+[SolutionSAN "Ne7+ Rxe7 Rxe7"]
+[FEN "r5k1/p2R1rp1/1pN2p1p/2p2b2/2P5/7P/PP3PP1/3R2K1 w - - 4 22"]
 [SetUp "1"]
 
-21... Bf5 22. Ne7+ Rxe7 23. Rxe7 *
+22. Ne7+ Rxe7 23. Rxe7 *

@@ -10,9 +10,9 @@
 [Rating "1423"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/3noWJgZO/black#30"]
-[Solution "e8d7 c4e6 f7e6 b4f4"]
-[SolutionSAN "Kd7 Bxe6+ fxe6 Qxf4"]
-[FEN "r3k2r/pp3ppp/2bNp3/8/1QB2qn1/8/PP3PPP/R4RK1 b kq - 5 15"]
+[Solution "c4e6 f7e6 b4f4"]
+[SolutionSAN "Bxe6+ fxe6 Qxf4"]
+[FEN "r6r/pp1k1ppp/2bNp3/8/1QB2qn1/8/PP3PPP/R4RK1 w - - 6 16"]
 [SetUp "1"]
 
-15... Kd7 16. Bxe6+ fxe6 17. Qxf4 *
+16. Bxe6+ fxe6 17. Qxf4 *

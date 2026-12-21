@@ -10,9 +10,9 @@
 [Rating "424"]
 [Themes "advancedPawn crushing endgame long master pawnEndgame promotion"]
 [GameUrl "https://lichess.org/game/vKCARRxP/black#116"]
-[Solution "b3b2 h5h6 b2c2 h6h7 b4b3 h7h8q"]
-[SolutionSAN "Kb2 h6 Kc2 h7 b3 h8=Q"]
-[FEN "8/8/6K1/7P/1p6/1k6/8/8 b - - 0 58"]
+[Solution "h5h6 b2c2 h6h7 b4b3 h7h8q"]
+[SolutionSAN "h6 Kc2 h7 b3 h8=Q"]
+[FEN "8/8/6K1/7P/1p6/8/1k6/8 w - - 1 59"]
 [SetUp "1"]
 
-58... Kb2 59. h6 Kc2 60. h7 b3 61. h8=Q *
+59. h6 Kc2 60. h7 b3 61. h8=Q *

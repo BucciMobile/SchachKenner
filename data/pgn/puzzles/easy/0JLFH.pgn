@@ -10,9 +10,9 @@
 [Rating "865"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/3A9wB1Tq/black#168"]
-[Solution "b8d6 c1a1"]
-[SolutionSAN "Bd6 Ra1#"]
-[FEN "1b6/8/8/8/kpK5/2p5/7p/2R5 b - - 3 84"]
+[Solution "c1a1"]
+[SolutionSAN "Ra1#"]
+[FEN "8/8/3b4/8/kpK5/2p5/7p/2R5 w - - 4 85"]
 [SetUp "1"]
 
-84... Bd6 85. Ra1# *
+85. Ra1# *

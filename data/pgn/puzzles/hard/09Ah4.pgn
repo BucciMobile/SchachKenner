@@ -10,9 +10,9 @@
 [Rating "1899"]
 [Themes "endgame equality long sacrifice"]
 [GameUrl "https://lichess.org/game/ENceVNk4#71"]
-[Solution "d4d5 c8c6 d5c6 d8d3 e2e3 f4e3"]
-[SolutionSAN "d5 Rxc6 dxc6 Rd3+ Re3 fxe3"]
-[FEN "2rr4/6kb/p1B2p1p/1p2p3/1P1PPpP1/2P2K1P/4RP2/R7 w - - 1 36"]
+[Solution "c8c6 d5c6 d8d3 e2e3 f4e3"]
+[SolutionSAN "Rxc6 dxc6 Rd3+ Re3 fxe3"]
+[FEN "2rr4/6kb/p1B2p1p/1p1Pp3/1P2PpP1/2P2K1P/4RP2/R7 b - - 0 36"]
 [SetUp "1"]
 
-36. d5 Rxc6 37. dxc6 Rd3+ 38. Re3 fxe3 *
+36... Rxc6 37. dxc6 Rd3+ 38. Re3 fxe3 *

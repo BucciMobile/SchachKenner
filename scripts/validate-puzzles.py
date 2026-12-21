@@ -22,6 +22,58 @@ from datetime import datetime, timezone
 import chess
 import chess.pgn
 
+# Regression-Guard (2026-12-21, off-by-one ply bug): in a correct entry the side to
+# move in fen must equal entry.side and entry.moves[0] must be legal in that position.
+def check_entry_invariants(pid, entry):
+    b = chess.Board(entry["fen"])
+    want = "w" if b.turn else "b"
+    if entry.get("side") != want:
+        return f"{pid}: side {entry.get('side')} != fen turn {want}"
+    if not entry.get("moves"):
+        return f"{pid}: empty moves"
+    if chess.Move.from_uci(entry["moves"][0]) not in b.legal_moves:
+        return f"{pid}: moves[0] {entry['moves'][0]} illegal for side-to-move"
+    return None
+
+
+def api_sample_check(repo, n, rng):
+    """Spot-check n random entries against the lichess API (puzzle.fen / puzzle.solution).
+
+    Catches the off-by-one ply bug: the hosted entry must match the API's puzzle
+    position (piece placement + side to move) and the solution's first move.
+    Skipped automatically when the API is unreachable.
+    """
+    import json as _json
+    import random as _random
+    import urllib.request
+    ids = []
+    puzzles_dir = os.path.join(repo, "data", "puzzles")
+    for lv in LEVELS:
+        with open(os.path.join(puzzles_dir, f"{lv}.json"), encoding="utf-8") as fh:
+            ids.extend((lv, pid) for pid in _json.load(fh)["puzzles"].keys())
+    sample = rng.sample(ids, min(n, len(ids)))
+    checked = 0
+    for lv, pid in sample:
+        with open(os.path.join(puzzles_dir, f"{lv}.json"), encoding="utf-8") as fh:
+            e = _json.load(fh)["puzzles"][pid]
+        try:
+            with urllib.request.urlopen(f"https://lichess.org/api/puzzle/{pid}", timeout=15) as r:
+                api = _json.load(r)
+        except Exception:
+            print("  api-sample: lichess unreachable — skipped")
+            return
+        ap = api["puzzle"]
+        board, api_board = chess.Board(e["fen"]), chess.Board(ap["fen"])
+        if board.board_fen() != api_board.board_fen() or (board.turn != api_board.turn):
+            fail(f"{pid}: hosted fen {e['fen']} != api fen {ap['fen']}")
+            continue
+        if e["moves"][0] != ap["solution"][0]:
+            fail(f"{pid}: hosted solution starts {e['moves'][0]} but api solution is {ap['solution']}")
+            continue
+        checked += 1
+    print(f"  api-sample: {checked}/{len(sample)} entries match lichess API")
+
+
 LEVELS = ["easy", "medium", "hard"]
 LEVEL_OFFSET = {"easy": 0, "medium": 1, "hard": 2}
 
@@ -42,8 +94,12 @@ def sha256_file(path):
 def main():
     ap = argparse.ArgumentParser()
     here = os.path.dirname(os.path.abspath(__file__))
+    ap.add_argument("--api-sample", type=int, default=25, help="spot-check N entries against the lichess API (0 = off)")
     ap.add_argument("--repo", default=os.path.abspath(os.path.join(here, "..")))
     args = ap.parse_args()
+    if args.api_sample:
+        import random as _r
+        api_sample_check(args.repo, args.api_sample, _r.Random(20261221))
     repo = args.repo
     pdir = os.path.join(repo, "data", "puzzles")
     index_path = os.path.join(pdir, "index.json")
@@ -77,6 +133,9 @@ def main():
             for k in ("fen", "side", "moves", "san", "rating", "pgn"):
                 if k not in e:
                     fail(f"{lv}/{pid}: entry missing '{k}'")
+            inv = check_entry_invariants(pid, e)
+            if inv:
+                fail(inv)
             pgn_path = os.path.join(repo, e["pgn"])
             if not os.path.exists(pgn_path):
                 fail(f"{lv}/{pid}: missing PGN {e['pgn']}")

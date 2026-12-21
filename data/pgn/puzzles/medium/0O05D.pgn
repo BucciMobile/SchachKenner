@@ -10,9 +10,9 @@
 [Rating "1484"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/TVBLFnJQ#83"]
-[Solution "f3g2 f5f2 g2f2 b6f2"]
-[SolutionSAN "Qg2 Rf2 Qxf2 Qxf2"]
-[FEN "8/1p1P2k1/pq4p1/5rb1/4R3/2PB1Q1P/PP6/1K6 w - - 9 42"]
+[Solution "f5f2 g2f2 b6f2"]
+[SolutionSAN "Rf2 Qxf2 Qxf2"]
+[FEN "8/1p1P2k1/pq4p1/5rb1/4R3/2PB3P/PP4Q1/1K6 b - - 10 42"]
 [SetUp "1"]
 
-42. Qg2 Rf2 43. Qxf2 Qxf2 *
+42... Rf2 43. Qxf2 Qxf2 *

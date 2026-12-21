@@ -10,9 +10,9 @@
 [Rating "1454"]
 [Themes "advantage long opening"]
 [GameUrl "https://lichess.org/game/KJUAVfza/black#18"]
-[Solution "h5g3 h2g3 h4g3 d4f2 g3f2 e1f2"]
-[SolutionSAN "Nxg3 hxg3 Bxg3+ Bf2 Bxf2+ Kxf2"]
-[FEN "r1bqk2r/ppp2ppp/3p4/4p2n/2PBP2b/5PN1/PP4PP/RN1QKB1R b KQkq - 0 9"]
+[Solution "h2g3 h4g3 d4f2 g3f2 e1f2"]
+[SolutionSAN "hxg3 Bxg3+ Bf2 Bxf2+ Kxf2"]
+[FEN "r1bqk2r/ppp2ppp/3p4/4p3/2PBP2b/5Pn1/PP4PP/RN1QKB1R w KQkq - 0 10"]
 [SetUp "1"]
 
-9... Nxg3 10. hxg3 Bxg3+ 11. Bf2 Bxf2+ 12. Kxf2 *
+10. hxg3 Bxg3+ 11. Bf2 Bxf2+ 12. Kxf2 *

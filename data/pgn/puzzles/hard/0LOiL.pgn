@@ -10,9 +10,9 @@
 [Rating "2198"]
 [Themes "advantage deflection long middlegame queensideAttack sacrifice skewer"]
 [GameUrl "https://lichess.org/game/xsjMrRF6/black#32"]
-[Solution "c8b8 f3e5 f6e5 d1d8 b8c7 d8a8"]
-[SolutionSAN "Kb8 Nxe5 fxe5 Rd8+ Kc7 Rxa8"]
-[FEN "r1k2b1r/pp4pp/2n1Bp2/2P1p3/5B2/5N2/PPP3PP/2KR4 b - - 1 16"]
+[Solution "f3e5 f6e5 d1d8 b8c7 d8a8"]
+[SolutionSAN "Nxe5 fxe5 Rd8+ Kc7 Rxa8"]
+[FEN "rk3b1r/pp4pp/2n1Bp2/2P1p3/5B2/5N2/PPP3PP/2KR4 w - - 2 17"]
 [SetUp "1"]
 
-16... Kb8 17. Nxe5 fxe5 18. Rd8+ Kc7 19. Rxa8 *
+17. Nxe5 fxe5 18. Rd8+ Kc7 19. Rxa8 *

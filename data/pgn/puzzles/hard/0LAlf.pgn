@@ -10,9 +10,9 @@
 [Rating "1863"]
 [Themes "crushing master middlegame pin short"]
 [GameUrl "https://lichess.org/game/0yHek0ft/black#46"]
-[Solution "c3b1 b7b5 c7c6 a1a7"]
-[SolutionSAN "Nxb1 Qb5+ Qc6 Ra7+"]
-[FEN "3r3r/1Qqkbpp1/4p3/4P2p/3pPP2/2n2NPP/2P3B1/RR4K1 b - - 0 23"]
+[Solution "b7b5 c7c6 a1a7"]
+[SolutionSAN "Qb5+ Qc6 Ra7+"]
+[FEN "3r3r/1Qqkbpp1/4p3/4P2p/3pPP2/5NPP/2P3B1/Rn4K1 w - - 0 24"]
 [SetUp "1"]
 
-23... Nxb1 24. Qb5+ Qc6 25. Ra7+ *
+24. Qb5+ Qc6 25. Ra7+ *

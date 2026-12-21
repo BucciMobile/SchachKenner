@@ -10,9 +10,9 @@
 [Rating "1187"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/m17TFT2T#43"]
-[Solution "d3e3 g7h6 e3h6 h8h6"]
-[SolutionSAN "Qxe3 Bh6 Qxh6 Rxh6"]
-[FEN "7r/1kp1q1b1/pp2p1p1/4p2p/P3P3/2NQn2P/1PP2PP1/2KR4 w - - 0 22"]
+[Solution "g7h6 e3h6 h8h6"]
+[SolutionSAN "Bh6 Qxh6 Rxh6"]
+[FEN "7r/1kp1q1b1/pp2p1p1/4p2p/P3P3/2N1Q2P/1PP2PP1/2KR4 b - - 0 22"]
 [SetUp "1"]
 
-22. Qxe3 Bh6 23. Qxh6 Rxh6 *
+22... Bh6 23. Qxh6 Rxh6 *

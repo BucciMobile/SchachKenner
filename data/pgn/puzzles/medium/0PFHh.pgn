@@ -10,9 +10,9 @@
 [Rating "1235"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/hlphIjZ7/black#50"]
-[Solution "f4g3 f2f6 e7d7 f6h8"]
-[SolutionSAN "fxg3 Qf6+ Kd7 Qxh8"]
-[FEN "7r/ppq1kp2/2p1p3/2PpP1p1/1P1P1p2/P5P1/5Q2/2KR4 b - - 0 25"]
+[Solution "f2f6 e7d7 f6h8"]
+[SolutionSAN "Qf6+ Kd7 Qxh8"]
+[FEN "7r/ppq1kp2/2p1p3/2PpP1p1/1P1P4/P5p1/5Q2/2KR4 w - - 0 26"]
 [SetUp "1"]
 
-25... fxg3 26. Qf6+ Kd7 27. Qxh8 *
+26. Qf6+ Kd7 27. Qxh8 *

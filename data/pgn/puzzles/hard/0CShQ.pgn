@@ -10,9 +10,9 @@
 [Rating "2333"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/yLY0QwOO/black#106"]
-[Solution "c6c5 d4f5 g6f5 g5h5"]
-[SolutionSAN "Kxc5 Nxf5 gxf5 Kxh5"]
-[FEN "8/8/p1k3p1/2P2bKp/3N1P2/P7/8/8 b - - 12 53"]
+[Solution "d4f5 g6f5 g5h5"]
+[SolutionSAN "Nxf5 gxf5 Kxh5"]
+[FEN "8/8/p5p1/2k2bKp/3N1P2/P7/8/8 w - - 0 54"]
 [SetUp "1"]
 
-53... Kxc5 54. Nxf5 gxf5 55. Kxh5 *
+54. Nxf5 gxf5 55. Kxh5 *

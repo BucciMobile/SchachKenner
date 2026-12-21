@@ -10,9 +10,9 @@
 [Rating "1159"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/xRTvrrGw#83"]
-[Solution "b4e7 g4e4 e3d2 e4e7"]
-[SolutionSAN "Be7 Re4+ Kd2 Rxe7"]
-[FEN "8/8/1R4p1/1p1k3p/bB4rP/2P1K3/P7/8 w - - 6 42"]
+[Solution "g4e4 e3d2 e4e7"]
+[SolutionSAN "Re4+ Kd2 Rxe7"]
+[FEN "8/4B3/1R4p1/1p1k3p/b5rP/2P1K3/P7/8 b - - 7 42"]
 [SetUp "1"]
 
-42. Be7 Re4+ 43. Kd2 Rxe7 *
+42... Re4+ 43. Kd2 Rxe7 *

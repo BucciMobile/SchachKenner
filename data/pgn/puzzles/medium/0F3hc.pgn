@@ -10,9 +10,9 @@
 [Rating "1262"]
 [Themes "attackingF2F7 crushing deflection opening short"]
 [GameUrl "https://lichess.org/game/19J3n6eX#11"]
-[Solution "d6e7 c5f2 e1f2 d8d1"]
-[SolutionSAN "dxe7 Bxf2+ Kxf2 Qxd1"]
-[FEN "rn1qk2r/ppp1nppp/3P4/2b5/8/7P/PPP1PP1P/RNBQKB1R w KQkq - 1 6"]
+[Solution "c5f2 e1f2 d8d1"]
+[SolutionSAN "Bxf2+ Kxf2 Qxd1"]
+[FEN "rn1qk2r/ppp1Pppp/8/2b5/8/7P/PPP1PP1P/RNBQKB1R b KQkq - 0 6"]
 [SetUp "1"]
 
-6. dxe7 Bxf2+ 7. Kxf2 Qxd1 *
+6... Bxf2+ 7. Kxf2 Qxd1 *

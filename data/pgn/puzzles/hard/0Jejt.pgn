@@ -10,9 +10,9 @@
 [Rating "2004"]
 [Themes "crushing middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/S9FQ51Bh/black#44"]
-[Solution "c2b2 h5h6 b2a1 e2d1"]
-[SolutionSAN "Qxb2 h6 Qxa1+ Bd1"]
-[FEN "r4rk1/pp3p2/1bp2Q2/4p2P/4b1P1/2P2N2/PPq1BP2/R3K2R b KQ - 0 22"]
+[Solution "h5h6 b2a1 e2d1"]
+[SolutionSAN "h6 Qxa1+ Bd1"]
+[FEN "r4rk1/pp3p2/1bp2Q2/4p2P/4b1P1/2P2N2/Pq2BP2/R3K2R w KQ - 0 23"]
 [SetUp "1"]
 
-22... Qxb2 23. h6 Qxa1+ 24. Bd1 *
+23. h6 Qxa1+ 24. Bd1 *

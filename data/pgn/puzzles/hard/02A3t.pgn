@@ -10,9 +10,9 @@
 [Rating "1971"]
 [Themes "advantage endgame short trappedPiece"]
 [GameUrl "https://lichess.org/game/c57wHyeI#59"]
-[Solution "e7a7 f8c5 a7c5 c8c5"]
-[SolutionSAN "Qa7 Bc5 Qxc5 Qxc5"]
-[FEN "2q2bk1/4Q2p/p5p1/1p3pB1/8/5N1P/PP3PP1/6K1 w - - 1 30"]
+[Solution "f8c5 a7c5 c8c5"]
+[SolutionSAN "Bc5 Qxc5 Qxc5"]
+[FEN "2q2bk1/Q6p/p5p1/1p3pB1/8/5N1P/PP3PP1/6K1 b - - 2 30"]
 [SetUp "1"]
 
-30. Qa7 Bc5 31. Qxc5 Qxc5 *
+30... Bc5 31. Qxc5 Qxc5 *

@@ -10,9 +10,9 @@
 [Rating "1690"]
 [Themes "cornerMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/KyXoeZYs/black#52"]
-[Solution "h8g7 e7f5"]
-[SolutionSAN "Kg7 Nxf5#"]
-[FEN "r4r1k/pp2Np2/3p1N1R/5p2/3p4/8/P5PP/6K1 b - - 0 26"]
+[Solution "e7f5"]
+[SolutionSAN "Nxf5#"]
+[FEN "r4r2/pp2Npk1/3p1N1R/5p2/3p4/8/P5PP/6K1 w - - 1 27"]
 [SetUp "1"]
 
-26... Kg7 27. Nxf5# *
+27. Nxf5# *

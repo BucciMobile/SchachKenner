@@ -10,9 +10,9 @@
 [Rating "830"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/FNSafPpH/black#52"]
-[Solution "a2c4 f3f7 g8h8 f7g7"]
-[SolutionSAN "Qxc4 Qxf7+ Kh8 Qxg7#"]
-[FEN "3r2k1/pR3pp1/2p1p2p/7P/2P5/4PQ2/q2r1PP1/5RK1 b - - 2 26"]
+[Solution "f3f7 g8h8 f7g7"]
+[SolutionSAN "Qxf7+ Kh8 Qxg7#"]
+[FEN "3r2k1/pR3pp1/2p1p2p/7P/2q5/4PQ2/3r1PP1/5RK1 w - - 0 27"]
 [SetUp "1"]
 
-26... Qxc4 27. Qxf7+ Kh8 28. Qxg7# *
+27. Qxf7+ Kh8 28. Qxg7# *

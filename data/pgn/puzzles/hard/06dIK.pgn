@@ -10,9 +10,9 @@
 [Rating "1889"]
 [Themes "advancedPawn crushing endgame master promotion short"]
 [GameUrl "https://lichess.org/game/qUMWW13H#91"]
-[Solution "b3b2 c2c1q b2f2 c1c6"]
-[SolutionSAN "Rxb2 c1=Q Rxf2 Qc6+"]
-[FEN "8/2k2P2/4K3/8/4P3/1R6/1pp2r2/8 w - - 0 46"]
+[Solution "c2c1q b2f2 c1c6"]
+[SolutionSAN "c1=Q Rxf2 Qc6+"]
+[FEN "8/2k2P2/4K3/8/4P3/8/1Rp2r2/8 b - - 0 46"]
 [SetUp "1"]
 
-46. Rxb2 c1=Q 47. Rxf2 Qc6+ *
+46... c1=Q 47. Rxf2 Qc6+ *

@@ -10,9 +10,9 @@
 [Rating "1868"]
 [Themes "advantage fork long opening"]
 [GameUrl "https://lichess.org/game/tgFzBrLu#13"]
-[Solution "c2c4 f5b1 a1b1 d8a5 b3b4 a5a3"]
-[SolutionSAN "c4 Bxb1 Rxb1 Qa5+ b4 Qxa3"]
-[FEN "r2qkb1r/pp1nppp1/2p2n1p/3p1b2/3P4/BP2PN2/P1P2PPP/RN1QKB1R w KQkq - 2 7"]
+[Solution "f5b1 a1b1 d8a5 b3b4 a5a3"]
+[SolutionSAN "Bxb1 Rxb1 Qa5+ b4 Qxa3"]
+[FEN "r2qkb1r/pp1nppp1/2p2n1p/3p1b2/2PP4/BP2PN2/P4PPP/RN1QKB1R b KQkq - 0 7"]
 [SetUp "1"]
 
-7. c4 Bxb1 8. Rxb1 Qa5+ 9. b4 Qxa3 *
+7... Bxb1 8. Rxb1 Qa5+ 9. b4 Qxa3 *

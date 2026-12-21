@@ -10,9 +10,9 @@
 [Rating "1863"]
 [Themes "advantage fork master middlegame short"]
 [GameUrl "https://lichess.org/game/LwVR8wnk/black#44"]
-[Solution "c8e6 f4f5 e6f5 d6f5"]
-[SolutionSAN "Be6 f5 Bxf5 Nxf5"]
-[FEN "r1b2rk1/pp4p1/2pN1pq1/8/2P2P2/5Q2/PB3KP1/7R b - - 1 22"]
+[Solution "f4f5 e6f5 d6f5"]
+[SolutionSAN "f5 Bxf5 Nxf5"]
+[FEN "r4rk1/pp4p1/2pNbpq1/8/2P2P2/5Q2/PB3KP1/7R w - - 2 23"]
 [SetUp "1"]
 
-22... Be6 23. f5 Bxf5 24. Nxf5 *
+23. f5 Bxf5 24. Nxf5 *

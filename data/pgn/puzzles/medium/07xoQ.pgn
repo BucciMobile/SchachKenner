@@ -10,9 +10,9 @@
 [Rating "1350"]
 [Themes "advantage attraction endgame queensideAttack sacrifice short"]
 [GameUrl "https://lichess.org/game/gXVvdAfm/black#44"]
-[Solution "a4b5 a1a7 a8a7 h1a1"]
-[SolutionSAN "Qb5 Rxa7+ Kxa7 Ra1+"]
-[FEN "k2r3r/ppQ5/5p2/4pPpp/q3P1P1/3P3P/1P2K3/R6R b - - 2 22"]
+[Solution "a1a7 a8a7 h1a1"]
+[SolutionSAN "Rxa7+ Kxa7 Ra1+"]
+[FEN "k2r3r/ppQ5/5p2/1q2pPpp/4P1P1/3P3P/1P2K3/R6R w - - 3 23"]
 [SetUp "1"]
 
-22... Qb5 23. Rxa7+ Kxa7 24. Ra1+ *
+23. Rxa7+ Kxa7 24. Ra1+ *

@@ -10,9 +10,9 @@
 [Rating "2033"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/pgI2SukO/black#30"]
-[Solution "f8e7 c3d5 f6d5 e4d5"]
-[SolutionSAN "Be7 Nd5 Nxd5 exd5"]
-[FEN "r3kb1r/5ppp/p1q2n2/4Q1B1/1p1nP3/2NP4/PPP3PP/R4RK1 b kq - 0 15"]
+[Solution "c3d5 f6d5 e4d5"]
+[SolutionSAN "Nd5 Nxd5 exd5"]
+[FEN "r3k2r/4bppp/p1q2n2/4Q1B1/1p1nP3/2NP4/PPP3PP/R4RK1 w kq - 1 16"]
 [SetUp "1"]
 
-15... Be7 16. Nd5 Nxd5 17. exd5 *
+16. Nd5 Nxd5 17. exd5 *

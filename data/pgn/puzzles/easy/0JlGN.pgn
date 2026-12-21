@@ -10,9 +10,9 @@
 [Rating "503"]
 [Themes "advancedPawn crushing endgame long pawnEndgame promotion"]
 [GameUrl "https://lichess.org/game/68DkFCvU/black#92"]
-[Solution "e4f3 c5c6 h4h3 c6c7 h3h2 c7c8q"]
-[SolutionSAN "Kxf3 c6 h3 c7 h2 c8=Q"]
-[FEN "8/p7/8/2P5/4k2p/5P2/P2K4/8 b - - 0 46"]
+[Solution "c5c6 h4h3 c6c7 h3h2 c7c8q"]
+[SolutionSAN "c6 h3 c7 h2 c8=Q"]
+[FEN "8/p7/8/2P5/7p/5k2/P2K4/8 w - - 0 47"]
 [SetUp "1"]
 
-46... Kxf3 47. c6 h3 48. c7 h2 49. c8=Q *
+47. c6 h3 48. c7 h2 49. c8=Q *

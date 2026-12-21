@@ -10,9 +10,9 @@
 [Rating "1193"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/e2qP0ot6/black#94"]
-[Solution "e8e1 f6h5 g7h6 h5f4"]
-[SolutionSAN "Re1 Nh5+ Kh6 Nxf4"]
-[FEN "4r3/5pkp/5N2/8/5bPK/8/3R4/8 b - - 0 47"]
+[Solution "f6h5 g7h6 h5f4"]
+[SolutionSAN "Nh5+ Kh6 Nxf4"]
+[FEN "8/5pkp/5N2/8/5bPK/8/3R4/4r3 w - - 1 48"]
 [SetUp "1"]
 
-47... Re1 48. Nh5+ Kh6 49. Nxf4 *
+48. Nh5+ Kh6 49. Nxf4 *

@@ -10,9 +10,9 @@
 [Rating "1736"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/l8slGC2i/black#66"]
-[Solution "e6c6 e5e6 c6e6 c5e6"]
-[SolutionSAN "Rc6 e6 Rxe6 Nxe6"]
-[FEN "3R4/6pk/4rp1p/p1N1P3/1p3P2/1Pb4P/6P1/6K1 b - - 1 33"]
+[Solution "e5e6 c6e6 c5e6"]
+[SolutionSAN "e6 Rxe6 Nxe6"]
+[FEN "3R4/6pk/2r2p1p/p1N1P3/1p3P2/1Pb4P/6P1/6K1 w - - 2 34"]
 [SetUp "1"]
 
-33... Rc6 34. e6 Rxe6 35. Nxe6 *
+34. e6 Rxe6 35. Nxe6 *

@@ -10,9 +10,9 @@
 [Rating "1778"]
 [Themes "discoveredCheck doubleCheck mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/7IfLNNVB/black#70"]
-[Solution "g8h7 g6g7 h7h6 d3h7"]
-[SolutionSAN "Kh7 Rg7+ Kxh6 Qh7#"]
-[FEN "1r3bk1/5p2/3P1qRP/r1n1p3/ppB5/P2Q1P2/1PP5/1K6 b - - 0 35"]
+[Solution "g6g7 h7h6 d3h7"]
+[SolutionSAN "Rg7+ Kxh6 Qh7#"]
+[FEN "1r3b2/5p1k/3P1qRP/r1n1p3/ppB5/P2Q1P2/1PP5/1K6 w - - 1 36"]
 [SetUp "1"]
 
-35... Kh7 36. Rg7+ Kxh6 37. Qh7# *
+36. Rg7+ Kxh6 37. Qh7# *

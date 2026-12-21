@@ -28,9 +28,13 @@
  },
  "sha256": {
   "index.json": "edfaca1bbece99d27e613b170eb019714ae5e4190211a0c5efb8748232e63008",
-  "easy.json": "c2ec61c7e4bd23ced6bccc9ec0fe37ed1d86d1190d62dfb16660ea2763b2d013",
-  "medium.json": "bb74d238d97508a8afec4a303096fc84fcfe76964072c69704093334d4041f50",
-  "hard.json": "59d11ff39da407d25f943b8020806953cc0ccf3284d3bca5bfb98a9de66c0e62"
+  "easy.json": "825d1c42dff3b31c582824c173c53a10d59cb0f8f09d9094217f1ec2459a54d7",
+  "medium.json": "425d19f0437b81314a25a2a71e4b9c7d94777187a655b05206d1d702c0f964b6",
+  "hard.json": "cf89c6b82c5243412219ef5a042f45b62fc89d388dac8bf2c655b6159022176a"
  },
- "count": 9000
+ "count": 9000,
+ "plyFix": {
+  "date": "2026-12-21",
+  "note": "CSV FEN/Moves were one ply early (opponent lastMove included); entries shifted to the real puzzle position (side to move = solver, moves = solution only)"
+ }
 }

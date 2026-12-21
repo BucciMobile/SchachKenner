@@ -10,9 +10,9 @@
 [Rating "1217"]
 [Themes "endgame hangingPiece mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/VZOStXgA#59"]
-[Solution "e3f4 g4d1 c3e1 d1e1"]
-[SolutionSAN "Bxf4 Qxd1+ Qe1 Qxe1#"]
-[FEN "b4k2/5pp1/7p/3p4/P2P1nq1/2Q1B3/5PPP/3R2K1 w - - 1 30"]
+[Solution "g4d1 c3e1 d1e1"]
+[SolutionSAN "Qxd1+ Qe1 Qxe1#"]
+[FEN "b4k2/5pp1/7p/3p4/P2P1Bq1/2Q5/5PPP/3R2K1 b - - 0 30"]
 [SetUp "1"]
 
-30. Bxf4 Qxd1+ 31. Qe1 Qxe1# *
+30... Qxd1+ 31. Qe1 Qxe1# *

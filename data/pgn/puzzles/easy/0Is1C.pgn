@@ -10,9 +10,9 @@
 [Rating "801"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/BKqDVKCt#63"]
-[Solution "c1c8 a5e1"]
-[SolutionSAN "Rxc8 Qe1#"]
-[FEN "2bb1r1k/7p/5p2/q7/4P3/6Q1/1B3PPP/2R3K1 w - - 0 32"]
+[Solution "a5e1"]
+[SolutionSAN "Qe1#"]
+[FEN "2Rb1r1k/7p/5p2/q7/4P3/6Q1/1B3PPP/6K1 b - - 0 32"]
 [SetUp "1"]
 
-32. Rxc8 Qe1# *
+32... Qe1# *

@@ -10,9 +10,9 @@
 [Rating "1596"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/xWW0sMz3/black#66"]
-[Solution "c1c5 d4d7 c5a7 d7a7"]
-[SolutionSAN "Qc5 Qd7 Qxa7 Qxa7"]
-[FEN "2r3k1/R6p/4ppp1/8/3Q4/7P/P4PPK/2q5 b - - 2 33"]
+[Solution "d4d7 c5a7 d7a7"]
+[SolutionSAN "Qd7 Qxa7 Qxa7"]
+[FEN "2r3k1/R6p/4ppp1/2q5/3Q4/7P/P4PPK/8 w - - 3 34"]
 [SetUp "1"]
 
-33... Qc5 34. Qd7 Qxa7 35. Qxa7 *
+34. Qd7 Qxa7 35. Qxa7 *

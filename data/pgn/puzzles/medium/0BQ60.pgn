@@ -10,9 +10,9 @@
 [Rating "1597"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/YiDVl18M/black#58"]
-[Solution "f8f3 d3a6 f3d3 a6d3"]
-[SolutionSAN "Rxf3 Qa6 Rd3+ Qxd3"]
-[FEN "1k3rr1/1Pp4p/3p4/4p2p/P3P2P/2PQ1N2/6q1/R2KR3 b - - 3 29"]
+[Solution "d3a6 f3d3 a6d3"]
+[SolutionSAN "Qa6 Rd3+ Qxd3"]
+[FEN "1k4r1/1Pp4p/3p4/4p2p/P3P2P/2PQ1r2/6q1/R2KR3 w - - 0 30"]
 [SetUp "1"]
 
-29... Rxf3 30. Qa6 Rd3+ 31. Qxd3 *
+30. Qa6 Rd3+ 31. Qxd3 *

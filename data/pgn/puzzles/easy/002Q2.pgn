@@ -10,9 +10,9 @@
 [Rating "985"]
 [Themes "cornerMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/yqAJ1jMv#55"]
-[Solution "f4h6 f5g3"]
-[SolutionSAN "Bxh6 Nxg3#"]
-[FEN "7k/p4R1p/3p3r/2pN1n2/2PbBBb1/3P2P1/P3r3/5R1K w - - 1 28"]
+[Solution "f5g3"]
+[SolutionSAN "Nxg3#"]
+[FEN "7k/p4R1p/3p3B/2pN1n2/2PbB1b1/3P2P1/P3r3/5R1K b - - 0 28"]
 [SetUp "1"]
 
-28. Bxh6 Nxg3# *
+28... Nxg3# *

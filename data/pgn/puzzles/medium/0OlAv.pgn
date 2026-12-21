@@ -10,9 +10,9 @@
 [Rating "1268"]
 [Themes "attraction crushing middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/D7EQ2Lb7/black#58"]
-[Solution "c8d8 d4d8 e8d8 e1a5"]
-[SolutionSAN "Rd8 Qxd8+ Kxd8 Ba5+"]
-[FEN "2r1k1r1/pp2pp1p/8/2P5/2bQ3N/P4P2/5KPP/2q1B2R b - - 0 29"]
+[Solution "d4d8 e8d8 e1a5"]
+[SolutionSAN "Qxd8+ Kxd8 Ba5+"]
+[FEN "3rk1r1/pp2pp1p/8/2P5/2bQ3N/P4P2/5KPP/2q1B2R w - - 1 30"]
 [SetUp "1"]
 
-29... Rd8 30. Qxd8+ Kxd8 31. Ba5+ *
+30. Qxd8+ Kxd8 31. Ba5+ *

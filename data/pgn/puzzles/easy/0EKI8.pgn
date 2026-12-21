@@ -10,9 +10,9 @@
 [Rating "1090"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/QmkulNCZ/black#44"]
-[Solution "g7g6 g4f6"]
-[SolutionSAN "g6 Nf6#"]
-[FEN "4kb1r/p3nppp/4p3/1q6/5PN1/6BP/P1K2P2/3RR3 b k - 1 22"]
+[Solution "g4f6"]
+[SolutionSAN "Nf6#"]
+[FEN "4kb1r/p3np1p/4p1p1/1q6/5PN1/6BP/P1K2P2/3RR3 w k - 0 23"]
 [SetUp "1"]
 
-22... g6 23. Nf6# *
+23. Nf6# *

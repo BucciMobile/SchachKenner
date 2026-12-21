@@ -10,9 +10,9 @@
 [Rating "1192"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/3INWHgJT/black#62"]
-[Solution "c4d3 d2a2 d6d5 d1d3"]
-[SolutionSAN "Qxd3 Qa2+ d5 Rxd3"]
-[FEN "3rr1k1/7p/3p2p1/p1p2p1n/2q1p3/P2RP1PP/3Q1PBK/2BR4 b - - 0 31"]
+[Solution "d2a2 d6d5 d1d3"]
+[SolutionSAN "Qa2+ d5 Rxd3"]
+[FEN "3rr1k1/7p/3p2p1/p1p2p1n/4p3/P2qP1PP/3Q1PBK/2BR4 w - - 0 32"]
 [SetUp "1"]
 
-31... Qxd3 32. Qa2+ d5 33. Rxd3 *
+32. Qa2+ d5 33. Rxd3 *

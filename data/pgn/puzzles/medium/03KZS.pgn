@@ -10,9 +10,9 @@
 [Rating "1663"]
 [Themes "crushing endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/aj35eEnA#97"]
-[Solution "h7g7 g6g5 h4g5 f5g5"]
-[SolutionSAN "Kg7 g5 hxg5 Kxg5"]
-[FEN "8/7K/1p4p1/p4k1p/P6P/6P1/1P6/8 w - - 6 49"]
+[Solution "g6g5 h4g5 f5g5"]
+[SolutionSAN "g5 hxg5 Kxg5"]
+[FEN "8/6K1/1p4p1/p4k1p/P6P/6P1/1P6/8 b - - 7 49"]
 [SetUp "1"]
 
-49. Kg7 g5 50. hxg5 Kxg5 *
+49... g5 50. hxg5 Kxg5 *

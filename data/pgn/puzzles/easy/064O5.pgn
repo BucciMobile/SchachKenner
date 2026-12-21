@@ -10,9 +10,9 @@
 [Rating "1052"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/tntLoSok/black#60"]
-[Solution "f7f5 h6h7"]
-[SolutionSAN "f5 Qh7#"]
-[FEN "r3qrk1/2p1np2/1p1p3Q/pP1P2Np/P1P1P3/2Nn4/8/6K1 b - - 1 30"]
+[Solution "h6h7"]
+[SolutionSAN "Qh7#"]
+[FEN "r3qrk1/2p1n3/1p1p3Q/pP1P1pNp/P1P1P3/2Nn4/8/6K1 w - - 0 31"]
 [SetUp "1"]
 
-30... f5 31. Qh7# *
+31. Qh7# *

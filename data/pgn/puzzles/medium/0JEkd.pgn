@@ -10,9 +10,9 @@
 [Rating "1353"]
 [Themes "advantage kingsideAttack long middlegame"]
 [GameUrl "https://lichess.org/game/JvDWMODN/black#36"]
-[Solution "f5h3 f4f8 d8f8 f1f8 a8f8 g2h3"]
-[SolutionSAN "Bxh3 Qxf8+ Qxf8 Rxf8+ Rxf8 gxh3"]
-[FEN "r2q1rk1/6pp/p3p3/1p1pPb2/3PpQ1b/1NP4P/PP4P1/R1B2RK1 b - - 6 18"]
+[Solution "f4f8 d8f8 f1f8 a8f8 g2h3"]
+[SolutionSAN "Qxf8+ Qxf8 Rxf8+ Rxf8 gxh3"]
+[FEN "r2q1rk1/6pp/p3p3/1p1pP3/3PpQ1b/1NP4b/PP4P1/R1B2RK1 w - - 0 19"]
 [SetUp "1"]
 
-18... Bxh3 19. Qxf8+ Qxf8 20. Rxf8+ Rxf8 21. gxh3 *
+19. Qxf8+ Qxf8 20. Rxf8+ Rxf8 21. gxh3 *

@@ -10,9 +10,9 @@
 [Rating "2348"]
 [Themes "crushing long master middlegame"]
 [GameUrl "https://lichess.org/game/NCwMZqcu/black#90"]
-[Solution "g5g4 e6g6 g4h4 g6g5 h4h3 g5g2"]
-[SolutionSAN "Kg4 Qg6+ Kh4 Qg5+ Kh3 Qg2+"]
-[FEN "7r/1b4b1/2p1Q3/p2q1nk1/4RP2/1P6/P7/2R3K1 b - - 0 45"]
+[Solution "e6g6 g4h4 g6g5 h4h3 g5g2"]
+[SolutionSAN "Qg6+ Kh4 Qg5+ Kh3 Qg2+"]
+[FEN "7r/1b4b1/2p1Q3/p2q1n2/4RPk1/1P6/P7/2R3K1 w - - 1 46"]
 [SetUp "1"]
 
-45... Kg4 46. Qg6+ Kh4 47. Qg5+ Kh3 48. Qg2+ *
+46. Qg6+ Kh4 47. Qg5+ Kh3 48. Qg2+ *

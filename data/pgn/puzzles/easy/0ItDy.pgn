@@ -10,9 +10,9 @@
 [Rating "1156"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/AT4IbFtr#63"]
-[Solution "e3e4 f1g1"]
-[SolutionSAN "Qxe4 Qg1#"]
-[FEN "6k1/5pp1/1p5p/p7/4p3/P3Q1PP/1P2RP1K/2r2q2 w - - 7 32"]
+[Solution "f1g1"]
+[SolutionSAN "Qg1#"]
+[FEN "6k1/5pp1/1p5p/p7/4Q3/P5PP/1P2RP1K/2r2q2 b - - 0 32"]
 [SetUp "1"]
 
-32. Qxe4 Qg1# *
+32... Qg1# *

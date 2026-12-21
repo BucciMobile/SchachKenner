@@ -10,9 +10,9 @@
 [Rating "1655"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/RwRswRMm#49"]
-[Solution "g7g1 f6h6 c1c2 c8f5"]
-[SolutionSAN "Rg1 Qh6+ Kc2 Bf5+"]
-[FEN "1nbk3r/5pRp/1Np2q2/p7/1b1p4/8/PP2N2P/R1KQ4 w - - 2 25"]
+[Solution "f6h6 c1c2 c8f5"]
+[SolutionSAN "Qh6+ Kc2 Bf5+"]
+[FEN "1nbk3r/5p1p/1Np2q2/p7/1b1p4/8/PP2N2P/R1KQ2R1 b - - 3 25"]
 [SetUp "1"]
 
-25. Rg1 Qh6+ 26. Kc2 Bf5+ *
+25... Qh6+ 26. Kc2 Bf5+ *

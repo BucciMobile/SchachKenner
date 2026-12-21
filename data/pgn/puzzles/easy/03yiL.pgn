@@ -10,9 +10,9 @@
 [Rating "1154"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/va1OGsbx#61"]
-[Solution "f5g4 h3f2 f1f2 f6f2"]
-[SolutionSAN "Qg4 Nxf2+ Rxf2 Rxf2"]
-[FEN "4k3/pb3p2/1p1p1r1q/4pQ2/2PpP3/1N1B2Pn/PP3P1P/R4R1K w - - 9 31"]
+[Solution "h3f2 f1f2 f6f2"]
+[SolutionSAN "Nxf2+ Rxf2 Rxf2"]
+[FEN "4k3/pb3p2/1p1p1r1q/4p3/2PpP1Q1/1N1B2Pn/PP3P1P/R4R1K b - - 10 31"]
 [SetUp "1"]
 
-31. Qg4 Nxf2+ 32. Rxf2 Rxf2 *
+31... Nxf2+ 32. Rxf2 Rxf2 *

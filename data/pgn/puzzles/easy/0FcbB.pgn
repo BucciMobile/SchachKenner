@@ -10,9 +10,9 @@
 [Rating "912"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/iFRjnIbd/black#76"]
-[Solution "f4g2 d1h5 e6h6 h5h6"]
-[SolutionSAN "Nxg2 Qxh5+ Rh6 Qxh6#"]
-[FEN "2r4k/8/p1PBr3/4Pp1p/P3pn2/6RP/5qRK/3Q4 b - - 1 38"]
+[Solution "d1h5 e6h6 h5h6"]
+[SolutionSAN "Qxh5+ Rh6 Qxh6#"]
+[FEN "2r4k/8/p1PBr3/4Pp1p/P3p3/6RP/5qnK/3Q4 w - - 0 39"]
 [SetUp "1"]
 
-38... Nxg2 39. Qxh5+ Rh6 40. Qxh6# *
+39. Qxh5+ Rh6 40. Qxh6# *

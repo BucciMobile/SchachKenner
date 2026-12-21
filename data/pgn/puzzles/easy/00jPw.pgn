@@ -10,9 +10,9 @@
 [Rating "1158"]
 [Themes "mate mateIn1 middlegame oneMove pin"]
 [GameUrl "https://lichess.org/game/rMGqxihy#35"]
-[Solution "f1f7 h5g3"]
-[SolutionSAN "Rxf7 Ng3#"]
-[FEN "r3r1k1/ppp2p2/1b5Q/3PP2n/2B3bq/2N5/PP4PP/R4R1K w - - 1 18"]
+[Solution "h5g3"]
+[SolutionSAN "Ng3#"]
+[FEN "r3r1k1/ppp2R2/1b5Q/3PP2n/2B3bq/2N5/PP4PP/R6K b - - 0 18"]
 [SetUp "1"]
 
-18. Rxf7 Ng3# *
+18... Ng3# *

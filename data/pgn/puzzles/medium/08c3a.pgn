@@ -10,9 +10,9 @@
 [Rating "1575"]
 [Themes "crushing endgame master pawnEndgame short"]
 [GameUrl "https://lichess.org/game/TXC8Jgqh/black#78"]
-[Solution "a6a5 g4f4 g7g6 h5g6"]
-[SolutionSAN "a5 Kf4 g6 hxg6"]
-[FEN "8/6p1/p4k1p/3p3P/2pP2K1/2P3P1/P7/8 b - - 3 39"]
+[Solution "g4f4 g7g6 h5g6"]
+[SolutionSAN "Kf4 g6 hxg6"]
+[FEN "8/6p1/5k1p/p2p3P/2pP2K1/2P3P1/P7/8 w - - 0 40"]
 [SetUp "1"]
 
-39... a5 40. Kf4 g6 41. hxg6 *
+40. Kf4 g6 41. hxg6 *

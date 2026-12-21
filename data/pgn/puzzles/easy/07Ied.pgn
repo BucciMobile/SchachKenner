@@ -10,9 +10,9 @@
 [Rating "1152"]
 [Themes "mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/hW93iquN/black#46"]
-[Solution "f3f8 g5d8"]
-[SolutionSAN "Rf8 Qxd8#"]
-[FEN "2krR3/pp1n3p/2p3p1/3p2Q1/3q2P1/2NP1r2/PP5P/2K1R3 b - - 1 23"]
+[Solution "g5d8"]
+[SolutionSAN "Qxd8#"]
+[FEN "2krRr2/pp1n3p/2p3p1/3p2Q1/3q2P1/2NP4/PP5P/2K1R3 w - - 2 24"]
 [SetUp "1"]
 
-23... Rf8 24. Qxd8# *
+24. Qxd8# *

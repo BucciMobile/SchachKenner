@@ -10,9 +10,9 @@
 [Rating "797"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/F7x553gn#77"]
-[Solution "g4e2 f6h4"]
-[SolutionSAN "Qe2 Qxh4#"]
-[FEN "4b3/6pk/1p2pq1p/4N3/p2PpPQP/P3P3/1P4RK/2r5 w - - 0 39"]
+[Solution "f6h4"]
+[SolutionSAN "Qxh4#"]
+[FEN "4b3/6pk/1p2pq1p/4N3/p2PpP1P/P3P3/1P2Q1RK/2r5 b - - 1 39"]
 [SetUp "1"]
 
-39. Qe2 Qxh4# *
+39... Qxh4# *

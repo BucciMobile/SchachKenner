@@ -10,9 +10,9 @@
 [Rating "1974"]
 [Themes "advantage endgame long"]
 [GameUrl "https://lichess.org/game/3tgXxOlJ/black#66"]
-[Solution "c3g3 f1f8 g7g8 h8g8 g3g8 f8g8"]
-[SolutionSAN "Rcg3 Qf8 Rg8 Rxg8 Rxg8 Qxg8"]
-[FEN "7R/kppq2r1/p3p3/3p4/P2P4/BPr5/1KP5/5Q2 b - - 1 33"]
+[Solution "f1f8 g7g8 h8g8 g3g8 f8g8"]
+[SolutionSAN "Qf8 Rg8 Rxg8 Rxg8 Qxg8"]
+[FEN "7R/kppq2r1/p3p3/3p4/P2P4/BP4r1/1KP5/5Q2 w - - 2 34"]
 [SetUp "1"]
 
-33... Rcg3 34. Qf8 Rg8 35. Rxg8 Rxg8 36. Qxg8 *
+34. Qf8 Rg8 35. Rxg8 Rxg8 36. Qxg8 *

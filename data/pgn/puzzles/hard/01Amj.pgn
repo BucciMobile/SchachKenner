@@ -10,9 +10,9 @@
 [Rating "1920"]
 [Themes "bishopEndgame crushing defensiveMove endgame long"]
 [GameUrl "https://lichess.org/game/iXkrIxi8#107"]
-[Solution "a3c1 a4a3 c1a3 b3a3 e5d5 a3b4"]
-[SolutionSAN "Bc1 a3 Bxa3 Kxa3 Kd5 Kb4"]
-[FEN "8/8/8/2p1K3/p7/Bk6/8/8 w - - 1 54"]
+[Solution "a4a3 c1a3 b3a3 e5d5 a3b4"]
+[SolutionSAN "a3 Bxa3 Kxa3 Kd5 Kb4"]
+[FEN "8/8/8/2p1K3/p7/1k6/8/2B5 b - - 2 54"]
 [SetUp "1"]
 
-54. Bc1 a3 55. Bxa3 Kxa3 56. Kd5 Kb4 *
+54... a3 55. Bxa3 Kxa3 56. Kd5 Kb4 *

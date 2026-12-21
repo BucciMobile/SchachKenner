@@ -10,9 +10,9 @@
 [Rating "1182"]
 [Themes "crushing endgame fork queenRookEndgame short"]
 [GameUrl "https://lichess.org/game/0ZXTHd4K/black#86"]
-[Solution "c6c5 f5f6 g6f6 g5f6"]
-[SolutionSAN "c5 Rf6+ Qxf6+ gxf6"]
-[FEN "8/pp6/2pk2q1/3p1RP1/P2P1K2/2P5/1P6/8 b - - 0 43"]
+[Solution "f5f6 g6f6 g5f6"]
+[SolutionSAN "Rf6+ Qxf6+ gxf6"]
+[FEN "8/pp6/3k2q1/2pp1RP1/P2P1K2/2P5/1P6/8 w - - 0 44"]
 [SetUp "1"]
 
-43... c5 44. Rf6+ Qxf6+ 45. gxf6 *
+44. Rf6+ Qxf6+ 45. gxf6 *

@@ -10,9 +10,9 @@
 [Rating "1295"]
 [Themes "crushing endgame long master"]
 [GameUrl "https://lichess.org/game/BGp0Vbz5#55"]
-[Solution "d1d3 b8a8 a5a8 f8a8 a1a8 c6a8"]
-[SolutionSAN "Rd3 Ra8 Qxa8 Rxa8 Rxa8+ Qxa8"]
-[FEN "1r3rk1/6p1/2q1pp1p/Q7/1pP1P3/1P3P2/6PP/R2R2K1 w - - 2 28"]
+[Solution "b8a8 a5a8 f8a8 a1a8 c6a8"]
+[SolutionSAN "Ra8 Qxa8 Rxa8 Rxa8+ Qxa8"]
+[FEN "1r3rk1/6p1/2q1pp1p/Q7/1pP1P3/1P1R1P2/6PP/R5K1 b - - 3 28"]
 [SetUp "1"]
 
-28. Rd3 Ra8 29. Qxa8 Rxa8 30. Rxa8+ Qxa8 *
+28... Ra8 29. Qxa8 Rxa8 30. Rxa8+ Qxa8 *

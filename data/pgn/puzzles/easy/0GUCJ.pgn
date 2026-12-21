@@ -10,9 +10,9 @@
 [Rating "737"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/BmUQWvDh/black#76"]
-[Solution "f6d5 f4f7"]
-[SolutionSAN "Nd5 Qxf7#"]
-[FEN "5k2/5pp1/2pNpn1p/1pP5/5QP1/q6P/r4P2/5RK1 b - - 4 38"]
+[Solution "f4f7"]
+[SolutionSAN "Qxf7#"]
+[FEN "5k2/5pp1/2pNp2p/1pPn4/5QP1/q6P/r4P2/5RK1 w - - 5 39"]
 [SetUp "1"]
 
-38... Nd5 39. Qxf7# *
+39. Qxf7# *

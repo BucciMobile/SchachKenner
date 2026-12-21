@@ -10,9 +10,9 @@
 [Rating "1930"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/JlnKtTf3/black#24"]
-[Solution "c8d7 g5f6 g7f6 c4b5"]
-[SolutionSAN "Bd7 Bxf6 gxf6 Bb5"]
-[FEN "r1bk3r/pp2bppp/4pn2/4p1B1/2B5/2N5/PP3PPP/3R1RK1 b - - 3 12"]
+[Solution "g5f6 g7f6 c4b5"]
+[SolutionSAN "Bxf6 gxf6 Bb5"]
+[FEN "r2k3r/pp1bbppp/4pn2/4p1B1/2B5/2N5/PP3PPP/3R1RK1 w - - 4 13"]
 [SetUp "1"]
 
-12... Bd7 13. Bxf6 gxf6 14. Bb5 *
+13. Bxf6 gxf6 14. Bb5 *

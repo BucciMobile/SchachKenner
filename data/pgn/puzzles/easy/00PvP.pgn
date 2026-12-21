@@ -10,9 +10,9 @@
 [Rating "821"]
 [Themes "advancedPawn bishopEndgame crushing endgame long"]
 [GameUrl "https://lichess.org/game/M7zTwdgr/black#102"]
-[Solution "h6h5 g4h5 h3h4 h5h6 h4h5 h6h7"]
-[SolutionSAN "h5 gxh5 Kh4 h6 Kh5 h7"]
-[FEN "8/6B1/7p/1p4p1/1Pp3P1/5P1k/4K2b/8 b - - 18 51"]
+[Solution "g4h5 h3h4 h5h6 h4h5 h6h7"]
+[SolutionSAN "gxh5 Kh4 h6 Kh5 h7"]
+[FEN "8/6B1/8/1p4pp/1Pp3P1/5P1k/4K2b/8 w - - 0 52"]
 [SetUp "1"]
 
-51... h5 52. gxh5 Kh4 53. h6 Kh5 54. h7 *
+52. gxh5 Kh4 53. h6 Kh5 54. h7 *

@@ -10,9 +10,9 @@
 [Rating "1669"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/IK2bpCKJ/black#64"]
-[Solution "a6b5 b1a1 a4a2 a1a2"]
-[SolutionSAN "axb5 Ra1 Qa2+ Rxa2"]
-[FEN "r5k1/1p5p/p3p3/1PPpP1r1/q2B1p1n/3Q1P2/5KP1/1R4R1 b - - 2 32"]
+[Solution "b1a1 a4a2 a1a2"]
+[SolutionSAN "Ra1 Qa2+ Rxa2"]
+[FEN "r5k1/1p5p/4p3/1pPpP1r1/q2B1p1n/3Q1P2/5KP1/1R4R1 w - - 0 33"]
 [SetUp "1"]
 
-32... axb5 33. Ra1 Qa2+ 34. Rxa2 *
+33. Ra1 Qa2+ 34. Rxa2 *

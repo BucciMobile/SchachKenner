@@ -10,9 +10,9 @@
 [Rating "1811"]
 [Themes "crushing endgame exposedKing long"]
 [GameUrl "https://lichess.org/game/DTpTjK88/black#80"]
-[Solution "h8h7 e8g6 g1g6 h5g6 h7g6 d1f1"]
-[SolutionSAN "Kh7 Qg6+ Qxg6 hxg6+ Kxg6 Rxf1"]
-[FEN "4Q2k/8/p7/7P/8/5P2/PPP5/1K1R1qq1 b - - 5 40"]
+[Solution "e8g6 g1g6 h5g6 h7g6 d1f1"]
+[SolutionSAN "Qg6+ Qxg6 hxg6+ Kxg6 Rxf1"]
+[FEN "4Q3/7k/p7/7P/8/5P2/PPP5/1K1R1qq1 w - - 6 41"]
 [SetUp "1"]
 
-40... Kh7 41. Qg6+ Qxg6 42. hxg6+ Kxg6 43. Rxf1 *
+41. Qg6+ Qxg6 42. hxg6+ Kxg6 43. Rxf1 *

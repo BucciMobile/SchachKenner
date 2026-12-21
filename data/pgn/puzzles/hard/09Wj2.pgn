@@ -10,9 +10,9 @@
 [Rating "1950"]
 [Themes "crushing defensiveMove endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/ExNzPahz#89"]
-[Solution "g2g4 b3b2 e3d3 b2b3"]
-[SolutionSAN "g4 Kxb2 Kd3 Kb3"]
-[FEN "8/1p6/p5p1/P1p4p/7P/1k2KP2/1P4P1/8 w - - 5 45"]
+[Solution "b3b2 e3d3 b2b3"]
+[SolutionSAN "Kxb2 Kd3 Kb3"]
+[FEN "8/1p6/p5p1/P1p4p/6PP/1k2KP2/1P6/8 b - - 0 45"]
 [SetUp "1"]
 
-45. g4 Kxb2 46. Kd3 Kb3 *
+45... Kxb2 46. Kd3 Kb3 *

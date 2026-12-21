@@ -10,9 +10,9 @@
 [Rating "761"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/QtKiYs5k#7"]
-[Solution "e3e4 f6f2"]
-[SolutionSAN "e4 Qxf2#"]
-[FEN "rnb1k1nr/pppp1ppp/4pq2/2b5/P7/N3P3/1PPP1PPP/R1BQKBNR w KQkq - 3 4"]
+[Solution "f6f2"]
+[SolutionSAN "Qxf2#"]
+[FEN "rnb1k1nr/pppp1ppp/4pq2/2b5/P3P3/N7/1PPP1PPP/R1BQKBNR b KQkq - 0 4"]
 [SetUp "1"]
 
-4. e4 Qxf2# *
+4... Qxf2# *

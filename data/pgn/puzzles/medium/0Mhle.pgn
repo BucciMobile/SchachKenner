@@ -10,9 +10,9 @@
 [Rating "1331"]
 [Themes "endgame mate mateIn2 pin short"]
 [GameUrl "https://lichess.org/game/42zRCnSJ/black#46"]
-[Solution "f8f7 c7c8 f6d8 c8d8"]
-[SolutionSAN "Rxf7 Rc8+ Bd8 Rxd8#"]
-[FEN "5rk1/2R2Rpp/5b2/p7/1rB5/5P1P/P4PK1/8 b - - 0 23"]
+[Solution "c7c8 f6d8 c8d8"]
+[SolutionSAN "Rc8+ Bd8 Rxd8#"]
+[FEN "6k1/2R2rpp/5b2/p7/1rB5/5P1P/P4PK1/8 w - - 0 24"]
 [SetUp "1"]
 
-23... Rxf7 24. Rc8+ Bd8 25. Rxd8# *
+24. Rc8+ Bd8 25. Rxd8# *

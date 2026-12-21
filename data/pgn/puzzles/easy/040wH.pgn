@@ -10,9 +10,9 @@
 [Rating "1124"]
 [Themes "crushing endgame pawnEndgame veryLong"]
 [GameUrl "https://lichess.org/game/d9bfDeBN#97"]
-[Solution "f6f7 d6e5 f7e8 e5d4 e8d7 d4c3 d7c6 c3b3"]
-[SolutionSAN "Kf7 Ke5 Ke8 Kd4 Kd7 Kc3 Kc6 Kxb3"]
-[FEN "8/8/1p1k1K2/p1p5/P1P5/1P6/8/8 w - - 12 49"]
+[Solution "d6e5 f7e8 e5d4 e8d7 d4c3 d7c6 c3b3"]
+[SolutionSAN "Ke5 Ke8 Kd4 Kd7 Kc3 Kc6 Kxb3"]
+[FEN "8/5K2/1p1k4/p1p5/P1P5/1P6/8/8 b - - 13 49"]
 [SetUp "1"]
 
-49. Kf7 Ke5 50. Ke8 Kd4 51. Kd7 Kc3 52. Kc6 Kxb3 *
+49... Ke5 50. Ke8 Kd4 51. Kd7 Kc3 52. Kc6 Kxb3 *

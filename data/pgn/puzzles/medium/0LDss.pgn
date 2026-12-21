@@ -10,9 +10,9 @@
 [Rating "1625"]
 [Themes "advancedPawn crushing endgame hangingPiece promotion rookEndgame short"]
 [GameUrl "https://lichess.org/game/C3sEsxKf#107"]
-[Solution "f6f7 e1a1 f7f8q d2d1q"]
-[SolutionSAN "f7 Rxa1 f8=Q d1=Q+"]
-[FEN "8/8/2k2P2/6PK/8/8/3p4/R3r3 w - - 2 54"]
+[Solution "e1a1 f7f8q d2d1q"]
+[SolutionSAN "Rxa1 f8=Q d1=Q+"]
+[FEN "8/5P2/2k5/6PK/8/8/3p4/R3r3 b - - 0 54"]
 [SetUp "1"]
 
-54. f7 Rxa1 55. f8=Q d1=Q+ *
+54... Rxa1 55. f8=Q d1=Q+ *

@@ -10,9 +10,9 @@
 [Rating "1592"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/wlRq8n5N/black#74"]
-[Solution "f5f4 g7h6"]
-[SolutionSAN "Kf4 Bh6#"]
-[FEN "8/p5B1/8/1R3k2/4b3/P1P4P/2r2bPK/8 b - - 6 37"]
+[Solution "g7h6"]
+[SolutionSAN "Bh6#"]
+[FEN "8/p5B1/8/1R6/4bk2/P1P4P/2r2bPK/8 w - - 7 38"]
 [SetUp "1"]
 
-37... Kf4 38. Bh6# *
+38. Bh6# *

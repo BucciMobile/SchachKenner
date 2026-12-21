@@ -10,9 +10,9 @@
 [Rating "1157"]
 [Themes "crushing endgame exposedKing fork long"]
 [GameUrl "https://lichess.org/game/uhwe05Yg#79"]
-[Solution "b2d4 f3e2 d2c3 e2c2 c3b4 c2b1"]
-[SolutionSAN "Qd4 Qe2+ Kc3 Qc2+ Kb4 Qxb1+"]
-[FEN "k1n5/1p3rp1/p5p1/P2P2Pp/2P5/3pBq1P/1Q1K1P2/1R6 w - - 0 40"]
+[Solution "f3e2 d2c3 e2c2 c3b4 c2b1"]
+[SolutionSAN "Qe2+ Kc3 Qc2+ Kb4 Qxb1+"]
+[FEN "k1n5/1p3rp1/p5p1/P2P2Pp/2PQ4/3pBq1P/3K1P2/1R6 b - - 1 40"]
 [SetUp "1"]
 
-40. Qd4 Qe2+ 41. Kc3 Qc2+ 42. Kb4 Qxb1+ *
+40... Qe2+ 41. Kc3 Qc2+ 42. Kb4 Qxb1+ *

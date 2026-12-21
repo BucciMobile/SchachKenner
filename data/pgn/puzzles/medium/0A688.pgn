@@ -10,9 +10,9 @@
 [Rating "1236"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/3W2HMpVd#61"]
-[Solution "b6b3 f2f1"]
-[SolutionSAN "Rb3 Qf1#"]
-[FEN "8/5rkp/pR2Qp2/6p1/8/6P1/P4qPP/4N2K w - - 2 31"]
+[Solution "f2f1"]
+[SolutionSAN "Qf1#"]
+[FEN "8/5rkp/p3Qp2/6p1/8/1R4P1/P4qPP/4N2K b - - 3 31"]
 [SetUp "1"]
 
-31. Rb3 Qf1# *
+31... Qf1# *

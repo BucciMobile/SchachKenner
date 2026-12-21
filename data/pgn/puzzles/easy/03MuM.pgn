@@ -10,9 +10,9 @@
 [Rating "877"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/obE4zTFL#31"]
-[Solution "f3d4 c6d4 b2d4 d8d4"]
-[SolutionSAN "Nxd4 Nxd4 Bxd4 Qxd4"]
-[FEN "r2q1rk1/1pp2ppb/2n1pn1p/p7/2Pp4/PP1P1NPP/1B1QPPB1/R4RK1 w - - 1 16"]
+[Solution "c6d4 b2d4 d8d4"]
+[SolutionSAN "Nxd4 Bxd4 Qxd4"]
+[FEN "r2q1rk1/1pp2ppb/2n1pn1p/p7/2PN4/PP1P2PP/1B1QPPB1/R4RK1 b - - 0 16"]
 [SetUp "1"]
 
-16. Nxd4 Nxd4 17. Bxd4 Qxd4 *
+16... Nxd4 17. Bxd4 Qxd4 *

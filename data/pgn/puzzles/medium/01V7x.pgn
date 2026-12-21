@@ -10,9 +10,9 @@
 [Rating "1365"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/ipZrU9eZ/black#98"]
-[Solution "c5f5 b7b8"]
-[SolutionSAN "Rcxf5 Rb8#"]
-[FEN "4kr2/1R6/p1pKP3/P1r2P2/8/8/8/8 b - - 1 49"]
+[Solution "b7b8"]
+[SolutionSAN "Rb8#"]
+[FEN "4kr2/1R6/p1pKP3/P4r2/8/8/8/8 w - - 0 50"]
 [SetUp "1"]
 
-49... Rcxf5 50. Rb8# *
+50. Rb8# *

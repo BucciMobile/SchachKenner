@@ -10,9 +10,9 @@
 [Rating "678"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/f8SACEH7/black#106"]
-[Solution "c7b5 b4c6 e7f8 c6b8"]
-[SolutionSAN "Nb5 Nc6+ Kf8 Nxb8"]
-[FEN "1r6/2n1kpp1/3pp3/6P1/pN1P3P/1nP1BB2/1PK5/8 b - - 8 53"]
+[Solution "b4c6 e7f8 c6b8"]
+[SolutionSAN "Nc6+ Kf8 Nxb8"]
+[FEN "1r6/4kpp1/3pp3/1n4P1/pN1P3P/1nP1BB2/1PK5/8 w - - 9 54"]
 [SetUp "1"]
 
-53... Nb5 54. Nc6+ Kf8 55. Nxb8 *
+54. Nc6+ Kf8 55. Nxb8 *

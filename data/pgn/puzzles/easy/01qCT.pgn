@@ -10,9 +10,9 @@
 [Rating "981"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/242vzbxu#67"]
-[Solution "e1d1 h2h1"]
-[SolutionSAN "Kd1 Rh1#"]
-[FEN "8/p2R2pp/1p2Bp2/4pP2/6P1/4k2P/P1P4r/4K3 w - - 2 34"]
+[Solution "h2h1"]
+[SolutionSAN "Rh1#"]
+[FEN "8/p2R2pp/1p2Bp2/4pP2/6P1/4k2P/P1P4r/3K4 b - - 3 34"]
 [SetUp "1"]
 
-34. Kd1 Rh1# *
+34... Rh1# *

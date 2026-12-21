@@ -10,9 +10,9 @@
 [Rating "754"]
 [Themes "endgame kingsideAttack master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/ndJEwbTV/black#56"]
-[Solution "f8d8 h6g7"]
-[SolutionSAN "Qxd8 Qxg7#"]
-[FEN "3R1q1k/pp2rpnp/5BpQ/4pb2/6P1/1P3P2/P1P4P/1K6 b - - 1 28"]
+[Solution "h6g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "3q3k/pp2rpnp/5BpQ/4pb2/6P1/1P3P2/P1P4P/1K6 w - - 0 29"]
 [SetUp "1"]
 
-28... Qxd8 29. Qxg7# *
+29. Qxg7# *

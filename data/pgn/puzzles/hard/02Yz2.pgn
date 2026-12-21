@@ -10,9 +10,9 @@
 [Rating "2344"]
 [Themes "advantage defensiveMove endgame long sacrifice"]
 [GameUrl "https://lichess.org/game/7xrJTkN1#53"]
-[Solution "c7d6 h4h3 d6e5 g7h7 e5f5 f3f5"]
-[SolutionSAN "Qxd6 h3 Qxe5+ Kh7 Qf5+ Qxf5"]
-[FEN "8/p1Q2pk1/3p4/3Pr1p1/7p/4BqP1/P4P1P/5RK1 w - - 0 27"]
+[Solution "h4h3 d6e5 g7h7 e5f5 f3f5"]
+[SolutionSAN "h3 Qxe5+ Kh7 Qf5+ Qxf5"]
+[FEN "8/p4pk1/3Q4/3Pr1p1/7p/4BqP1/P4P1P/5RK1 b - - 0 27"]
 [SetUp "1"]
 
-27. Qxd6 h3 28. Qxe5+ Kh7 29. Qf5+ Qxf5 *
+27... h3 28. Qxe5+ Kh7 29. Qf5+ Qxf5 *

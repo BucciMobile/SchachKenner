@@ -10,9 +10,9 @@
 [Rating "1014"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/vuM0wCQX/black#64"]
-[Solution "g5g4 f7d6 b7c6 d6e4"]
-[SolutionSAN "g4 Nd6+ Kc6 Nxe4"]
-[FEN "8/1k3N2/p6p/6p1/4b3/8/PPP5/2K5 b - - 2 32"]
+[Solution "f7d6 b7c6 d6e4"]
+[SolutionSAN "Nd6+ Kc6 Nxe4"]
+[FEN "8/1k3N2/p6p/8/4b1p1/8/PPP5/2K5 w - - 0 33"]
 [SetUp "1"]
 
-32... g4 33. Nd6+ Kc6 34. Nxe4 *
+33. Nd6+ Kc6 34. Nxe4 *

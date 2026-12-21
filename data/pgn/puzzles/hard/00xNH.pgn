@@ -10,9 +10,9 @@
 [Rating "1895"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/69SEvfvy/black#28"]
-[Solution "e8e3 g5e3 f2e3 d3e3"]
-[SolutionSAN "Re3 Bxe3 Bxe3+ Qxe3"]
-[FEN "r2qr1k1/p4ppp/2p2n2/3p2B1/6b1/2NQ1N1P/PPP2bP1/2KR3R b - - 0 14"]
+[Solution "g5e3 f2e3 d3e3"]
+[SolutionSAN "Bxe3 Bxe3+ Qxe3"]
+[FEN "r2q2k1/p4ppp/2p2n2/3p2B1/6b1/2NQrN1P/PPP2bP1/2KR3R w - - 1 15"]
 [SetUp "1"]
 
-14... Re3 15. Bxe3 Bxe3+ 16. Qxe3 *
+15. Bxe3 Bxe3+ 16. Qxe3 *

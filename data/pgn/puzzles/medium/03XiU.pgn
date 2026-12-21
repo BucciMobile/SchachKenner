@@ -10,9 +10,9 @@
 [Rating "1515"]
 [Themes "advantage long middlegame pin"]
 [GameUrl "https://lichess.org/game/eGmbo6pT/black#40"]
-[Solution "c8b8 f1b5 c7c6 f3c6 d8d7 c6d7"]
-[SolutionSAN "Kb8 Qb5 c6 Bxc6 Rd7 Bxd7"]
-[FEN "2kr3r/ppp2ppp/3b4/8/3P1qP1/2P2B2/PPK3P1/RN3Q2 b - - 4 20"]
+[Solution "f1b5 c7c6 f3c6 d8d7 c6d7"]
+[SolutionSAN "Qb5 c6 Bxc6 Rd7 Bxd7"]
+[FEN "1k1r3r/ppp2ppp/3b4/8/3P1qP1/2P2B2/PPK3P1/RN3Q2 w - - 5 21"]
 [SetUp "1"]
 
-20... Kb8 21. Qb5 c6 22. Bxc6 Rd7 23. Bxd7 *
+21. Qb5 c6 22. Bxc6 Rd7 23. Bxd7 *

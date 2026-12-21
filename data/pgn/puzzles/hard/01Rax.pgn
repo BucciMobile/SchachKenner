@@ -10,9 +10,9 @@
 [Rating "1868"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/szQCm5Dn/black#84"]
-[Solution "g8g7 f6e8 g7f8 e8d6"]
-[SolutionSAN "Kg7 Ne8+ Kf8 Nxd6"]
-[FEN "6k1/1p6/p2p1N2/P1pPp3/2P1Pbp1/1P6/6K1/8 b - - 0 42"]
+[Solution "f6e8 g7f8 e8d6"]
+[SolutionSAN "Ne8+ Kf8 Nxd6"]
+[FEN "8/1p4k1/p2p1N2/P1pPp3/2P1Pbp1/1P6/6K1/8 w - - 1 43"]
 [SetUp "1"]
 
-42... Kg7 43. Ne8+ Kf8 44. Nxd6 *
+43. Ne8+ Kf8 44. Nxd6 *

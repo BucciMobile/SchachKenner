@@ -10,9 +10,9 @@
 [Rating "1923"]
 [Themes "advantage middlegame quietMove short"]
 [GameUrl "https://lichess.org/game/4U0J7D6v/black#48"]
-[Solution "f5f4 g3g4 e3d4 c2c3"]
-[SolutionSAN "f4 g4 Qxd4 c3"]
-[FEN "r4rk1/5p1p/p3bnpQ/1p1p1pN1/3P4/P2Bq1PR/1PP5/R4K2 b - - 2 24"]
+[Solution "g3g4 e3d4 c2c3"]
+[SolutionSAN "g4 Qxd4 c3"]
+[FEN "r4rk1/5p1p/p3bnpQ/1p1p2N1/3P1p2/P2Bq1PR/1PP5/R4K2 w - - 0 25"]
 [SetUp "1"]
 
-24... f4 25. g4 Qxd4 26. c3 *
+25. g4 Qxd4 26. c3 *

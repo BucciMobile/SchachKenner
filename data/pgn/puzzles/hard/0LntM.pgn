@@ -10,9 +10,9 @@
 [Rating "2106"]
 [Themes "advantage fork long middlegame"]
 [GameUrl "https://lichess.org/game/hz8wAEZG/black#46"]
-[Solution "h5f4 f2c5 c8b8 c5c7 b8a7 c7b6"]
-[SolutionSAN "Nxf4 Qxc5+ Kb8 Qc7+ Ka7 Qb6+"]
-[FEN "2kr1b1r/1p3pp1/p2P2q1/2pN3n/P1B2B1p/3P3P/1PP2QP1/R5K1 b - - 0 23"]
+[Solution "f2c5 c8b8 c5c7 b8a7 c7b6"]
+[SolutionSAN "Qxc5+ Kb8 Qc7+ Ka7 Qb6+"]
+[FEN "2kr1b1r/1p3pp1/p2P2q1/2pN4/P1B2n1p/3P3P/1PP2QP1/R5K1 w - - 0 24"]
 [SetUp "1"]
 
-23... Nxf4 24. Qxc5+ Kb8 25. Qc7+ Ka7 26. Qb6+ *
+24. Qxc5+ Kb8 25. Qc7+ Ka7 26. Qb6+ *

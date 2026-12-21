@@ -10,9 +10,9 @@
 [Rating "1753"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/SboKMJ2M#47"]
-[Solution "d3h7 g8h7 d2d4 a1f1 g1f1 c5d4"]
-[SolutionSAN "Bh7+ Kxh7 Qxd4 Rxf1+ Kxf1 cxd4"]
-[FEN "6k1/p4pp1/4b2p/2pp3N/3q4/3B4/2PQ1PPP/r4RK1 w - - 0 24"]
+[Solution "g8h7 d2d4 a1f1 g1f1 c5d4"]
+[SolutionSAN "Kxh7 Qxd4 Rxf1+ Kxf1 cxd4"]
+[FEN "6k1/p4ppB/4b2p/2pp3N/3q4/8/2PQ1PPP/r4RK1 b - - 1 24"]
 [SetUp "1"]
 
-24. Bh7+ Kxh7 25. Qxd4 Rxf1+ 26. Kxf1 cxd4 *
+24... Kxh7 25. Qxd4 Rxf1+ 26. Kxf1 cxd4 *

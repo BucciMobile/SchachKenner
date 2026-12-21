@@ -10,9 +10,9 @@
 [Rating "2331"]
 [Themes "crushing enPassant middlegame short"]
 [GameUrl "https://lichess.org/game/042ocjRD/black#32"]
-[Solution "d4e3 d1g4 f7f5 e5f6"]
-[SolutionSAN "dxe3 Qg4 f5 exf6"]
-[FEN "r2q1rk1/pb1ppp2/7p/4P1NP/2Pp4/3BP3/P2N2P1/3QK2R b K - 0 16"]
+[Solution "d1g4 f7f5 e5f6"]
+[SolutionSAN "Qg4 f5 exf6"]
+[FEN "r2q1rk1/pb1ppp2/7p/4P1NP/2P5/3Bp3/P2N2P1/3QK2R w K - 0 17"]
 [SetUp "1"]
 
-16... dxe3 17. Qg4 f5 18. exf6 *
+17. Qg4 f5 18. exf6 *

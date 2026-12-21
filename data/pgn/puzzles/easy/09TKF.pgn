@@ -10,9 +10,9 @@
 [Rating "1127"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/PJqGn4hn#71"]
-[Solution "f4f5 d4e5"]
-[SolutionSAN "f5 Be5#"]
-[FEN "8/4r3/p2kBpr1/1ppP4/3b1P2/1P5P/P6K/3R3R w - - 9 36"]
+[Solution "d4e5"]
+[SolutionSAN "Be5#"]
+[FEN "8/4r3/p2kBpr1/1ppP1P2/3b4/1P5P/P6K/3R3R b - - 0 36"]
 [SetUp "1"]
 
-36. f5 Be5# *
+36... Be5# *

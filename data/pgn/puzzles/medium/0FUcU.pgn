@@ -10,9 +10,9 @@
 [Rating "1662"]
 [Themes "crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/gVsvFGRo#75"]
-[Solution "b4b5 g4g3 e7e8 h8h7 f2g3 f4g3"]
-[SolutionSAN "b5 g3 Re8+ Kxh7 fxg3 fxg3"]
-[FEN "7k/4R2P/8/3rp3/PP3pp1/8/5P2/2K5 w - - 0 38"]
+[Solution "g4g3 e7e8 h8h7 f2g3 f4g3"]
+[SolutionSAN "g3 Re8+ Kxh7 fxg3 fxg3"]
+[FEN "7k/4R2P/8/1P1rp3/P4pp1/8/5P2/2K5 b - - 0 38"]
 [SetUp "1"]
 
-38. b5 g3 39. Re8+ Kxh7 40. fxg3 fxg3 *
+38... g3 39. Re8+ Kxh7 40. fxg3 fxg3 *

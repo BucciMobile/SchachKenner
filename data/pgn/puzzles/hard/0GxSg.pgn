@@ -10,9 +10,9 @@
 [Rating "2199"]
 [Themes "advantage defensiveMove middlegame short"]
 [GameUrl "https://lichess.org/game/29JTRZYg/black#26"]
-[Solution "e4g3 e1d1 e6e2 b2e2"]
-[SolutionSAN "Ng3+ Kd1 Qe2+ Qxe2+"]
-[FEN "r1b1k2r/pppp1p1p/2n1q1p1/8/2P1nP2/1P1P1N2/PQ4BP/RN2K2R b KQkq - 0 13"]
+[Solution "e1d1 e6e2 b2e2"]
+[SolutionSAN "Kd1 Qe2+ Qxe2+"]
+[FEN "r1b1k2r/pppp1p1p/2n1q1p1/8/2P2P2/1P1P1Nn1/PQ4BP/RN2K2R w KQkq - 1 14"]
 [SetUp "1"]
 
-13... Ng3+ 14. Kd1 Qe2+ 15. Qxe2+ *
+14. Kd1 Qe2+ 15. Qxe2+ *

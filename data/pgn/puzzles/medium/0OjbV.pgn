@@ -10,9 +10,9 @@
 [Rating "1353"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/KF8sQ22G#41"]
-[Solution "c1g5 d6g6 d1d2 h7h6"]
-[SolutionSAN "Bxg5 Qg6 Qd2 h6"]
-[FEN "2k4r/pp1r2pp/3q4/2pp2p1/8/P2P1P2/BPP4P/R1BQ2K1 w - - 0 21"]
+[Solution "d6g6 d1d2 h7h6"]
+[SolutionSAN "Qg6 Qd2 h6"]
+[FEN "2k4r/pp1r2pp/3q4/2pp2B1/8/P2P1P2/BPP4P/R2Q2K1 b - - 0 21"]
 [SetUp "1"]
 
-21. Bxg5 Qg6 22. Qd2 h6 *
+21... Qg6 22. Qd2 h6 *

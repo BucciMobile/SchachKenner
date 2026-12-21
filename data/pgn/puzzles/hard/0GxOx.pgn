@@ -10,9 +10,9 @@
 [Rating "1827"]
 [Themes "advantage endgame intermezzo short"]
 [GameUrl "https://lichess.org/game/VHHKTHFr/black#72"]
-[Solution "e5b2 f2g2 h3d3 b1b2"]
-[SolutionSAN "Bxb2 Kg2 Rd3 Rxb2"]
-[FEN "8/6k1/p7/2pPb3/2P5/1P5r/PB3K2/1R6 b - - 0 36"]
+[Solution "f2g2 h3d3 b1b2"]
+[SolutionSAN "Kg2 Rd3 Rxb2"]
+[FEN "8/6k1/p7/2pP4/2P5/1P5r/Pb3K2/1R6 w - - 0 37"]
 [SetUp "1"]
 
-36... Bxb2 37. Kg2 Rd3 38. Rxb2 *
+37. Kg2 Rd3 38. Rxb2 *

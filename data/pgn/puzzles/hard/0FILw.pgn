@@ -10,9 +10,9 @@
 [Rating "1712"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/miYMLypQ#41"]
-[Solution "f1g2 a7a5 b4a4 b6b5"]
-[SolutionSAN "Bg2 a5+ Ka4 b5#"]
-[FEN "r5k1/p2p1ppp/1p6/2rbP3/1K3P2/P5P1/1P5P/R4BR1 w - - 5 21"]
+[Solution "a7a5 b4a4 b6b5"]
+[SolutionSAN "a5+ Ka4 b5#"]
+[FEN "r5k1/p2p1ppp/1p6/2rbP3/1K3P2/P5P1/1P4BP/R5R1 b - - 6 21"]
 [SetUp "1"]
 
-21. Bg2 a5+ 22. Ka4 b5# *
+21... a5+ 22. Ka4 b5# *

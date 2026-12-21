@@ -10,9 +10,9 @@
 [Rating "1055"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/b2HrdO6U/black#80"]
-[Solution "c8e6 f1h1 e6h3 h1h3"]
-[SolutionSAN "Bxe6 Rh1+ Bh3 Rxh3#"]
-[FEN "1rb3rk/5R2/p3P3/1p1n2p1/8/Pp3N2/1P3KP1/5R2 b - - 3 40"]
+[Solution "f1h1 e6h3 h1h3"]
+[SolutionSAN "Rh1+ Bh3 Rxh3#"]
+[FEN "1r4rk/5R2/p3b3/1p1n2p1/8/Pp3N2/1P3KP1/5R2 w - - 0 41"]
 [SetUp "1"]
 
-40... Bxe6 41. Rh1+ Bh3 42. Rxh3# *
+41. Rh1+ Bh3 42. Rxh3# *

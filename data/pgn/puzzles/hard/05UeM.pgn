@@ -10,9 +10,9 @@
 [Rating "2591"]
 [Themes "advancedPawn crushing endgame long"]
 [GameUrl "https://lichess.org/game/SWisgAp5#103"]
-[Solution "d8d1 a2c2 d1a1 a3a2 e4c3 c2c3"]
-[SolutionSAN "Rd1 Rc2 Ra1 a2 Nc3 Rxc3"]
-[FEN "3R4/1p6/8/2P5/4Np2/p3kP2/r7/6K1 w - - 4 52"]
+[Solution "a2c2 d1a1 a3a2 e4c3 c2c3"]
+[SolutionSAN "Rc2 Ra1 a2 Nc3 Rxc3"]
+[FEN "8/1p6/8/2P5/4Np2/p3kP2/r7/3R2K1 b - - 5 52"]
 [SetUp "1"]
 
-52. Rd1 Rc2 53. Ra1 a2 54. Nc3 Rxc3 *
+52... Rc2 53. Ra1 a2 54. Nc3 Rxc3 *

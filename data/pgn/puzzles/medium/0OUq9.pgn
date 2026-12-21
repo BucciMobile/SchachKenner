@@ -10,9 +10,9 @@
 [Rating "1378"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/ZJ3nEvp7/black#60"]
-[Solution "f5f4 b8b1 h7g8 a6a8 f7f8 b1b3"]
-[SolutionSAN "f4 Qb1+ Kg8 Ra8+ Rf8 Qb3+"]
-[FEN "1Q6/5rpk/R6p/5p2/P7/7P/5qPK/8 b - - 0 30"]
+[Solution "b8b1 h7g8 a6a8 f7f8 b1b3"]
+[SolutionSAN "Qb1+ Kg8 Ra8+ Rf8 Qb3+"]
+[FEN "1Q6/5rpk/R6p/8/P4p2/7P/5qPK/8 w - - 0 31"]
 [SetUp "1"]
 
-30... f4 31. Qb1+ Kg8 32. Ra8+ Rf8 33. Qb3+ *
+31. Qb1+ Kg8 32. Ra8+ Rf8 33. Qb3+ *

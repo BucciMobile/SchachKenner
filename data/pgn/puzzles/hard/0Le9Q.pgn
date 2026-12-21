@@ -10,9 +10,9 @@
 [Rating "1920"]
 [Themes "crushing defensiveMove endgame master short"]
 [GameUrl "https://lichess.org/game/Ue6jeP3k/black#92"]
-[Solution "e6g4 h3g4 a1c1 f2f3"]
-[SolutionSAN "Qxg4+ hxg4 Rc1 Rf3"]
-[FEN "6k1/6p1/4q3/3pP3/2pP2Q1/2P4P/5RK1/r7 b - - 12 46"]
+[Solution "h3g4 a1c1 f2f3"]
+[SolutionSAN "hxg4 Rc1 Rf3"]
+[FEN "6k1/6p1/8/3pP3/2pP2q1/2P4P/5RK1/r7 w - - 0 47"]
 [SetUp "1"]
 
-46... Qxg4+ 47. hxg4 Rc1 48. Rf3 *
+47. hxg4 Rc1 48. Rf3 *
