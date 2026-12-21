@@ -10,9 +10,9 @@
 [Rating "1546"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/HAY50geA#43"]
-[Solution "d2e2 b4c3 e2e5 c3e5"]
-[SolutionSAN "Qe2 Bxc3 Qxe5 Bxe5"]
-[FEN "2kr3r/pp6/2p3R1/3pq2p/1b6/2N3PP/PPPQ1P2/R5K1 w - - 1 22"]
+[Solution "b4c3 e2e5 c3e5"]
+[SolutionSAN "Bxc3 Qxe5 Bxe5"]
+[FEN "2kr3r/pp6/2p3R1/3pq2p/1b6/2N3PP/PPP1QP2/R5K1 b - - 2 22"]
 [SetUp "1"]
 
-22. Qe2 Bxc3 23. Qxe5 Bxe5 *
+22... Bxc3 23. Qxe5 Bxe5 *

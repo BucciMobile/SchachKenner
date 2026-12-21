@@ -10,9 +10,9 @@
 [Rating "841"]
 [Themes "endgame hangingPiece mate mateIn1 oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/QIcvo924/black#48"]
-[Solution "e6d5 e1e8"]
-[SolutionSAN "Bxd5 Rxe8#"]
-[FEN "4r1k1/5p1p/r3bBp1/pp1N4/8/8/PP3PPP/3RR1K1 b - - 0 24"]
+[Solution "e1e8"]
+[SolutionSAN "Rxe8#"]
+[FEN "4r1k1/5p1p/r4Bp1/pp1b4/8/8/PP3PPP/3RR1K1 w - - 0 25"]
 [SetUp "1"]
 
-24... Bxd5 25. Rxe8# *
+25. Rxe8# *

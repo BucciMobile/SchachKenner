@@ -10,9 +10,9 @@
 [Rating "959"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/Un7pBSxh#113"]
-[Solution "d6e5 f4d3 e5e4 d3e1"]
-[SolutionSAN "Ke5 Nd3+ Ke4 Nxe1"]
-[FEN "8/8/1p1Kp1kP/p7/P2P1n2/1P3p2/8/4B3 w - - 2 57"]
+[Solution "f4d3 e5e4 d3e1"]
+[SolutionSAN "Nd3+ Ke4 Nxe1"]
+[FEN "8/8/1p2p1kP/p3K3/P2P1n2/1P3p2/8/4B3 b - - 3 57"]
 [SetUp "1"]
 
-57. Ke5 Nd3+ 58. Ke4 Nxe1 *
+57... Nd3+ 58. Ke4 Nxe1 *

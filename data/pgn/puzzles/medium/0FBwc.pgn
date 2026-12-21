@@ -10,9 +10,9 @@
 [Rating "1686"]
 [Themes "crushing master middlegame short trappedPiece"]
 [GameUrl "https://lichess.org/game/t7AILC2l/black#30"]
-[Solution "d8h4 h6g5 h4g5 d2g5"]
-[SolutionSAN "Qh4 Bg5 Qxg5 Qxg5"]
-[FEN "1rbq1rk1/p4pbp/3p2pB/2p1nP1n/1p2P3/3P3P/PPPQN1B1/R2N1RK1 b - - 3 15"]
+[Solution "h6g5 h4g5 d2g5"]
+[SolutionSAN "Bg5 Qxg5 Qxg5"]
+[FEN "1rb2rk1/p4pbp/3p2pB/2p1nP1n/1p2P2q/3P3P/PPPQN1B1/R2N1RK1 w - - 4 16"]
 [SetUp "1"]
 
-15... Qh4 16. Bg5 Qxg5 17. Qxg5 *
+16. Bg5 Qxg5 17. Qxg5 *

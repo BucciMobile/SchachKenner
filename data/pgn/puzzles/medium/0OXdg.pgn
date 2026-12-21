@@ -10,9 +10,9 @@
 [Rating "1627"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/Erf2a5sj#81"]
-[Solution "f2f3 f7e7 e1e7 c5e7"]
-[SolutionSAN "Kxf3 Rxe7 Rxe7+ Qxe7"]
-[FEN "8/pp2Rrkp/5pp1/2q5/8/5p1Q/5K1P/4R3 w - - 4 41"]
+[Solution "f7e7 e1e7 c5e7"]
+[SolutionSAN "Rxe7 Rxe7+ Qxe7"]
+[FEN "8/pp2Rrkp/5pp1/2q5/8/5K1Q/7P/4R3 b - - 0 41"]
 [SetUp "1"]
 
-41. Kxf3 Rxe7 42. Rxe7+ Qxe7 *
+41... Rxe7 42. Rxe7+ Qxe7 *

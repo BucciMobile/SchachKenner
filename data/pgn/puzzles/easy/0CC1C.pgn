@@ -10,9 +10,9 @@
 [Rating "1086"]
 [Themes "crushing fork middlegame short"]
 [GameUrl "https://lichess.org/game/POXJLHoJ#51"]
-[Solution "e1c1 f4e2 c1b1 e2g3"]
-[SolutionSAN "O-O-O Ne2+ Kb1 Nxg3"]
-[FEN "r4rk1/3q2p1/b1pNp2p/p1B5/1p3n2/6Q1/PPP2PPP/R3K2R w KQ - 0 26"]
+[Solution "f4e2 c1b1 e2g3"]
+[SolutionSAN "Ne2+ Kb1 Nxg3"]
+[FEN "r4rk1/3q2p1/b1pNp2p/p1B5/1p3n2/6Q1/PPP2PPP/2KR3R b - - 1 26"]
 [SetUp "1"]
 
-26. O-O-O Ne2+ 27. Kb1 Nxg3 *
+26... Ne2+ 27. Kb1 Nxg3 *

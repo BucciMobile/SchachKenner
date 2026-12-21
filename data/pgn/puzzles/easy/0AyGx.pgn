@@ -10,9 +10,9 @@
 [Rating "1130"]
 [Themes "backRankMate endgame long mate mateIn3"]
 [GameUrl "https://lichess.org/game/ipvsEkqK/black#44"]
-[Solution "d3d2 f2f7 g8h8 f7f8 d8f8 f1f8"]
-[SolutionSAN "Rxd2 Qf7+ Kh8 Qf8+ Qxf8 Rxf8#"]
-[FEN "3q2k1/1p4pp/p1b5/2p5/4p3/2PrP3/PP1N1QPP/5RK1 b - - 5 22"]
+[Solution "f2f7 g8h8 f7f8 d8f8 f1f8"]
+[SolutionSAN "Qf7+ Kh8 Qf8+ Qxf8 Rxf8#"]
+[FEN "3q2k1/1p4pp/p1b5/2p5/4p3/2P1P3/PP1r1QPP/5RK1 w - - 0 23"]
 [SetUp "1"]
 
-22... Rxd2 23. Qf7+ Kh8 24. Qf8+ Qxf8 25. Rxf8# *
+23. Qf7+ Kh8 24. Qf8+ Qxf8 25. Rxf8# *

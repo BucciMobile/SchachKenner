@@ -10,9 +10,9 @@
 [Rating "1703"]
 [Themes "crushing discoveredAttack long opening"]
 [GameUrl "https://lichess.org/game/gD05Ny9N/black#14"]
-[Solution "g8f6 f3e5 d6e5 e2g4 d8d1 g4d1"]
-[SolutionSAN "Nf6 Nxe5 dxe5 Bxg4 Qxd1 Bxd1"]
-[FEN "r2qk1nr/ppp2ppp/3p4/4n3/1b2P1b1/5N2/PPP1BPPP/RNBQ1RK1 b kq - 1 7"]
+[Solution "f3e5 d6e5 e2g4 d8d1 g4d1"]
+[SolutionSAN "Nxe5 dxe5 Bxg4 Qxd1 Bxd1"]
+[FEN "r2qk2r/ppp2ppp/3p1n2/4n3/1b2P1b1/5N2/PPP1BPPP/RNBQ1RK1 w kq - 2 8"]
 [SetUp "1"]
 
-7... Nf6 8. Nxe5 dxe5 9. Bxg4 Qxd1 10. Bxd1 *
+8. Nxe5 dxe5 9. Bxg4 Qxd1 10. Bxd1 *

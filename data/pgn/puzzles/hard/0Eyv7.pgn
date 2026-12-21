@@ -10,9 +10,9 @@
 [Rating "1787"]
 [Themes "crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/t9YSbYXE#91"]
-[Solution "a7a8q d8a8 b7a8 d5d4"]
-[SolutionSAN "a8=Q Rxa8 Kxa8 d4"]
-[FEN "3r4/PK1k2p1/3Pp2p/3p4/5PP1/7P/2p5/R7 w - - 0 46"]
+[Solution "d8a8 b7a8 d5d4"]
+[SolutionSAN "Rxa8 Kxa8 d4"]
+[FEN "Q2r4/1K1k2p1/3Pp2p/3p4/5PP1/7P/2p5/R7 b - - 0 46"]
 [SetUp "1"]
 
-46. a8=Q Rxa8 47. Kxa8 d4 *
+46... Rxa8 47. Kxa8 d4 *

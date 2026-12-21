@@ -10,9 +10,9 @@
 [Rating "1383"]
 [Themes "crushing deflection endgame master rookEndgame short"]
 [GameUrl "https://lichess.org/game/pBcPEjOG#113"]
-[Solution "c3e3 g4g3 f3g3 d2e3"]
-[SolutionSAN "Re3 Rxg3+ Kxg3 Kxe3"]
-[FEN "8/8/6p1/7p/6rP/2R2KP1/3k4/8 w - - 1 57"]
+[Solution "g4g3 f3g3 d2e3"]
+[SolutionSAN "Rxg3+ Kxg3 Kxe3"]
+[FEN "8/8/6p1/7p/6rP/4RKP1/3k4/8 b - - 2 57"]
 [SetUp "1"]
 
-57. Re3 Rxg3+ 58. Kxg3 Kxe3 *
+57... Rxg3+ 58. Kxg3 Kxe3 *

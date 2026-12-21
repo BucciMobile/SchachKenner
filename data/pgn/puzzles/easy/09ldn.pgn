@@ -10,9 +10,9 @@
 [Rating "888"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/UmzKNAXD#33"]
-[Solution "h3f2 e5f3"]
-[SolutionSAN "Nf2 Nxf3#"]
-[FEN "r1bq1rk1/4ppb1/p2p2p1/2p1n2p/1p2P1PP/1P1PBP1N/1PP1N3/R2QKR2 w Q - 0 17"]
+[Solution "e5f3"]
+[SolutionSAN "Nxf3#"]
+[FEN "r1bq1rk1/4ppb1/p2p2p1/2p1n2p/1p2P1PP/1P1PBP2/1PP1NN2/R2QKR2 b Q - 1 17"]
 [SetUp "1"]
 
-17. Nf2 Nxf3# *
+17... Nxf3# *

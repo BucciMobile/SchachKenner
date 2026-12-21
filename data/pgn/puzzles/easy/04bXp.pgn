@@ -10,9 +10,9 @@
 [Rating "948"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/KHVGm95Z#65"]
-[Solution "c2d4 b6b2 c1d1 b2a1"]
-[SolutionSAN "Nd4 Qxb2+ Kd1 Qa1#"]
-[FEN "5kn1/1p5Q/1q4p1/p2pP3/2p5/2P5/1PN2r2/2K2R1R w - - 0 33"]
+[Solution "b6b2 c1d1 b2a1"]
+[SolutionSAN "Qxb2+ Kd1 Qa1#"]
+[FEN "5kn1/1p5Q/1q4p1/p2pP3/2pN4/2P5/1P3r2/2K2R1R b - - 1 33"]
 [SetUp "1"]
 
-33. Nd4 Qxb2+ 34. Kd1 Qa1# *
+33... Qxb2+ 34. Kd1 Qa1# *

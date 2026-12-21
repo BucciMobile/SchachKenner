@@ -10,9 +10,9 @@
 [Rating "980"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/7RPMJOTl/black#54"]
-[Solution "d7c6 f5b5"]
-[SolutionSAN "Kc6 Qb5#"]
-[FEN "8/pppk4/3b4/5Q2/P2p1p2/7P/1PP2PP1/1r2rNK1 b - - 2 27"]
+[Solution "f5b5"]
+[SolutionSAN "Qb5#"]
+[FEN "8/ppp5/2kb4/5Q2/P2p1p2/7P/1PP2PP1/1r2rNK1 w - - 3 28"]
 [SetUp "1"]
 
-27... Kc6 28. Qb5# *
+28. Qb5# *

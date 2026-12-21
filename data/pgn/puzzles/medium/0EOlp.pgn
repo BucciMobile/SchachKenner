@@ -10,9 +10,9 @@
 [Rating "1277"]
 [Themes "capturingDefender crushing endgame master short"]
 [GameUrl "https://lichess.org/game/kJxertzE/black#68"]
-[Solution "a6a5 e4c6 d6c6 b4a5"]
-[SolutionSAN "a5 Bxc6 Kxc6 bxa5"]
-[FEN "8/6p1/p1nk1p1p/1p6/1P2BP2/P3K1P1/7P/8 b - - 2 34"]
+[Solution "e4c6 d6c6 b4a5"]
+[SolutionSAN "Bxc6 Kxc6 bxa5"]
+[FEN "8/6p1/2nk1p1p/pp6/1P2BP2/P3K1P1/7P/8 w - - 0 35"]
 [SetUp "1"]
 
-34... a5 35. Bxc6 Kxc6 36. bxa5 *
+35. Bxc6 Kxc6 36. bxa5 *

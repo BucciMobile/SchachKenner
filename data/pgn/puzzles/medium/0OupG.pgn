@@ -10,9 +10,9 @@
 [Rating "1217"]
 [Themes "advancedPawn backRankMate endgame mate mateIn2 promotion short"]
 [GameUrl "https://lichess.org/game/4jHxbcmH#47"]
-[Solution "a1d1 f2e1 d1e1 d2e1q"]
-[SolutionSAN "Rd1 Qe1+ Rxe1 dxe1=Q#"]
-[FEN "1Q6/pp6/k1p5/3p4/6P1/1BN5/PPPp1qPP/R6K w - - 1 24"]
+[Solution "f2e1 d1e1 d2e1q"]
+[SolutionSAN "Qe1+ Rxe1 dxe1=Q#"]
+[FEN "1Q6/pp6/k1p5/3p4/6P1/1BN5/PPPp1qPP/3R3K b - - 2 24"]
 [SetUp "1"]
 
-24. Rd1 Qe1+ 25. Rxe1 dxe1=Q# *
+24... Qe1+ 25. Rxe1 dxe1=Q# *

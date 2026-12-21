@@ -10,9 +10,9 @@
 [Rating "1038"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/r3pkI5sS#95"]
-[Solution "f6f4 c6h1"]
-[SolutionSAN "Qf4 Qh1#"]
-[FEN "k5r1/1b6/pPqP1Q2/8/1PP5/6PB/5R1K/6N1 w - - 1 48"]
+[Solution "c6h1"]
+[SolutionSAN "Qh1#"]
+[FEN "k5r1/1b6/pPqP4/8/1PP2Q2/6PB/5R1K/6N1 b - - 2 48"]
 [SetUp "1"]
 
-48. Qf4 Qh1# *
+48... Qh1# *

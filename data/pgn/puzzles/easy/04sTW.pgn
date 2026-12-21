@@ -10,9 +10,9 @@
 [Rating "1119"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/1vLE6hMQ#57"]
-[Solution "b1b2 a8a3 b2b1 d5c3"]
-[SolutionSAN "Kxb2 Qa3+ Kb1 Nc3#"]
-[FEN "q4k1r/5p1p/4p3/3n2QP/1p6/1N3P2/1rP3P1/1K1RR3 w - - 0 29"]
+[Solution "a8a3 b2b1 d5c3"]
+[SolutionSAN "Qa3+ Kb1 Nc3#"]
+[FEN "q4k1r/5p1p/4p3/3n2QP/1p6/1N3P2/1KP3P1/3RR3 b - - 0 29"]
 [SetUp "1"]
 
-29. Kxb2 Qa3+ 30. Kb1 Nc3# *
+29... Qa3+ 30. Kb1 Nc3# *

@@ -10,9 +10,9 @@
 [Rating "1587"]
 [Themes "advantage intermezzo middlegame short"]
 [GameUrl "https://lichess.org/game/zPFxVXT4#39"]
-[Solution "c7c8 g5f4 c1b1 f8c8"]
-[SolutionSAN "Qxc8 Qxf4+ Kb1 Rxc8"]
-[FEN "2r2rk1/2QR1p1p/p3p1p1/1p4q1/5P2/P1N5/BPP3bP/2K4R w - - 1 20"]
+[Solution "g5f4 c1b1 f8c8"]
+[SolutionSAN "Qxf4+ Kb1 Rxc8"]
+[FEN "2Q2rk1/3R1p1p/p3p1p1/1p4q1/5P2/P1N5/BPP3bP/2K4R b - - 0 20"]
 [SetUp "1"]
 
-20. Qxc8 Qxf4+ 21. Kb1 Rxc8 *
+20... Qxf4+ 21. Kb1 Rxc8 *

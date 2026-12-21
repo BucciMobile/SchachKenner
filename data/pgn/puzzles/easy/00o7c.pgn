@@ -10,9 +10,9 @@
 [Rating "434"]
 [Themes "backRankMate endgame long mate mateIn3"]
 [GameUrl "https://lichess.org/game/3D9Cq2HT/black#48"]
-[Solution "c6b7 c4c8 b7c8 c1c8 f6d8 c8d8"]
-[SolutionSAN "Bb7 Qxc8+ Bxc8 Rxc8+ Qd8 Rxd8#"]
-[FEN "2r3k1/p4ppp/1pb1pq2/1P6/2Q1PP2/6P1/P5BP/2R3K1 b - - 0 24"]
+[Solution "c4c8 b7c8 c1c8 f6d8 c8d8"]
+[SolutionSAN "Qxc8+ Bxc8 Rxc8+ Qd8 Rxd8#"]
+[FEN "2r3k1/pb3ppp/1p2pq2/1P6/2Q1PP2/6P1/P5BP/2R3K1 w - - 1 25"]
 [SetUp "1"]
 
-24... Bb7 25. Qxc8+ Bxc8 26. Rxc8+ Qd8 27. Rxd8# *
+25. Qxc8+ Bxc8 26. Rxc8+ Qd8 27. Rxd8# *

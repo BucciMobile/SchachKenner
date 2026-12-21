@@ -10,9 +10,9 @@
 [Rating "826"]
 [Themes "epauletteMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/rVRx3P1W#33"]
-[Solution "f1g2 f6g6"]
-[SolutionSAN "Kg2 Qg6#"]
-[FEN "2k4r/ppp2ppp/5q2/8/8/3PPn1P/PP1BQP1n/2R2K1R w - - 1 17"]
+[Solution "f6g6"]
+[SolutionSAN "Qg6#"]
+[FEN "2k4r/ppp2ppp/5q2/8/8/3PPn1P/PP1BQPKn/2R4R b - - 2 17"]
 [SetUp "1"]
 
-17. Kg2 Qg6# *
+17... Qg6# *

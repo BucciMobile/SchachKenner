@@ -10,9 +10,9 @@
 [Rating "1436"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/2iovU6iL#83"]
-[Solution "f3f4 c4a5 b3b4 a5b7"]
-[SolutionSAN "f4 Na5+ Kb4 Nxb7"]
-[FEN "8/1R4p1/2p2pk1/3p2n1/2nP2P1/PKP2P2/2N5/4N2r w - - 1 42"]
+[Solution "c4a5 b3b4 a5b7"]
+[SolutionSAN "Na5+ Kb4 Nxb7"]
+[FEN "8/1R4p1/2p2pk1/3p2n1/2nP1PP1/PKP5/2N5/4N2r b - - 0 42"]
 [SetUp "1"]
 
-42. f4 Na5+ 43. Kb4 Nxb7 *
+42... Na5+ 43. Kb4 Nxb7 *

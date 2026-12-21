@@ -10,9 +10,9 @@
 [Rating "1018"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/g5eF0LMo/black#70"]
-[Solution "d6c5 h4e7"]
-[SolutionSAN "Kc5 Be7#"]
-[FEN "8/6bp/1ppkb3/p4p2/P1PnpP1B/1P2N2P/3N1KP1/8 b - - 7 35"]
+[Solution "h4e7"]
+[SolutionSAN "Be7#"]
+[FEN "8/6bp/1pp1b3/p1k2p2/P1PnpP1B/1P2N2P/3N1KP1/8 w - - 8 36"]
 [SetUp "1"]
 
-35... Kc5 36. Be7# *
+36. Be7# *

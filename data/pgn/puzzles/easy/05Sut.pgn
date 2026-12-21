@@ -10,9 +10,9 @@
 [Rating "593"]
 [Themes "advancedPawn crushing endgame pawnEndgame promotion short"]
 [GameUrl "https://lichess.org/game/lcLnEpo4#79"]
-[Solution "a5a6 g3g2 b5b6 g2g1q"]
-[SolutionSAN "Ka6 g2 b6 g1=Q"]
-[FEN "6k1/8/8/KP6/8/6p1/P7/8 w - - 0 40"]
+[Solution "g3g2 b5b6 g2g1q"]
+[SolutionSAN "g2 b6 g1=Q"]
+[FEN "6k1/8/K7/1P6/8/6p1/P7/8 b - - 1 40"]
 [SetUp "1"]
 
-40. Ka6 g2 41. b6 g1=Q *
+40... g2 41. b6 g1=Q *

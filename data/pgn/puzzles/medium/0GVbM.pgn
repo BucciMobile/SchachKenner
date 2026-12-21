@@ -10,9 +10,9 @@
 [Rating "1457"]
 [Themes "crushing discoveredAttack long middlegame queensideAttack"]
 [GameUrl "https://lichess.org/game/Iil7JTVI#47"]
-[Solution "b2c1 e4c3 b1b2 e7e1 f4g2 e1c1"]
-[SolutionSAN "Bc1 Nc3+ Kb2 Rxe1 Ng2+ Rxc1"]
-[FEN "4r3/1p2rp1p/2p4k/p2p1p2/4nN1P/1P4P1/PBP5/1K2R1R1 w - - 0 24"]
+[Solution "e4c3 b1b2 e7e1 f4g2 e1c1"]
+[SolutionSAN "Nc3+ Kb2 Rxe1 Ng2+ Rxc1"]
+[FEN "4r3/1p2rp1p/2p4k/p2p1p2/4nN1P/1P4P1/P1P5/1KB1R1R1 b - - 1 24"]
 [SetUp "1"]
 
-24. Bc1 Nc3+ 25. Kb2 Rxe1 26. Ng2+ Rxc1 *
+24... Nc3+ 25. Kb2 Rxe1 26. Ng2+ Rxc1 *

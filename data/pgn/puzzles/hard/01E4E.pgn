@@ -10,9 +10,9 @@
 [Rating "1830"]
 [Themes "advantage defensiveMove middlegame short"]
 [GameUrl "https://lichess.org/game/mwgyWvSQ/black#24"]
-[Solution "e4c3 g7c3 f8e8 e1f1"]
-[SolutionSAN "Nxc3 Bxc3 Re8+ Kf1"]
-[FEN "r1bq1rk1/pp3pBp/2pp2p1/8/B3n3/P1N4P/1PP2PP1/R2QK2R b KQ - 0 12"]
+[Solution "g7c3 f8e8 e1f1"]
+[SolutionSAN "Bxc3 Re8+ Kf1"]
+[FEN "r1bq1rk1/pp3pBp/2pp2p1/8/B7/P1n4P/1PP2PP1/R2QK2R w KQ - 0 13"]
 [SetUp "1"]
 
-12... Nxc3 13. Bxc3 Re8+ 14. Kf1 *
+13. Bxc3 Re8+ 14. Kf1 *

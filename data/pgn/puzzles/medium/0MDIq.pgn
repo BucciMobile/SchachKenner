@@ -10,9 +10,9 @@
 [Rating "1355"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/SFemsfGS#79"]
-[Solution "f6h4 g6g5 h4g5 g4g5"]
-[SolutionSAN "Bxh4 g5 Bxg5 Rxg5"]
-[FEN "8/1kb5/p4Bp1/5p2/6rp/PK2P3/5P2/7R w - - 2 40"]
+[Solution "g6g5 h4g5 g4g5"]
+[SolutionSAN "g5 Bxg5 Rxg5"]
+[FEN "8/1kb5/p5p1/5p2/6rB/PK2P3/5P2/7R b - - 0 40"]
 [SetUp "1"]
 
-40. Bxh4 g5 41. Bxg5 Rxg5 *
+40... g5 41. Bxg5 Rxg5 *

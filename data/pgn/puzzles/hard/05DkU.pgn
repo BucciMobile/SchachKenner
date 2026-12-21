@@ -10,9 +10,9 @@
 [Rating "2024"]
 [Themes "collinearMove crushing endgame master short"]
 [GameUrl "https://lichess.org/game/q2ctCCTD#79"]
-[Solution "d7f6 g7g2 f2h4 h3h4"]
-[SolutionSAN "Nf6 Rg2 Qxh4+ Qxh4"]
-[FEN "7k/p2N1pr1/1p6/3P4/4P2n/5p1q/PP3Q1P/6RK w - - 4 40"]
+[Solution "g7g2 f2h4 h3h4"]
+[SolutionSAN "Rg2 Qxh4+ Qxh4"]
+[FEN "7k/p4pr1/1p3N2/3P4/4P2n/5p1q/PP3Q1P/6RK b - - 5 40"]
 [SetUp "1"]
 
-40. Nf6 Rg2 41. Qxh4+ Qxh4 *
+40... Rg2 41. Qxh4+ Qxh4 *

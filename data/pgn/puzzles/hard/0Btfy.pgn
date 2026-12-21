@@ -10,9 +10,9 @@
 [Rating "2093"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/YGnxGDJ7/black#36"]
-[Solution "e8e7 g3g5 e7f7 b5c7"]
-[SolutionSAN "Ke7 Qxg5+ Kf7 Nxc7"]
-[FEN "r3k1nr/ppp3p1/3Rb3/1N2p1p1/4q3/2P3Q1/PP3PPP/R5K1 b - - 0 18"]
+[Solution "g3g5 e7f7 b5c7"]
+[SolutionSAN "Qxg5+ Kf7 Nxc7"]
+[FEN "r5nr/ppp1k1p1/3Rb3/1N2p1p1/4q3/2P3Q1/PP3PPP/R5K1 w - - 1 19"]
 [SetUp "1"]
 
-18... Ke7 19. Qxg5+ Kf7 20. Nxc7 *
+19. Qxg5+ Kf7 20. Nxc7 *

@@ -10,9 +10,9 @@
 [Rating "1694"]
 [Themes "crushing long middlegame queensideAttack"]
 [GameUrl "https://lichess.org/game/Iqap8NMe#43"]
-[Solution "d7d5 a4a3 b2a3 a8a3 e3a3 b4a3"]
-[SolutionSAN "Rd5 a3 bxa3 Rxa3 Qxa3 Qxa3+"]
-[FEN "r1r3k1/3R1ppp/8/1p2p3/pq2P1P1/4QP2/1PP4P/2K2B1R w - - 0 22"]
+[Solution "a4a3 b2a3 a8a3 e3a3 b4a3"]
+[SolutionSAN "a3 bxa3 Rxa3 Qxa3 Qxa3+"]
+[FEN "r1r3k1/5ppp/8/1p1Rp3/pq2P1P1/4QP2/1PP4P/2K2B1R b - - 1 22"]
 [SetUp "1"]
 
-22. Rd5 a3 23. bxa3 Rxa3 24. Qxa3 Qxa3+ *
+22... a3 23. bxa3 Rxa3 24. Qxa3 Qxa3+ *

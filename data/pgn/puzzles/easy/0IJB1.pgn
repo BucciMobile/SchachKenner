@@ -10,9 +10,9 @@
 [Rating "455"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/mgHvjzjz/black#66"]
-[Solution "a8d8 d1d8"]
-[SolutionSAN "Rxd8 Rxd8#"]
-[FEN "r2R2k1/2p3pp/4Pp2/5P2/4p3/8/bnP4P/2KR4 b - - 1 33"]
+[Solution "d1d8"]
+[SolutionSAN "Rxd8#"]
+[FEN "3r2k1/2p3pp/4Pp2/5P2/4p3/8/bnP4P/2KR4 w - - 0 34"]
 [SetUp "1"]
 
-33... Rxd8 34. Rxd8# *
+34. Rxd8# *

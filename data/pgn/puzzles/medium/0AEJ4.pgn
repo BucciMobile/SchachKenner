@@ -10,9 +10,9 @@
 [Rating "1254"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/v7ypmrib/black#44"]
-[Solution "d5f6 d6d7 c7d7 d1d7"]
-[SolutionSAN "Nf6 Rd7+ Qxd7 Rxd7+"]
-[FEN "2r2r2/ppq3kp/3Rp1p1/3nQ3/8/2P4P/PP3PP1/2KR4 b - - 2 22"]
+[Solution "d6d7 c7d7 d1d7"]
+[SolutionSAN "Rd7+ Qxd7 Rxd7+"]
+[FEN "2r2r2/ppq3kp/3Rpnp1/4Q3/8/2P4P/PP3PP1/2KR4 w - - 3 23"]
 [SetUp "1"]
 
-22... Nf6 23. Rd7+ Qxd7 24. Rxd7+ *
+23. Rd7+ Qxd7 24. Rxd7+ *

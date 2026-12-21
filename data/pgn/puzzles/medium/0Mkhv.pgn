@@ -10,9 +10,9 @@
 [Rating "1307"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/YJqvR8q8/black#84"]
-[Solution "f4f3 g2f3 g4f3 e2f3"]
-[SolutionSAN "f3+ gxf3 gxf3+ Kxf3"]
-[FEN "4r1k1/8/8/BPPRb3/5pp1/4p3/4K1P1/8 b - - 0 42"]
+[Solution "g2f3 g4f3 e2f3"]
+[SolutionSAN "gxf3 gxf3+ Kxf3"]
+[FEN "4r1k1/8/8/BPPRb3/6p1/4pp2/4K1P1/8 w - - 0 43"]
 [SetUp "1"]
 
-42... f3+ 43. gxf3 gxf3+ 44. Kxf3 *
+43. gxf3 gxf3+ 44. Kxf3 *

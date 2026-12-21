@@ -10,9 +10,9 @@
 [Rating "1083"]
 [Themes "endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/qK15zCBi/black#50"]
-[Solution "g8h8 e7e8 a8e8 e1e8"]
-[SolutionSAN "Kh8 Qe8+ Rxe8 Rxe8#"]
-[FEN "r5k1/4Qp1p/pr3p2/8/2q5/6R1/5PPP/4R1K1 b - - 3 25"]
+[Solution "e7e8 a8e8 e1e8"]
+[SolutionSAN "Qe8+ Rxe8 Rxe8#"]
+[FEN "r6k/4Qp1p/pr3p2/8/2q5/6R1/5PPP/4R1K1 w - - 4 26"]
 [SetUp "1"]
 
-25... Kh8 26. Qe8+ Rxe8 27. Rxe8# *
+26. Qe8+ Rxe8 27. Rxe8# *

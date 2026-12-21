@@ -10,9 +10,9 @@
 [Rating "1915"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/eHo7Rl3g#33"]
-[Solution "c6d4 e6d5 f3g3 c5d4"]
-[SolutionSAN "Nd4 Bd5 Qg3 cxd4"]
-[FEN "r3k2r/2p2ppp/2N1b3/1pp1P3/2q5/2P2Q2/P1P2PPP/R4RK1 w kq - 0 17"]
+[Solution "e6d5 f3g3 c5d4"]
+[SolutionSAN "Bd5 Qg3 cxd4"]
+[FEN "r3k2r/2p2ppp/4b3/1pp1P3/2qN4/2P2Q2/P1P2PPP/R4RK1 b kq - 1 17"]
 [SetUp "1"]
 
-17. Nd4 Bd5 18. Qg3 cxd4 *
+17... Bd5 18. Qg3 cxd4 *

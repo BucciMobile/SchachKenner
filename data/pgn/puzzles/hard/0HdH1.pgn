@@ -10,9 +10,9 @@
 [Rating "2295"]
 [Themes "attraction mate mateIn5 middlegame sacrifice veryLong"]
 [GameUrl "https://lichess.org/game/Lu7sE015#69"]
-[Solution "f2g3 g5e3 g1g2 f8f2 g2h3 f2h2 h3h2 e3g3 h2h1 g3h2"]
-[SolutionSAN "fxg3 Qxe3+ Kg2 Rf2+ Kh3 Rxh2+ Kxh2 Qxg3+ Kh1 Qh2#"]
-[FEN "5r1k/6p1/2QBB2p/3Pb1q1/4p3/4P1p1/1P3P1P/2R3K1 w - - 0 35"]
+[Solution "g5e3 g1g2 f8f2 g2h3 f2h2 h3h2 e3g3 h2h1 g3h2"]
+[SolutionSAN "Qxe3+ Kg2 Rf2+ Kh3 Rxh2+ Kxh2 Qxg3+ Kh1 Qh2#"]
+[FEN "5r1k/6p1/2QBB2p/3Pb1q1/4p3/4P1P1/1P5P/2R3K1 b - - 0 35"]
 [SetUp "1"]
 
-35. fxg3 Qxe3+ 36. Kg2 Rf2+ 37. Kh3 Rxh2+ 38. Kxh2 Qxg3+ 39. Kh1 Qh2# *
+35... Qxe3+ 36. Kg2 Rf2+ 37. Kh3 Rxh2+ 38. Kxh2 Qxg3+ 39. Kh1 Qh2# *

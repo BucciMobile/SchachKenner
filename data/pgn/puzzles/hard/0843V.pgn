@@ -10,9 +10,9 @@
 [Rating "2377"]
 [Themes "advancedPawn advantage bishopEndgame endgame long promotion"]
 [GameUrl "https://lichess.org/game/2gVlBrn5/black#100"]
-[Solution "f8h6 a5a6 e8f7 a6a7 h6c1 a7a8q"]
-[SolutionSAN "Bh6 a6 Kf7 a7 Bxc1 a8=Q"]
-[FEN "4kb2/8/5P2/P3K2p/7P/1p6/b7/2B5 b - - 1 50"]
+[Solution "a5a6 e8f7 a6a7 h6c1 a7a8q"]
+[SolutionSAN "a6 Kf7 a7 Bxc1 a8=Q"]
+[FEN "4k3/8/5P1b/P3K2p/7P/1p6/b7/2B5 w - - 2 51"]
 [SetUp "1"]
 
-50... Bh6 51. a6 Kf7 52. a7 Bxc1 53. a8=Q *
+51. a6 Kf7 52. a7 Bxc1 53. a8=Q *

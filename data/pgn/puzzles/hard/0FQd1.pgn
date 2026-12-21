@@ -10,9 +10,9 @@
 [Rating "2068"]
 [Themes "crushing defensiveMove endgame pawnEndgame short zugzwang"]
 [GameUrl "https://lichess.org/game/Mk2CnJaS/black#92"]
-[Solution "a6a5 b4a5 b6a5 e4d4"]
-[SolutionSAN "a5 bxa5 bxa5 Kd4"]
-[FEN "8/8/pp1k3p/6p1/PP2K1P1/6P1/8/8 b - - 0 46"]
+[Solution "b4a5 b6a5 e4d4"]
+[SolutionSAN "bxa5 bxa5 Kd4"]
+[FEN "8/8/1p1k3p/p5p1/PP2K1P1/6P1/8/8 w - - 0 47"]
 [SetUp "1"]
 
-46... a5 47. bxa5 bxa5 48. Kd4 *
+47. bxa5 bxa5 48. Kd4 *

@@ -10,9 +10,9 @@
 [Rating "1698"]
 [Themes "hangingPiece mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/317vz4oX/black#42"]
-[Solution "h7g5 c1g5"]
-[SolutionSAN "Ng5 Bxg5#"]
-[FEN "r1qk3r/5Q1n/2p1p3/p2p4/Pp1p4/3P4/1PP3Pb/RNB1R2K b - - 1 21"]
+[Solution "c1g5"]
+[SolutionSAN "Bxg5#"]
+[FEN "r1qk3r/5Q2/2p1p3/p2p2n1/Pp1p4/3P4/1PP3Pb/RNB1R2K w - - 2 22"]
 [SetUp "1"]
 
-21... Ng5 22. Bxg5# *
+22. Bxg5# *

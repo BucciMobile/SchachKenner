@@ -10,9 +10,9 @@
 [Rating "2089"]
 [Themes "deflection long mate mateIn3 middlegame"]
 [GameUrl "https://lichess.org/game/Ijm0QZxY/black#76"]
-[Solution "h8h7 a7a8 c8d7 e6f8 d7e7 c2c7"]
-[SolutionSAN "Rh7 Ra8+ Kd7 Nf8+ Ke7 Rxc7#"]
-[FEN "2k4r/Rnp5/4N3/4Pp1p/6q1/5bP1/2R2P1P/5K2 b - - 2 38"]
+[Solution "a7a8 c8d7 e6f8 d7e7 c2c7"]
+[SolutionSAN "Ra8+ Kd7 Nf8+ Ke7 Rxc7#"]
+[FEN "2k5/Rnp4r/4N3/4Pp1p/6q1/5bP1/2R2P1P/5K2 w - - 3 39"]
 [SetUp "1"]
 
-38... Rh7 39. Ra8+ Kd7 40. Nf8+ Ke7 41. Rxc7# *
+39. Ra8+ Kd7 40. Nf8+ Ke7 41. Rxc7# *

@@ -10,9 +10,9 @@
 [Rating "1697"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/1qwZHDsz/black#42"]
-[Solution "g4g3 d4e5 g3g2 h1g2"]
-[SolutionSAN "Rg3 dxe5 Rxg2+ Qxg2"]
-[FEN "8/pp1qkp1p/2p2p1r/2p1p3/3PPbrP/2P2P2/PP2K1N1/R2R3Q b - - 0 21"]
+[Solution "d4e5 g3g2 h1g2"]
+[SolutionSAN "dxe5 Rxg2+ Qxg2"]
+[FEN "8/pp1qkp1p/2p2p1r/2p1p3/3PPb1P/2P2Pr1/PP2K1N1/R2R3Q w - - 1 22"]
 [SetUp "1"]
 
-21... Rg3 22. dxe5 Rxg2+ 23. Qxg2 *
+22. dxe5 Rxg2+ 23. Qxg2 *

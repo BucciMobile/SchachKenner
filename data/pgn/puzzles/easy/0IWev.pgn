@@ -10,9 +10,9 @@
 [Rating "540"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/lepNrRPt/black#32"]
-[Solution "e7d8 a4e8"]
-[SolutionSAN "Bxd8 Qe8#"]
-[FEN "r1qR2k1/pbp1bppp/1p2p3/4P3/QPP1pB2/4P1P1/P4PBP/R5K1 b - - 0 16"]
+[Solution "a4e8"]
+[SolutionSAN "Qe8#"]
+[FEN "r1qb2k1/pbp2ppp/1p2p3/4P3/QPP1pB2/4P1P1/P4PBP/R5K1 w - - 0 17"]
 [SetUp "1"]
 
-16... Bxd8 17. Qe8# *
+17. Qe8# *

@@ -10,9 +10,9 @@
 [Rating "1628"]
 [Themes "crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/7XPjw1RS/black#46"]
-[Solution "g4h3 e5e6 h3h2 g1h1"]
-[SolutionSAN "gxh3 e6 h2+ Kh1"]
-[FEN "rq2k2r/2p2pp1/p1p5/2B1P3/4R1p1/2P4P/PP3Q2/6K1 b kq - 0 23"]
+[Solution "e5e6 h3h2 g1h1"]
+[SolutionSAN "e6 h2+ Kh1"]
+[FEN "rq2k2r/2p2pp1/p1p5/2B1P3/4R3/2P4p/PP3Q2/6K1 w kq - 0 24"]
 [SetUp "1"]
 
-23... gxh3 24. e6 h2+ 25. Kh1 *
+24. e6 h2+ 25. Kh1 *

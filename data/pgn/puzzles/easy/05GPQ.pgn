@@ -10,9 +10,9 @@
 [Rating "1106"]
 [Themes "advantage discoveredAttack opening short"]
 [GameUrl "https://lichess.org/game/T9zyDCWh#21"]
-[Solution "c3d5 f6d5 c4d5 e7g5"]
-[SolutionSAN "Nd5 Nxd5 Bxd5 Bxg5"]
-[FEN "r1bq1rk1/1p2bppp/p2p1n2/4p1B1/2B1P3/2N5/PPP2PPP/R2Q1RK1 w - - 4 11"]
+[Solution "f6d5 c4d5 e7g5"]
+[SolutionSAN "Nxd5 Bxd5 Bxg5"]
+[FEN "r1bq1rk1/1p2bppp/p2p1n2/3Np1B1/2B1P3/8/PPP2PPP/R2Q1RK1 b - - 5 11"]
 [SetUp "1"]
 
-11. Nd5 Nxd5 12. Bxd5 Bxg5 *
+11... Nxd5 12. Bxd5 Bxg5 *

@@ -10,9 +10,9 @@
 [Rating "894"]
 [Themes "advantage kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/rvQvYmvK#43"]
-[Solution "f3h4 f8f1 e1f1 e7h4"]
-[SolutionSAN "Nxh4 Rxf1+ Qxf1 Qxh4"]
-[FEN "4rrk1/3bq3/p1pnp2p/2pp4/6Pp/1P1PPN1P/PBP5/R3QR1K w - - 2 22"]
+[Solution "f8f1 e1f1 e7h4"]
+[SolutionSAN "Rxf1+ Qxf1 Qxh4"]
+[FEN "4rrk1/3bq3/p1pnp2p/2pp4/6PN/1P1PP2P/PBP5/R3QR1K b - - 0 22"]
 [SetUp "1"]
 
-22. Nxh4 Rxf1+ 23. Qxf1 Qxh4 *
+22... Rxf1+ 23. Qxf1 Qxh4 *

@@ -10,9 +10,9 @@
 [Rating "1021"]
 [Themes "endgame mate mateIn1 oneMove queenEndgame"]
 [GameUrl "https://lichess.org/game/GAWpyeOU/black#84"]
-[Solution "d5c6 b8d8"]
-[SolutionSAN "Qc6 Qd8#"]
-[FEN "1Q6/2Pk4/p3pp1p/3q2p1/1p6/1P2P1P1/5P1P/6K1 b - - 2 42"]
+[Solution "b8d8"]
+[SolutionSAN "Qd8#"]
+[FEN "1Q6/2Pk4/p1q1pp1p/6p1/1p6/1P2P1P1/5P1P/6K1 w - - 3 43"]
 [SetUp "1"]
 
-42... Qc6 43. Qd8# *
+43. Qd8# *

@@ -10,9 +10,9 @@
 [Rating "1242"]
 [Themes "crushing endgame master masterVsMaster rookEndgame short"]
 [GameUrl "https://lichess.org/game/5KpjkHqZ/black#92"]
-[Solution "c4e4 h8d8 d5e5 d8e8"]
-[SolutionSAN "Rxe4 Rd8+ Ke5 Re8+"]
-[FEN "7R/8/2p5/1p1k1p2/pPr1P3/P1PK2P1/8/8 b - - 0 46"]
+[Solution "h8d8 d5e5 d8e8"]
+[SolutionSAN "Rd8+ Ke5 Re8+"]
+[FEN "7R/8/2p5/1p1k1p2/pP2r3/P1PK2P1/8/8 w - - 0 47"]
 [SetUp "1"]
 
-46... Rxe4 47. Rd8+ Ke5 48. Re8+ *
+47. Rd8+ Ke5 48. Re8+ *

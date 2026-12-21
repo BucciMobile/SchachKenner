@@ -10,9 +10,9 @@
 [Rating "1042"]
 [Themes "bishopEndgame crushing endgame master masterVsMaster short"]
 [GameUrl "https://lichess.org/game/zhXJVRil#101"]
-[Solution "c6b7 c4d5 b7d5 e5d5"]
-[SolutionSAN "Bb7 Bd5+ Bxd5 Kxd5"]
-[FEN "8/8/2B5/pp2k3/2b2p2/P1P2K2/2P5/8 w - - 4 51"]
+[Solution "c4d5 b7d5 e5d5"]
+[SolutionSAN "Bd5+ Bxd5 Kxd5"]
+[FEN "8/1B6/8/pp2k3/2b2p2/P1P2K2/2P5/8 b - - 5 51"]
 [SetUp "1"]
 
-51. Bb7 Bd5+ 52. Bxd5 Kxd5 *
+51... Bd5+ 52. Bxd5 Kxd5 *

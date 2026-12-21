@@ -10,9 +10,9 @@
 [Rating "1072"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/uvXdkfdd/black#160"]
-[Solution "g4f4 d1f3"]
-[SolutionSAN "Kf4 Qf3#"]
-[FEN "8/8/8/4prb1/6kp/8/6K1/3Q4 b - - 1 80"]
+[Solution "d1f3"]
+[SolutionSAN "Qf3#"]
+[FEN "8/8/8/4prb1/5k1p/8/6K1/3Q4 w - - 2 81"]
 [SetUp "1"]
 
-80... Kf4 81. Qf3# *
+81. Qf3# *

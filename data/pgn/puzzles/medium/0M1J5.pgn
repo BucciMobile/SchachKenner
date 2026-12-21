@@ -10,9 +10,9 @@
 [Rating "1410"]
 [Themes "crushing endgame master pin short"]
 [GameUrl "https://lichess.org/game/lgsk6Mpo#73"]
-[Solution "e3g5 f1d3 f2f3 h6g6"]
-[SolutionSAN "Qg5 Qd3+ f3 Rg6"]
-[FEN "6k1/R5p1/b2Pp2r/4p3/1P6/4Q1K1/1B3PP1/5q2 w - - 0 37"]
+[Solution "f1d3 f2f3 h6g6"]
+[SolutionSAN "Qd3+ f3 Rg6"]
+[FEN "6k1/R5p1/b2Pp2r/4p1Q1/1P6/6K1/1B3PP1/5q2 b - - 1 37"]
 [SetUp "1"]
 
-37. Qg5 Qd3+ 38. f3 Rg6 *
+37... Qd3+ 38. f3 Rg6 *

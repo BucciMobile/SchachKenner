@@ -10,9 +10,9 @@
 [Rating "2240"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/x3cxXp2j/black#24"]
-[Solution "c6d4 f3d4 g7d4 c3d5"]
-[SolutionSAN "Nxd4 Nxd4 Bxd4 Nxd5"]
-[FEN "r4rk1/pp2ppbp/2n3p1/q2p1b2/3PnB2/PQN2NP1/1P2PPBP/2R2RK1 b - - 2 12"]
+[Solution "f3d4 g7d4 c3d5"]
+[SolutionSAN "Nxd4 Bxd4 Nxd5"]
+[FEN "r4rk1/pp2ppbp/6p1/q2p1b2/3nnB2/PQN2NP1/1P2PPBP/2R2RK1 w - - 0 13"]
 [SetUp "1"]
 
-12... Nxd4 13. Nxd4 Bxd4 14. Nxd5 *
+13. Nxd4 Bxd4 14. Nxd5 *

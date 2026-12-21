@@ -10,9 +10,9 @@
 [Rating "2003"]
 [Themes "advantage intermezzo middlegame short"]
 [GameUrl "https://lichess.org/game/fhxkKe3c#51"]
-[Solution "h3h8 g4g3 f2e1 d8h8"]
-[SolutionSAN "Rxh8 g3+ Ke1 Rxh8"]
-[FEN "2kr3r/2p2pb1/1P4n1/pP1pPq2/P2P1pp1/7R/3BNKP1/R6Q w - - 0 26"]
+[Solution "g4g3 f2e1 d8h8"]
+[SolutionSAN "g3+ Ke1 Rxh8"]
+[FEN "2kr3R/2p2pb1/1P4n1/pP1pPq2/P2P1pp1/8/3BNKP1/R6Q b - - 0 26"]
 [SetUp "1"]
 
-26. Rxh8 g3+ 27. Ke1 Rxh8 *
+26... g3+ 27. Ke1 Rxh8 *

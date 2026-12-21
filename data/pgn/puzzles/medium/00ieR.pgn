@@ -10,9 +10,9 @@
 [Rating "1592"]
 [Themes "advantage endgame long quietMove rookEndgame"]
 [GameUrl "https://lichess.org/game/TiKjdMLp/black#66"]
-[Solution "e3e5 a4a5 d5d4 a5a6 e5b5 b1b5"]
-[SolutionSAN "Rxe5 a5 d4 a6 Rxb5 Rxb5"]
-[FEN "6k1/1p3p1p/4p1p1/1P1pP3/P7/4r3/7P/1R4K1 b - - 0 33"]
+[Solution "a4a5 d5d4 a5a6 e5b5 b1b5"]
+[SolutionSAN "a5 d4 a6 Rxb5 Rxb5"]
+[FEN "6k1/1p3p1p/4p1p1/1P1pr3/P7/8/7P/1R4K1 w - - 0 34"]
 [SetUp "1"]
 
-33... Rxe5 34. a5 d4 35. a6 Rxb5 36. Rxb5 *
+34. a5 d4 35. a6 Rxb5 36. Rxb5 *

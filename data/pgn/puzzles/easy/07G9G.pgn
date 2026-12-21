@@ -10,9 +10,9 @@
 [Rating "631"]
 [Themes "mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/aJqGMyKv#27"]
-[Solution "d4d5 a4c2"]
-[SolutionSAN "d5 Qxc2#"]
-[FEN "r3kb1r/pp3ppp/2p1p3/4Qb2/q2P4/P3BN2/1PP2PPP/2KR3R w kq - 3 14"]
+[Solution "a4c2"]
+[SolutionSAN "Qxc2#"]
+[FEN "r3kb1r/pp3ppp/2p1p3/3PQb2/q7/P3BN2/1PP2PPP/2KR3R b kq - 0 14"]
 [SetUp "1"]
 
-14. d5 Qxc2# *
+14... Qxc2# *

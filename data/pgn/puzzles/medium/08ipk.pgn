@@ -10,9 +10,9 @@
 [Rating "1493"]
 [Themes "crushing endgame exposedKing fork long"]
 [GameUrl "https://lichess.org/game/cYyTKDjc/black#66"]
-[Solution "g8f8 d7f7 f8e8 e6d7 c6d7 f7d7"]
-[SolutionSAN "Kf8 Rf7+ Ke8 Bd7+ Qxd7 Rxd7"]
-[FEN "1r4k1/pb1R3p/1pq1B3/6p1/2p5/2P3P1/PP2pP1P/4Q1K1 b - - 3 33"]
+[Solution "d7f7 f8e8 e6d7 c6d7 f7d7"]
+[SolutionSAN "Rf7+ Ke8 Bd7+ Qxd7 Rxd7"]
+[FEN "1r3k2/pb1R3p/1pq1B3/6p1/2p5/2P3P1/PP2pP1P/4Q1K1 w - - 4 34"]
 [SetUp "1"]
 
-33... Kf8 34. Rf7+ Ke8 35. Bd7+ Qxd7 36. Rxd7 *
+34. Rf7+ Ke8 35. Bd7+ Qxd7 36. Rxd7 *

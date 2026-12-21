@@ -10,9 +10,9 @@
 [Rating "1765"]
 [Themes "advancedPawn advantage endgame promotion short"]
 [GameUrl "https://lichess.org/game/ntb2n7Ms#103"]
-[Solution "c6c7 d2d1q c7d8r d1d8"]
-[SolutionSAN "c7 d1=Q cxd8=R+ Qxd8"]
-[FEN "3rk3/R5Pb/2P5/4P3/1N6/8/3p1K2/8 w - - 2 52"]
+[Solution "d2d1q c7d8r d1d8"]
+[SolutionSAN "d1=Q cxd8=R+ Qxd8"]
+[FEN "3rk3/R1P3Pb/8/4P3/1N6/8/3p1K2/8 b - - 0 52"]
 [SetUp "1"]
 
-52. c7 d1=Q 53. cxd8=R+ Qxd8 *
+52... d1=Q 53. cxd8=R+ Qxd8 *

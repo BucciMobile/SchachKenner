@@ -10,9 +10,9 @@
 [Rating "944"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/Qu3Z7PQ3/black#76"]
-[Solution "a4a3 f7g7"]
-[SolutionSAN "a3 Qxg7#"]
-[FEN "r6k/3R1Qp1/2p4p/1p4P1/p6P/3P3K/8/6q1 b - - 8 38"]
+[Solution "f7g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "r6k/3R1Qp1/2p4p/1p4P1/7P/p2P3K/8/6q1 w - - 0 39"]
 [SetUp "1"]
 
-38... a3 39. Qxg7# *
+39. Qxg7# *

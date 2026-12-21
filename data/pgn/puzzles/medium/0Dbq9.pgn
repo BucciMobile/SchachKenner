@@ -10,9 +10,9 @@
 [Rating "1244"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/zL9gVvFy#67"]
-[Solution "a5a6 b2f2"]
-[SolutionSAN "Rxa6 Rxf2#"]
-[FEN "6r1/8/p4p2/R7/8/5k2/Pr3P1P/4RK2 w - - 8 34"]
+[Solution "b2f2"]
+[SolutionSAN "Rxf2#"]
+[FEN "6r1/8/R4p2/8/8/5k2/Pr3P1P/4RK2 b - - 0 34"]
 [SetUp "1"]
 
-34. Rxa6 Rxf2# *
+34... Rxf2# *

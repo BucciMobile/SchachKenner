@@ -10,9 +10,9 @@
 [Rating "974"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/7IEZDBmE#39"]
-[Solution "e6f6 e7e1 g1h2 d8f6"]
-[SolutionSAN "Rxf6 Re1+ Kh2 Qxf6"]
-[FEN "r2q2k1/1pp1r2p/p3Rnp1/2p5/3p2Q1/7P/PPP2PP1/R1B3K1 w - - 0 20"]
+[Solution "e7e1 g1h2 d8f6"]
+[SolutionSAN "Re1+ Kh2 Qxf6"]
+[FEN "r2q2k1/1pp1r2p/p4Rp1/2p5/3p2Q1/7P/PPP2PP1/R1B3K1 b - - 0 20"]
 [SetUp "1"]
 
-20. Rxf6 Re1+ 21. Kh2 Qxf6 *
+20... Re1+ 21. Kh2 Qxf6 *

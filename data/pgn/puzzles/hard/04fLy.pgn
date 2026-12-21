@@ -10,9 +10,9 @@
 [Rating "1882"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/Vs1Ui1jI/black#60"]
-[Solution "f1f2 d4f2 h7h6 f2c5"]
-[SolutionSAN "Qxf2 Bxf2 h6 Bc5+"]
-[FEN "2r4r/1p1bkpQp/4p1p1/pP1nP3/P2B3P/5N2/5RPK/5q2 b - - 9 30"]
+[Solution "d4f2 h7h6 f2c5"]
+[SolutionSAN "Bxf2 h6 Bc5+"]
+[FEN "2r4r/1p1bkpQp/4p1p1/pP1nP3/P2B3P/5N2/5qPK/8 w - - 0 31"]
 [SetUp "1"]
 
-30... Qxf2 31. Bxf2 h6 32. Bc5+ *
+31. Bxf2 h6 32. Bc5+ *

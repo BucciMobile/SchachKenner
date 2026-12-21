@@ -10,9 +10,9 @@
 [Rating "1340"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/QCOPJ7XD/black#70"]
-[Solution "g7h6 e7g5 h6g7 g5g6"]
-[SolutionSAN "Kh6 Qg5+ Kg7 Qxg6+"]
-[FEN "r7/p3Q1k1/2b3p1/1p5p/7P/6R1/5qPK/8 b - - 0 35"]
+[Solution "e7g5 h6g7 g5g6"]
+[SolutionSAN "Qg5+ Kg7 Qxg6+"]
+[FEN "r7/p3Q3/2b3pk/1p5p/7P/6R1/5qPK/8 w - - 1 36"]
 [SetUp "1"]
 
-35... Kh6 36. Qg5+ Kg7 37. Qxg6+ *
+36. Qg5+ Kg7 37. Qxg6+ *

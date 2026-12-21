@@ -10,9 +10,9 @@
 [Rating "864"]
 [Themes "master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/QJPtoiXP/black#46"]
-[Solution "g8h8 g3g7"]
-[SolutionSAN "Kh8 Qg7#"]
-[FEN "3r1rk1/pp3p1b/2p2P1p/2b5/4q3/2B3QB/PPn3NP/R4R1K b - - 2 23"]
+[Solution "g3g7"]
+[SolutionSAN "Qg7#"]
+[FEN "3r1r1k/pp3p1b/2p2P1p/2b5/4q3/2B3QB/PPn3NP/R4R1K w - - 3 24"]
 [SetUp "1"]
 
-23... Kh8 24. Qg7# *
+24. Qg7# *

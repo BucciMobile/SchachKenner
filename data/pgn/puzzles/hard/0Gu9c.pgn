@@ -10,9 +10,9 @@
 [Rating "2039"]
 [Themes "crushing endgame quietMove short"]
 [GameUrl "https://lichess.org/game/Rlnc77cf/black#78"]
-[Solution "d8c8 c4e4 d3b4 c6b4"]
-[SolutionSAN "Rc8 Re4 Nb4 Nxb4"]
-[FEN "k2r4/p4p1p/PpN3p1/8/2R5/1P1n4/6PP/6K1 b - - 5 39"]
+[Solution "c4e4 d3b4 c6b4"]
+[SolutionSAN "Re4 Nb4 Nxb4"]
+[FEN "k1r5/p4p1p/PpN3p1/8/2R5/1P1n4/6PP/6K1 w - - 6 40"]
 [SetUp "1"]
 
-39... Rc8 40. Re4 Nb4 41. Nxb4 *
+40. Re4 Nb4 41. Nxb4 *

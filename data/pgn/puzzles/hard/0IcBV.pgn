@@ -10,9 +10,9 @@
 [Rating "2198"]
 [Themes "crushing defensiveMove endgame pawnEndgame veryLong"]
 [GameUrl "https://lichess.org/game/1ghdCvxh/black#88"]
-[Solution "d6d5 b4a4 f6f5 a4b3 f5e4 b3c2 e4e3 c2d1"]
-[SolutionSAN "d5 Kxa4 Kf5 Kb3 Ke4 Kc2 Ke3 Kd1"]
-[FEN "8/8/3p1k1p/8/pK5P/P7/1P6/8 b - - 1 44"]
+[Solution "b4a4 f6f5 a4b3 f5e4 b3c2 e4e3 c2d1"]
+[SolutionSAN "Kxa4 Kf5 Kb3 Ke4 Kc2 Ke3 Kd1"]
+[FEN "8/8/5k1p/3p4/pK5P/P7/1P6/8 w - - 0 45"]
 [SetUp "1"]
 
-44... d5 45. Kxa4 Kf5 46. Kb3 Ke4 47. Kc2 Ke3 48. Kd1 *
+45. Kxa4 Kf5 46. Kb3 Ke4 47. Kc2 Ke3 48. Kd1 *

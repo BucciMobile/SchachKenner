@@ -10,9 +10,9 @@
 [Rating "1465"]
 [Themes "crushing endgame long rookEndgame skewer"]
 [GameUrl "https://lichess.org/game/sLgBPoCD/black#98"]
-[Solution "a3a2 h1h6 f6e5 h6a6 a2a1q a6a1"]
-[SolutionSAN "a2 Rh6+ Ke5 Rxa6 a1=Q Rxa1"]
-[FEN "8/5p2/r4k2/8/6K1/p7/6P1/7R b - - 1 49"]
+[Solution "h1h6 f6e5 h6a6 a2a1q a6a1"]
+[SolutionSAN "Rh6+ Ke5 Rxa6 a1=Q Rxa1"]
+[FEN "8/5p2/r4k2/8/6K1/8/p5P1/7R w - - 0 50"]
 [SetUp "1"]
 
-49... a2 50. Rh6+ Ke5 51. Rxa6 a1=Q 52. Rxa1 *
+50. Rh6+ Ke5 51. Rxa6 a1=Q 52. Rxa1 *

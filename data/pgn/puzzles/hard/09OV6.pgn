@@ -10,9 +10,9 @@
 [Rating "2458"]
 [Themes "crushing defensiveMove endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/3Y3OjWD1/black#94"]
-[Solution "e3b3 g6g5 b3b2 d2c1 b2h2 g5h5"]
-[SolutionSAN "Rxb3 Rg5 Rb2+ Kc1 Rh2 Rh5"]
-[FEN "8/3k4/6RP/2p1p3/1pPp2P1/1P2r3/3K4/8 b - - 6 47"]
+[Solution "g6g5 b3b2 d2c1 b2h2 g5h5"]
+[SolutionSAN "Rg5 Rb2+ Kc1 Rh2 Rh5"]
+[FEN "8/3k4/6RP/2p1p3/1pPp2P1/1r6/3K4/8 w - - 0 48"]
 [SetUp "1"]
 
-47... Rxb3 48. Rg5 Rb2+ 49. Kc1 Rh2 50. Rh5 *
+48. Rg5 Rb2+ 49. Kc1 Rh2 50. Rh5 *

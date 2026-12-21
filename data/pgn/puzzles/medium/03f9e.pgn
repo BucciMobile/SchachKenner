@@ -10,9 +10,9 @@
 [Rating "1359"]
 [Themes "advancedPawn crushing endgame master promotion quietMove short"]
 [GameUrl "https://lichess.org/game/9yeeVf6U#119"]
-[Solution "d4e5 f5h3 c5c6 h2h1q"]
-[SolutionSAN "Ke5 Bh3 c6 h1=Q"]
-[FEN "7R/8/8/2P2b2/3K1P2/8/6kp/8 w - - 1 60"]
+[Solution "f5h3 c5c6 h2h1q"]
+[SolutionSAN "Bh3 c6 h1=Q"]
+[FEN "7R/8/8/2P1Kb2/5P2/8/6kp/8 b - - 2 60"]
 [SetUp "1"]
 
-60. Ke5 Bh3 61. c6 h1=Q *
+60... Bh3 61. c6 h1=Q *

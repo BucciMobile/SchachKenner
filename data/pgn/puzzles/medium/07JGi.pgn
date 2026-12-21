@@ -10,9 +10,9 @@
 [Rating "1619"]
 [Themes "advancedPawn advantage middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/lwe6M8LE#31"]
-[Solution "f3e4 g4g3 d1h5 g3g2"]
-[SolutionSAN "fxe4 g3 Qxh5 g2+"]
-[FEN "r2qk1r1/p1p2p1p/8/2Pp3b/4p1p1/5P1P/PPP4N/RN1Q1R1K w q - 0 16"]
+[Solution "g4g3 d1h5 g3g2"]
+[SolutionSAN "g3 Qxh5 g2+"]
+[FEN "r2qk1r1/p1p2p1p/8/2Pp3b/4P1p1/7P/PPP4N/RN1Q1R1K b q - 0 16"]
 [SetUp "1"]
 
-16. fxe4 g3 17. Qxh5 g2+ *
+16... g3 17. Qxh5 g2+ *

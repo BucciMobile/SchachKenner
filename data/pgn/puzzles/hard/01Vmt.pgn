@@ -10,9 +10,9 @@
 [Rating "1897"]
 [Themes "advantage endgame fork long"]
 [GameUrl "https://lichess.org/game/5s5sChtc/black#44"]
-[Solution "g8g7 c2b2 c6d4 b2d4 d5d4 e3d4"]
-[SolutionSAN "Kg7 Qb2+ Nd4+ Qxd4+ Qxd4 exd4"]
-[FEN "6k1/3p1p1p/2n1p1p1/3q4/4N3/r3PP2/2Q1K1PP/1R6 b - - 2 22"]
+[Solution "c2b2 c6d4 b2d4 d5d4 e3d4"]
+[SolutionSAN "Qb2+ Nd4+ Qxd4+ Qxd4 exd4"]
+[FEN "8/3p1pkp/2n1p1p1/3q4/4N3/r3PP2/2Q1K1PP/1R6 w - - 3 23"]
 [SetUp "1"]
 
-22... Kg7 23. Qb2+ Nd4+ 24. Qxd4+ Qxd4 25. exd4 *
+23. Qb2+ Nd4+ 24. Qxd4+ Qxd4 25. exd4 *

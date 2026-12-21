@@ -10,9 +10,9 @@
 [Rating "525"]
 [Themes "endgame mate mateIn1 oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/Wx2VGyoR/black#36"]
-[Solution "f8d8 d1d8"]
-[SolutionSAN "Rxd8 Rxd8#"]
-[FEN "1rbR1rk1/5pp1/p3p2p/1p6/4B3/8/PPP2PPP/2KR4 b - - 1 18"]
+[Solution "d1d8"]
+[SolutionSAN "Rxd8#"]
+[FEN "1rbr2k1/5pp1/p3p2p/1p6/4B3/8/PPP2PPP/2KR4 w - - 0 19"]
 [SetUp "1"]
 
-18... Rxd8 19. Rxd8# *
+19. Rxd8# *

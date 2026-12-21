@@ -10,9 +10,9 @@
 [Rating "756"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/VDi2WeaZ/black#46"]
-[Solution "e6c4 c2h7"]
-[SolutionSAN "Bxc4 Qxh7#"]
-[FEN "3r1rk1/pp3ppp/2p1bq1n/4p1N1/2B4P/5P2/P1QN2P1/3R2K1 b - - 2 23"]
+[Solution "c2h7"]
+[SolutionSAN "Qxh7#"]
+[FEN "3r1rk1/pp3ppp/2p2q1n/4p1N1/2b4P/5P2/P1QN2P1/3R2K1 w - - 0 24"]
 [SetUp "1"]
 
-23... Bxc4 24. Qxh7# *
+24. Qxh7# *

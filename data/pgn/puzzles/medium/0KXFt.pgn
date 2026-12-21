@@ -10,9 +10,9 @@
 [Rating "1426"]
 [Themes "crushing defensiveMove endgame quietMove rookEndgame short"]
 [GameUrl "https://lichess.org/game/6PQNEqoI/black#94"]
-[Solution "f7g6 c2h2 g6h7 g4g5"]
-[SolutionSAN "Kg6 Rh2 Kh7 g5"]
-[FEN "8/5k2/p2p3P/1p2p3/2pr2P1/5PK1/PPR5/8 b - - 0 47"]
+[Solution "c2h2 g6h7 g4g5"]
+[SolutionSAN "Rh2 Kh7 g5"]
+[FEN "8/8/p2p2kP/1p2p3/2pr2P1/5PK1/PPR5/8 w - - 1 48"]
 [SetUp "1"]
 
-47... Kg6 48. Rh2 Kh7 49. g5 *
+48. Rh2 Kh7 49. g5 *

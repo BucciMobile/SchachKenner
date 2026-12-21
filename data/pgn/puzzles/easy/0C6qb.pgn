@@ -10,9 +10,9 @@
 [Rating "810"]
 [Themes "advancedPawn bishopEndgame crushing endgame short"]
 [GameUrl "https://lichess.org/game/EoyL8eYH/black#80"]
-[Solution "g6g5 f6f7 b3f7 e8f7"]
-[SolutionSAN "Kxg5 f7 Bxf7+ Kxf7"]
-[FEN "4K3/8/pp3Pk1/6P1/1P6/Pb6/8/8 b - - 1 40"]
+[Solution "f6f7 b3f7 e8f7"]
+[SolutionSAN "f7 Bxf7+ Kxf7"]
+[FEN "4K3/8/pp3P2/6k1/1P6/Pb6/8/8 w - - 0 41"]
 [SetUp "1"]
 
-40... Kxg5 41. f7 Bxf7+ 42. Kxf7 *
+41. f7 Bxf7+ 42. Kxf7 *

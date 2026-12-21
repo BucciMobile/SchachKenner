@@ -10,9 +10,9 @@
 [Rating "616"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/jZsBQbeT/black#22"]
-[Solution "c8e6 d3h7"]
-[SolutionSAN "Be6 Qh7#"]
-[FEN "r1bq1rk1/pp3pp1/n1p2b1p/3p4/3P4/2NQP3/PP3PPP/1BR1K1NR b K - 3 11"]
+[Solution "d3h7"]
+[SolutionSAN "Qh7#"]
+[FEN "r2q1rk1/pp3pp1/n1p1bb1p/3p4/3P4/2NQP3/PP3PPP/1BR1K1NR w K - 4 12"]
 [SetUp "1"]
 
-11... Be6 12. Qh7# *
+12. Qh7# *

@@ -10,9 +10,9 @@
 [Rating "1280"]
 [Themes "deflection endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/N8S1vsoI/black#82"]
-[Solution "g7h6 d6f8 h6h5 c7h7"]
-[SolutionSAN "Kh6 Qf8+ Kh5 Rxh7#"]
-[FEN "8/2R3kp/3Q2p1/p2p4/4qP2/4P2P/r5P1/6K1 b - - 6 41"]
+[Solution "d6f8 h6h5 c7h7"]
+[SolutionSAN "Qf8+ Kh5 Rxh7#"]
+[FEN "8/2R4p/3Q2pk/p2p4/4qP2/4P2P/r5P1/6K1 w - - 7 42"]
 [SetUp "1"]
 
-41... Kh6 42. Qf8+ Kh5 43. Rxh7# *
+42. Qf8+ Kh5 43. Rxh7# *

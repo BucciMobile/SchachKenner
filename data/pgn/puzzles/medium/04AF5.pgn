@@ -10,9 +10,9 @@
 [Rating "1398"]
 [Themes "advantage deflection endgame master short"]
 [GameUrl "https://lichess.org/game/SJcQPuuK#55"]
-[Solution "a2c4 d8d1 c1d1 e4c4"]
-[SolutionSAN "Qc4 Rd1+ Rxd1 Qxc4"]
-[FEN "3r4/pp2bpk1/7p/P1p5/4q3/6P1/QP3P1P/R1R3K1 w - - 0 28"]
+[Solution "d8d1 c1d1 e4c4"]
+[SolutionSAN "Rd1+ Rxd1 Qxc4"]
+[FEN "3r4/pp2bpk1/7p/P1p5/2Q1q3/6P1/1P3P1P/R1R3K1 b - - 1 28"]
 [SetUp "1"]
 
-28. Qc4 Rd1+ 29. Rxd1 Qxc4 *
+28... Rd1+ 29. Rxd1 Qxc4 *

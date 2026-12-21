@@ -10,9 +10,9 @@
 [Rating "2448"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/H0L4tO8a/black#84"]
-[Solution "d7h3 a6h6 b8b7 h6h3"]
-[SolutionSAN "Bxh3 Rh6 Rb7 Rxh3"]
-[FEN "1r2r1k1/3b3p/R7/2pP2p1/2P2p2/1P2pP1P/1RQ1N1PK/4q3 b - - 2 42"]
+[Solution "a6h6 b8b7 h6h3"]
+[SolutionSAN "Rh6 Rb7 Rxh3"]
+[FEN "1r2r1k1/7p/R7/2pP2p1/2P2p2/1P2pP1b/1RQ1N1PK/4q3 w - - 0 43"]
 [SetUp "1"]
 
-42... Bxh3 43. Rh6 Rb7 44. Rxh3 *
+43. Rh6 Rb7 44. Rxh3 *

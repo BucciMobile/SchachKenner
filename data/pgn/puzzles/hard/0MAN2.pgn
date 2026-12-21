@@ -10,9 +10,9 @@
 [Rating "1894"]
 [Themes "crushing opening short"]
 [GameUrl "https://lichess.org/game/hkpHDMS2#27"]
-[Solution "f1e2 f4g4 e2e1 h4g2"]
-[SolutionSAN "Ke2 Qxg4+ Ke1 Ng2+"]
-[FEN "r3kb1r/1p2pppp/p1p5/2p1P3/5qPn/6N1/PPPP3P/R1BQ1KNR w kq - 5 14"]
+[Solution "f4g4 e2e1 h4g2"]
+[SolutionSAN "Qxg4+ Ke1 Ng2+"]
+[FEN "r3kb1r/1p2pppp/p1p5/2p1P3/5qPn/6N1/PPPPK2P/R1BQ2NR b kq - 6 14"]
 [SetUp "1"]
 
-14. Ke2 Qxg4+ 15. Ke1 Ng2+ *
+14... Qxg4+ 15. Ke1 Ng2+ *

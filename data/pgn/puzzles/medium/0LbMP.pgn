@@ -10,9 +10,9 @@
 [Rating "1475"]
 [Themes "advantage attackingF2F7 discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/FNFPoH6n/black#24"]
-[Solution "h4g3 h5f7 e8f7 h1h8"]
-[SolutionSAN "Bxg3 Bxf7+ Kxf7 Rxh8"]
-[FEN "r2qk1nr/1pp2pp1/p1n5/4p2B/P2pP2b/BP4N1/2PP1PP1/R2QK2R b KQkq - 0 12"]
+[Solution "h5f7 e8f7 h1h8"]
+[SolutionSAN "Bxf7+ Kxf7 Rxh8"]
+[FEN "r2qk1nr/1pp2pp1/p1n5/4p2B/P2pP3/BP4b1/2PP1PP1/R2QK2R w KQkq - 0 13"]
 [SetUp "1"]
 
-12... Bxg3 13. Bxf7+ Kxf7 14. Rxh8 *
+13. Bxf7+ Kxf7 14. Rxh8 *

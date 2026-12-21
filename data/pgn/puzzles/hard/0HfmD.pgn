@@ -10,9 +10,9 @@
 [Rating "1975"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/iOxLCweu/black#32"]
-[Solution "f6e4 g5e7 e4c3 b2c3"]
-[SolutionSAN "Ne4 Bxe7 Nxc3 bxc3"]
-[FEN "2r1r1k1/pp2bppp/5n2/q2pp1B1/P2n4/2NQ3P/BPP2PP1/3RR1K1 b - - 7 16"]
+[Solution "g5e7 e4c3 b2c3"]
+[SolutionSAN "Bxe7 Nxc3 bxc3"]
+[FEN "2r1r1k1/pp2bppp/8/q2pp1B1/P2nn3/2NQ3P/BPP2PP1/3RR1K1 w - - 8 17"]
 [SetUp "1"]
 
-16... Ne4 17. Bxe7 Nxc3 18. bxc3 *
+17. Bxe7 Nxc3 18. bxc3 *

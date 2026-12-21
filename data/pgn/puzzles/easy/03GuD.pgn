@@ -10,9 +10,9 @@
 [Rating "1111"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/afGRBFzO/black#48"]
-[Solution "c4d3 c2d3 e2d2 d3d2"]
-[SolutionSAN "Bd3 Qxd3 Rxd2 Qxd2"]
-[FEN "r5k1/2p2p1p/1pB3p1/8/2b3P1/qP6/P1QRr2P/1K5R b - - 3 24"]
+[Solution "c2d3 e2d2 d3d2"]
+[SolutionSAN "Qxd3 Rxd2 Qxd2"]
+[FEN "r5k1/2p2p1p/1pB3p1/8/6P1/qP1b4/P1QRr2P/1K5R w - - 4 25"]
 [SetUp "1"]
 
-24... Bd3 25. Qxd3 Rxd2 26. Qxd2 *
+25. Qxd3 Rxd2 26. Qxd2 *

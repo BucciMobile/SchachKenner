@@ -10,9 +10,9 @@
 [Rating "862"]
 [Themes "backRankMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/1O3OYuGG#35"]
-[Solution "f3g3 d8d1"]
-[SolutionSAN "Rg3 Rd1#"]
-[FEN "3r1rk1/pp3pbp/2p3p1/4n3/8/2P2R2/PP2NPPP/R1B3K1 w - - 0 18"]
+[Solution "d8d1"]
+[SolutionSAN "Rd1#"]
+[FEN "3r1rk1/pp3pbp/2p3p1/4n3/8/2P3R1/PP2NPPP/R1B3K1 b - - 1 18"]
 [SetUp "1"]
 
-18. Rg3 Rd1# *
+18... Rd1# *

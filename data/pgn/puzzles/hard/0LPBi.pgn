@@ -10,9 +10,9 @@
 [Rating "2116"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/li6rKgid/black#70"]
-[Solution "h7h5 f4f5 g6f5 e4f5"]
-[SolutionSAN "h5 f5 gxf5+ Kxf5"]
-[FEN "8/1p5p/p2k1pp1/2p5/P1P1KPPP/1PbN4/8/8 b - - 0 35"]
+[Solution "f4f5 g6f5 e4f5"]
+[SolutionSAN "f5 gxf5+ Kxf5"]
+[FEN "8/1p6/p2k1pp1/2p4p/P1P1KPPP/1PbN4/8/8 w - - 0 36"]
 [SetUp "1"]
 
-35... h5 36. f5 gxf5+ 37. Kxf5 *
+36. f5 gxf5+ 37. Kxf5 *

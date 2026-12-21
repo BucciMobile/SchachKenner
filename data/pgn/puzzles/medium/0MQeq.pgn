@@ -10,9 +10,9 @@
 [Rating "1552"]
 [Themes "crushing endgame master pin short"]
 [GameUrl "https://lichess.org/game/hVTWoFCN#97"]
-[Solution "d5e5 f2g3 d6d7 e8e5"]
-[SolutionSAN "Re5 Bg3 Kd7 Rxe5"]
-[FEN "4r3/6k1/2PK3p/P2R1pp1/N7/7P/5b2/8 w - - 4 49"]
+[Solution "f2g3 d6d7 e8e5"]
+[SolutionSAN "Bg3 Kd7 Rxe5"]
+[FEN "4r3/6k1/2PK3p/P3Rpp1/N7/7P/5b2/8 b - - 5 49"]
 [SetUp "1"]
 
-49. Re5 Bg3 50. Kd7 Rxe5 *
+49... Bg3 50. Kd7 Rxe5 *

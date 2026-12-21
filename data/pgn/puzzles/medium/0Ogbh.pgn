@@ -10,9 +10,9 @@
 [Rating "1352"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/bBWXIxRd#43"]
-[Solution "g1e2 f1e2"]
-[SolutionSAN "Ne2 Qxe2#"]
-[FEN "r6k/p5pp/2Q1B3/6P1/1p1P4/4P3/1P1K1rP1/R1B2qNR w - - 4 22"]
+[Solution "f1e2"]
+[SolutionSAN "Qxe2#"]
+[FEN "r6k/p5pp/2Q1B3/6P1/1p1P4/4P3/1P1KNrP1/R1B2q1R b - - 5 22"]
 [SetUp "1"]
 
-22. Ne2 Qxe2# *
+22... Qxe2# *

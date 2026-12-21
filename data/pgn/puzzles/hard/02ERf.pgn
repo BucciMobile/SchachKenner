@@ -10,9 +10,9 @@
 [Rating "1985"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/uDqw0lOh#43"]
-[Solution "e3d4 c6d4 c1c8 a8c8 f3d4 c8d8"]
-[SolutionSAN "Bd4 Nxd4 Rxc8+ Rxc8 Nxd4 Rd8"]
-[FEN "r1r3k1/pp3pp1/2n1bb1p/8/1P2B3/P3BN1P/5PP1/2RR2K1 w - - 3 22"]
+[Solution "c6d4 c1c8 a8c8 f3d4 c8d8"]
+[SolutionSAN "Nxd4 Rxc8+ Rxc8 Nxd4 Rd8"]
+[FEN "r1r3k1/pp3pp1/2n1bb1p/8/1P1BB3/P4N1P/5PP1/2RR2K1 b - - 4 22"]
 [SetUp "1"]
 
-22. Bd4 Nxd4 23. Rxc8+ Rxc8 24. Nxd4 Rd8 *
+22... Nxd4 23. Rxc8+ Rxc8 24. Nxd4 Rd8 *

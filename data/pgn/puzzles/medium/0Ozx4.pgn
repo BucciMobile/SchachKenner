@@ -10,9 +10,9 @@
 [Rating "1399"]
 [Themes "endgame mate mateIn2 short triangleMate"]
 [GameUrl "https://lichess.org/game/yExzM8LZ/black#66"]
-[Solution "d8d6 c2h7 g8f8 h7g7"]
-[SolutionSAN "Rxd6 Qh7+ Kf8 Qg7#"]
-[FEN "3r2k1/pb2R3/1p1B3p/2pq2p1/8/2P3P1/P1Q3PP/6K1 b - - 3 33"]
+[Solution "c2h7 g8f8 h7g7"]
+[SolutionSAN "Qh7+ Kf8 Qg7#"]
+[FEN "6k1/pb2R3/1p1r3p/2pq2p1/8/2P3P1/P1Q3PP/6K1 w - - 0 34"]
 [SetUp "1"]
 
-33... Rxd6 34. Qh7+ Kf8 35. Qg7# *
+34. Qh7+ Kf8 35. Qg7# *

@@ -10,9 +10,9 @@
 [Rating "936"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/aRWmJBrz#31"]
-[Solution "d3f3 e8e1"]
-[SolutionSAN "Rxf3 Re1#"]
-[FEN "r3r1k1/1pp3pp/p2b1p2/2pP4/2P5/3R1b1P/PP3PP1/R1B3K1 w - - 0 16"]
+[Solution "e8e1"]
+[SolutionSAN "Re1#"]
+[FEN "r3r1k1/1pp3pp/p2b1p2/2pP4/2P5/5R1P/PP3PP1/R1B3K1 b - - 0 16"]
 [SetUp "1"]
 
-16. Rxf3 Re1# *
+16... Re1# *

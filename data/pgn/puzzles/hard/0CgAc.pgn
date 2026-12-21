@@ -10,9 +10,9 @@
 [Rating "2385"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/fSrlbTSt#49"]
-[Solution "f3f7 d5b4 a2a3 c4a2"]
-[SolutionSAN "Qxf7 Nb4 a3 Qa2+"]
-[FEN "2kr2r1/pp3p2/2p1p2p/3n4/2qB3P/5QP1/PPP5/1K1R1R2 w - - 7 25"]
+[Solution "d5b4 a2a3 c4a2"]
+[SolutionSAN "Nb4 a3 Qa2+"]
+[FEN "2kr2r1/pp3Q2/2p1p2p/3n4/2qB3P/6P1/PPP5/1K1R1R2 b - - 0 25"]
 [SetUp "1"]
 
-25. Qxf7 Nb4 26. a3 Qa2+ *
+25... Nb4 26. a3 Qa2+ *

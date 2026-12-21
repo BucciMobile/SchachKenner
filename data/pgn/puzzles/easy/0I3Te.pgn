@@ -10,9 +10,9 @@
 [Rating "1003"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/iWKlGTPG#53"]
-[Solution "d4f6 h4g3 h2g1 g3g2"]
-[SolutionSAN "Qf6 Qg3+ Kg1 Qxg2#"]
-[FEN "2k3r1/ppp5/3p4/8/3QP2q/7N/PP4PK/4RR2 w - - 0 27"]
+[Solution "h4g3 h2g1 g3g2"]
+[SolutionSAN "Qg3+ Kg1 Qxg2#"]
+[FEN "2k3r1/ppp5/3p1Q2/8/4P2q/7N/PP4PK/4RR2 b - - 1 27"]
 [SetUp "1"]
 
-27. Qf6 Qg3+ 28. Kg1 Qxg2# *
+27... Qg3+ 28. Kg1 Qxg2# *

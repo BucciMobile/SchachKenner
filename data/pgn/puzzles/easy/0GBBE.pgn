@@ -10,9 +10,9 @@
 [Rating "999"]
 [Themes "arabianMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/prJPm123/black#58"]
-[Solution "h7h8 g4g8"]
-[SolutionSAN "Kh8 Rg8#"]
-[FEN "r4b2/p4P1k/bp2RN1p/2p5/3r2R1/8/PP4PP/6K1 b - - 1 29"]
+[Solution "g4g8"]
+[SolutionSAN "Rg8#"]
+[FEN "r4b1k/p4P2/bp2RN1p/2p5/3r2R1/8/PP4PP/6K1 w - - 2 30"]
 [SetUp "1"]
 
-29... Kh8 30. Rg8# *
+30. Rg8# *

@@ -10,9 +10,9 @@
 [Rating "1173"]
 [Themes "advancedPawn mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/RYx7BLYa/black#26"]
-[Solution "f3g2 c6c7"]
-[SolutionSAN "fxg2 c7#"]
-[FEN "r1bk1b1r/pp2pppp/2P5/1B6/5B2/2P2p2/P4PPP/R2K3R b - - 2 13"]
+[Solution "c6c7"]
+[SolutionSAN "c7#"]
+[FEN "r1bk1b1r/pp2pppp/2P5/1B6/5B2/2P5/P4PpP/R2K3R w - - 0 14"]
 [SetUp "1"]
 
-13... fxg2 14. c7# *
+14. c7# *

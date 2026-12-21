@@ -10,9 +10,9 @@
 [Rating "1040"]
 [Themes "deflection mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/nv6IB1yx/black#54"]
-[Solution "g7h6 h5g6 h7h8 g6h6"]
-[SolutionSAN "Bxh6 Qg6+ Kh8 Qxh6#"]
-[FEN "1r3r2/4pBbk/2pp3R/5PpQ/p2q4/P7/1PP2PPP/1R4K1 b - - 0 27"]
+[Solution "h5g6 h7h8 g6h6"]
+[SolutionSAN "Qg6+ Kh8 Qxh6#"]
+[FEN "1r3r2/4pB1k/2pp3b/5PpQ/p2q4/P7/1PP2PPP/1R4K1 w - - 0 28"]
 [SetUp "1"]
 
-27... Bxh6 28. Qg6+ Kh8 29. Qxh6# *
+28. Qg6+ Kh8 29. Qxh6# *

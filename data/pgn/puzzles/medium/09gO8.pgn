@@ -10,9 +10,9 @@
 [Rating "1496"]
 [Themes "master mate mateIn1 middlegame oneMove pin"]
 [GameUrl "https://lichess.org/game/yfuNsXsD#73"]
-[Solution "f2e1 e3g1"]
-[SolutionSAN "Ke1 Qg1#"]
-[FEN "1n2r3/2k2pQ1/p1bp3p/1Pp3p1/8/3BqPP1/3RNK1P/1R6 w - - 1 37"]
+[Solution "e3g1"]
+[SolutionSAN "Qg1#"]
+[FEN "1n2r3/2k2pQ1/p1bp3p/1Pp3p1/8/3BqPP1/3RN2P/1R2K3 b - - 2 37"]
 [SetUp "1"]
 
-37. Ke1 Qg1# *
+37... Qg1# *

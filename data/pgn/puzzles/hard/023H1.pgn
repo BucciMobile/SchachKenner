@@ -10,9 +10,9 @@
 [Rating "2192"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/f2PBZvmk#57"]
-[Solution "e1e4 f3f4 d1d4 d8d4"]
-[SolutionSAN "Re4 Rf4 Qxd4+ Qxd4"]
-[FEN "3q3k/pp2N2p/8/6P1/3b2b1/5rP1/PP5B/3QR2K w - - 2 29"]
+[Solution "f3f4 d1d4 d8d4"]
+[SolutionSAN "Rf4 Qxd4+ Qxd4"]
+[FEN "3q3k/pp2N2p/8/6P1/3bR1b1/5rP1/PP5B/3Q3K b - - 3 29"]
 [SetUp "1"]
 
-29. Re4 Rf4 30. Qxd4+ Qxd4 *
+29... Rf4 30. Qxd4+ Qxd4 *

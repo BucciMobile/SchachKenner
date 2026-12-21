@@ -10,9 +10,9 @@
 [Rating "1842"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/BTXQpVhS#67"]
-[Solution "h6e6 e5e6 d4e6 g7f6"]
-[SolutionSAN "Re6 Rxe6 Nxe6+ Kf6"]
-[FEN "6r1/1p4k1/p1p4R/P1Pprp2/1PnN1K2/4PP2/4R3/8 w - - 6 34"]
+[Solution "e5e6 d4e6 g7f6"]
+[SolutionSAN "Rxe6 Nxe6+ Kf6"]
+[FEN "6r1/1p4k1/p1p1R3/P1Pprp2/1PnN1K2/4PP2/4R3/8 b - - 7 34"]
 [SetUp "1"]
 
-34. Re6 Rxe6 35. Nxe6+ Kf6 *
+34... Rxe6 35. Nxe6+ Kf6 *

@@ -10,9 +10,9 @@
 [Rating "750"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/t1GK4RPO#53"]
-[Solution "d6e7 d8d1"]
-[SolutionSAN "Qe7 Rd1#"]
-[FEN "3r2k1/R4ppp/3Qn3/1N2p3/2P1P3/6Pq/1P3P1P/6K1 w - - 1 27"]
+[Solution "d8d1"]
+[SolutionSAN "Rd1#"]
+[FEN "3r2k1/R3Qppp/4n3/1N2p3/2P1P3/6Pq/1P3P1P/6K1 b - - 2 27"]
 [SetUp "1"]
 
-27. Qe7 Rd1# *
+27... Rd1# *

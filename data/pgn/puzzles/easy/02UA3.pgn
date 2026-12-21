@@ -10,9 +10,9 @@
 [Rating "1164"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/iaFvPtoD/black#50"]
-[Solution "e8e3 f1e3 e2e3 f3e3"]
-[SolutionSAN "R8e3 Nxe3 Rxe3 Qxe3"]
-[FEN "4r1k1/p2b1pp1/1p1q1n1p/2pp4/5P2/1NP2Q1P/PP2r1P1/2RR1NK1 b - - 3 25"]
+[Solution "f1e3 e2e3 f3e3"]
+[SolutionSAN "Nxe3 Rxe3 Qxe3"]
+[FEN "6k1/p2b1pp1/1p1q1n1p/2pp4/5P2/1NP1rQ1P/PP2r1P1/2RR1NK1 w - - 4 26"]
 [SetUp "1"]
 
-25... R8e3 26. Nxe3 Rxe3 27. Qxe3 *
+26. Nxe3 Rxe3 27. Qxe3 *

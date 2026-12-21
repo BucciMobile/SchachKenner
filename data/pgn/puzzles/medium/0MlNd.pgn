@@ -10,9 +10,9 @@
 [Rating "1647"]
 [Themes "advantage endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/NYg9Z9EL/black#78"]
-[Solution "a7a6 c5d6 a6a5 d6e6"]
-[SolutionSAN "a6 Kd6 a5 Kxe6"]
-[FEN "8/p7/4p3/1pK1Pp1k/2p2P2/P7/1P5P/8 b - - 5 39"]
+[Solution "c5d6 a6a5 d6e6"]
+[SolutionSAN "Kd6 a5 Kxe6"]
+[FEN "8/8/p3p3/1pK1Pp1k/2p2P2/P7/1P5P/8 w - - 0 40"]
 [SetUp "1"]
 
-39... a6 40. Kd6 a5 41. Kxe6 *
+40. Kd6 a5 41. Kxe6 *

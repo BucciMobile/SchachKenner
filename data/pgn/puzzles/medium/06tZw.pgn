@@ -10,9 +10,9 @@
 [Rating "1423"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/tSBs4IMQ#47"]
-[Solution "f1e2 h2g2 e2d1 g2d2"]
-[SolutionSAN "Ke2 Qxg2+ Kd1 Qd2#"]
-[FEN "5r1k/6pb/2p3np/pp6/3Qn3/P1NPP2P/BPP3Pq/R3RK2 w - - 1 24"]
+[Solution "h2g2 e2d1 g2d2"]
+[SolutionSAN "Qxg2+ Kd1 Qd2#"]
+[FEN "5r1k/6pb/2p3np/pp6/3Qn3/P1NPP2P/BPP1K1Pq/R3R3 b - - 2 24"]
 [SetUp "1"]
 
-24. Ke2 Qxg2+ 25. Kd1 Qd2# *
+24... Qxg2+ 25. Kd1 Qd2# *

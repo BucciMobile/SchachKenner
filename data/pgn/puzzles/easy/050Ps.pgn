@@ -10,9 +10,9 @@
 [Rating "701"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/aVLUtR99#33"]
-[Solution "g5f7 e5h2"]
-[SolutionSAN "Nf7 Qh2#"]
-[FEN "2k3rr/pppb2p1/3b4/4qpNp/6nP/2PB4/PP3PP1/R1BQ1RK1 w - - 0 17"]
+[Solution "e5h2"]
+[SolutionSAN "Qh2#"]
+[FEN "2k3rr/pppb1Np1/3b4/4qp1p/6nP/2PB4/PP3PP1/R1BQ1RK1 b - - 1 17"]
 [SetUp "1"]
 
-17. Nf7 Qh2# *
+17... Qh2# *

@@ -10,9 +10,9 @@
 [Rating "948"]
 [Themes "crushing endgame master rookEndgame short"]
 [GameUrl "https://lichess.org/game/sB21m3IJ#111"]
-[Solution "g8h8 h4g3 h3h4 f4f3"]
-[SolutionSAN "Rh8+ Kg3 h4 f3"]
-[FEN "6R1/8/p7/8/1PK2p1k/r6P/8/8 w - - 2 56"]
+[Solution "h4g3 h3h4 f4f3"]
+[SolutionSAN "Kg3 h4 f3"]
+[FEN "7R/8/p7/8/1PK2p1k/r6P/8/8 b - - 3 56"]
 [SetUp "1"]
 
-56. Rh8+ Kg3 57. h4 f3 *
+56... Kg3 57. h4 f3 *

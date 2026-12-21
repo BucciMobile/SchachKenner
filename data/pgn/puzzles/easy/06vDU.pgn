@@ -10,9 +10,9 @@
 [Rating "1078"]
 [Themes "endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/3uXdgvV6#63"]
-[Solution "d6d7 d4d1 g1h2 e5h5"]
-[SolutionSAN "Rd7 Rd1+ Kh2 Rh5#"]
-[FEN "6k1/6pp/3R1p2/2Rpr3/3r4/6P1/P4PP1/6K1 w - - 4 32"]
+[Solution "d4d1 g1h2 e5h5"]
+[SolutionSAN "Rd1+ Kh2 Rh5#"]
+[FEN "6k1/3R2pp/5p2/2Rpr3/3r4/6P1/P4PP1/6K1 b - - 5 32"]
 [SetUp "1"]
 
-32. Rd7 Rd1+ 33. Kh2 Rh5# *
+32... Rd1+ 33. Kh2 Rh5# *

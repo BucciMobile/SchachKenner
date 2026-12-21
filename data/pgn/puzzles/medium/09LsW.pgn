@@ -10,9 +10,9 @@
 [Rating "1416"]
 [Themes "advantage deflection exposedKing fork long middlegame"]
 [GameUrl "https://lichess.org/game/79mWZYlg/black#50"]
-[Solution "e5d4 h5h7 g8f8 c5d7 f8e7 h7g7"]
-[SolutionSAN "exd4 Qh7+ Kf8 Nd7+ Ke7 Qxg7+"]
-[FEN "1r2r1k1/p5b1/2p3P1/1pNpp2Q/3P3P/nPq1PP2/P1P1R3/2K4R b - - 0 25"]
+[Solution "h5h7 g8f8 c5d7 f8e7 h7g7"]
+[SolutionSAN "Qh7+ Kf8 Nd7+ Ke7 Qxg7+"]
+[FEN "1r2r1k1/p5b1/2p3P1/1pNp3Q/3p3P/nPq1PP2/P1P1R3/2K4R w - - 0 26"]
 [SetUp "1"]
 
-25... exd4 26. Qh7+ Kf8 27. Nd7+ Ke7 28. Qxg7+ *
+26. Qh7+ Kf8 27. Nd7+ Ke7 28. Qxg7+ *

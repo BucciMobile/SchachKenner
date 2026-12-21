@@ -10,9 +10,9 @@
 [Rating "1168"]
 [Themes "kingsideAttack mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/1k7gF5Rk/black#44"]
-[Solution "b4d3 a4g4 g8h8 g4g7"]
-[SolutionSAN "Nd3 Qg4+ Kh8 Qg7#"]
-[FEN "2r2rk1/1q2bp1p/p2p1p2/2p1p2N/Qn5P/PP4P1/1B1P1P2/2R2RK1 b - - 0 22"]
+[Solution "a4g4 g8h8 g4g7"]
+[SolutionSAN "Qg4+ Kh8 Qg7#"]
+[FEN "2r2rk1/1q2bp1p/p2p1p2/2p1p2N/Q6P/PP1n2P1/1B1P1P2/2R2RK1 w - - 1 23"]
 [SetUp "1"]
 
-22... Nd3 23. Qg4+ Kh8 24. Qg7# *
+23. Qg4+ Kh8 24. Qg7# *

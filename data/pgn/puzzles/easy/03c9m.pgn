@@ -10,9 +10,9 @@
 [Rating "429"]
 [Themes "endgame master mate mateIn1 oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/ZeMFiirE/black#70"]
-[Solution "a8e8 e1e8"]
-[SolutionSAN "Rxe8 Rxe8#"]
-[FEN "r3Q2k/q6p/7B/3P4/P7/1P3P2/KPb3P1/4R3 b - - 10 35"]
+[Solution "e1e8"]
+[SolutionSAN "Rxe8#"]
+[FEN "4r2k/q6p/7B/3P4/P7/1P3P2/KPb3P1/4R3 w - - 0 36"]
 [SetUp "1"]
 
-35... Rxe8 36. Rxe8# *
+36. Rxe8# *

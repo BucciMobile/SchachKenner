@@ -10,9 +10,9 @@
 [Rating "1043"]
 [Themes "crushing fork opening short"]
 [GameUrl "https://lichess.org/game/ap76U0y2#21"]
-[Solution "d8d4 e3c2 e1f2 c2d4"]
-[SolutionSAN "Qd4 Nxc2+ Kf2 Nxd4"]
-[FEN "r1bQ1b1r/1pp1nkpp/p7/8/5P2/4n2P/PPP3P1/RNB1K2R w KQ - 1 11"]
+[Solution "e3c2 e1f2 c2d4"]
+[SolutionSAN "Nxc2+ Kf2 Nxd4"]
+[FEN "r1b2b1r/1pp1nkpp/p7/8/3Q1P2/4n2P/PPP3P1/RNB1K2R b KQ - 2 11"]
 [SetUp "1"]
 
-11. Qd4 Nxc2+ 12. Kf2 Nxd4 *
+11... Nxc2+ 12. Kf2 Nxd4 *

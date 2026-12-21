@@ -10,9 +10,9 @@
 [Rating "2459"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/0YPgX73P/black#34"]
-[Solution "d5c6 g5e4 e5f4 e4g3"]
-[SolutionSAN "Qc6 Nxe4 exf4 Ng3"]
-[FEN "r4rk1/pp2bppp/8/2pqpbN1/4nB2/2P2B2/PP4PP/3RQRK1 b - - 3 17"]
+[Solution "g5e4 e5f4 e4g3"]
+[SolutionSAN "Nxe4 exf4 Ng3"]
+[FEN "r4rk1/pp2bppp/2q5/2p1pbN1/4nB2/2P2B2/PP4PP/3RQRK1 w - - 4 18"]
 [SetUp "1"]
 
-17... Qc6 18. Nxe4 exf4 19. Ng3 *
+18. Nxe4 exf4 19. Ng3 *

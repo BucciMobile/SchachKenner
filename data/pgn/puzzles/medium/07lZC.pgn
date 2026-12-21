@@ -10,9 +10,9 @@
 [Rating "1220"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/LDGaqeJl/black#82"]
-[Solution "g4g5 f2g2 g5g2 f1g2"]
-[SolutionSAN "Qxg5 Rg2 Qxg2+ Kxg2"]
-[FEN "6k1/5p2/8/1B4P1/P5q1/8/5R2/5K2 b - - 2 41"]
+[Solution "f2g2 g5g2 f1g2"]
+[SolutionSAN "Rg2 Qxg2+ Kxg2"]
+[FEN "6k1/5p2/8/1B4q1/P7/8/5R2/5K2 w - - 0 42"]
 [SetUp "1"]
 
-41... Qxg5 42. Rg2 Qxg2+ 43. Kxg2 *
+42. Rg2 Qxg2+ 43. Kxg2 *

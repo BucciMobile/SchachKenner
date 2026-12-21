@@ -10,9 +10,9 @@
 [Rating "905"]
 [Themes "hangingPiece kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/zZNQVy24/black#34"]
-[Solution "f8f7 e5f7"]
-[SolutionSAN "Rxf7 Nxf7#"]
-[FEN "2rq1r1k/1b2bNpB/p1n1pn1p/4N3/1p1P3P/P3B3/1PQ2PP1/R3K2R b KQ - 0 17"]
+[Solution "e5f7"]
+[SolutionSAN "Nxf7#"]
+[FEN "2rq3k/1b2brpB/p1n1pn1p/4N3/1p1P3P/P3B3/1PQ2PP1/R3K2R w KQ - 0 18"]
 [SetUp "1"]
 
-17... Rxf7 18. Nxf7# *
+18. Nxf7# *

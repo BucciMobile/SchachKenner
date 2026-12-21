@@ -10,9 +10,9 @@
 [Rating "1214"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/QHJacdka#45"]
-[Solution "d2c4 f6f5"]
-[SolutionSAN "Nc4 f5#"]
-[FEN "3r3r/1p4pp/pb2kp2/4p3/4K3/2P2P2/PP1N2PP/3R3R w - - 5 23"]
+[Solution "f6f5"]
+[SolutionSAN "f5#"]
+[FEN "3r3r/1p4pp/pb2kp2/4p3/2N1K3/2P2P2/PP4PP/3R3R b - - 6 23"]
 [SetUp "1"]
 
-23. Nc4 f5# *
+23... f5# *

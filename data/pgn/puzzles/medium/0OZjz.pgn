@@ -10,9 +10,9 @@
 [Rating "1573"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/w8LL2dFi/black#92"]
-[Solution "e7d6 e3g5"]
-[SolutionSAN "Qd6 Qg5#"]
-[FEN "8/2b1qp2/4p1p1/5k1p/3P3P/4QBP1/6K1/8 b - - 6 46"]
+[Solution "e3g5"]
+[SolutionSAN "Qg5#"]
+[FEN "8/2b2p2/3qp1p1/5k1p/3P3P/4QBP1/6K1/8 w - - 7 47"]
 [SetUp "1"]
 
-46... Qd6 47. Qg5# *
+47. Qg5# *

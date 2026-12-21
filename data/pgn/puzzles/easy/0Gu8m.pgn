@@ -10,9 +10,9 @@
 [Rating "636"]
 [Themes "backRankMate mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/LY1VSkR8/black#52"]
-[Solution "c5b4 c1c8 e7e8 c8e8"]
-[SolutionSAN "cxb4 Rc8+ Re8 Rxe8#"]
-[FEN "6k1/p3rppp/6r1/2pp2q1/PP2n3/4P1PP/5P2/2R1QRK1 b - - 0 26"]
+[Solution "c1c8 e7e8 c8e8"]
+[SolutionSAN "Rc8+ Re8 Rxe8#"]
+[FEN "6k1/p3rppp/6r1/3p2q1/Pp2n3/4P1PP/5P2/2R1QRK1 w - - 0 27"]
 [SetUp "1"]
 
-26... cxb4 27. Rc8+ Re8 28. Rxe8# *
+27. Rc8+ Re8 28. Rxe8# *

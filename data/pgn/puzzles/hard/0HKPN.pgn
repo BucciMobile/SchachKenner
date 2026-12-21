@@ -10,9 +10,9 @@
 [Rating "1906"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/1ZLuQd4k/black#26"]
-[Solution "c8g4 e4c6 e7c6 a4g4"]
-[SolutionSAN "Bg4 Bxc6 Nxc6 Qxg4"]
-[FEN "r1b2rk1/ppq1npb1/2n3pp/4p3/Q3B2B/2N2N2/PPP2PPP/2KR3R b - - 0 13"]
+[Solution "e4c6 e7c6 a4g4"]
+[SolutionSAN "Bxc6 Nxc6 Qxg4"]
+[FEN "r4rk1/ppq1npb1/2n3pp/4p3/Q3B1bB/2N2N2/PPP2PPP/2KR3R w - - 1 14"]
 [SetUp "1"]
 
-13... Bg4 14. Bxc6 Nxc6 15. Qxg4 *
+14. Bxc6 Nxc6 15. Qxg4 *

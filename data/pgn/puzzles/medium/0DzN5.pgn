@@ -10,9 +10,9 @@
 [Rating "1423"]
 [Themes "advantage fork long opening"]
 [GameUrl "https://lichess.org/game/vMHC1ci5/black#22"]
-[Solution "e7f6 d4f6 d8f6 b5c7 e8d8 c7a8"]
-[SolutionSAN "Bf6 Bxf6 Qxf6 Nxc7+ Kd8 Nxa8"]
-[FEN "rnbqk1r1/1pppbp1p/6n1/1N6/2PB4/4P3/P2P1PPP/R2QKB1R b KQq - 2 11"]
+[Solution "d4f6 d8f6 b5c7 e8d8 c7a8"]
+[SolutionSAN "Bxf6 Qxf6 Nxc7+ Kd8 Nxa8"]
+[FEN "rnbqk1r1/1ppp1p1p/5bn1/1N6/2PB4/4P3/P2P1PPP/R2QKB1R w KQq - 3 12"]
 [SetUp "1"]
 
-11... Bf6 12. Bxf6 Qxf6 13. Nxc7+ Kd8 14. Nxa8 *
+12. Bxf6 Qxf6 13. Nxc7+ Kd8 14. Nxa8 *

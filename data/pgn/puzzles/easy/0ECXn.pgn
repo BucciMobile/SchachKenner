@@ -10,9 +10,9 @@
 [Rating "1037"]
 [Themes "crushing kingsideAttack opening short"]
 [GameUrl "https://lichess.org/game/XLgXbXbr#13"]
-[Solution "c1g5 h4f3 d1f3 d8g5"]
-[SolutionSAN "Bg5 Nxf3+ Qxf3 Qxg5"]
-[FEN "rnbqkb1r/pp3ppp/3pp3/2pP4/4P2n/3B1N2/PPP2PPP/RNBQ1RK1 w kq - 0 7"]
+[Solution "h4f3 d1f3 d8g5"]
+[SolutionSAN "Nxf3+ Qxf3 Qxg5"]
+[FEN "rnbqkb1r/pp3ppp/3pp3/2pP2B1/4P2n/3B1N2/PPP2PPP/RN1Q1RK1 b kq - 1 7"]
 [SetUp "1"]
 
-7. Bg5 Nxf3+ 8. Qxf3 Qxg5 *
+7... Nxf3+ 8. Qxf3 Qxg5 *

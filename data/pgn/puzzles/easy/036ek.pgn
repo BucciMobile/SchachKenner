@@ -10,9 +10,9 @@
 [Rating "869"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/mZwST8Z5#71"]
-[Solution "c3e4 g4e3 g2g1 e3f1"]
-[SolutionSAN "Nxe4 Ne3+ Kg1 Nxf1"]
-[FEN "5r1r/7k/p2p2p1/1p1P3p/2p1qRnP/P1N3P1/1PP3K1/5R2 w - - 0 36"]
+[Solution "g4e3 g2g1 e3f1"]
+[SolutionSAN "Ne3+ Kg1 Nxf1"]
+[FEN "5r1r/7k/p2p2p1/1p1P3p/2p1NRnP/P5P1/1PP3K1/5R2 b - - 0 36"]
 [SetUp "1"]
 
-36. Nxe4 Ne3+ 37. Kg1 Nxf1 *
+36... Ne3+ 37. Kg1 Nxf1 *

@@ -10,9 +10,9 @@
 [Rating "1934"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/PlYuizNP/black#42"]
-[Solution "c7b6 e2e7 f8g8 e7d7"]
-[SolutionSAN "Qb6 Qe7+ Kg8 Qxd7"]
-[FEN "2r2k1r/1bqp1pb1/p2P1p2/1p3P2/2n4p/PN4P1/1PP1Q1BP/1K1RR3 b - - 0 21"]
+[Solution "e2e7 f8g8 e7d7"]
+[SolutionSAN "Qe7+ Kg8 Qxd7"]
+[FEN "2r2k1r/1b1p1pb1/pq1P1p2/1p3P2/2n4p/PN4P1/1PP1Q1BP/1K1RR3 w - - 1 22"]
 [SetUp "1"]
 
-21... Qb6 22. Qe7+ Kg8 23. Qxd7 *
+22. Qe7+ Kg8 23. Qxd7 *

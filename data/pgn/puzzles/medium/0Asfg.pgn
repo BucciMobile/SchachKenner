@@ -10,9 +10,9 @@
 [Rating "1416"]
 [Themes "advantage deflection endgame short"]
 [GameUrl "https://lichess.org/game/lifqu8HL#65"]
-[Solution "f1f2 f5f4 e3f4 c2f2"]
-[SolutionSAN "Rf2 f4+ Kxf4 Rxf2"]
-[FEN "6r1/p7/4pk2/2p2p2/8/4KB2/PPr5/R4R2 w - - 0 33"]
+[Solution "f5f4 e3f4 c2f2"]
+[SolutionSAN "f4+ Kxf4 Rxf2"]
+[FEN "6r1/p7/4pk2/2p2p2/8/4KB2/PPr2R2/R7 b - - 1 33"]
 [SetUp "1"]
 
-33. Rf2 f4+ 34. Kxf4 Rxf2 *
+33... f4+ 34. Kxf4 Rxf2 *

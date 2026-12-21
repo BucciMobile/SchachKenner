@@ -10,9 +10,9 @@
 [Rating "1694"]
 [Themes "advantage discoveredAttack endgame long"]
 [GameUrl "https://lichess.org/game/P2fEKFAc/black#74"]
-[Solution "c2c1q f4f5 e6d5 g5c1 b3c1 e1c1"]
-[SolutionSAN "c1=Q f5+ Kd5 Bxc1 Nxc1+ Rxc1"]
-[FEN "7r/p7/4k3/4P1B1/1p3PPP/1n1p4/KPp5/4R3 b - - 1 37"]
+[Solution "f4f5 e6d5 g5c1 b3c1 e1c1"]
+[SolutionSAN "f5+ Kd5 Bxc1 Nxc1+ Rxc1"]
+[FEN "7r/p7/4k3/4P1B1/1p3PPP/1n1p4/KP6/2q1R3 w - - 0 38"]
 [SetUp "1"]
 
-37... c1=Q 38. f5+ Kd5 39. Bxc1 Nxc1+ 40. Rxc1 *
+38. f5+ Kd5 39. Bxc1 Nxc1+ 40. Rxc1 *

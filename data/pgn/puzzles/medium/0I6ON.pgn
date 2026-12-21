@@ -10,9 +10,9 @@
 [Rating "1620"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/8o5WM6kF#31"]
-[Solution "g5b5 g4f3 e2f3 f8f3"]
-[SolutionSAN "Qb5 Bxf3 Bxf3 Rxf3"]
-[FEN "3r1r1k/pp4p1/2nbq2p/6Q1/6b1/P1N1PN2/1P2BPPP/R4RK1 w - - 0 16"]
+[Solution "g4f3 e2f3 f8f3"]
+[SolutionSAN "Bxf3 Bxf3 Rxf3"]
+[FEN "3r1r1k/pp4p1/2nbq2p/1Q6/6b1/P1N1PN2/1P2BPPP/R4RK1 b - - 1 16"]
 [SetUp "1"]
 
-16. Qb5 Bxf3 17. Bxf3 Rxf3 *
+16... Bxf3 17. Bxf3 Rxf3 *

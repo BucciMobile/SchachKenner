@@ -10,9 +10,9 @@
 [Rating "1247"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/Gb7ckhmk#35"]
-[Solution "d3e4 d5e4 b4e4 c6e4"]
-[SolutionSAN "Be4 Qxe4 Qxe4 Bxe4"]
-[FEN "2kr1b2/ppp1p3/2b2p2/3qn1p1/1Q6/P2BB3/1PP2PPP/R4RK1 w - - 5 18"]
+[Solution "d5e4 b4e4 c6e4"]
+[SolutionSAN "Qxe4 Qxe4 Bxe4"]
+[FEN "2kr1b2/ppp1p3/2b2p2/3qn1p1/1Q2B3/P3B3/1PP2PPP/R4RK1 b - - 6 18"]
 [SetUp "1"]
 
-18. Be4 Qxe4 19. Qxe4 Bxe4 *
+18... Qxe4 19. Qxe4 Bxe4 *

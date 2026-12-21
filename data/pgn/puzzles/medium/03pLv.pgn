@@ -10,9 +10,9 @@
 [Rating "1543"]
 [Themes "endgame knightEndgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/My9wbrHP/black#88"]
-[Solution "h4h3 g4e3"]
-[SolutionSAN "h3 Ne3#"]
-[FEN "8/5n2/p3p3/1p6/1Pk3Np/2P5/P2K1P2/8 b - - 1 44"]
+[Solution "g4e3"]
+[SolutionSAN "Ne3#"]
+[FEN "8/5n2/p3p3/1p6/1Pk3N1/2P4p/P2K1P2/8 w - - 0 45"]
 [SetUp "1"]
 
-44... h3 45. Ne3# *
+45. Ne3# *

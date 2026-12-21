@@ -10,9 +10,9 @@
 [Rating "2003"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/iVXcSlc9/black#84"]
-[Solution "e8d8 e3d5 e4f4 d5f4"]
-[SolutionSAN "Rd8 Nd5 Rf4 Nxf4"]
-[FEN "1k2r3/p2P4/5pq1/2p3p1/4r3/P3NQ2/1P3KP1/4R3 b - - 0 42"]
+[Solution "e3d5 e4f4 d5f4"]
+[SolutionSAN "Nd5 Rf4 Nxf4"]
+[FEN "1k1r4/p2P4/5pq1/2p3p1/4r3/P3NQ2/1P3KP1/4R3 w - - 1 43"]
 [SetUp "1"]
 
-42... Rd8 43. Nd5 Rf4 44. Nxf4 *
+43. Nd5 Rf4 44. Nxf4 *

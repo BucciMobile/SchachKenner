@@ -10,9 +10,9 @@
 [Rating "1525"]
 [Themes "crushing middlegame pin short"]
 [GameUrl "https://lichess.org/game/zuYRRJsM#27"]
-[Solution "e3f2 g7h6 g2g4 h6d2"]
-[SolutionSAN "Bf2 Bh6 g4 Bxd2+"]
-[FEN "r1bq1rk1/pp1n1pbp/4p1p1/4Pn2/8/2N1BN2/PPPQB1PP/2KR3R w - - 3 14"]
+[Solution "g7h6 g2g4 h6d2"]
+[SolutionSAN "Bh6 g4 Bxd2+"]
+[FEN "r1bq1rk1/pp1n1pbp/4p1p1/4Pn2/8/2N2N2/PPPQBBPP/2KR3R b - - 4 14"]
 [SetUp "1"]
 
-14. Bf2 Bh6 15. g4 Bxd2+ *
+14... Bh6 15. g4 Bxd2+ *

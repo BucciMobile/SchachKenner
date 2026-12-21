@@ -10,9 +10,9 @@
 [Rating "1470"]
 [Themes "crushing endgame master masterVsMaster pawnEndgame short"]
 [GameUrl "https://lichess.org/game/jFfTFuzE#69"]
-[Solution "f2f3 e4f3 g2f3 d5c4"]
-[SolutionSAN "f3 exf3 gxf3 Kc4"]
-[FEN "8/1p6/p1p4p/P2k2p1/1P2p1P1/2P1K3/5PP1/8 w - - 1 35"]
+[Solution "e4f3 g2f3 d5c4"]
+[SolutionSAN "exf3 gxf3 Kc4"]
+[FEN "8/1p6/p1p4p/P2k2p1/1P2p1P1/2P1KP2/6P1/8 b - - 0 35"]
 [SetUp "1"]
 
-35. f3 exf3 36. gxf3 Kc4 *
+35... exf3 36. gxf3 Kc4 *

@@ -10,9 +10,9 @@
 [Rating "1590"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/VajEVv7a/black#42"]
-[Solution "e8e6 c1f4 e6h3 f4g3"]
-[SolutionSAN "Qe6 Bxf4 Qxh3 Bg3"]
-[FEN "r3q1k1/5ppp/1p1p2r1/p1pRp2b/P1Q1Pb2/2PP3P/1P3PPN/2B1R1K1 b - - 0 21"]
+[Solution "c1f4 e6h3 f4g3"]
+[SolutionSAN "Bxf4 Qxh3 Bg3"]
+[FEN "r5k1/5ppp/1p1pq1r1/p1pRp2b/P1Q1Pb2/2PP3P/1P3PPN/2B1R1K1 w - - 1 22"]
 [SetUp "1"]
 
-21... Qe6 22. Bxf4 Qxh3 23. Bg3 *
+22. Bxf4 Qxh3 23. Bg3 *

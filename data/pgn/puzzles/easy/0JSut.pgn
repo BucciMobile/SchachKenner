@@ -10,9 +10,9 @@
 [Rating "1086"]
 [Themes "advantage discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/64ZROcbZ/black#52"]
-[Solution "h5g4 d2h6 g7h6 e2c2"]
-[SolutionSAN "hxg4 Bh6+ Kxh6 Qxc2"]
-[FEN "8/pp3pk1/3p2p1/3Pb2p/3pP1P1/P2P4/1PqBQ2P/6K1 b - - 2 26"]
+[Solution "d2h6 g7h6 e2c2"]
+[SolutionSAN "Bh6+ Kxh6 Qxc2"]
+[FEN "8/pp3pk1/3p2p1/3Pb3/3pP1p1/P2P4/1PqBQ2P/6K1 w - - 0 27"]
 [SetUp "1"]
 
-26... hxg4 27. Bh6+ Kxh6 28. Qxc2 *
+27. Bh6+ Kxh6 28. Qxc2 *

@@ -10,9 +10,9 @@
 [Rating "1043"]
 [Themes "advantage hangingPiece master middlegame short"]
 [GameUrl "https://lichess.org/game/zUNOUHxX/black#50"]
-[Solution "e6g5 h4g5 h8h3 f2h3"]
-[SolutionSAN "Ng5 hxg5 Rxh3 Nxh3"]
-[FEN "1k2r2r/1p1n1pp1/2pbn1p1/1p1p4/3P2PP/3BPP1R/PPR2N2/1KB5 b - - 8 25"]
+[Solution "h4g5 h8h3 f2h3"]
+[SolutionSAN "hxg5 Rxh3 Nxh3"]
+[FEN "1k2r2r/1p1n1pp1/2pb2p1/1p1p2n1/3P2PP/3BPP1R/PPR2N2/1KB5 w - - 9 26"]
 [SetUp "1"]
 
-25... Ng5 26. hxg5 Rxh3 27. Nxh3 *
+26. hxg5 Rxh3 27. Nxh3 *

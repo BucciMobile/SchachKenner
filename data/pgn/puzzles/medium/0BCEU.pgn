@@ -10,9 +10,9 @@
 [Rating "1578"]
 [Themes "advantage middlegame short trappedPiece"]
 [GameUrl "https://lichess.org/game/cmBY3X0W/black#32"]
-[Solution "e8g8 a1e1 e2e1 f3e1"]
-[SolutionSAN "O-O Re1 Qxe1+ Nxe1"]
-[FEN "r3k2r/pppb1ppp/8/n2P4/2P2p2/2Q2N2/PP1Nq2P/R5KR b kq - 1 16"]
+[Solution "a1e1 e2e1 f3e1"]
+[SolutionSAN "Re1 Qxe1+ Nxe1"]
+[FEN "r4rk1/pppb1ppp/8/n2P4/2P2p2/2Q2N2/PP1Nq2P/R5KR w - - 2 17"]
 [SetUp "1"]
 
-16... O-O 17. Re1 Qxe1+ 18. Nxe1 *
+17. Re1 Qxe1+ 18. Nxe1 *

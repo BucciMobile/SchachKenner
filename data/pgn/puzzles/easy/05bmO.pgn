@@ -10,9 +10,9 @@
 [Rating "1141"]
 [Themes "advantage discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/sxZgg7gL#51"]
-[Solution "a2a3 b4d3 e1d2 b5b3"]
-[SolutionSAN "a3 Nd3+ Kd2 Qxb3"]
-[FEN "2n5/4k3/4p3/pq1p2p1/1n6/1QB1P3/PP3PPP/4K2R w K - 0 26"]
+[Solution "b4d3 e1d2 b5b3"]
+[SolutionSAN "Nd3+ Kd2 Qxb3"]
+[FEN "2n5/4k3/4p3/pq1p2p1/1n6/PQB1P3/1P3PPP/4K2R b K - 0 26"]
 [SetUp "1"]
 
-26. a3 Nd3+ 27. Kd2 Qxb3 *
+26... Nd3+ 27. Kd2 Qxb3 *

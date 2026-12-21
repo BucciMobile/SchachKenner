@@ -10,9 +10,9 @@
 [Rating "1207"]
 [Themes "kingsideAttack master mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/2ImTAR0F#35"]
-[Solution "f3b7 f4e2 g1h1 h3f1"]
-[SolutionSAN "Qxb7 Ne2+ Kh1 Qf1#"]
-[FEN "4r1k1/1bp2ppp/p2b4/1p6/P4n2/1B1PBQPq/1PP2P1P/RN4K1 w - - 2 18"]
+[Solution "f4e2 g1h1 h3f1"]
+[SolutionSAN "Ne2+ Kh1 Qf1#"]
+[FEN "4r1k1/1Qp2ppp/p2b4/1p6/P4n2/1B1PB1Pq/1PP2P1P/RN4K1 b - - 0 18"]
 [SetUp "1"]
 
-18. Qxb7 Ne2+ 19. Kh1 Qf1# *
+18... Ne2+ 19. Kh1 Qf1# *

@@ -10,9 +10,9 @@
 [Rating "789"]
 [Themes "advantage discoveredAttack fork long middlegame"]
 [GameUrl "https://lichess.org/game/Yucbjeqx/black#44"]
-[Solution "e5c3 e4h7 g8f8 e2e8 d8e8 e1e8"]
-[SolutionSAN "Bc3 Bxh7+ Kf8 Rxe8+ Qxe8 Rxe8+"]
-[FEN "r2qr1k1/5ppp/3p4/p2Pb3/2P1BP2/8/4R1PP/3QR1K1 b - - 0 22"]
+[Solution "e4h7 g8f8 e2e8 d8e8 e1e8"]
+[SolutionSAN "Bxh7+ Kf8 Rxe8+ Qxe8 Rxe8+"]
+[FEN "r2qr1k1/5ppp/3p4/p2P4/2P1BP2/2b5/4R1PP/3QR1K1 w - - 1 23"]
 [SetUp "1"]
 
-22... Bc3 23. Bxh7+ Kf8 24. Rxe8+ Qxe8 25. Rxe8+ *
+23. Bxh7+ Kf8 24. Rxe8+ Qxe8 25. Rxe8+ *

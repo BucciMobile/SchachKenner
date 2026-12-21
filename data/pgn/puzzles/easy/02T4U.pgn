@@ -10,9 +10,9 @@
 [Rating "1079"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/DstrnDEG#59"]
-[Solution "f4h4 a6f1 f2e3 f8e8"]
-[SolutionSAN "Qh4 Qf1+ Ke3 Re8+"]
-[FEN "5rk1/p4pp1/qp1R4/2pN3p/5Q2/5PPb/PP3K1P/R1B5 w - - 7 30"]
+[Solution "a6f1 f2e3 f8e8"]
+[SolutionSAN "Qf1+ Ke3 Re8+"]
+[FEN "5rk1/p4pp1/qp1R4/2pN3p/7Q/5PPb/PP3K1P/R1B5 b - - 8 30"]
 [SetUp "1"]
 
-30. Qh4 Qf1+ 31. Ke3 Re8+ *
+30... Qf1+ 31. Ke3 Re8+ *

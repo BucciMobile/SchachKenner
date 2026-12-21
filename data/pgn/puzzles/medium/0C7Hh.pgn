@@ -10,9 +10,9 @@
 [Rating "1386"]
 [Themes "crushing discoveredAttack endgame pin queensideAttack short"]
 [GameUrl "https://lichess.org/game/8FFxevGq#61"]
-[Solution "h1g1 c4c2 d2c2 b5e2"]
-[SolutionSAN "Rg1 Rxc2+ Rxc2 Qxe2"]
-[FEN "2r5/5ppk/p7/1q1p3P/p1rPpP2/P7/1PPRQ3/2K4R w - - 1 31"]
+[Solution "c4c2 d2c2 b5e2"]
+[SolutionSAN "Rxc2+ Rxc2 Qxe2"]
+[FEN "2r5/5ppk/p7/1q1p3P/p1rPpP2/P7/1PPRQ3/2K3R1 b - - 2 31"]
 [SetUp "1"]
 
-31. Rg1 Rxc2+ 32. Rxc2 Qxe2 *
+31... Rxc2+ 32. Rxc2 Qxe2 *

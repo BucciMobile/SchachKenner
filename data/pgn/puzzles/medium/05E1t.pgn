@@ -10,9 +10,9 @@
 [Rating "1321"]
 [Themes "advantage intermezzo opening short"]
 [GameUrl "https://lichess.org/game/tpQisJ4p#17"]
-[Solution "f3e5 d8d1 e1d1 f6e5"]
-[SolutionSAN "Nxe5 Qxd1+ Kxd1 Bxe5"]
-[FEN "rnbqk2r/ppp3pp/5b2/4p3/4B3/5N2/PPP2PPP/RN1QK2R w KQkq - 0 9"]
+[Solution "d8d1 e1d1 f6e5"]
+[SolutionSAN "Qxd1+ Kxd1 Bxe5"]
+[FEN "rnbqk2r/ppp3pp/5b2/4N3/4B3/8/PPP2PPP/RN1QK2R b KQkq - 0 9"]
 [SetUp "1"]
 
-9. Nxe5 Qxd1+ 10. Kxd1 Bxe5 *
+9... Qxd1+ 10. Kxd1 Bxe5 *

@@ -10,9 +10,9 @@
 [Rating "1167"]
 [Themes "endgame master mate mateIn1 oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/QNtt8q5k/black#44"]
-[Solution "f7f5 a7c7"]
-[SolutionSAN "Qxf5 Qxc7#"]
-[FEN "2krr3/Q1p2q1p/1p1p4/1N3B2/7P/5P2/PPP2P2/2K4R b - - 0 22"]
+[Solution "a7c7"]
+[SolutionSAN "Qxc7#"]
+[FEN "2krr3/Q1p4p/1p1p4/1N3q2/7P/5P2/PPP2P2/2K4R w - - 0 23"]
 [SetUp "1"]
 
-22... Qxf5 23. Qxc7# *
+23. Qxc7# *

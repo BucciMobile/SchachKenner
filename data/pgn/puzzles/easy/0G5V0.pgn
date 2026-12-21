@@ -10,9 +10,9 @@
 [Rating "775"]
 [Themes "backRankMate mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/pKcK7FK2/black#26"]
-[Solution "e4d2 e2e8 d8e8 e1e8"]
-[SolutionSAN "Nxd2 Qxe8+ Qxe8 Rxe8#"]
-[FEN "r1bqr1k1/ppp2ppp/2n5/8/2pPn3/2P5/PB1NQPPP/R3R1K1 b - - 1 13"]
+[Solution "e2e8 d8e8 e1e8"]
+[SolutionSAN "Qxe8+ Qxe8 Rxe8#"]
+[FEN "r1bqr1k1/ppp2ppp/2n5/8/2pP4/2P5/PB1nQPPP/R3R1K1 w - - 0 14"]
 [SetUp "1"]
 
-13... Nxd2 14. Qxe8+ Qxe8 15. Rxe8# *
+14. Qxe8+ Qxe8 15. Rxe8# *

@@ -10,9 +10,9 @@
 [Rating "2716"]
 [Themes "advantage defensiveMove long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/bVkr9iOP/black#50"]
-[Solution "g7d4 e3d4 b6b5 c3e3 b5e8 d4f6"]
-[SolutionSAN "Bxd4 Bxd4 Qxb5 Qe3 Qe8 Bf6"]
-[FEN "5rk1/ppr2pbp/1q1p2p1/1R1P1b2/2PNp3/1PQ1B2P/5PP1/5RK1 b - - 5 25"]
+[Solution "e3d4 b6b5 c3e3 b5e8 d4f6"]
+[SolutionSAN "Bxd4 Qxb5 Qe3 Qe8 Bf6"]
+[FEN "5rk1/ppr2p1p/1q1p2p1/1R1P1b2/2Pbp3/1PQ1B2P/5PP1/5RK1 w - - 0 26"]
 [SetUp "1"]
 
-25... Bxd4 26. Bxd4 Qxb5 27. Qe3 Qe8 28. Bf6 *
+26. Bxd4 Qxb5 27. Qe3 Qe8 28. Bf6 *

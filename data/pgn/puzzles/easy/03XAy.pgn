@@ -10,9 +10,9 @@
 [Rating "832"]
 [Themes "endgame epauletteMate mate mateIn1 oneMove operaMate"]
 [GameUrl "https://lichess.org/game/5nPCHAFF/black#70"]
-[Solution "e7b4 c7f7"]
-[SolutionSAN "Bxb4 Rf7#"]
-[FEN "4B3/2R1b2p/4pkp1/5p2/1P3P2/r7/6PP/5K2 b - - 2 35"]
+[Solution "c7f7"]
+[SolutionSAN "Rf7#"]
+[FEN "4B3/2R4p/4pkp1/5p2/1b3P2/r7/6PP/5K2 w - - 0 36"]
 [SetUp "1"]
 
-35... Bxb4 36. Rf7# *
+36. Rf7# *

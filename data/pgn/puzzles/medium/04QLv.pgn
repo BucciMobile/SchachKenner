@@ -10,9 +10,9 @@
 [Rating "1415"]
 [Themes "attraction endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/jBwgP1oc/black#52"]
-[Solution "f7f6 h4h7 h8h7 g5h5"]
-[SolutionSAN "f6 Qxh7+ Kxh7 Rh5#"]
-[FEN "6rk/p4ppp/8/4pPR1/7Q/3P4/Pqr3PP/5RK1 b - - 0 26"]
+[Solution "h4h7 h8h7 g5h5"]
+[SolutionSAN "Qxh7+ Kxh7 Rh5#"]
+[FEN "6rk/p5pp/5p2/4pPR1/7Q/3P4/Pqr3PP/5RK1 w - - 0 27"]
 [SetUp "1"]
 
-26... f6 27. Qxh7+ Kxh7 28. Rh5# *
+27. Qxh7+ Kxh7 28. Rh5# *

@@ -10,9 +10,9 @@
 [Rating "723"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/SRcbsfq7/black#46"]
-[Solution "c8c6 g2d5 g8f8 d5c6"]
-[SolutionSAN "Rxc6 Bxd5+ Kf8 Bxc6"]
-[FEN "2r3k1/6pp/ppNb1p2/3p3b/1P6/2P1P1P1/P5BP/R5K1 b - - 0 23"]
+[Solution "g2d5 g8f8 d5c6"]
+[SolutionSAN "Bxd5+ Kf8 Bxc6"]
+[FEN "6k1/6pp/pprb1p2/3p3b/1P6/2P1P1P1/P5BP/R5K1 w - - 0 24"]
 [SetUp "1"]
 
-23... Rxc6 24. Bxd5+ Kf8 25. Bxc6 *
+24. Bxd5+ Kf8 25. Bxc6 *

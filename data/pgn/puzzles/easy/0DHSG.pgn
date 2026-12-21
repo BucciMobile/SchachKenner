@@ -10,9 +10,9 @@
 [Rating "1172"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/WVt4uuvq#41"]
-[Solution "f2g3 c7g3 e2g2 g3f3"]
-[SolutionSAN "fxg3 Qxg3+ Rg2 Qxf3"]
-[FEN "4rrk1/p1q2ppp/1p6/2pP4/2P5/5Nb1/PP1QRP2/R5K1 w - - 0 21"]
+[Solution "c7g3 e2g2 g3f3"]
+[SolutionSAN "Qxg3+ Rg2 Qxf3"]
+[FEN "4rrk1/p1q2ppp/1p6/2pP4/2P5/5NP1/PP1QR3/R5K1 b - - 0 21"]
 [SetUp "1"]
 
-21. fxg3 Qxg3+ 22. Rg2 Qxf3 *
+21... Qxg3+ 22. Rg2 Qxf3 *

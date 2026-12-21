@@ -10,9 +10,9 @@
 [Rating "911"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/jvRY6By2/black#26"]
-[Solution "f6d5 b5a7"]
-[SolutionSAN "Nd5 Na7#"]
-[FEN "2kr1b1r/1p1npppp/p4n2/1NP2b2/3P1B2/5N2/1P3PPP/R3KB1R b KQ - 2 13"]
+[Solution "b5a7"]
+[SolutionSAN "Na7#"]
+[FEN "2kr1b1r/1p1npppp/p7/1NPn1b2/3P1B2/5N2/1P3PPP/R3KB1R w KQ - 3 14"]
 [SetUp "1"]
 
-13... Nd5 14. Na7# *
+14. Na7# *

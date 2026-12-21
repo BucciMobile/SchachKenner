@@ -10,9 +10,9 @@
 [Rating "500"]
 [Themes "kingsideAttack mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/CTpjsFrA#27"]
-[Solution "f3g2 e5h2"]
-[SolutionSAN "Bg2 Qxh2#"]
-[FEN "1k1r2nr/ppp2ppp/3b4/1P2qb2/Q7/2P1BB2/P3PP1P/RN3RK1 w - - 1 14"]
+[Solution "e5h2"]
+[SolutionSAN "Qxh2#"]
+[FEN "1k1r2nr/ppp2ppp/3b4/1P2qb2/Q7/2P1B3/P3PPBP/RN3RK1 b - - 2 14"]
 [SetUp "1"]
 
-14. Bg2 Qxh2# *
+14... Qxh2# *

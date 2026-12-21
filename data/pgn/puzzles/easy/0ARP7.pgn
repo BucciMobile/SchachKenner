@@ -10,9 +10,9 @@
 [Rating "750"]
 [Themes "endgame mate mateIn2 pillsburysMate short"]
 [GameUrl "https://lichess.org/game/iYU0FoAw/black#52"]
-[Solution "b8c8 c1c8 f6e8 c8e8"]
-[SolutionSAN "Rxc8 Rxc8+ Ne8 Rxe8#"]
-[FEN "1rR3k1/5pp1/4pn1p/1p6/3P4/3BP3/1r3PPP/2R3K1 b - - 3 26"]
+[Solution "c1c8 f6e8 c8e8"]
+[SolutionSAN "Rxc8+ Ne8 Rxe8#"]
+[FEN "2r3k1/5pp1/4pn1p/1p6/3P4/3BP3/1r3PPP/2R3K1 w - - 0 27"]
 [SetUp "1"]
 
-26... Rxc8 27. Rxc8+ Ne8 28. Rxe8# *
+27. Rxc8+ Ne8 28. Rxe8# *

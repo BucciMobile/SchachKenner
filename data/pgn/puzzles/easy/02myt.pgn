@@ -10,9 +10,9 @@
 [Rating "1048"]
 [Themes "crushing defensiveMove endgame short zugzwang"]
 [GameUrl "https://lichess.org/game/Ivp9f0zu/black#92"]
-[Solution "f7f6 e5f6 f5f6 f3f4"]
-[SolutionSAN "Rxf6 Bxf6 Kxf6 Kf4"]
-[FEN "8/5r2/5P2/1p1pBk2/p1pP4/P1P2K2/1P6/8 b - - 4 46"]
+[Solution "e5f6 f5f6 f3f4"]
+[SolutionSAN "Bxf6 Kxf6 Kf4"]
+[FEN "8/8/5r2/1p1pBk2/p1pP4/P1P2K2/1P6/8 w - - 0 47"]
 [SetUp "1"]
 
-46... Rxf6 47. Bxf6 Kxf6 48. Kf4 *
+47. Bxf6 Kxf6 48. Kf4 *

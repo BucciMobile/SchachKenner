@@ -10,9 +10,9 @@
 [Rating "2015"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/XJNgNLS6/black#24"]
-[Solution "g4f3 e2b5 c7c6 b5b7"]
-[SolutionSAN "Bxf3 Qb5+ c6 Qxb7"]
-[FEN "r3k1nr/ppp2ppp/3p4/2P5/4P1b1/5N2/PB2QPPP/1q3RK1 b kq - 1 12"]
+[Solution "e2b5 c7c6 b5b7"]
+[SolutionSAN "Qb5+ c6 Qxb7"]
+[FEN "r3k1nr/ppp2ppp/3p4/2P5/4P3/5b2/PB2QPPP/1q3RK1 w kq - 0 13"]
 [SetUp "1"]
 
-12... Bxf3 13. Qb5+ c6 14. Qxb7 *
+13. Qb5+ c6 14. Qxb7 *

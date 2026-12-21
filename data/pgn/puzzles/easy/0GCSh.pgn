@@ -10,9 +10,9 @@
 [Rating "822"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/nJ7WKhrL#71"]
-[Solution "d8b6 f5e3 b6e3 e1e3"]
-[SolutionSAN "Qb6 Ne3+ Qxe3 Qxe3"]
-[FEN "3Q4/6pk/6p1/5n2/8/5PP1/5RKP/4q3 w - - 7 36"]
+[Solution "f5e3 b6e3 e1e3"]
+[SolutionSAN "Ne3+ Qxe3 Qxe3"]
+[FEN "8/6pk/1Q4p1/5n2/8/5PP1/5RKP/4q3 b - - 8 36"]
 [SetUp "1"]
 
-36. Qb6 Ne3+ 37. Qxe3 Qxe3 *
+36... Ne3+ 37. Qxe3 Qxe3 *

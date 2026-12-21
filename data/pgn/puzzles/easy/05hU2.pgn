@@ -10,9 +10,9 @@
 [Rating "998"]
 [Themes "endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/H6SaWHep/black#112"]
-[Solution "e5f5 a5a8 f5f8 a8f8"]
-[SolutionSAN "Rxf5 Ra8+ Rf8 Rxf8#"]
-[FEN "7k/6p1/6K1/RP2rN2/p7/6P1/r7/8 b - - 2 56"]
+[Solution "a5a8 f5f8 a8f8"]
+[SolutionSAN "Ra8+ Rf8 Rxf8#"]
+[FEN "7k/6p1/6K1/RP3r2/p7/6P1/r7/8 w - - 0 57"]
 [SetUp "1"]
 
-56... Rxf5 57. Ra8+ Rf8 58. Rxf8# *
+57. Ra8+ Rf8 58. Rxf8# *

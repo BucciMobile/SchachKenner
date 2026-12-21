@@ -10,9 +10,9 @@
 [Rating "967"]
 [Themes "advantage discoveredAttack discoveredCheck endgame fork short"]
 [GameUrl "https://lichess.org/game/bI6liFef/black#96"]
-[Solution "g6g5 d4f5 h6h7 f5d6"]
-[SolutionSAN "g5 Nf5+ Kh7 Nxd6+"]
-[FEN "8/pp6/2pb1ppk/3p3p/3N4/7K/Pr4P1/1B2R3 b - - 1 48"]
+[Solution "d4f5 h6h7 f5d6"]
+[SolutionSAN "Nf5+ Kh7 Nxd6+"]
+[FEN "8/pp6/2pb1p1k/3p2pp/3N4/7K/Pr4P1/1B2R3 w - - 0 49"]
 [SetUp "1"]
 
-48... g5 49. Nf5+ Kh7 50. Nxd6+ *
+49. Nf5+ Kh7 50. Nxd6+ *

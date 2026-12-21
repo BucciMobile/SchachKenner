@@ -10,9 +10,9 @@
 [Rating "628"]
 [Themes "kingsideAttack mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/AlKlFMua#21"]
-[Solution "f3e5 g6g2"]
-[SolutionSAN "Ne5 Qxg2#"]
-[FEN "rn3rk1/pbpp2pp/1p2pnq1/5p2/2PP4/P1PBPN2/1B3PPP/R2Q1RK1 w - - 7 11"]
+[Solution "g6g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "rn3rk1/pbpp2pp/1p2pnq1/4Np2/2PP4/P1PBP3/1B3PPP/R2Q1RK1 b - - 8 11"]
 [SetUp "1"]
 
-11. Ne5 Qxg2# *
+11... Qxg2# *

@@ -10,9 +10,9 @@
 [Rating "1623"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/6KD5aD9J/black#44"]
-[Solution "f6h7 f2e2 e3e7 e2e7"]
-[SolutionSAN "Nh7 Re2 Qe7 Rxe7"]
-[FEN "4r1k1/pp3pp1/2p2n1p/3p1P2/3P4/2NPqQ1P/PP3RPK/8 b - - 5 22"]
+[Solution "f2e2 e3e7 e2e7"]
+[SolutionSAN "Re2 Qe7 Rxe7"]
+[FEN "4r1k1/pp3ppn/2p4p/3p1P2/3P4/2NPqQ1P/PP3RPK/8 w - - 6 23"]
 [SetUp "1"]
 
-22... Nh7 23. Re2 Qe7 24. Rxe7 *
+23. Re2 Qe7 24. Rxe7 *

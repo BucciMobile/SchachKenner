@@ -10,9 +10,9 @@
 [Rating "1379"]
 [Themes "crushing deflection endgame short"]
 [GameUrl "https://lichess.org/game/vxZJhJEI/black#74"]
-[Solution "a5a4 c6e6 g6h7 e6f5"]
-[SolutionSAN "a4 Qxe6+ Kh7 Qxf5+"]
-[FEN "8/6p1/2Q1p1kp/p3Pn2/2P2P2/7P/q5PK/8 b - - 0 37"]
+[Solution "c6e6 g6h7 e6f5"]
+[SolutionSAN "Qxe6+ Kh7 Qxf5+"]
+[FEN "8/6p1/2Q1p1kp/4Pn2/p1P2P2/7P/q5PK/8 w - - 0 38"]
 [SetUp "1"]
 
-37... a4 38. Qxe6+ Kh7 39. Qxf5+ *
+38. Qxe6+ Kh7 39. Qxf5+ *

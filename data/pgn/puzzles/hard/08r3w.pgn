@@ -10,9 +10,9 @@
 [Rating "2237"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/GitCuQc5/black#44"]
-[Solution "g2h2 g1h1 h2h1 d1h1"]
-[SolutionSAN "Qxh2 Rh1 Qxh1 Qxh1"]
-[FEN "2r3k1/pp4pp/4p3/8/5n2/P2B4/1PP3qP/1K1Q2R1 b - - 2 22"]
+[Solution "g1h1 h2h1 d1h1"]
+[SolutionSAN "Rh1 Qxh1 Qxh1"]
+[FEN "2r3k1/pp4pp/4p3/8/5n2/P2B4/1PP4q/1K1Q2R1 w - - 0 23"]
 [SetUp "1"]
 
-22... Qxh2 23. Rh1 Qxh1 24. Qxh1 *
+23. Rh1 Qxh1 24. Qxh1 *

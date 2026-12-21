@@ -10,9 +10,9 @@
 [Rating "763"]
 [Themes "endgame epauletteMate master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/7bGkYwSo#89"]
-[Solution "d5f6 a2f2"]
-[SolutionSAN "Nf6 Rf2#"]
-[FEN "8/5p1r/8/3N4/8/2P3k1/r7/4RKN1 w - - 0 45"]
+[Solution "a2f2"]
+[SolutionSAN "Rf2#"]
+[FEN "8/5p1r/5N2/8/8/2P3k1/r7/4RKN1 b - - 1 45"]
 [SetUp "1"]
 
-45. Nf6 Rf2# *
+45... Rf2# *

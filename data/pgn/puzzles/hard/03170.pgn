@@ -10,9 +10,9 @@
 [Rating "1967"]
 [Themes "crushing defensiveMove endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/IYRPGqpI/black#72"]
-[Solution "f6f5 g4f5 g6f5 f3f4"]
-[SolutionSAN "f5 gxf5 gxf5 f4"]
-[FEN "8/8/p2k1ppp/1p1p4/PP1K2P1/1P3P2/7P/8 b - - 0 36"]
+[Solution "g4f5 g6f5 f3f4"]
+[SolutionSAN "gxf5 gxf5 f4"]
+[FEN "8/8/p2k2pp/1p1p1p2/PP1K2P1/1P3P2/7P/8 w - - 0 37"]
 [SetUp "1"]
 
-36... f5 37. gxf5 gxf5 38. f4 *
+37. gxf5 gxf5 38. f4 *

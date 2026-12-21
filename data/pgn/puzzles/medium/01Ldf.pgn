@@ -10,9 +10,9 @@
 [Rating "1330"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/bMBf1RZs/black#34"]
-[Solution "h7g6 f1d3"]
-[SolutionSAN "Kxg6 Bd3#"]
-[FEN "rn1q2r1/pb3p1k/1p2pPP1/3pP3/8/2p2N2/PPP2P2/R3KB1R b KQ - 0 17"]
+[Solution "f1d3"]
+[SolutionSAN "Bd3#"]
+[FEN "rn1q2r1/pb3p2/1p2pPk1/3pP3/8/2p2N2/PPP2P2/R3KB1R w KQ - 0 18"]
 [SetUp "1"]
 
-17... Kxg6 18. Bd3# *
+18. Bd3# *

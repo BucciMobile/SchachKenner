@@ -10,9 +10,9 @@
 [Rating "2000"]
 [Themes "advantage attraction middlegame short"]
 [GameUrl "https://lichess.org/game/FynXqOpM/black#84"]
-[Solution "c6c2 h4h5 g6h5 f1f5"]
-[SolutionSAN "Rc2 h5+ Kxh5 Rf5+"]
-[FEN "8/2r3pp/p1r3k1/1p2b3/1n2N2P/4B3/1P6/1K1R1R2 b - - 10 42"]
+[Solution "h4h5 g6h5 f1f5"]
+[SolutionSAN "h5+ Kxh5 Rf5+"]
+[FEN "8/2r3pp/p5k1/1p2b3/1n2N2P/4B3/1Pr5/1K1R1R2 w - - 11 43"]
 [SetUp "1"]
 
-42... Rc2 43. h5+ Kxh5 44. Rf5+ *
+43. h5+ Kxh5 44. Rf5+ *

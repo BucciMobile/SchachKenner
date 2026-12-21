@@ -10,9 +10,9 @@
 [Rating "2054"]
 [Themes "crushing endgame pawnEndgame veryLong"]
 [GameUrl "https://lichess.org/game/acEoglVn#75"]
-[Solution "e4f4 g4g3 h2g3 h4g3 f4g3 d6d5 b4b5 a6b5"]
-[SolutionSAN "Kf4 g3 hxg3 hxg3 Kxg3 Kd5 b5 axb5"]
-[FEN "8/1p6/p2k4/P7/1P2K1pp/2P5/7P/8 w - - 0 38"]
+[Solution "g4g3 h2g3 h4g3 f4g3 d6d5 b4b5 a6b5"]
+[SolutionSAN "g3 hxg3 hxg3 Kxg3 Kd5 b5 axb5"]
+[FEN "8/1p6/p2k4/P7/1P3Kpp/2P5/7P/8 b - - 1 38"]
 [SetUp "1"]
 
-38. Kf4 g3 39. hxg3 hxg3 40. Kxg3 Kd5 41. b5 axb5 *
+38... g3 39. hxg3 hxg3 40. Kxg3 Kd5 41. b5 axb5 *

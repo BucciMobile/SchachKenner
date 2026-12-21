@@ -10,9 +10,9 @@
 [Rating "1173"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/HGbjXeED#31"]
-[Solution "d2e4 f6h5 h4d8 h5f4"]
-[SolutionSAN "Nxe4 Nxh5 Bxd8 Nxf4"]
-[FEN "r1bq2kr/ppp3b1/2np1n1p/7B/3PpQ1B/2P1P3/PP1N1PPP/R3K2R w KQ - 2 16"]
+[Solution "f6h5 h4d8 h5f4"]
+[SolutionSAN "Nxh5 Bxd8 Nxf4"]
+[FEN "r1bq2kr/ppp3b1/2np1n1p/7B/3PNQ1B/2P1P3/PP3PPP/R3K2R b KQ - 0 16"]
 [SetUp "1"]
 
-16. Nxe4 Nxh5 17. Bxd8 Nxf4 *
+16... Nxh5 17. Bxd8 Nxf4 *

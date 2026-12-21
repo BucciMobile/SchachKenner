@@ -10,9 +10,9 @@
 [Rating "2062"]
 [Themes "crushing defensiveMove endgame quietMove rookEndgame short"]
 [GameUrl "https://lichess.org/game/3trNl8d2/black#120"]
-[Solution "f6f5 c6h6 b8c8 b6c6"]
-[SolutionSAN "Rf5 Rh6 Kc8 Kc6"]
-[FEN "1k6/5p2/1KR2r2/1P6/8/8/8/8 b - - 10 60"]
+[Solution "c6h6 b8c8 b6c6"]
+[SolutionSAN "Rh6 Kc8 Kc6"]
+[FEN "1k6/5p2/1KR5/1P3r2/8/8/8/8 w - - 11 61"]
 [SetUp "1"]
 
-60... Rf5 61. Rh6 Kc8 62. Kc6 *
+61. Rh6 Kc8 62. Kc6 *

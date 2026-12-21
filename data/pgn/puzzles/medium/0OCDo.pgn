@@ -10,9 +10,9 @@
 [Rating "1217"]
 [Themes "advantage opening short"]
 [GameUrl "https://lichess.org/game/KU839Yr0/black#18"]
-[Solution "a7a6 b5d7 d8d7 a4a5"]
-[SolutionSAN "a6 Bxd7+ Qxd7 Qxa5"]
-[FEN "r2qkb1r/pp1npppp/3p4/nBp4b/Q3P3/2PP1N1P/PP3PP1/RNB1K2R b KQkq - 6 9"]
+[Solution "b5d7 d8d7 a4a5"]
+[SolutionSAN "Bxd7+ Qxd7 Qxa5"]
+[FEN "r2qkb1r/1p1npppp/p2p4/nBp4b/Q3P3/2PP1N1P/PP3PP1/RNB1K2R w KQkq - 0 10"]
 [SetUp "1"]
 
-9... a6 10. Bxd7+ Qxd7 11. Qxa5 *
+10. Bxd7+ Qxd7 11. Qxa5 *

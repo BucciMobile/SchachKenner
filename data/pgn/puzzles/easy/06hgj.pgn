@@ -10,9 +10,9 @@
 [Rating "1190"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/FNEB6kaw#53"]
-[Solution "h5c5 h3g2"]
-[SolutionSAN "Qxc5 Qg2#"]
-[FEN "8/pp5k/7n/2b4Q/7P/6Pq/PPP2r2/R4NK1 w - - 4 27"]
+[Solution "h3g2"]
+[SolutionSAN "Qg2#"]
+[FEN "8/pp5k/7n/2Q5/7P/6Pq/PPP2r2/R4NK1 b - - 0 27"]
 [SetUp "1"]
 
-27. Qxc5 Qg2# *
+27... Qg2# *

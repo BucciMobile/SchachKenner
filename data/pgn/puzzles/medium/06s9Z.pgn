@@ -10,9 +10,9 @@
 [Rating "1273"]
 [Themes "crushing endgame master masterVsMaster short"]
 [GameUrl "https://lichess.org/game/s7kIXFUZ/black#112"]
-[Solution "d6e6 f3f6 e6f6 g3h4"]
-[SolutionSAN "Ke6 Rxf6+ Kxf6 Kxh4"]
-[FEN "8/p4p2/3k1b2/P6P/7r/5RK1/6P1/8 b - - 5 56"]
+[Solution "f3f6 e6f6 g3h4"]
+[SolutionSAN "Rxf6+ Kxf6 Kxh4"]
+[FEN "8/p4p2/4kb2/P6P/7r/5RK1/6P1/8 w - - 6 57"]
 [SetUp "1"]
 
-56... Ke6 57. Rxf6+ Kxf6 58. Kxh4 *
+57. Rxf6+ Kxf6 58. Kxh4 *

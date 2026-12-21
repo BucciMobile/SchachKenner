@@ -10,9 +10,9 @@
 [Rating "1708"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/RoOK0xFk/black#136"]
-[Solution "c5c4 g1h1"]
-[SolutionSAN "c4 Rh1#"]
-[FEN "4r3/6pp/1n5k/1pp1PP2/5K2/8/8/6R1 b - - 2 68"]
+[Solution "g1h1"]
+[SolutionSAN "Rh1#"]
+[FEN "4r3/6pp/1n5k/1p2PP2/2p2K2/8/8/6R1 w - - 0 69"]
 [SetUp "1"]
 
-68... c4 69. Rh1# *
+69. Rh1# *

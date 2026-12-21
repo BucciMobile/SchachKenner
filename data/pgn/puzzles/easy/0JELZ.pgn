@@ -10,9 +10,9 @@
 [Rating "859"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/c5dk934q#37"]
-[Solution "c3b3 d4b4"]
-[SolutionSAN "Kb3 Qb4#"]
-[FEN "R7/pppk1pp1/2p5/2b5/3qPB2/2KP1Pp1/PPP3P1/RN6 w - - 4 19"]
+[Solution "d4b4"]
+[SolutionSAN "Qb4#"]
+[FEN "R7/pppk1pp1/2p5/2b5/3qPB2/1K1P1Pp1/PPP3P1/RN6 b - - 5 19"]
 [SetUp "1"]
 
-19. Kb3 Qb4# *
+19... Qb4# *

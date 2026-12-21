@@ -10,9 +10,9 @@
 [Rating "863"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/wuThqwKM#31"]
-[Solution "c1d2 d4e2"]
-[SolutionSAN "Bd2 Ne2#"]
-[FEN "r1b2r2/pp4kp/2p3p1/4p3/3nB3/3PN3/PPP3PP/R1B3KR w - - 1 16"]
+[Solution "d4e2"]
+[SolutionSAN "Ne2#"]
+[FEN "r1b2r2/pp4kp/2p3p1/4p3/3nB3/3PN3/PPPB2PP/R5KR b - - 2 16"]
 [SetUp "1"]
 
-16. Bd2 Ne2# *
+16... Ne2# *

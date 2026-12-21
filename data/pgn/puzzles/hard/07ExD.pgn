@@ -10,9 +10,9 @@
 [Rating "2162"]
 [Themes "crushing defensiveMove endgame queenEndgame short"]
 [GameUrl "https://lichess.org/game/2AXPqNgU/black#98"]
-[Solution "d5d6 f8d6 c5d6 a1b1"]
-[SolutionSAN "Qd6 Qxd6+ Kxd6 Kb1"]
-[FEN "5Q2/8/1p6/p1kq4/3p4/P4P2/1P6/K7 b - - 3 49"]
+[Solution "f8d6 c5d6 a1b1"]
+[SolutionSAN "Qxd6+ Kxd6 Kb1"]
+[FEN "5Q2/8/1p1q4/p1k5/3p4/P4P2/1P6/K7 w - - 4 50"]
 [SetUp "1"]
 
-49... Qd6 50. Qxd6+ Kxd6 51. Kb1 *
+50. Qxd6+ Kxd6 51. Kb1 *

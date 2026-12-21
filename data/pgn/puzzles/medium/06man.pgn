@@ -10,9 +10,9 @@
 [Rating "1368"]
 [Themes "mate mateIn1 middlegame oneMove pin"]
 [GameUrl "https://lichess.org/game/n9zbvpt2/black#44"]
-[Solution "d3e1 e5g6"]
-[SolutionSAN "Nxe1 Ng6#"]
-[FEN "r1bq1r1k/1n4pp/2p5/1p2N2Q/1P6/PB1n3P/3N1bP1/R3R2K b - - 1 22"]
+[Solution "e5g6"]
+[SolutionSAN "Ng6#"]
+[FEN "r1bq1r1k/1n4pp/2p5/1p2N2Q/1P6/PB5P/3N1bP1/R3n2K w - - 0 23"]
 [SetUp "1"]
 
-22... Nxe1 23. Ng6# *
+23. Ng6# *

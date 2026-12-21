@@ -10,9 +10,9 @@
 [Rating "1800"]
 [Themes "advantage defensiveMove endgame pin short"]
 [GameUrl "https://lichess.org/game/nOT1DtVO#75"]
-[Solution "b8e5 f6f7 e5b8 c1f1"]
-[SolutionSAN "Qe5+ Kf7 Qb8 Rxf1+"]
-[FEN "1Q6/6pp/4pk2/5p2/3Pp3/4n3/6P1/2r2NK1 w - - 0 38"]
+[Solution "f6f7 e5b8 c1f1"]
+[SolutionSAN "Kf7 Qb8 Rxf1+"]
+[FEN "8/6pp/4pk2/4Qp2/3Pp3/4n3/6P1/2r2NK1 b - - 1 38"]
 [SetUp "1"]
 
-38. Qe5+ Kf7 39. Qb8 Rxf1+ *
+38... Kf7 39. Qb8 Rxf1+ *

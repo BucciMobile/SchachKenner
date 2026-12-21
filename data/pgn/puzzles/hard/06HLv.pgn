@@ -10,9 +10,9 @@
 [Rating "1753"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/PD7pGAPo#49"]
-[Solution "f4e6 g5e3 g1h1 d8d6"]
-[SolutionSAN "Nxe6 Qe3+ Kh1 Rxd6"]
-[FEN "3rr1k1/1p3ppp/p2Qb3/2p3q1/2P1PN2/1P3P2/P5PP/R4RK1 w - - 1 25"]
+[Solution "g5e3 g1h1 d8d6"]
+[SolutionSAN "Qe3+ Kh1 Rxd6"]
+[FEN "3rr1k1/1p3ppp/p2QN3/2p3q1/2P1P3/1P3P2/P5PP/R4RK1 b - - 0 25"]
 [SetUp "1"]
 
-25. Nxe6 Qe3+ 26. Kh1 Rxd6 *
+25... Qe3+ 26. Kh1 Rxd6 *

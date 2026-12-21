@@ -10,9 +10,9 @@
 [Rating "1615"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/5mem6y85#79"]
-[Solution "b6d6 d5f5 h3h2 a8a2"]
-[SolutionSAN "Qd6 Qf5+ Kh2 Ra2+"]
-[FEN "r5k1/6b1/1Q6/2pq4/2N2p1P/3P3K/8/5R2 w - - 0 40"]
+[Solution "d5f5 h3h2 a8a2"]
+[SolutionSAN "Qf5+ Kh2 Ra2+"]
+[FEN "r5k1/6b1/3Q4/2pq4/2N2p1P/3P3K/8/5R2 b - - 1 40"]
 [SetUp "1"]
 
-40. Qd6 Qf5+ 41. Kh2 Ra2+ *
+40... Qf5+ 41. Kh2 Ra2+ *

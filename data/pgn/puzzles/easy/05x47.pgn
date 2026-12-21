@@ -10,9 +10,9 @@
 [Rating "941"]
 [Themes "crushing endgame rookEndgame short skewer"]
 [GameUrl "https://lichess.org/game/ppWIzQAj#91"]
-[Solution "b7b2 h7h2 f2f3 h2b2"]
-[SolutionSAN "Rxb2 Rh2+ Kf3 Rxb2"]
-[FEN "8/1R5r/3k4/8/6P1/8/1p3K2/8 w - - 0 46"]
+[Solution "h7h2 f2f3 h2b2"]
+[SolutionSAN "Rh2+ Kf3 Rxb2"]
+[FEN "8/7r/3k4/8/6P1/8/1R3K2/8 b - - 0 46"]
 [SetUp "1"]
 
-46. Rxb2 Rh2+ 47. Kf3 Rxb2 *
+46... Rh2+ 47. Kf3 Rxb2 *

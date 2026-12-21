@@ -10,9 +10,9 @@
 [Rating "1314"]
 [Themes "crushing kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/oe6IvQd6/black#42"]
-[Solution "e5d6 f1f7 f8f7 d5f7"]
-[SolutionSAN "Bxd6 Rxf7 Rxf7 Qxf7+"]
-[FEN "r4rk1/pp1b1ppp/nq1P4/3Qb3/2BN4/PN6/1PP3PP/1R3RK1 b - - 3 21"]
+[Solution "f1f7 f8f7 d5f7"]
+[SolutionSAN "Rxf7 Rxf7 Qxf7+"]
+[FEN "r4rk1/pp1b1ppp/nq1b4/3Q4/2BN4/PN6/1PP3PP/1R3RK1 w - - 0 22"]
 [SetUp "1"]
 
-21... Bxd6 22. Rxf7 Rxf7 23. Qxf7+ *
+22. Rxf7 Rxf7 23. Qxf7+ *

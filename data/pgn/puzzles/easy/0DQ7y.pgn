@@ -10,9 +10,9 @@
 [Rating "949"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/QX08PVeD#23"]
-[Solution "d2d3 h4f2"]
-[SolutionSAN "d3 Qf2#"]
-[FEN "r1bk1b1N/ppp1nB1p/8/8/4nppq/8/PPPP2PP/RNBQ1K1R w - - 2 12"]
+[Solution "h4f2"]
+[SolutionSAN "Qf2#"]
+[FEN "r1bk1b1N/ppp1nB1p/8/8/4nppq/3P4/PPP3PP/RNBQ1K1R b - - 0 12"]
 [SetUp "1"]
 
-12. d3 Qf2# *
+12... Qf2# *

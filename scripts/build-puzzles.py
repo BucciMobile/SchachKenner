@@ -93,16 +93,35 @@ def scan_candidates(csv_path, cap_per_level):
 
 
 def validate_and_enrich(cand):
-    """Check FEN + solution line with python-chess; return entry dict or None."""
+    """Check FEN + solution line with python-chess; return entry dict or None.
+
+    Off-by-one fix (2026-12-21): the lichess bulk CSV's FEN is the position ONE PLY
+    BEFORE the real puzzle position and Moves[0] is the opponent's last move
+    (lichess API puzzle.lastMove). We therefore push Moves[0] first and only then
+    treat the position as the puzzle: side to move = solver, moves = solution only.
+    """
     try:
         board = chess.Board(cand["fen"])
     except ValueError:
         return None
     if board.is_game_over():
         return None
+    moves = list(cand["moves"])
+    if len(moves) < 2:
+        return None  # lastMove + at least one solution move
+    try:
+        last = chess.Move.from_uci(moves[0])
+        if last not in board.legal_moves:
+            return None
+        board.push(last)  # opponent's last move -> real puzzle position
+    except ValueError:
+        return None
+    fen = board.fen()
+    side = "w" if board.turn else "b"
+    rest = moves[1:]
     sans = []
     try:
-        for uci in cand["moves"]:
+        for uci in rest:
             mv = chess.Move.from_uci(uci)
             if mv not in board.legal_moves:
                 return None
@@ -110,11 +129,10 @@ def validate_and_enrich(cand):
             board.push(mv)
     except ValueError:
         return None
-    side = "w" if chess.Board(cand["fen"]).turn else "b"
     return {
-        "fen": cand["fen"],
+        "fen": fen,
         "side": side,
-        "moves": cand["moves"],
+        "moves": rest,
         "san": sans,
         "rating": cand["rating"],
         "themes": cand["themes"],

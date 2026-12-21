@@ -10,9 +10,9 @@
 [Rating "1256"]
 [Themes "advantage fork master middlegame short"]
 [GameUrl "https://lichess.org/game/QUr294e5/black#58"]
-[Solution "e7e5 g4f6 g8g7 f6e8"]
-[SolutionSAN "Rxe5 Nf6+ Kg7 Nxe8+"]
-[FEN "r3q1k1/pp2r3/3n4/3PR1pp/5pN1/3B1P1P/PP4PK/3Q4 b - - 0 29"]
+[Solution "g4f6 g8g7 f6e8"]
+[SolutionSAN "Nf6+ Kg7 Nxe8+"]
+[FEN "r3q1k1/pp6/3n4/3Pr1pp/5pN1/3B1P1P/PP4PK/3Q4 w - - 0 30"]
 [SetUp "1"]
 
-29... Rxe5 30. Nf6+ Kg7 31. Nxe8+ *
+30. Nf6+ Kg7 31. Nxe8+ *

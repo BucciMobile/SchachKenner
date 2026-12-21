@@ -10,9 +10,9 @@
 [Rating "885"]
 [Themes "backRankMate hangingPiece mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/XOVUoGJO/black#30"]
-[Solution "c6b5 d4h8"]
-[SolutionSAN "cxb5 Qxh8#"]
-[FEN "r3k2r/pp1qpp2/2pp2pp/1Bn5/3QP3/2N4P/PPP2PP1/2KR3R b kq - 0 15"]
+[Solution "d4h8"]
+[SolutionSAN "Qxh8#"]
+[FEN "r3k2r/pp1qpp2/3p2pp/1pn5/3QP3/2N4P/PPP2PP1/2KR3R w kq - 0 16"]
 [SetUp "1"]
 
-15... cxb5 16. Qxh8# *
+16. Qxh8# *

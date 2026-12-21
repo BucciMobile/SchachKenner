@@ -10,9 +10,9 @@
 [Rating "1150"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/q5aMjo1A/black#78"]
-[Solution "f4g3 f2g3"]
-[SolutionSAN "Bxg3+ fxg3#"]
-[FEN "7r/1p6/2p3R1/2PpR3/5b1k/6P1/p4P1K/8 b - - 0 39"]
+[Solution "f2g3"]
+[SolutionSAN "fxg3#"]
+[FEN "7r/1p6/2p3R1/2PpR3/7k/6b1/p4P1K/8 w - - 0 40"]
 [SetUp "1"]
 
-39... Bxg3+ 40. fxg3# *
+40. fxg3# *

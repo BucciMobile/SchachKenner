@@ -10,9 +10,9 @@
 [Rating "1747"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/kYb5zW0Z/black#86"]
-[Solution "g3g2 g6h4 g2h3 h4f5"]
-[SolutionSAN "Kxg2 Nh4+ Kh3 Nf5"]
-[FEN "8/8/p2p2N1/Pb1Pp3/4K3/6k1/6P1/8 b - - 0 43"]
+[Solution "g6h4 g2h3 h4f5"]
+[SolutionSAN "Nh4+ Kh3 Nf5"]
+[FEN "8/8/p2p2N1/Pb1Pp3/4K3/8/6k1/8 w - - 0 44"]
 [SetUp "1"]
 
-43... Kxg2 44. Nh4+ Kh3 45. Nf5 *
+44. Nh4+ Kh3 45. Nf5 *

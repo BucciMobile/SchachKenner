@@ -10,9 +10,9 @@
 [Rating "1241"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/7ojvNyp2/black#54"]
-[Solution "e6c4 e2e8 g8g7 e8d7"]
-[SolutionSAN "Bc4 Qe8+ Kg7 Qxd7+"]
-[FEN "6k1/pp1r4/1b2bq2/nP6/3p4/P6P/2P1QPP1/4RRK1 b - - 1 27"]
+[Solution "e2e8 g8g7 e8d7"]
+[SolutionSAN "Qe8+ Kg7 Qxd7+"]
+[FEN "6k1/pp1r4/1b3q2/nP6/2bp4/P6P/2P1QPP1/4RRK1 w - - 2 28"]
 [SetUp "1"]
 
-27... Bc4 28. Qe8+ Kg7 29. Qxd7+ *
+28. Qe8+ Kg7 29. Qxd7+ *

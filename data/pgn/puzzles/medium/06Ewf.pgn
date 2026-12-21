@@ -10,9 +10,9 @@
 [Rating "1342"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/IaDfnBXz/black#86"]
-[Solution "f6g6 c6e5"]
-[SolutionSAN "Kg6 Ne5#"]
-[FEN "7Q/8/1pN2k2/p1b2pp1/2P5/PP6/3q1PK1/8 b - - 13 43"]
+[Solution "c6e5"]
+[SolutionSAN "Ne5#"]
+[FEN "7Q/8/1pN3k1/p1b2pp1/2P5/PP6/3q1PK1/8 w - - 14 44"]
 [SetUp "1"]
 
-43... Kg6 44. Ne5# *
+44. Ne5# *

@@ -10,9 +10,9 @@
 [Rating "550"]
 [Themes "endgame master mate mateIn2 operaMate short"]
 [GameUrl "https://lichess.org/game/rdaIUVMp/black#80"]
-[Solution "a3a2 d6d8 g8h7 d8h8"]
-[SolutionSAN "Ra2 Rd8+ Kh7 Rh8#"]
-[FEN "6k1/1p3p2/2pRb2p/7K/p2B4/r1P1P3/8/8 b - - 1 40"]
+[Solution "d6d8 g8h7 d8h8"]
+[SolutionSAN "Rd8+ Kh7 Rh8#"]
+[FEN "6k1/1p3p2/2pRb2p/7K/p2B4/2P1P3/r7/8 w - - 2 41"]
 [SetUp "1"]
 
-40... Ra2 41. Rd8+ Kh7 42. Rh8# *
+41. Rd8+ Kh7 42. Rh8# *

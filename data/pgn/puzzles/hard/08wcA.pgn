@@ -10,9 +10,9 @@
 [Rating "2045"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/feqGD2f9#31"]
-[Solution "b1c3 d4f3 e1f1 e3g1"]
-[SolutionSAN "Nc3 Nf3+ Kf1 Qg1#"]
-[FEN "N6Q/pp1pkppp/5n2/8/3n4/4q1P1/PPP1B2P/RN2K3 w Q - 1 16"]
+[Solution "d4f3 e1f1 e3g1"]
+[SolutionSAN "Nf3+ Kf1 Qg1#"]
+[FEN "N6Q/pp1pkppp/5n2/8/3n4/2N1q1P1/PPP1B2P/R3K3 b Q - 2 16"]
 [SetUp "1"]
 
-16. Nc3 Nf3+ 17. Kf1 Qg1# *
+16... Nf3+ 17. Kf1 Qg1# *

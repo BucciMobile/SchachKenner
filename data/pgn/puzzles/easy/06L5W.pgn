@@ -10,9 +10,9 @@
 [Rating "1134"]
 [Themes "advantage opening short"]
 [GameUrl "https://lichess.org/game/cSfI7L6K#13"]
-[Solution "f6e7 d8e7 f4e3 h6e3"]
-[SolutionSAN "fxe7 Qxe7+ Qe3 Bxe3"]
-[FEN "rnbqk2r/1ppppp2/5P1b/p6p/2B2Qp1/8/PPPP1PPP/RNB1K1NR w KQkq - 2 7"]
+[Solution "d8e7 f4e3 h6e3"]
+[SolutionSAN "Qxe7+ Qe3 Bxe3"]
+[FEN "rnbqk2r/1pppPp2/7b/p6p/2B2Qp1/8/PPPP1PPP/RNB1K1NR b KQkq - 0 7"]
 [SetUp "1"]
 
-7. fxe7 Qxe7+ 8. Qe3 Bxe3 *
+7... Qxe7+ 8. Qe3 Bxe3 *

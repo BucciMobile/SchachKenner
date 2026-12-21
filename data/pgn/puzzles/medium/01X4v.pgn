@@ -10,9 +10,9 @@
 [Rating "1400"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/doRnRBoB#27"]
-[Solution "a3f8 d5c3 e2c2 c3d1"]
-[SolutionSAN "Bxf8 Nxc3 Qc2 Nxd1"]
-[FEN "r2q1rk1/pppb1pp1/2n4p/3nP3/8/B1P2N2/P3QPPP/R2R2K1 w - - 0 14"]
+[Solution "d5c3 e2c2 c3d1"]
+[SolutionSAN "Nxc3 Qc2 Nxd1"]
+[FEN "r2q1Bk1/pppb1pp1/2n4p/3nP3/8/2P2N2/P3QPPP/R2R2K1 b - - 0 14"]
 [SetUp "1"]
 
-14. Bxf8 Nxc3 15. Qc2 Nxd1 *
+14... Nxc3 15. Qc2 Nxd1 *

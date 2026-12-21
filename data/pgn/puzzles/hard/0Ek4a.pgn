@@ -10,9 +10,9 @@
 [Rating "2597"]
 [Themes "crushing defensiveMove middlegame pin short"]
 [GameUrl "https://lichess.org/game/BibIhv2d#47"]
-[Solution "d2d3 f6g5 d3d5 e8e6"]
-[SolutionSAN "Qxd3 fxg5 Qd5+ Re6"]
-[FEN "r3r1k1/pp5p/5pp1/4b1B1/5RqP/2Nb4/PP1QN2K/4R3 w - - 0 24"]
+[Solution "f6g5 d3d5 e8e6"]
+[SolutionSAN "fxg5 Qd5+ Re6"]
+[FEN "r3r1k1/pp5p/5pp1/4b1B1/5RqP/2NQ4/PP2N2K/4R3 b - - 0 24"]
 [SetUp "1"]
 
-24. Qxd3 fxg5 25. Qd5+ Re6 *
+24... fxg5 25. Qd5+ Re6 *

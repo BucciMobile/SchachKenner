@@ -10,9 +10,9 @@
 [Rating "1968"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/CLSC68Dw/black#30"]
-[Solution "b6b2 a1b1 b2b1 c3b1"]
-[SolutionSAN "Qxb2 Rb1 Qxb1+ Nxb1"]
-[FEN "r4rk1/5ppp/pqp1pn2/3p2R1/3P4/2N2Q1P/PPP2PP1/R5K1 b - - 2 15"]
+[Solution "a1b1 b2b1 c3b1"]
+[SolutionSAN "Rb1 Qxb1+ Nxb1"]
+[FEN "r4rk1/5ppp/p1p1pn2/3p2R1/3P4/2N2Q1P/PqP2PP1/R5K1 w - - 0 16"]
 [SetUp "1"]
 
-15... Qxb2 16. Rb1 Qxb1+ 17. Nxb1 *
+16. Rb1 Qxb1+ 17. Nxb1 *

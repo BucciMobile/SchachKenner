@@ -10,9 +10,9 @@
 [Rating "567"]
 [Themes "crushing endgame master queensideAttack short"]
 [GameUrl "https://lichess.org/game/KpXSKmOV#61"]
-[Solution "c3b4 c4c1 e1c1 c7c1"]
-[SolutionSAN "cxb4 Rc1+ Rxc1 Qxc1+"]
-[FEN "2r3k1/2q2ppp/4p3/8/pprPQ3/P1P5/1P1R1PPP/1K2R3 w - - 0 31"]
+[Solution "c4c1 e1c1 c7c1"]
+[SolutionSAN "Rc1+ Rxc1 Qxc1+"]
+[FEN "2r3k1/2q2ppp/4p3/8/pPrPQ3/P7/1P1R1PPP/1K2R3 b - - 0 31"]
 [SetUp "1"]
 
-31. cxb4 Rc1+ 32. Rxc1 Qxc1+ *
+31... Rc1+ 32. Rxc1 Qxc1+ *

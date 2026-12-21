@@ -10,9 +10,9 @@
 [Rating "1689"]
 [Themes "crushing long middlegame"]
 [GameUrl "https://lichess.org/game/pPso3tVQ/black#46"]
-[Solution "e8e5 h5h6 d7f6 g5f6 e5f6 h6f6"]
-[SolutionSAN "Qe5 Qh6 Nxf6 Bxf6 Qxf6 Qxf6"]
-[FEN "r1b1qrk1/pp1n1p2/5P2/1Pb3BQ/8/7P/5PP1/R4RK1 b - - 0 23"]
+[Solution "h5h6 d7f6 g5f6 e5f6 h6f6"]
+[SolutionSAN "Qh6 Nxf6 Bxf6 Qxf6 Qxf6"]
+[FEN "r1b2rk1/pp1n1p2/5P2/1Pb1q1BQ/8/7P/5PP1/R4RK1 w - - 1 24"]
 [SetUp "1"]
 
-23... Qe5 24. Qh6 Nxf6 25. Bxf6 Qxf6 26. Qxf6 *
+24. Qh6 Nxf6 25. Bxf6 Qxf6 26. Qxf6 *

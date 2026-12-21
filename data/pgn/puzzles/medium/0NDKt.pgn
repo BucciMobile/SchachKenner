@@ -10,9 +10,9 @@
 [Rating "1282"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/cHUYDiTp/black#30"]
-[Solution "b8b2 d3g6 f7g6 d1d4"]
-[SolutionSAN "Rxb2 Bxg6+ Kxg6 Qxd4"]
-[FEN "1r5r/p1p1pkb1/2p1bnpp/8/3q4/2NB1P2/PBP3PP/1R1Q1R1K b - - 7 15"]
+[Solution "d3g6 f7g6 d1d4"]
+[SolutionSAN "Bxg6+ Kxg6 Qxd4"]
+[FEN "7r/p1p1pkb1/2p1bnpp/8/3q4/2NB1P2/PrP3PP/1R1Q1R1K w - - 0 16"]
 [SetUp "1"]
 
-15... Rxb2 16. Bxg6+ Kxg6 17. Qxd4 *
+16. Bxg6+ Kxg6 17. Qxd4 *

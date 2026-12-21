@@ -10,9 +10,9 @@
 [Rating "1810"]
 [Themes "fork long mate mateIn3 middlegame pillsburysMate"]
 [GameUrl "https://lichess.org/game/lCKQmpdb#43"]
-[Solution "c2f5 d6g3 f2g1 e3e1 a1e1 e8e1"]
-[SolutionSAN "Bxf5 Bg3+ Kg1 Re1+ Rxe1 Rxe1#"]
-[FEN "4r2k/ppp3pp/2nb4/3Q1p2/3P4/2P1r3/PPB2KPR/R7 w - - 1 22"]
+[Solution "d6g3 f2g1 e3e1 a1e1 e8e1"]
+[SolutionSAN "Bg3+ Kg1 Re1+ Rxe1 Rxe1#"]
+[FEN "4r2k/ppp3pp/2nb4/3Q1B2/3P4/2P1r3/PP3KPR/R7 b - - 0 22"]
 [SetUp "1"]
 
-22. Bxf5 Bg3+ 23. Kg1 Re1+ 24. Rxe1 Rxe1# *
+22... Bg3+ 23. Kg1 Re1+ 24. Rxe1 Rxe1# *

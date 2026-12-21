@@ -10,9 +10,9 @@
 [Rating "2610"]
 [Themes "crushing defensiveMove endgame master quietMove short"]
 [GameUrl "https://lichess.org/game/ioa8uI7p/black#128"]
-[Solution "h5h4 c5e3 h4h3 e3f4"]
-[SolutionSAN "h4 Be3 h3 Bf4"]
-[FEN "8/1r6/1PkP1P2/2B1K2p/8/5p2/5P2/8 b - - 0 64"]
+[Solution "c5e3 h4h3 e3f4"]
+[SolutionSAN "Be3 h3 Bf4"]
+[FEN "8/1r6/1PkP1P2/2B1K3/7p/5p2/5P2/8 w - - 0 65"]
 [SetUp "1"]
 
-64... h4 65. Be3 h3 66. Bf4 *
+65. Be3 h3 66. Bf4 *

@@ -10,9 +10,9 @@
 [Rating "1153"]
 [Themes "crushing deflection endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/3txGOEzf/black#108"]
-[Solution "c6c5 a1a5 c5d6 c3b4"]
-[SolutionSAN "Kxc5 Rxa5+ Kxd6 Kxb4"]
-[FEN "8/5p2/2kP3p/p1P5/1r3p2/2K5/7P/R7 b - - 5 54"]
+[Solution "a1a5 c5d6 c3b4"]
+[SolutionSAN "Rxa5+ Kxd6 Kxb4"]
+[FEN "8/5p2/3P3p/p1k5/1r3p2/2K5/7P/R7 w - - 0 55"]
 [SetUp "1"]
 
-54... Kxc5 55. Rxa5+ Kxd6 56. Kxb4 *
+55. Rxa5+ Kxd6 56. Kxb4 *

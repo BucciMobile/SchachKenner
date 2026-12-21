@@ -10,9 +10,9 @@
 [Rating "2455"]
 [Themes "crushing endgame long master"]
 [GameUrl "https://lichess.org/game/DAtz1PFA/black#54"]
-[Solution "c5c2 d4d5 g8h8 f5d6 h7h6 d6e8"]
-[SolutionSAN "Qxc2 Qxd5+ Kh8 Nd6 h6 Nxe8"]
-[FEN "4r1k1/pp4pp/8/2qp1NPn/3Q4/8/2P4P/5RK1 b - - 1 27"]
+[Solution "d4d5 g8h8 f5d6 h7h6 d6e8"]
+[SolutionSAN "Qxd5+ Kh8 Nd6 h6 Nxe8"]
+[FEN "4r1k1/pp4pp/8/3p1NPn/3Q4/8/2q4P/5RK1 w - - 0 28"]
 [SetUp "1"]
 
-27... Qxc2 28. Qxd5+ Kh8 29. Nd6 h6 30. Nxe8 *
+28. Qxd5+ Kh8 29. Nd6 h6 30. Nxe8 *

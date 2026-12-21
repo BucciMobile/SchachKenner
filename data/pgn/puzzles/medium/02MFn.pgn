@@ -10,9 +10,9 @@
 [Rating "1668"]
 [Themes "advantage collinearMove middlegame short"]
 [GameUrl "https://lichess.org/game/XTzhEzlC/black#68"]
-[Solution "e6f7 e2e7 e8e7 e1e7"]
-[SolutionSAN "Bf7 Re7 Rxe7 Rxe7"]
-[FEN "3rr2b/1p1q3k/p1pBbppP/2Pp4/1P4P1/P4P2/3QR3/4R1K1 b - - 1 34"]
+[Solution "e2e7 e8e7 e1e7"]
+[SolutionSAN "Re7 Rxe7 Rxe7"]
+[FEN "3rr2b/1p1q1b1k/p1pB1ppP/2Pp4/1P4P1/P4P2/3QR3/4R1K1 w - - 2 35"]
 [SetUp "1"]
 
-34... Bf7 35. Re7 Rxe7 36. Rxe7 *
+35. Re7 Rxe7 36. Rxe7 *

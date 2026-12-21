@@ -10,9 +10,9 @@
 [Rating "1408"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/oWAkaJIb/black#50"]
-[Solution "b7e4 c3e4 g5g4 e4d6"]
-[SolutionSAN "Bxe4 Nxe4 Qxg4 Nxd6+"]
-[FEN "2k5/1bp2p2/p2r4/1p2p1q1/3nB1P1/P1N5/1PP2Q2/1K3R2 b - - 1 25"]
+[Solution "c3e4 g5g4 e4d6"]
+[SolutionSAN "Nxe4 Qxg4 Nxd6+"]
+[FEN "2k5/2p2p2/p2r4/1p2p1q1/3nb1P1/P1N5/1PP2Q2/1K3R2 w - - 0 26"]
 [SetUp "1"]
 
-25... Bxe4 26. Nxe4 Qxg4 27. Nxd6+ *
+26. Nxe4 Qxg4 27. Nxd6+ *

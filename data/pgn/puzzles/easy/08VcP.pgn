@@ -10,9 +10,9 @@
 [Rating "989"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/VM2rsX68/black#60"]
-[Solution "h5f7 e6c8 f7e8 c8e8"]
-[SolutionSAN "Bf7 Qc8+ Be8 Qxe8#"]
-[FEN "6k1/6pp/2p1Q3/3p3b/3P4/2q2N2/P4KPP/8 b - - 0 30"]
+[Solution "e6c8 f7e8 c8e8"]
+[SolutionSAN "Qc8+ Be8 Qxe8#"]
+[FEN "6k1/5bpp/2p1Q3/3p4/3P4/2q2N2/P4KPP/8 w - - 1 31"]
 [SetUp "1"]
 
-30... Bf7 31. Qc8+ Be8 32. Qxe8# *
+31. Qc8+ Be8 32. Qxe8# *

@@ -10,9 +10,9 @@
 [Rating "1500"]
 [Themes "exposedKing kingsideAttack long mate mateIn3 middlegame"]
 [GameUrl "https://lichess.org/game/pPuIMGZO/black#50"]
-[Solution "d4e3 f5e7 g8h8 g6h5 g7h6 h5h6"]
-[SolutionSAN "dxe3 Nxe7+ Kh8 Qh5+ Bh6 Qxh6#"]
-[FEN "5rk1/1p1bp1b1/1q2n1Q1/pP1p1N2/P2p4/4P3/3N2PP/2R3K1 b - - 5 25"]
+[Solution "f5e7 g8h8 g6h5 g7h6 h5h6"]
+[SolutionSAN "Nxe7+ Kh8 Qh5+ Bh6 Qxh6#"]
+[FEN "5rk1/1p1bp1b1/1q2n1Q1/pP1p1N2/P7/4p3/3N2PP/2R3K1 w - - 0 26"]
 [SetUp "1"]
 
-25... dxe3 26. Nxe7+ Kh8 27. Qh5+ Bh6 28. Qxh6# *
+26. Nxe7+ Kh8 27. Qh5+ Bh6 28. Qxh6# *

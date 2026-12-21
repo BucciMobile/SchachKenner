@@ -10,9 +10,9 @@
 [Rating "1674"]
 [Themes "endgame mate mateIn2 pin short"]
 [GameUrl "https://lichess.org/game/hrfopmji/black#44"]
-[Solution "a7f2 d5f6 g8h8 e4h7"]
-[SolutionSAN "Qxf2 Nf6+ Kh8 Qxh7#"]
-[FEN "5rk1/q4ppp/p7/3Np3/4Qb2/7P/PPP2P2/1K4R1 b - - 5 22"]
+[Solution "d5f6 g8h8 e4h7"]
+[SolutionSAN "Nf6+ Kh8 Qxh7#"]
+[FEN "5rk1/5ppp/p7/3Np3/4Qb2/7P/PPP2q2/1K4R1 w - - 0 23"]
 [SetUp "1"]
 
-22... Qxf2 23. Nf6+ Kh8 24. Qxh7# *
+23. Nf6+ Kh8 24. Qxh7# *

@@ -10,9 +10,9 @@
 [Rating "708"]
 [Themes "endgame long mate mateIn3 operaMate"]
 [GameUrl "https://lichess.org/game/iLeeyZKb/black#64"]
-[Solution "f5g5 c1c8 e7e8 c8e8 g8h7 e8h8"]
-[SolutionSAN "Qxg5 Rc8+ Re8 Rxe8+ Kh7 Rh8#"]
-[FEN "6k1/p3rp2/1p1p2b1/3P1qQ1/PP1B2p1/8/5PPK/2R5 b - - 1 32"]
+[Solution "c1c8 e7e8 c8e8 g8h7 e8h8"]
+[SolutionSAN "Rc8+ Re8 Rxe8+ Kh7 Rh8#"]
+[FEN "6k1/p3rp2/1p1p2b1/3P2q1/PP1B2p1/8/5PPK/2R5 w - - 0 33"]
 [SetUp "1"]
 
-32... Qxg5 33. Rc8+ Re8 34. Rxe8+ Kh7 35. Rh8# *
+33. Rc8+ Re8 34. Rxe8+ Kh7 35. Rh8# *

@@ -10,9 +10,9 @@
 [Rating "820"]
 [Themes "endgame epauletteMate mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/BEwgmkRC/black#94"]
-[Solution "f4g6 h8h5"]
-[SolutionSAN "Ng6 Rh5#"]
-[FEN "7R/1p1r1p2/2p1p3/2R1P1k1/r2P1nP1/P4K2/2N5/8 b - - 8 47"]
+[Solution "h8h5"]
+[SolutionSAN "Rh5#"]
+[FEN "7R/1p1r1p2/2p1p1n1/2R1P1k1/r2P2P1/P4K2/2N5/8 w - - 9 48"]
 [SetUp "1"]
 
-47... Ng6 48. Rh5# *
+48. Rh5# *

@@ -10,9 +10,9 @@
 [Rating "1087"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/8Kd6sFU2/black#76"]
-[Solution "e5e1 a1e1 e8e1 g1f2"]
-[SolutionSAN "Qe1+ Rxe1 Rxe1+ Kf2"]
-[FEN "4r1k1/pp6/8/P3qp2/1p1p1b1p/1P1P1Q1P/2P3P1/R5K1 b - - 1 38"]
+[Solution "a1e1 e8e1 g1f2"]
+[SolutionSAN "Rxe1 Rxe1+ Kf2"]
+[FEN "4r1k1/pp6/8/P4p2/1p1p1b1p/1P1P1Q1P/2P3P1/R3q1K1 w - - 2 39"]
 [SetUp "1"]
 
-38... Qe1+ 39. Rxe1 Rxe1+ 40. Kf2 *
+39. Rxe1 Rxe1+ 40. Kf2 *

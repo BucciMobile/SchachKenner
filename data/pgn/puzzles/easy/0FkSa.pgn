@@ -10,9 +10,9 @@
 [Rating "1137"]
 [Themes "attraction crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/vXHyITY1#69"]
-[Solution "e2e1 c1e1 f1e1 e5c3 e1d1 c3b4"]
-[SolutionSAN "Qe1 Qxe1+ Kxe1 Bc3+ Kd1 Bxb4"]
-[FEN "4k3/pp6/3p4/3Pb1p1/1R3pP1/1P6/P3QP2/2q2K2 w - - 4 35"]
+[Solution "c1e1 f1e1 e5c3 e1d1 c3b4"]
+[SolutionSAN "Qxe1+ Kxe1 Bc3+ Kd1 Bxb4"]
+[FEN "4k3/pp6/3p4/3Pb1p1/1R3pP1/1P6/P4P2/2q1QK2 b - - 5 35"]
 [SetUp "1"]
 
-35. Qe1 Qxe1+ 36. Kxe1 Bc3+ 37. Kd1 Bxb4 *
+35... Qxe1+ 36. Kxe1 Bc3+ 37. Kd1 Bxb4 *

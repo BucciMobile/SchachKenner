@@ -10,9 +10,9 @@
 [Rating "2122"]
 [Themes "crushing deflection endgame pawnEndgame short"]
 [GameUrl "https://lichess.org/game/BAdGxbcJ/black#72"]
-[Solution "f6e6 b3b4 c5b4 e4d4"]
-[SolutionSAN "Kxe6 b4 cxb4 Kxd4"]
-[FEN "8/p4p2/4Rk1p/2p5/2PpK1P1/1P5P/P7/8 b - - 0 36"]
+[Solution "b3b4 c5b4 e4d4"]
+[SolutionSAN "b4 cxb4 Kxd4"]
+[FEN "8/p4p2/4k2p/2p5/2PpK1P1/1P5P/P7/8 w - - 0 37"]
 [SetUp "1"]
 
-36... Kxe6 37. b4 cxb4 38. Kxd4 *
+37. b4 cxb4 38. Kxd4 *

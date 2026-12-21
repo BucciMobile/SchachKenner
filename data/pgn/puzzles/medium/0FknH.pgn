@@ -10,9 +10,9 @@
 [Rating "1469"]
 [Themes "blindSwineMate discoveredCheck doubleCheck master mate mateIn1 middlegame oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/P5IM4r1T#69"]
-[Solution "h5f5 g3g2"]
-[SolutionSAN "Qxf5 R3g2#"]
-[FEN "8/1p4k1/3p4/1NpP1p1Q/PnP1pb2/6rP/1P5K/4RBr1 w - - 2 35"]
+[Solution "g3g2"]
+[SolutionSAN "R3g2#"]
+[FEN "8/1p4k1/3p4/1NpP1Q2/PnP1pb2/6rP/1P5K/4RBr1 b - - 0 35"]
 [SetUp "1"]
 
-35. Qxf5 R3g2# *
+35... R3g2# *

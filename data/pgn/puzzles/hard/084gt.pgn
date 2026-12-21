@@ -10,9 +10,9 @@
 [Rating "1721"]
 [Themes "bishopEndgame crushing endgame long"]
 [GameUrl "https://lichess.org/game/sF6QIHMe#71"]
-[Solution "d4c4 c6b7 b8d6 e7d6 e5d6 b7c6"]
-[SolutionSAN "Kc4 Kb7 Bd6 Bxd6 exd6 Kc6"]
-[FEN "1B6/4b3/p1k1p1p1/4P3/P2K2P1/8/8/8 w - - 7 36"]
+[Solution "c6b7 b8d6 e7d6 e5d6 b7c6"]
+[SolutionSAN "Kb7 Bd6 Bxd6 exd6 Kc6"]
+[FEN "1B6/4b3/p1k1p1p1/4P3/P1K3P1/8/8/8 b - - 8 36"]
 [SetUp "1"]
 
-36. Kc4 Kb7 37. Bd6 Bxd6 38. exd6 Kc6 *
+36... Kb7 37. Bd6 Bxd6 38. exd6 Kc6 *

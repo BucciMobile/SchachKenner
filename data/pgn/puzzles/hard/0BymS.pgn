@@ -10,9 +10,9 @@
 [Rating "1926"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/0XxMjKbJ#27"]
-[Solution "f1g2 e6g4 e3a7 g4e2"]
-[SolutionSAN "Bg2 Bg4 Bxa7 Bxe2"]
-[FEN "r3k2r/bp2qp1p/p1npbnp1/8/5P2/1NN1B1P1/PPP1Q2P/2KR1B1R w kq - 1 14"]
+[Solution "e6g4 e3a7 g4e2"]
+[SolutionSAN "Bg4 Bxa7 Bxe2"]
+[FEN "r3k2r/bp2qp1p/p1npbnp1/8/5P2/1NN1B1P1/PPP1Q1BP/2KR3R b kq - 2 14"]
 [SetUp "1"]
 
-14. Bg2 Bg4 15. Bxa7 Bxe2 *
+14... Bg4 15. Bxa7 Bxe2 *

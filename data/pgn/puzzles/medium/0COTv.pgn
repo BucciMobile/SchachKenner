@@ -10,9 +10,9 @@
 [Rating "1461"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/V0arELGC#45"]
-[Solution "f3h5 c5f2 g3e4 f2f4"]
-[SolutionSAN "Qh5 Qxf2 Ne4 Qxf4+"]
-[FEN "3r1rk1/2p2ppp/p7/1pqb4/5B2/2P2QN1/P4PPK/R3R3 w - - 1 23"]
+[Solution "c5f2 g3e4 f2f4"]
+[SolutionSAN "Qxf2 Ne4 Qxf4+"]
+[FEN "3r1rk1/2p2ppp/p7/1pqb3Q/5B2/2P3N1/P4PPK/R3R3 b - - 2 23"]
 [SetUp "1"]
 
-23. Qh5 Qxf2 24. Ne4 Qxf4+ *
+23... Qxf2 24. Ne4 Qxf4+ *

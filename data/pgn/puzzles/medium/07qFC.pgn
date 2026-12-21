@@ -10,9 +10,9 @@
 [Rating "1316"]
 [Themes "advantage endgame fork master short"]
 [GameUrl "https://lichess.org/game/U8YrMoSR#57"]
-[Solution "e8e3 d2c1 h1g2 c1c4"]
-[SolutionSAN "Re3 Qc1+ Kg2 Qxc4"]
-[FEN "4R3/p2r1pkp/6p1/2p5/2B5/5Q2/P2q1P1P/7K w - - 4 29"]
+[Solution "d2c1 h1g2 c1c4"]
+[SolutionSAN "Qc1+ Kg2 Qxc4"]
+[FEN "8/p2r1pkp/6p1/2p5/2B5/4RQ2/P2q1P1P/7K b - - 5 29"]
 [SetUp "1"]
 
-29. Re3 Qc1+ 30. Kg2 Qxc4 *
+29... Qc1+ 30. Kg2 Qxc4 *

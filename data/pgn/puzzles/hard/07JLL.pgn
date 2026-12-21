@@ -10,9 +10,9 @@
 [Rating "1705"]
 [Themes "crushing defensiveMove hangingPiece opening short"]
 [GameUrl "https://lichess.org/game/5CnCxhiz#19"]
-[Solution "f5d6 d8d6 d3b5 e8e7"]
-[SolutionSAN "Nxd6+ Qxd6 Bb5+ Ke7"]
-[FEN "rn1qk2r/pp3pp1/3pbb1p/4pN2/4P3/3B4/PPP2PPP/RN1QK2R w KQkq - 0 10"]
+[Solution "d8d6 d3b5 e8e7"]
+[SolutionSAN "Qxd6 Bb5+ Ke7"]
+[FEN "rn1qk2r/pp3pp1/3Nbb1p/4p3/4P3/3B4/PPP2PPP/RN1QK2R b KQkq - 0 10"]
 [SetUp "1"]
 
-10. Nxd6+ Qxd6 11. Bb5+ Ke7 *
+10... Qxd6 11. Bb5+ Ke7 *

@@ -10,9 +10,9 @@
 [Rating "1124"]
 [Themes "hangingPiece mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/SdH4iXSG#35"]
-[Solution "e4d6 e5a1"]
-[SolutionSAN "Nxd6 Qxa1#"]
-[FEN "1n5r/Q2nkppp/1p1bp3/1Bp1q3/1P2N3/P7/2PB1PPP/R1K1R3 w - - 3 18"]
+[Solution "e5a1"]
+[SolutionSAN "Qxa1#"]
+[FEN "1n5r/Q2nkppp/1p1Np3/1Bp1q3/1P6/P7/2PB1PPP/R1K1R3 b - - 0 18"]
 [SetUp "1"]
 
-18. Nxd6 Qxa1# *
+18... Qxa1# *

@@ -10,9 +10,9 @@
 [Rating "902"]
 [Themes "hookMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/tPthRcId/black#44"]
-[Solution "c8e6 e1e6"]
-[SolutionSAN "Bxe6 Rxe6#"]
-[FEN "r1bq3r/p3n1p1/1p2Qk2/5pN1/2p2P2/2N5/PP4PP/2K1R3 b - - 0 22"]
+[Solution "e1e6"]
+[SolutionSAN "Rxe6#"]
+[FEN "r2q3r/p3n1p1/1p2bk2/5pN1/2p2P2/2N5/PP4PP/2K1R3 w - - 0 23"]
 [SetUp "1"]
 
-22... Bxe6 23. Rxe6# *
+23. Rxe6# *

@@ -10,9 +10,9 @@
 [Rating "2495"]
 [Themes "crushing master middlegame pin short"]
 [GameUrl "https://lichess.org/game/MXys0xB7/black#40"]
-[Solution "c6d8 e6g6 b7c6 d6f7"]
-[SolutionSAN "Nd8 Qg6 Bc6 Nxf7"]
-[FEN "r5k1/1b3rb1/p1nNQ3/qp6/3P4/8/PP3PPP/R3R1K1 b - - 4 20"]
+[Solution "e6g6 b7c6 d6f7"]
+[SolutionSAN "Qg6 Bc6 Nxf7"]
+[FEN "r2n2k1/1b3rb1/p2NQ3/qp6/3P4/8/PP3PPP/R3R1K1 w - - 5 21"]
 [SetUp "1"]
 
-20... Nd8 21. Qg6 Bc6 22. Nxf7 *
+21. Qg6 Bc6 22. Nxf7 *

@@ -10,9 +10,9 @@
 [Rating "1979"]
 [Themes "crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/ibFjzq5x/black#74"]
-[Solution "a4a3 e1e8 g8h7 c7c8 d3f3 g3g2"]
-[SolutionSAN "Raa3 Re8+ Kh7 Rcc8 Rxf3+ Kg2"]
-[FEN "6k1/2R3p1/7p/5p1P/r1p2P2/3r1PK1/8/4R3 b - - 1 37"]
+[Solution "e1e8 g8h7 c7c8 d3f3 g3g2"]
+[SolutionSAN "Re8+ Kh7 Rcc8 Rxf3+ Kg2"]
+[FEN "6k1/2R3p1/7p/5p1P/2p2P2/r2r1PK1/8/4R3 w - - 2 38"]
 [SetUp "1"]
 
-37... Raa3 38. Re8+ Kh7 39. Rcc8 Rxf3+ 40. Kg2 *
+38. Re8+ Kh7 39. Rcc8 Rxf3+ 40. Kg2 *

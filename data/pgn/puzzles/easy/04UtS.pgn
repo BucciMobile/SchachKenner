@@ -10,9 +10,9 @@
 [Rating "773"]
 [Themes "endgame mate mateIn1 oneMove triangleMate"]
 [GameUrl "https://lichess.org/game/rOmqhw2P#65"]
-[Solution "g2f3 c7h2"]
-[SolutionSAN "gxf3 Qh2#"]
-[FEN "7k/1pq3p1/4R2p/pBP5/1P4R1/P1Q2r1P/5rP1/6K1 w - - 3 33"]
+[Solution "c7h2"]
+[SolutionSAN "Qh2#"]
+[FEN "7k/1pq3p1/4R2p/pBP5/1P4R1/P1Q2P1P/5r2/6K1 b - - 0 33"]
 [SetUp "1"]
 
-33. gxf3 Qh2# *
+33... Qh2# *

@@ -10,9 +10,9 @@
 [Rating "1999"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/bF3ERlnp#53"]
-[Solution "e5g6 h8f6 g6f8 g8g3"]
-[SolutionSAN "Ng6 Qf6 Nxf8 Rxg3"]
-[FEN "2k2rrq/pppb4/7p/3pN3/P7/2P3Q1/R1P2PPP/5R1K w - - 3 27"]
+[Solution "h8f6 g6f8 g8g3"]
+[SolutionSAN "Qf6 Nxf8 Rxg3"]
+[FEN "2k2rrq/pppb4/6Np/3p4/P7/2P3Q1/R1P2PPP/5R1K b - - 4 27"]
 [SetUp "1"]
 
-27. Ng6 Qf6 28. Nxf8 Rxg3 *
+27... Qf6 28. Nxf8 Rxg3 *

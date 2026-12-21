@@ -10,9 +10,9 @@
 [Rating "2050"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/6pqZCZbK#23"]
-[Solution "d1f3 g7g5 h4g5 h6g5"]
-[SolutionSAN "Qf3 g5 Bxg5 hxg5"]
-[FEN "r1bq1rk1/pp3pp1/1bp2n1p/3pp3/B3P2B/2PP4/PP1N1PPP/R2Q1RK1 w - - 0 12"]
+[Solution "g7g5 h4g5 h6g5"]
+[SolutionSAN "g5 Bxg5 hxg5"]
+[FEN "r1bq1rk1/pp3pp1/1bp2n1p/3pp3/B3P2B/2PP1Q2/PP1N1PPP/R4RK1 b - - 1 12"]
 [SetUp "1"]
 
-12. Qf3 g5 13. Bxg5 hxg5 *
+12... g5 13. Bxg5 hxg5 *

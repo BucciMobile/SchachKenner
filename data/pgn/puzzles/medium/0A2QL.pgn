@@ -10,9 +10,9 @@
 [Rating "1322"]
 [Themes "crushing endgame master queenEndgame short skewer"]
 [GameUrl "https://lichess.org/game/iNnKauYN#99"]
-[Solution "c6d6 f3f8 d6d5 f8b4"]
-[SolutionSAN "Kd6 Qf8+ Kd5 Qxb4"]
-[FEN "8/7p/2K3p1/6P1/1Q5P/5q2/k7/8 w - - 1 50"]
+[Solution "f3f8 d6d5 f8b4"]
+[SolutionSAN "Qf8+ Kd5 Qxb4"]
+[FEN "8/7p/3K2p1/6P1/1Q5P/5q2/k7/8 b - - 2 50"]
 [SetUp "1"]
 
-50. Kd6 Qf8+ 51. Kd5 Qxb4 *
+50... Qf8+ 51. Kd5 Qxb4 *

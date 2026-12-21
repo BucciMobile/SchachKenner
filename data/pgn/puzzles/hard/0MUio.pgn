@@ -10,9 +10,9 @@
 [Rating "1824"]
 [Themes "advantage long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/ompAKuOI#61"]
-[Solution "b3e3 e8e4 e3e4 e2f3 e4h4 g5h4"]
-[SolutionSAN "Re3 Rxe4 Rxe4 Bf3 Rh4 gxh4"]
-[FEN "4r2r/8/5pk1/b1B3p1/3PN3/1R4P1/P3bP2/2R3K1 w - - 1 31"]
+[Solution "e8e4 e3e4 e2f3 e4h4 g5h4"]
+[SolutionSAN "Rxe4 Rxe4 Bf3 Rh4 gxh4"]
+[FEN "4r2r/8/5pk1/b1B3p1/3PN3/4R1P1/P3bP2/2R3K1 b - - 2 31"]
 [SetUp "1"]
 
-31. Re3 Rxe4 32. Rxe4 Bf3 33. Rh4 gxh4 *
+31... Rxe4 32. Rxe4 Bf3 33. Rh4 gxh4 *

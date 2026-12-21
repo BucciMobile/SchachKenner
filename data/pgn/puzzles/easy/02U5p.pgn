@@ -10,9 +10,9 @@
 [Rating "848"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/wzA0aQVv/black#50"]
-[Solution "c8c6 e1e8"]
-[SolutionSAN "Rxc6 Qe8#"]
-[FEN "2r3k1/5ppp/2R5/p2B4/1p3P2/1P1b2P1/q2P1P1P/4Q1K1 b - - 0 25"]
+[Solution "e1e8"]
+[SolutionSAN "Qe8#"]
+[FEN "6k1/5ppp/2r5/p2B4/1p3P2/1P1b2P1/q2P1P1P/4Q1K1 w - - 0 26"]
 [SetUp "1"]
 
-25... Rxc6 26. Qe8# *
+26. Qe8# *

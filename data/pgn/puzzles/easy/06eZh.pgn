@@ -10,9 +10,9 @@
 [Rating "449"]
 [Themes "backRankMate endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/6WHilksW#47"]
-[Solution "d1d5 c8c1 d5d1 c1d1"]
-[SolutionSAN "Rxd5 Rc1+ Rd1 Rxd1#"]
-[FEN "2r3k1/p4p2/1p3p1p/3r4/8/P3P3/1P3PPP/3R2K1 w - - 0 24"]
+[Solution "c8c1 d5d1 c1d1"]
+[SolutionSAN "Rc1+ Rd1 Rxd1#"]
+[FEN "2r3k1/p4p2/1p3p1p/3R4/8/P3P3/1P3PPP/6K1 b - - 0 24"]
 [SetUp "1"]
 
-24. Rxd5 Rc1+ 25. Rd1 Rxd1# *
+24... Rc1+ 25. Rd1 Rxd1# *

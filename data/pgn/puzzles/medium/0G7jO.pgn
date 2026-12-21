@@ -10,9 +10,9 @@
 [Rating "1317"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/4ClCtwzK/black#56"]
-[Solution "d8g8 g6g7 g8g7 f7h5"]
-[SolutionSAN "Rg8 Rxg7+ Rxg7 Qxh5"]
-[FEN "3r4/pn3Qpk/2p3Rp/5p1q/5b2/2P2P1P/PPK4P/4B3 b - - 6 28"]
+[Solution "g6g7 g8g7 f7h5"]
+[SolutionSAN "Rxg7+ Rxg7 Qxh5"]
+[FEN "6r1/pn3Qpk/2p3Rp/5p1q/5b2/2P2P1P/PPK4P/4B3 w - - 7 29"]
 [SetUp "1"]
 
-28... Rg8 29. Rxg7+ Rxg7 30. Qxh5 *
+29. Rxg7+ Rxg7 30. Qxh5 *

@@ -10,9 +10,9 @@
 [Rating "1383"]
 [Themes "master mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/x04vixVv/black#54"]
-[Solution "c5c1 e1e8 g7f8 b4f8"]
-[SolutionSAN "Rc1 Re8+ Bf8 Qxf8#"]
-[FEN "6k1/1b3pbp/6p1/1Nr3q1/1Q1p4/P7/5PPP/4RBK1 b - - 0 27"]
+[Solution "e1e8 g7f8 b4f8"]
+[SolutionSAN "Re8+ Bf8 Qxf8#"]
+[FEN "6k1/1b3pbp/6p1/1N4q1/1Q1p4/P7/5PPP/2r1RBK1 w - - 1 28"]
 [SetUp "1"]
 
-27... Rc1 28. Re8+ Bf8 29. Qxf8# *
+28. Re8+ Bf8 29. Qxf8# *

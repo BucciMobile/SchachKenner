@@ -10,9 +10,9 @@
 [Rating "1271"]
 [Themes "crushing endgame long pawnEndgame zugzwang"]
 [GameUrl "https://lichess.org/game/809uXU3z#145"]
-[Solution "b4c3 a6a5 c3b3 b6b5 a4b5 a5b5"]
-[SolutionSAN "Kc3 Ka5 Kb3 b5 axb5 Kxb5"]
-[FEN "8/5p2/kp2p2p/3pP2P/PK1P1P2/8/8/8 w - - 1 73"]
+[Solution "a6a5 c3b3 b6b5 a4b5 a5b5"]
+[SolutionSAN "Ka5 Kb3 b5 axb5 Kxb5"]
+[FEN "8/5p2/kp2p2p/3pP2P/P2P1P2/2K5/8/8 b - - 2 73"]
 [SetUp "1"]
 
-73. Kc3 Ka5 74. Kb3 b5 75. axb5 Kxb5 *
+73... Ka5 74. Kb3 b5 75. axb5 Kxb5 *

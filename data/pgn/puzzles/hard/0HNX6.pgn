@@ -10,9 +10,9 @@
 [Rating "2999"]
 [Themes "crushing defensiveMove endgame master short"]
 [GameUrl "https://lichess.org/game/Yo8UT1xd/black#112"]
-[Solution "e6d4 c4b5 d4b5 h5g4"]
-[SolutionSAN "Nd4 cxb5 Nxb5 Kg4"]
-[FEN "6k1/8/p1p1n1P1/Ppp1B2K/2P5/1P6/8/8 b - - 2 56"]
+[Solution "c4b5 d4b5 h5g4"]
+[SolutionSAN "cxb5 Nxb5 Kg4"]
+[FEN "6k1/8/p1p3P1/Ppp1B2K/2Pn4/1P6/8/8 w - - 3 57"]
 [SetUp "1"]
 
-56... Nd4 57. cxb5 Nxb5 58. Kg4 *
+57. cxb5 Nxb5 58. Kg4 *

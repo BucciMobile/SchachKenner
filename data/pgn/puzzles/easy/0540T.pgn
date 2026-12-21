@@ -10,9 +10,9 @@
 [Rating "733"]
 [Themes "endgame hangingPiece master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/i4tYtgfk/black#70"]
-[Solution "e7d8 g5d8"]
-[SolutionSAN "Qxd8 Qxd8#"]
-[FEN "2bR1k1r/p3qp2/2p1p1p1/2p1P1QN/2P5/1P4P1/P4P2/6K1 b - - 16 35"]
+[Solution "g5d8"]
+[SolutionSAN "Qxd8#"]
+[FEN "2bq1k1r/p4p2/2p1p1p1/2p1P1QN/2P5/1P4P1/P4P2/6K1 w - - 0 36"]
 [SetUp "1"]
 
-35... Qxd8 36. Qxd8# *
+36. Qxd8# *

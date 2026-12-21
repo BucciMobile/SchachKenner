@@ -10,9 +10,9 @@
 [Rating "1082"]
 [Themes "opening"]
 [GameUrl "https://lichess.org/game/Y8bJzlYt/black#16"]
-[Solution "d5f3 c4f7"]
-[SolutionSAN "Bxf3 Bxf7#"]
-[FEN "rn1qkb1r/p3nppp/1p6/2pbN3/2B5/5Q2/PPPP1PPP/RNB1R1K1 b kq - 3 8"]
+[Solution "c4f7"]
+[SolutionSAN "Bxf7#"]
+[FEN "rn1qkb1r/p3nppp/1p6/2p1N3/2B5/5b2/PPPP1PPP/RNB1R1K1 w kq - 0 9"]
 [SetUp "1"]
 
-8... Bxf3 9. Bxf7# *
+9. Bxf7# *

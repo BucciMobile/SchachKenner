@@ -10,9 +10,9 @@
 [Rating "1349"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/O6l7tXdI/black#86"]
-[Solution "a4c4 f3c6 c4c6 g2c6"]
-[SolutionSAN "Qxc4 Qxc6 Qxc6 Bxc6"]
-[FEN "1k2r3/ppn3p1/2n1p3/5p1P/q1PP1P2/5QNP/PR4B1/K7 b - - 0 43"]
+[Solution "f3c6 c4c6 g2c6"]
+[SolutionSAN "Qxc6 Qxc6 Bxc6"]
+[FEN "1k2r3/ppn3p1/2n1p3/5p1P/2qP1P2/5QNP/PR4B1/K7 w - - 0 44"]
 [SetUp "1"]
 
-43... Qxc4 44. Qxc6 Qxc6 45. Bxc6 *
+44. Qxc6 Qxc6 45. Bxc6 *

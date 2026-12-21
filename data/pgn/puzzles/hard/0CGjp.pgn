@@ -10,9 +10,9 @@
 [Rating "1807"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/AiDSXH9M#25"]
-[Solution "h3e3 f6g4 g5e7 g4e3"]
-[SolutionSAN "Qe3 Ng4 Bxe7 Nxe3"]
-[FEN "3rk2r/1p2bppp/p3bn2/2n1p1B1/8/2N4Q/PPP2PPP/2K2B1R w k - 0 13"]
+[Solution "f6g4 g5e7 g4e3"]
+[SolutionSAN "Ng4 Bxe7 Nxe3"]
+[FEN "3rk2r/1p2bppp/p3bn2/2n1p1B1/8/2N1Q3/PPP2PPP/2K2B1R b k - 1 13"]
 [SetUp "1"]
 
-13. Qe3 Ng4 14. Bxe7 Nxe3 *
+13... Ng4 14. Bxe7 Nxe3 *

@@ -10,9 +10,9 @@
 [Rating "854"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/NsMFk4rD/black#76"]
-[Solution "g7g8 h3h8"]
-[SolutionSAN "Kg8 Rh8#"]
-[FEN "8/2p2rk1/1p6/p5q1/P2QP3/1P3rbR/2P2PK1/8 b - - 0 38"]
+[Solution "h3h8"]
+[SolutionSAN "Rh8#"]
+[FEN "6k1/2p2r2/1p6/p5q1/P2QP3/1P3rbR/2P2PK1/8 w - - 1 39"]
 [SetUp "1"]
 
-38... Kg8 39. Rh8# *
+39. Rh8# *

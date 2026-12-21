@@ -10,9 +10,9 @@
 [Rating "2202"]
 [Themes "crushing master middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/C7v3p5U8/black#46"]
-[Solution "b6f2 d3d6 f2e1 b1b2"]
-[SolutionSAN "Qxf2 Qd6 Qxe1+ Kxb2"]
-[FEN "r3k1r1/pp3pP1/1qp1p3/6Bb/4P2P/3Q4/PpP2PB1/1K2R3 b q - 0 23"]
+[Solution "d3d6 f2e1 b1b2"]
+[SolutionSAN "Qd6 Qxe1+ Kxb2"]
+[FEN "r3k1r1/pp3pP1/2p1p3/6Bb/4P2P/3Q4/PpP2qB1/1K2R3 w q - 0 24"]
 [SetUp "1"]
 
-23... Qxf2 24. Qd6 Qxe1+ 25. Kxb2 *
+24. Qd6 Qxe1+ 25. Kxb2 *

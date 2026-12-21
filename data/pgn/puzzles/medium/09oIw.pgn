@@ -10,9 +10,9 @@
 [Rating "1229"]
 [Themes "hangingPiece kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/INLIM3BF#41"]
-[Solution "e2d1 h3f1"]
-[SolutionSAN "Bd1 Qxf1#"]
-[FEN "2k5/ppp2ppp/2n4r/4p3/PP6/2PPbPPq/2Q1B2P/R4R1K w - - 1 21"]
+[Solution "h3f1"]
+[SolutionSAN "Qxf1#"]
+[FEN "2k5/ppp2ppp/2n4r/4p3/PP6/2PPbPPq/2Q4P/R2B1R1K b - - 2 21"]
 [SetUp "1"]
 
-21. Bd1 Qxf1# *
+21... Qxf1# *

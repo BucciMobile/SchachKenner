@@ -10,9 +10,9 @@
 [Rating "2332"]
 [Themes "bishopEndgame crushing endgame long"]
 [GameUrl "https://lichess.org/game/b3xSt9cD#79"]
-[Solution "d3c4 e5f4 e3f4 c6d7 f5d7 d6d7"]
-[SolutionSAN "Kc4 exf4 exf4 Bd7 Bxd7 Kxd7"]
-[FEN "8/8/2bk4/p3pB2/5P1p/P2KP3/8/8 w - - 1 40"]
+[Solution "e5f4 e3f4 c6d7 f5d7 d6d7"]
+[SolutionSAN "exf4 exf4 Bd7 Bxd7 Kxd7"]
+[FEN "8/8/2bk4/p3pB2/2K2P1p/P3P3/8/8 b - - 2 40"]
 [SetUp "1"]
 
-40. Kc4 exf4 41. exf4 Bd7 42. Bxd7 Kxd7 *
+40... exf4 41. exf4 Bd7 42. Bxd7 Kxd7 *

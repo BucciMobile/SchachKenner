@@ -10,9 +10,9 @@
 [Rating "1327"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/eJXzaFub/black#78"]
-[Solution "a5a4 c6c8"]
-[SolutionSAN "a4 Rc8#"]
-[FEN "5k2/r7/2R3P1/p3pN2/2P5/4KP2/6r1/8 b - - 0 39"]
+[Solution "c6c8"]
+[SolutionSAN "Rc8#"]
+[FEN "5k2/r7/2R3P1/4pN2/p1P5/4KP2/6r1/8 w - - 0 40"]
 [SetUp "1"]
 
-39... a4 40. Rc8# *
+40. Rc8# *

@@ -10,9 +10,9 @@
 [Rating "2010"]
 [Themes "advantage endgame long master"]
 [GameUrl "https://lichess.org/game/WYF2gfnh#81"]
-[Solution "e2g2 f6g4 g2g4 f5g4 e1e5 g4h4"]
-[SolutionSAN "Rg2 Ng4 Rxg4 Kxg4 Rxe5 Kxh4"]
-[FEN "8/p7/r4n2/2p1bk2/3p1p1B/1P6/P3R2P/4R1K1 w - - 4 41"]
+[Solution "f6g4 g2g4 f5g4 e1e5 g4h4"]
+[SolutionSAN "Ng4 Rxg4 Kxg4 Rxe5 Kxh4"]
+[FEN "8/p7/r4n2/2p1bk2/3p1p1B/1P6/P5RP/4R1K1 b - - 5 41"]
 [SetUp "1"]
 
-41. Rg2 Ng4 42. Rxg4 Kxg4 43. Rxe5 Kxh4 *
+41... Ng4 42. Rxg4 Kxg4 43. Rxe5 Kxh4 *

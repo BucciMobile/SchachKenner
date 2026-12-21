@@ -10,9 +10,9 @@
 [Rating "1139"]
 [Themes "crushing fork opening short"]
 [GameUrl "https://lichess.org/game/YngohpVA#7"]
-[Solution "e1g1 d5e4 d3e4 f6e4"]
-[SolutionSAN "O-O dxe4 Bxe4 Nxe4"]
-[FEN "rnbqkb1r/ppp2ppp/5n2/3pp3/4P3/3B1N2/PPPP1PPP/RNBQK2R w KQkq - 0 4"]
+[Solution "d5e4 d3e4 f6e4"]
+[SolutionSAN "dxe4 Bxe4 Nxe4"]
+[FEN "rnbqkb1r/ppp2ppp/5n2/3pp3/4P3/3B1N2/PPPP1PPP/RNBQ1RK1 b kq - 1 4"]
 [SetUp "1"]
 
-4. O-O dxe4 5. Bxe4 Nxe4 *
+4... dxe4 5. Bxe4 Nxe4 *

@@ -10,9 +10,9 @@
 [Rating "1454"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/IzStnfvw/black#28"]
-[Solution "f6e5 e1e5 d6e5 d3d7 e6d7 d1d7"]
-[SolutionSAN "Bxe5 Rxe5 dxe5 Qxd7 Bxd7 Rxd7"]
-[FEN "r3r1k1/1ppq1ppp/3pbb2/p3P3/8/2NQ1B2/PPP2PPP/2KRR3 b - - 0 14"]
+[Solution "e1e5 d6e5 d3d7 e6d7 d1d7"]
+[SolutionSAN "Rxe5 dxe5 Qxd7 Bxd7 Rxd7"]
+[FEN "r3r1k1/1ppq1ppp/3pb3/p3b3/8/2NQ1B2/PPP2PPP/2KRR3 w - - 0 15"]
 [SetUp "1"]
 
-14... Bxe5 15. Rxe5 dxe5 16. Qxd7 Bxd7 17. Rxd7 *
+15. Rxe5 dxe5 16. Qxd7 Bxd7 17. Rxd7 *

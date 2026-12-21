@@ -10,9 +10,9 @@
 [Rating "1293"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/eWbqHq0g#71"]
-[Solution "b2b3 c5c4"]
-[SolutionSAN "Kb3 c4#"]
-[FEN "8/6pp/2k5/rpp5/1P1pP3/2bN1P1P/1KP3P1/4R3 w - - 1 36"]
+[Solution "c5c4"]
+[SolutionSAN "c4#"]
+[FEN "8/6pp/2k5/rpp5/1P1pP3/1KbN1P1P/2P3P1/4R3 b - - 2 36"]
 [SetUp "1"]
 
-36. Kb3 c4# *
+36... c4# *

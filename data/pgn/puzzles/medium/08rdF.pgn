@@ -10,9 +10,9 @@
 [Rating "1413"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/o2s2Tk4Z/black#78"]
-[Solution "b7f7 a1a8 g8h7 a8c6"]
-[SolutionSAN "Rf7 Qa8+ Kh7 Qxc6"]
-[FEN "6k1/1r4b1/2p3np/1pBp1p2/3Pp3/2N1PpPq/2P2P1P/Q5RK b - - 3 39"]
+[Solution "a1a8 g8h7 a8c6"]
+[SolutionSAN "Qa8+ Kh7 Qxc6"]
+[FEN "6k1/5rb1/2p3np/1pBp1p2/3Pp3/2N1PpPq/2P2P1P/Q5RK w - - 4 40"]
 [SetUp "1"]
 
-39... Rf7 40. Qa8+ Kh7 41. Qxc6 *
+40. Qa8+ Kh7 41. Qxc6 *

@@ -10,9 +10,9 @@
 [Rating "1405"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/DiEJdRxN/black#56"]
-[Solution "g7h6 e7h4"]
-[SolutionSAN "Kh6 Qh4#"]
-[FEN "7r/p3Qpkp/6p1/3qB3/8/2P1K3/Pn3PPP/8 b - - 1 28"]
+[Solution "e7h4"]
+[SolutionSAN "Qh4#"]
+[FEN "7r/p3Qp1p/6pk/3qB3/8/2P1K3/Pn3PPP/8 w - - 2 29"]
 [SetUp "1"]
 
-28... Kh6 29. Qh4# *
+29. Qh4# *

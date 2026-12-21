@@ -10,9 +10,9 @@
 [Rating "1288"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/UqH2w0Uo#39"]
-[Solution "g2g4 c5e3 c1b1 e3d2"]
-[SolutionSAN "g4 Be3 Kb1 Bxd2"]
-[FEN "r3r1k1/1bp2pp1/p6p/1pb4n/4Pq1B/1PNP1N1P/1PPQ2P1/2KR1R2 w - - 6 20"]
+[Solution "c5e3 c1b1 e3d2"]
+[SolutionSAN "Be3 Kb1 Bxd2"]
+[FEN "r3r1k1/1bp2pp1/p6p/1pb4n/4PqPB/1PNP1N1P/1PPQ4/2KR1R2 b - - 0 20"]
 [SetUp "1"]
 
-20. g4 Be3 21. Kb1 Bxd2 *
+20... Be3 21. Kb1 Bxd2 *

@@ -10,9 +10,9 @@
 [Rating "539"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/rKiYJg16/black#64"]
-[Solution "h7f7 e5e8"]
-[SolutionSAN "Rhf7 Re8#"]
-[FEN "2k5/ppp4r/6p1/4R3/5r2/P1P3K1/1P3P2/3R4 b - - 0 32"]
+[Solution "e5e8"]
+[SolutionSAN "Re8#"]
+[FEN "2k5/ppp2r2/6p1/4R3/5r2/P1P3K1/1P3P2/3R4 w - - 1 33"]
 [SetUp "1"]
 
-32... Rhf7 33. Re8# *
+33. Re8# *

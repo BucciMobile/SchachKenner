@@ -10,9 +10,9 @@
 [Rating "1914"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/phREnKjm/black#54"]
-[Solution "c7c6 e6c6 b7c6 b1b2 b8a8 d7g7"]
-[SolutionSAN "Qc6 Qxc6 bxc6 Rxb2+ Ka8 Rxg7"]
-[FEN "1k5r/ppqR2bp/4Q1p1/5p2/8/2n5/PpP2PPP/1R4K1 b - - 4 27"]
+[Solution "e6c6 b7c6 b1b2 b8a8 d7g7"]
+[SolutionSAN "Qxc6 bxc6 Rxb2+ Ka8 Rxg7"]
+[FEN "1k5r/pp1R2bp/2q1Q1p1/5p2/8/2n5/PpP2PPP/1R4K1 w - - 5 28"]
 [SetUp "1"]
 
-27... Qc6 28. Qxc6 bxc6 29. Rxb2+ Ka8 30. Rxg7 *
+28. Qxc6 bxc6 29. Rxb2+ Ka8 30. Rxg7 *

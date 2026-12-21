@@ -10,9 +10,9 @@
 [Rating "564"]
 [Themes "master masterVsMaster mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/PMmf5kVd#43"]
-[Solution "b2c3 d6a3"]
-[SolutionSAN "bxc3 Ba3#"]
-[FEN "r2r2k1/1pp2p2/3b2nQ/p3pbN1/8/2q3P1/PP2BP2/2KR3R w - - 0 22"]
+[Solution "d6a3"]
+[SolutionSAN "Ba3#"]
+[FEN "r2r2k1/1pp2p2/3b2nQ/p3pbN1/8/2P3P1/P3BP2/2KR3R b - - 0 22"]
 [SetUp "1"]
 
-22. bxc3 Ba3# *
+22... Ba3# *

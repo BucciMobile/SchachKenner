@@ -10,9 +10,9 @@
 [Rating "1952"]
 [Themes "crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/hYkLaMSe#69"]
-[Solution "f8h8 f6f5 c8c1 e2c1"]
-[SolutionSAN "Qh8+ Kf5 Rc1 Nxc1"]
-[FEN "2R2Q2/5p1p/4pkp1/p7/8/P6P/1P2nqP1/7K w - - 2 35"]
+[Solution "f6f5 c8c1 e2c1"]
+[SolutionSAN "Kf5 Rc1 Nxc1"]
+[FEN "2R4Q/5p1p/4pkp1/p7/8/P6P/1P2nqP1/7K b - - 3 35"]
 [SetUp "1"]
 
-35. Qh8+ Kf5 36. Rc1 Nxc1 *
+35... Kf5 36. Rc1 Nxc1 *

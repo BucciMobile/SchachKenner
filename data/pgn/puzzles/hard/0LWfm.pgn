@@ -10,9 +10,9 @@
 [Rating "1823"]
 [Themes "crushing endgame master veryLong"]
 [GameUrl "https://lichess.org/game/DSQBJSkG#139"]
-[Solution "f2f3 c2e1 f3f2 e1g2 f2g2 f6e6 h4h5 g6h5"]
-[SolutionSAN "Kf3 Ne1+ Kf2 Nxg2 Kxg2 Ke6 h5 gxh5"]
-[FEN "8/8/5kp1/5p2/5P1P/8/2n2KB1/8 w - - 12 70"]
+[Solution "c2e1 f3f2 e1g2 f2g2 f6e6 h4h5 g6h5"]
+[SolutionSAN "Ne1+ Kf2 Nxg2 Kxg2 Ke6 h5 gxh5"]
+[FEN "8/8/5kp1/5p2/5P1P/5K2/2n3B1/8 b - - 13 70"]
 [SetUp "1"]
 
-70. Kf3 Ne1+ 71. Kf2 Nxg2 72. Kxg2 Ke6 73. h5 gxh5 *
+70... Ne1+ 71. Kf2 Nxg2 72. Kxg2 Ke6 73. h5 gxh5 *

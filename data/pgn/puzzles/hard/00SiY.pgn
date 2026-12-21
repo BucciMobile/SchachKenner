@@ -10,9 +10,9 @@
 [Rating "2111"]
 [Themes "crushing endgame knightEndgame master short zugzwang"]
 [GameUrl "https://lichess.org/game/nqOd6mWK#113"]
-[Solution "g6h4 d3e2 h4f5 g5f3"]
-[SolutionSAN "Nxh4 Ke2 Nf5 Nxf3"]
-[FEN "8/8/3p2N1/3Pp1n1/4Pp1p/3k1P1P/6K1/8 w - - 8 57"]
+[Solution "d3e2 h4f5 g5f3"]
+[SolutionSAN "Ke2 Nf5 Nxf3"]
+[FEN "8/8/3p4/3Pp1n1/4Pp1N/3k1P1P/6K1/8 b - - 0 57"]
 [SetUp "1"]
 
-57. Nxh4 Ke2 58. Nf5 Nxf3 *
+57... Ke2 58. Nf5 Nxf3 *

@@ -10,9 +10,9 @@
 [Rating "1346"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/smcjtnNu#41"]
-[Solution "e2g3 e7e5 c2c3 e5g3"]
-[SolutionSAN "Ng3 Qe5 c3 Qxg3"]
-[FEN "r4rk1/pppbqpb1/3p4/3P2p1/4P1P1/3B3P/PPPQN3/1K1R3R w - - 0 21"]
+[Solution "e7e5 c2c3 e5g3"]
+[SolutionSAN "Qe5 c3 Qxg3"]
+[FEN "r4rk1/pppbqpb1/3p4/3P2p1/4P1P1/3B2NP/PPPQ4/1K1R3R b - - 1 21"]
 [SetUp "1"]
 
-21. Ng3 Qe5 22. c3 Qxg3 *
+21... Qe5 22. c3 Qxg3 *

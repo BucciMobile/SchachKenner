@@ -10,9 +10,9 @@
 [Rating "1388"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/IABsFIk4#35"]
-[Solution "a1a7 f6d5"]
-[SolutionSAN "Rxa7 Nd5#"]
-[FEN "3k4/ppp2pp1/5n2/5bNp/4p2P/2b1K1P1/2P1PPB1/R7 w - - 0 18"]
+[Solution "f6d5"]
+[SolutionSAN "Nd5#"]
+[FEN "3k4/Rpp2pp1/5n2/5bNp/4p2P/2b1K1P1/2P1PPB1/8 b - - 0 18"]
 [SetUp "1"]
 
-18. Rxa7 Nd5# *
+18... Nd5# *

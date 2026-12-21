@@ -10,9 +10,9 @@
 [Rating "818"]
 [Themes "crushing endgame fork master short"]
 [GameUrl "https://lichess.org/game/6rMZ8iNJ#91"]
-[Solution "c6b6 d6c4 e3d3 c4b6"]
-[SolutionSAN "Rb6 Nc4+ Kd3 Nxb6"]
-[FEN "8/3k4/2Rn2p1/4pp1p/4P3/4KPPP/8/8 w - - 1 46"]
+[Solution "d6c4 e3d3 c4b6"]
+[SolutionSAN "Nc4+ Kd3 Nxb6"]
+[FEN "8/3k4/1R1n2p1/4pp1p/4P3/4KPPP/8/8 b - - 2 46"]
 [SetUp "1"]
 
-46. Rb6 Nc4+ 47. Kd3 Nxb6 *
+46... Nc4+ 47. Kd3 Nxb6 *

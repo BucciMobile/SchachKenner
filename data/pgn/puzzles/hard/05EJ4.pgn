@@ -10,9 +10,9 @@
 [Rating "1905"]
 [Themes "crushing endgame master pawnEndgame short"]
 [GameUrl "https://lichess.org/game/JRSdubaT/black#76"]
-[Solution "g6g5 f4g5 f6g5 e3d4"]
-[SolutionSAN "g5 fxg5 fxg5 Kd4"]
-[FEN "8/p7/1p2kpp1/3p4/5PP1/4K3/PP2P3/8 b - - 2 38"]
+[Solution "f4g5 f6g5 e3d4"]
+[SolutionSAN "fxg5 fxg5 Kd4"]
+[FEN "8/p7/1p2kp2/3p2p1/5PP1/4K3/PP2P3/8 w - - 0 39"]
 [SetUp "1"]
 
-38... g5 39. fxg5 fxg5 40. Kd4 *
+39. fxg5 fxg5 40. Kd4 *

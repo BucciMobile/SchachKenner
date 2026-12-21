@@ -10,9 +10,9 @@
 [Rating "617"]
 [Themes "endgame mate mateIn2 operaMate short"]
 [GameUrl "https://lichess.org/game/FkmFi9a3#95"]
-[Solution "d3h7 c6c1 g1h2 c1h1"]
-[SolutionSAN "Qh7 Rc1+ Kh2 Rh1#"]
-[FEN "8/5p2/2rk4/3b4/7P/3Q2P1/5P2/6K1 w - - 3 48"]
+[Solution "c6c1 g1h2 c1h1"]
+[SolutionSAN "Rc1+ Kh2 Rh1#"]
+[FEN "8/5p1Q/2rk4/3b4/7P/6P1/5P2/6K1 b - - 4 48"]
 [SetUp "1"]
 
-48. Qh7 Rc1+ 49. Kh2 Rh1# *
+48... Rc1+ 49. Kh2 Rh1# *

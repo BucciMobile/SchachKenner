@@ -10,9 +10,9 @@
 [Rating "1101"]
 [Themes "clearance kingsideAttack mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/BucW5TYg/black#28"]
-[Solution "a8d8 e4f6 g7f6 d3h7"]
-[SolutionSAN "Rad8 Nf6+ gxf6 Qh7#"]
-[FEN "r4rk1/ppp1qpp1/1nn1b2p/2b1p3/4N3/2PQ1N1P/PPB2PP1/R1B2RK1 b - - 7 14"]
+[Solution "e4f6 g7f6 d3h7"]
+[SolutionSAN "Nf6+ gxf6 Qh7#"]
+[FEN "3r1rk1/ppp1qpp1/1nn1b2p/2b1p3/4N3/2PQ1N1P/PPB2PP1/R1B2RK1 w - - 8 15"]
 [SetUp "1"]
 
-14... Rad8 15. Nf6+ gxf6 16. Qh7# *
+15. Nf6+ gxf6 16. Qh7# *

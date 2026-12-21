@@ -10,9 +10,9 @@
 [Rating "1308"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/sUaG2fVT/black#24"]
-[Solution "d4d3 d1a4 d8d7 a4e4"]
-[SolutionSAN "d3 Qa4+ Qd7 Qxe4+"]
-[FEN "rn1qkb1r/pp3p2/7p/2p3p1/3pn1b1/2P2NB1/PP2N1PP/R2QKB1R b KQkq - 0 12"]
+[Solution "d1a4 d8d7 a4e4"]
+[SolutionSAN "Qa4+ Qd7 Qxe4+"]
+[FEN "rn1qkb1r/pp3p2/7p/2p3p1/4n1b1/2Pp1NB1/PP2N1PP/R2QKB1R w KQkq - 0 13"]
 [SetUp "1"]
 
-12... d3 13. Qa4+ Qd7 14. Qxe4+ *
+13. Qa4+ Qd7 14. Qxe4+ *

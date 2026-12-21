@@ -10,9 +10,9 @@
 [Rating "1580"]
 [Themes "crushing long opening"]
 [GameUrl "https://lichess.org/game/ImcZBXHb/black#16"]
-[Solution "c5e3 c6e7 e3f2 e2f2 f6f2 e1f2"]
-[SolutionSAN "Bxe3 Nxe7 Bxf2+ Qxf2 Qxf2+ Kxf2"]
-[FEN "r1b1k2r/p1ppnppp/1pN2q2/2b5/4P3/2P1B3/PP2QPPP/RN2KB1R b KQkq - 0 8"]
+[Solution "c6e7 e3f2 e2f2 f6f2 e1f2"]
+[SolutionSAN "Nxe7 Bxf2+ Qxf2 Qxf2+ Kxf2"]
+[FEN "r1b1k2r/p1ppnppp/1pN2q2/8/4P3/2P1b3/PP2QPPP/RN2KB1R w KQkq - 0 9"]
 [SetUp "1"]
 
-8... Bxe3 9. Nxe7 Bxf2+ 10. Qxf2 Qxf2+ 11. Kxf2 *
+9. Nxe7 Bxf2+ 10. Qxf2 Qxf2+ 11. Kxf2 *

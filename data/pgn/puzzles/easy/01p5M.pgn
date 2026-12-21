@@ -10,9 +10,9 @@
 [Rating "1127"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/duXviz7r#47"]
-[Solution "f1g1 b8h8"]
-[SolutionSAN "Rg1 Rh8#"]
-[FEN "1r6/p1p2n2/1pk2Pp1/6r1/8/2N5/PPP4K/3R1R2 w - - 2 24"]
+[Solution "b8h8"]
+[SolutionSAN "Rh8#"]
+[FEN "1r6/p1p2n2/1pk2Pp1/6r1/8/2N5/PPP4K/3R2R1 b - - 3 24"]
 [SetUp "1"]
 
-24. Rg1 Rh8# *
+24... Rh8# *

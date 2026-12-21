@@ -10,9 +10,9 @@
 [Rating "1119"]
 [Themes "advantage endgame master short skewer"]
 [GameUrl "https://lichess.org/game/c9Dttwn2#89"]
-[Solution "g3g4 h5h4 g4f3 h4d4"]
-[SolutionSAN "Kg4 Rh4+ Kf3 Rxd4"]
-[FEN "2b5/1p6/3RPk2/2Pp1Ppr/3N4/6K1/8/8 w - - 2 45"]
+[Solution "h5h4 g4f3 h4d4"]
+[SolutionSAN "Rh4+ Kf3 Rxd4"]
+[FEN "2b5/1p6/3RPk2/2Pp1Ppr/3N2K1/8/8/8 b - - 3 45"]
 [SetUp "1"]
 
-45. Kg4 Rh4+ 46. Kf3 Rxd4 *
+45... Rh4+ 46. Kf3 Rxd4 *

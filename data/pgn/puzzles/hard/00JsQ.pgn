@@ -10,9 +10,9 @@
 [Rating "1987"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/5HP9frAd/black#28"]
-[Solution "d7c5 d2d8 e8f7 d8f8"]
-[SolutionSAN "Nxc5 Rd8+ Kf7 Rf8#"]
-[FEN "r1b1k1nr/pp1np2p/2q1Npp1/2P1p3/2B5/2N3B1/PPPR1PPP/2K4R b kq - 2 14"]
+[Solution "d2d8 e8f7 d8f8"]
+[SolutionSAN "Rd8+ Kf7 Rf8#"]
+[FEN "r1b1k1nr/pp2p2p/2q1Npp1/2n1p3/2B5/2N3B1/PPPR1PPP/2K4R w kq - 0 15"]
 [SetUp "1"]
 
-14... Nxc5 15. Rd8+ Kf7 16. Rf8# *
+15. Rd8+ Kf7 16. Rf8# *

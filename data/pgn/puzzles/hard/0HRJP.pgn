@@ -10,9 +10,9 @@
 [Rating "1883"]
 [Themes "blindSwineMate mate mateIn2 middlegame operaMate short"]
 [GameUrl "https://lichess.org/game/AxgfWU6Y/black#62"]
-[Solution "b4a3 f4f5 e6f5 h5h6"]
-[SolutionSAN "Ba3 f5+ exf5 R5h6#"]
-[FEN "5r2/1p3p1R/pq2p1k1/3pP2R/bb1P1P2/1P2B3/P1r5/1K6 b - - 1 31"]
+[Solution "f4f5 e6f5 h5h6"]
+[SolutionSAN "f5+ exf5 R5h6#"]
+[FEN "5r2/1p3p1R/pq2p1k1/3pP2R/b2P1P2/bP2B3/P1r5/1K6 w - - 2 32"]
 [SetUp "1"]
 
-31... Ba3 32. f5+ exf5 33. R5h6# *
+32. f5+ exf5 33. R5h6# *

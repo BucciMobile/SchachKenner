@@ -10,9 +10,9 @@
 [Rating "901"]
 [Themes "endgame long mate mateIn3"]
 [GameUrl "https://lichess.org/game/T5fIdiJY/black#58"]
-[Solution "f5f7 e4e8 d8e8 e1e8 f7f8 f3f8"]
-[SolutionSAN "Rxf7 Re8+ Rxe8 Rxe8+ Rf8 Qxf8#"]
-[FEN "3r2k1/1pp2Ppp/p1p5/5rqP/4R3/1P3Q2/5PP1/4R1K1 b - - 0 29"]
+[Solution "e4e8 d8e8 e1e8 f7f8 f3f8"]
+[SolutionSAN "Re8+ Rxe8 Rxe8+ Rf8 Qxf8#"]
+[FEN "3r2k1/1pp2rpp/p1p5/6qP/4R3/1P3Q2/5PP1/4R1K1 w - - 0 30"]
 [SetUp "1"]
 
-29... Rxf7 30. Re8+ Rxe8 31. Rxe8+ Rf8 32. Qxf8# *
+30. Re8+ Rxe8 31. Rxe8+ Rf8 32. Qxf8# *

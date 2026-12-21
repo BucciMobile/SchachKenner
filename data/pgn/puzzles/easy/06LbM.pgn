@@ -10,9 +10,9 @@
 [Rating "1078"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/vpn4PuM6/black#36"]
-[Solution "e7f6 d5f7"]
-[SolutionSAN "Bf6 Qf7#"]
-[FEN "r2qrk2/3nb1p1/p2p2P1/nppQ4/8/7P/PPP2P2/RNB1R1K1 b - - 0 18"]
+[Solution "d5f7"]
+[SolutionSAN "Qf7#"]
+[FEN "r2qrk2/3n2p1/p2p1bP1/nppQ4/8/7P/PPP2P2/RNB1R1K1 w - - 1 19"]
 [SetUp "1"]
 
-18... Bf6 19. Qf7# *
+19. Qf7# *

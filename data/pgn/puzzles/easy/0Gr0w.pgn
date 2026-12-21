@@ -10,9 +10,9 @@
 [Rating "884"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/rnXJ8gWI/black#156"]
-[Solution "g5g4 h8h6 h5g5 h6g6"]
-[SolutionSAN "g4 Rxh6+ Kg5 Rxg6+"]
-[FEN "7R/6K1/6bn/6pk/5p2/8/5P2/8 b - - 21 78"]
+[Solution "h8h6 h5g5 h6g6"]
+[SolutionSAN "Rxh6+ Kg5 Rxg6+"]
+[FEN "7R/6K1/6bn/7k/5pp1/8/5P2/8 w - - 0 79"]
 [SetUp "1"]
 
-78... g4 79. Rxh6+ Kg5 80. Rxg6+ *
+79. Rxh6+ Kg5 80. Rxg6+ *

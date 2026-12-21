@@ -10,9 +10,9 @@
 [Rating "898"]
 [Themes "endgame master"]
 [GameUrl "https://lichess.org/game/XDluWHZJ#71"]
-[Solution "d3e3 e6f4 g2h2 f4h5"]
-[SolutionSAN "Re3 Nf4+ Kh2 Nxh5"]
-[FEN "8/p7/1p2nkr1/2p4R/2Pn4/3R2P1/PP3BK1/8 w - - 6 36"]
+[Solution "e6f4 g2h2 f4h5"]
+[SolutionSAN "Nf4+ Kh2 Nxh5"]
+[FEN "8/p7/1p2nkr1/2p4R/2Pn4/4R1P1/PP3BK1/8 b - - 7 36"]
 [SetUp "1"]
 
-36. Re3 Nf4+ 37. Kh2 Nxh5 *
+36... Nf4+ 37. Kh2 Nxh5 *

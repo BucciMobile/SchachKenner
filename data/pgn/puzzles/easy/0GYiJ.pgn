@@ -10,9 +10,9 @@
 [Rating "1125"]
 [Themes "advantage deflection endgame short"]
 [GameUrl "https://lichess.org/game/mJoDTP3z/black#58"]
-[Solution "a8d8 e5e6 f7g6 d7e7"]
-[SolutionSAN "Rad8 e6+ Kg6 Qxe7"]
-[FEN "r6r/pp1Qnk2/8/4Ppp1/7P/8/PPP4P/2K5 b - - 0 29"]
+[Solution "e5e6 f7g6 d7e7"]
+[SolutionSAN "e6+ Kg6 Qxe7"]
+[FEN "3r3r/pp1Qnk2/8/4Ppp1/7P/8/PPP4P/2K5 w - - 1 30"]
 [SetUp "1"]
 
-29... Rad8 30. e6+ Kg6 31. Qxe7 *
+30. e6+ Kg6 31. Qxe7 *

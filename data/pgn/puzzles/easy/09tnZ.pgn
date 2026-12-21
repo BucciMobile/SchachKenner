@@ -10,9 +10,9 @@
 [Rating "1062"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/PbBLDBgT/black#30"]
-[Solution "f8g7 f3f7 g7h6 f7e7"]
-[SolutionSAN "Kxg7 Qxf7+ Kh6 Qxe7"]
-[FEN "rnb2k1r/4bpNp/pq6/2p5/1p6/1B3Q2/PPP2PPP/R4RK1 b - - 2 15"]
+[Solution "f3f7 g7h6 f7e7"]
+[SolutionSAN "Qxf7+ Kh6 Qxe7"]
+[FEN "rnb4r/4bpkp/pq6/2p5/1p6/1B3Q2/PPP2PPP/R4RK1 w - - 0 16"]
 [SetUp "1"]
 
-15... Kxg7 16. Qxf7+ Kh6 17. Qxe7 *
+16. Qxf7+ Kh6 17. Qxe7 *

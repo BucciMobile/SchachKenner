@@ -10,9 +10,9 @@
 [Rating "2112"]
 [Themes "advantage defensiveMove long middlegame"]
 [GameUrl "https://lichess.org/game/4i5kxYT5/black#42"]
-[Solution "g2g1 h1g1 b6g1 b5f1 g6c2 c1f4"]
-[SolutionSAN "Rg1+ Rxg1 Qxg1+ Bf1 Bc2 Qf4"]
-[FEN "5kr1/pp3p1p/1q2pBb1/1B1p4/P7/5P2/1P4rP/2Q1K2R b K - 0 21"]
+[Solution "h1g1 b6g1 b5f1 g6c2 c1f4"]
+[SolutionSAN "Rxg1 Qxg1+ Bf1 Bc2 Qf4"]
+[FEN "5kr1/pp3p1p/1q2pBb1/1B1p4/P7/5P2/1P5P/2Q1K1rR w K - 1 22"]
 [SetUp "1"]
 
-21... Rg1+ 22. Rxg1 Qxg1+ 23. Bf1 Bc2 24. Qf4 *
+22. Rxg1 Qxg1+ 23. Bf1 Bc2 24. Qf4 *

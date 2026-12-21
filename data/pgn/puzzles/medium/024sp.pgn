@@ -10,9 +10,9 @@
 [Rating "1399"]
 [Themes "attraction deflection hangingPiece long mate mateIn3 middlegame queensideAttack"]
 [GameUrl "https://lichess.org/game/rzwAk4RH/black#32"]
-[Solution "d3e2 d1d8 a7c8 a1a8 b8a8 d8c8"]
-[SolutionSAN "Qxe2 Rxd8+ Nc8 Ra8+ Kxa8 Rxc8#"]
-[FEN "1k1r1b1r/npp2pp1/5n1p/1N6/8/1P1q1N2/1P2QPPP/R2R2K1 b - - 1 16"]
+[Solution "d1d8 a7c8 a1a8 b8a8 d8c8"]
+[SolutionSAN "Rxd8+ Nc8 Ra8+ Kxa8 Rxc8#"]
+[FEN "1k1r1b1r/npp2pp1/5n1p/1N6/8/1P3N2/1P2qPPP/R2R2K1 w - - 0 17"]
 [SetUp "1"]
 
-16... Qxe2 17. Rxd8+ Nc8 18. Ra8+ Kxa8 19. Rxc8# *
+17. Rxd8+ Nc8 18. Ra8+ Kxa8 19. Rxc8# *

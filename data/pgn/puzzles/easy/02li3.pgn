@@ -10,9 +10,9 @@
 [Rating "640"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/dl612mnu#27"]
-[Solution "h1g1 c7h2"]
-[SolutionSAN "Kxg1 Qh2#"]
-[FEN "rn2k2r/ppq2pp1/2p1pnp1/8/4N3/P2P1B2/1PP2PP1/R1BQ1RbK w kq - 4 14"]
+[Solution "c7h2"]
+[SolutionSAN "Qh2#"]
+[FEN "rn2k2r/ppq2pp1/2p1pnp1/8/4N3/P2P1B2/1PP2PP1/R1BQ1RK1 b kq - 0 14"]
 [SetUp "1"]
 
-14. Kxg1 Qh2# *
+14... Qh2# *

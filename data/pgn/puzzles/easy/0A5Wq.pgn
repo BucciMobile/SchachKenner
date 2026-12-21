@@ -10,9 +10,9 @@
 [Rating "829"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/0DjzET9a/black#92"]
-[Solution "c8c5 d8e6 g7f7 e6c5"]
-[SolutionSAN "Rxc5 Ne6+ Kf7 Nxc5"]
-[FEN "2rN4/6kp/p4p2/1pRP4/5pP1/7P/5P2/5K2 b - - 0 46"]
+[Solution "d8e6 g7f7 e6c5"]
+[SolutionSAN "Ne6+ Kf7 Nxc5"]
+[FEN "3N4/6kp/p4p2/1prP4/5pP1/7P/5P2/5K2 w - - 0 47"]
 [SetUp "1"]
 
-46... Rxc5 47. Ne6+ Kf7 48. Nxc5 *
+47. Ne6+ Kf7 48. Nxc5 *

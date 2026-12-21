@@ -10,9 +10,9 @@
 [Rating "911"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/sx9BxDy2#71"]
-[Solution "e1e7 g5c1 e7e1 c1e1"]
-[SolutionSAN "Rxe7 Qc1+ Re1 Qxe1#"]
-[FEN "2k5/1p2r3/PQp5/2N3qp/3P2n1/2P5/1P4PR/4R1K1 w - - 1 36"]
+[Solution "g5c1 e7e1 c1e1"]
+[SolutionSAN "Qc1+ Re1 Qxe1#"]
+[FEN "2k5/1p2R3/PQp5/2N3qp/3P2n1/2P5/1P4PR/6K1 b - - 0 36"]
 [SetUp "1"]
 
-36. Rxe7 Qc1+ 37. Re1 Qxe1# *
+36... Qc1+ 37. Re1 Qxe1# *

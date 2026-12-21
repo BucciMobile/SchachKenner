@@ -10,9 +10,9 @@
 [Rating "939"]
 [Themes "advancedPawn crushing endgame promotion queenRookEndgame short"]
 [GameUrl "https://lichess.org/game/xzKEgwe3/black#70"]
-[Solution "g5g3 d6d7 g3f4 d7d8q"]
-[SolutionSAN "Qxg3 d7 Qf4 d8=Q"]
-[FEN "4R3/5ppk/1p1P3p/p5q1/8/5PBP/P5P1/6K1 b - - 0 35"]
+[Solution "d6d7 g3f4 d7d8q"]
+[SolutionSAN "d7 Qf4 d8=Q"]
+[FEN "4R3/5ppk/1p1P3p/p7/8/5PqP/P5P1/6K1 w - - 0 36"]
 [SetUp "1"]
 
-35... Qxg3 36. d7 Qf4 37. d8=Q *
+36. d7 Qf4 37. d8=Q *

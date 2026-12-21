@@ -10,9 +10,9 @@
 [Rating "2398"]
 [Themes "advancedPawn crushing defensiveMove endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/UEyqIB0X#99"]
-[Solution "a7a4 d4c3 f4e3 d3d2 a4d4 b3b2"]
-[SolutionSAN "Ra4+ Kc3 Ke3 d2 Rd4 b2"]
-[FEN "8/R5p1/5p1p/5P1P/3k1K1P/1p1p4/8/8 w - - 0 50"]
+[Solution "d4c3 f4e3 d3d2 a4d4 b3b2"]
+[SolutionSAN "Kc3 Ke3 d2 Rd4 b2"]
+[FEN "8/6p1/5p1p/5P1P/R2k1K1P/1p1p4/8/8 b - - 1 50"]
 [SetUp "1"]
 
-50. Ra4+ Kc3 51. Ke3 d2 52. Rd4 b2 *
+50... Kc3 51. Ke3 d2 52. Rd4 b2 *

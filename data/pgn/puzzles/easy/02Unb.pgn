@@ -10,9 +10,9 @@
 [Rating "968"]
 [Themes "mate mateIn2 middlegame queensideAttack short"]
 [GameUrl "https://lichess.org/game/OmWgffQK/black#36"]
-[Solution "b7c6 e2a6 c8c7 b3b7"]
-[SolutionSAN "bxc6 Ba6+ Kc7 Qb7#"]
-[FEN "2kr3r/pp1n1pp1/2P1p1b1/2Pn4/P2P1q1p/1Q3N2/4BPPP/R4RKN b - - 0 18"]
+[Solution "e2a6 c8c7 b3b7"]
+[SolutionSAN "Ba6+ Kc7 Qb7#"]
+[FEN "2kr3r/p2n1pp1/2p1p1b1/2Pn4/P2P1q1p/1Q3N2/4BPPP/R4RKN w - - 0 19"]
 [SetUp "1"]
 
-18... bxc6 19. Ba6+ Kc7 20. Qb7# *
+19. Ba6+ Kc7 20. Qb7# *

@@ -10,9 +10,9 @@
 [Rating "1100"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/zZtWrVwQ/black#54"]
-[Solution "e7d6 d2d6 d7e8 d6e7"]
-[SolutionSAN "Bxd6 Qxd6+ Ke8 Qe7#"]
-[FEN "r1r5/3kbp1p/3Rnn2/4pN2/qp2P1P1/4BPN1/PKPQ3P/R7 b - - 0 27"]
+[Solution "d2d6 d7e8 d6e7"]
+[SolutionSAN "Qxd6+ Ke8 Qe7#"]
+[FEN "r1r5/3k1p1p/3bnn2/4pN2/qp2P1P1/4BPN1/PKPQ3P/R7 w - - 0 28"]
 [SetUp "1"]
 
-27... Bxd6 28. Qxd6+ Ke8 29. Qe7# *
+28. Qxd6+ Ke8 29. Qe7# *

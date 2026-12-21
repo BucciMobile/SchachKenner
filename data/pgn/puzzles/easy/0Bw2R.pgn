@@ -10,9 +10,9 @@
 [Rating "928"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/wSY6xvqv/black#46"]
-[Solution "g7h6 e7f5 d7f5 e4f5"]
-[SolutionSAN "Kh6 Nf5+ Qxf5 exf5"]
-[FEN "6R1/pp1qN1kp/3p2P1/2p3pn/P1PbP3/7P/2P3P1/1R5K b - - 2 23"]
+[Solution "e7f5 d7f5 e4f5"]
+[SolutionSAN "Nf5+ Qxf5 exf5"]
+[FEN "6R1/pp1qN2p/3p2Pk/2p3pn/P1PbP3/7P/2P3P1/1R5K w - - 3 24"]
 [SetUp "1"]
 
-23... Kh6 24. Nf5+ Qxf5 25. exf5 *
+24. Nf5+ Qxf5 25. exf5 *

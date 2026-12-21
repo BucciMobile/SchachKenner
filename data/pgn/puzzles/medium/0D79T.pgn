@@ -10,9 +10,9 @@
 [Rating "1346"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/n9XSXOSk#45"]
-[Solution "d3c4 d4e2 c4d5 e7d5"]
-[SolutionSAN "Bc4 Nxe2 Bxd5+ Nxd5"]
-[FEN "r3r1k1/pp2n2p/5Bp1/3q1p2/3n4/P2B3P/1P2QPPK/R3R3 w - - 2 23"]
+[Solution "d4e2 c4d5 e7d5"]
+[SolutionSAN "Nxe2 Bxd5+ Nxd5"]
+[FEN "r3r1k1/pp2n2p/5Bp1/3q1p2/2Bn4/P6P/1P2QPPK/R3R3 b - - 3 23"]
 [SetUp "1"]
 
-23. Bc4 Nxe2 24. Bxd5+ Nxd5 *
+23... Nxe2 24. Bxd5+ Nxd5 *

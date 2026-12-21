@@ -10,9 +10,9 @@
 [Rating "1887"]
 [Themes "advantage fork long middlegame quietMove"]
 [GameUrl "https://lichess.org/game/alNP7bVB/black#44"]
-[Solution "b5b4 c2f2 h7h6 f2f7 g8h7 f7e7"]
-[SolutionSAN "Rb4 Qf2 h6 Qf7+ Kh7 Qxe7"]
-[FEN "2b3k1/p3b1pp/2p1p1p1/1rPpP3/q2N4/1N2P3/P1Q4P/5R1K b - - 0 22"]
+[Solution "c2f2 h7h6 f2f7 g8h7 f7e7"]
+[SolutionSAN "Qf2 h6 Qf7+ Kh7 Qxe7"]
+[FEN "2b3k1/p3b1pp/2p1p1p1/2PpP3/qr1N4/1N2P3/P1Q4P/5R1K w - - 1 23"]
 [SetUp "1"]
 
-22... Rb4 23. Qf2 h6 24. Qf7+ Kh7 25. Qxe7 *
+23. Qf2 h6 24. Qf7+ Kh7 25. Qxe7 *

@@ -10,9 +10,9 @@
 [Rating "1627"]
 [Themes "crushing endgame quietMove rookEndgame short"]
 [GameUrl "https://lichess.org/game/HxNNM2jw/black#102"]
-[Solution "a2f2 h4h5 c5d4 h5h6"]
-[SolutionSAN "Rf2 h5 Kd4 h6"]
-[FEN "8/6K1/5p2/p1kpp3/1p4PP/8/r7/7R b - - 1 51"]
+[Solution "h4h5 c5d4 h5h6"]
+[SolutionSAN "h5 Kd4 h6"]
+[FEN "8/6K1/5p2/p1kpp3/1p4PP/8/5r2/7R w - - 2 52"]
 [SetUp "1"]
 
-51... Rf2 52. h5 Kd4 53. h6 *
+52. h5 Kd4 53. h6 *

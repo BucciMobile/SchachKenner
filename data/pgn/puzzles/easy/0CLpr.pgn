@@ -10,9 +10,9 @@
 [Rating "845"]
 [Themes "kingsideAttack mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/MeW5H98m#35"]
-[Solution "e4d5 c7h2"]
-[SolutionSAN "exd5 Qxh2#"]
-[FEN "r1b1k1nr/ppq1ppb1/2p5/2Pp4/3PP3/2N1BB2/P4PPP/2RQ1RK1 w kq - 0 18"]
+[Solution "c7h2"]
+[SolutionSAN "Qxh2#"]
+[FEN "r1b1k1nr/ppq1ppb1/2p5/2PP4/3P4/2N1BB2/P4PPP/2RQ1RK1 b kq - 0 18"]
 [SetUp "1"]
 
-18. exd5 Qxh2# *
+18... Qxh2# *

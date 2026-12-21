@@ -10,9 +10,9 @@
 [Rating "476"]
 [Themes "advantage endgame hangingPiece short"]
 [GameUrl "https://lichess.org/game/i5ricZVm#75"]
-[Solution "c2g6 h7g6 c1c3 c4c3"]
-[SolutionSAN "Bxg6+ Kxg6 Rxc3 Rxc3"]
-[FEN "4R3/pp5k/3p2p1/3P4/P1r2bP1/2r5/P1B5/1KR5 w - - 0 38"]
+[Solution "h7g6 c1c3 c4c3"]
+[SolutionSAN "Kxg6 Rxc3 Rxc3"]
+[FEN "4R3/pp5k/3p2B1/3P4/P1r2bP1/2r5/P7/1KR5 b - - 0 38"]
 [SetUp "1"]
 
-38. Bxg6+ Kxg6 39. Rxc3 Rxc3 *
+38... Kxg6 39. Rxc3 Rxc3 *

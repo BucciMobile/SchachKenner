@@ -10,9 +10,9 @@
 [Rating "1181"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/YdrGgZ5e/black#88"]
-[Solution "b4b5 c1c7"]
-[SolutionSAN "Rb5 Rc7#"]
-[FEN "1R6/pp2kp2/P7/3bK3/1r1pp3/8/8/2R5 b - - 1 44"]
+[Solution "c1c7"]
+[SolutionSAN "Rc7#"]
+[FEN "1R6/pp2kp2/P7/1r1bK3/3pp3/8/8/2R5 w - - 2 45"]
 [SetUp "1"]
 
-44... Rb5 45. Rc7# *
+45. Rc7# *

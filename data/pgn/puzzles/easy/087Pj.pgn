@@ -10,9 +10,9 @@
 [Rating "1059"]
 [Themes "crushing discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/XKZtpHET#53"]
-[Solution "b2d4 f7f1 a1f1 e8g6"]
-[SolutionSAN "Bd4 Rf1+ Rxf1 Qxg6"]
-[FEN "4q1k1/2p2rpn/pp4Qp/3P4/2P1p3/1P2P2P/PB4P1/R5K1 w - - 2 27"]
+[Solution "f7f1 a1f1 e8g6"]
+[SolutionSAN "Rf1+ Rxf1 Qxg6"]
+[FEN "4q1k1/2p2rpn/pp4Qp/3P4/2PBp3/1P2P2P/P5P1/R5K1 b - - 3 27"]
 [SetUp "1"]
 
-27. Bd4 Rf1+ 28. Rxf1 Qxg6 *
+27... Rf1+ 28. Rxf1 Qxg6 *

@@ -10,9 +10,9 @@
 [Rating "2011"]
 [Themes "advantage defensiveMove middlegame short"]
 [GameUrl "https://lichess.org/game/uKjkHqLS/black#34"]
-[Solution "a8d8 d1b1 c5f2 g1h1"]
-[SolutionSAN "Rd8 Rb1 Bxf2+ Kh1"]
-[FEN "r5k1/pb3ppp/1qp1p3/2b5/4PB2/2P3P1/P1Q2PBP/3R2K1 b - - 0 17"]
+[Solution "d1b1 c5f2 g1h1"]
+[SolutionSAN "Rb1 Bxf2+ Kh1"]
+[FEN "3r2k1/pb3ppp/1qp1p3/2b5/4PB2/2P3P1/P1Q2PBP/3R2K1 w - - 1 18"]
 [SetUp "1"]
 
-17... Rd8 18. Rb1 Bxf2+ 19. Kh1 *
+18. Rb1 Bxf2+ 19. Kh1 *

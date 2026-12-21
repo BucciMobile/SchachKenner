@@ -10,9 +10,9 @@
 [Rating "804"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/kCWbkmwd/black#38"]
-[Solution "e8d8 e5f7 d8e7 f7h8"]
-[SolutionSAN "Kxd8 Nf7+ Ke7 Nxh8"]
-[FEN "3Bk2r/p5pp/1p2p3/n1p1N3/4P3/2P5/P4PPP/2K4R b - - 0 19"]
+[Solution "e5f7 d8e7 f7h8"]
+[SolutionSAN "Nf7+ Ke7 Nxh8"]
+[FEN "3k3r/p5pp/1p2p3/n1p1N3/4P3/2P5/P4PPP/2K4R w - - 0 20"]
 [SetUp "1"]
 
-19... Kxd8 20. Nf7+ Ke7 21. Nxh8 *
+20. Nf7+ Ke7 21. Nxh8 *

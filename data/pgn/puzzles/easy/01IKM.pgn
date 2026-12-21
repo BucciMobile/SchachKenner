@@ -10,9 +10,9 @@
 [Rating "934"]
 [Themes "advancedPawn crushing endgame long master promotion queenRookEndgame"]
 [GameUrl "https://lichess.org/game/9eAmZrdx#79"]
-[Solution "d7c7 a2a1 h1h2 c2c1q c7c1 a1c1"]
-[SolutionSAN "Qc7 Ra1+ Kh2 c1=Q Qxc1 Rxc1"]
-[FEN "8/3Q1pkp/6p1/8/4Pp2/7P/r1p3P1/7K w - - 0 40"]
+[Solution "a2a1 h1h2 c2c1q c7c1 a1c1"]
+[SolutionSAN "Ra1+ Kh2 c1=Q Qxc1 Rxc1"]
+[FEN "8/2Q2pkp/6p1/8/4Pp2/7P/r1p3P1/7K b - - 1 40"]
 [SetUp "1"]
 
-40. Qc7 Ra1+ 41. Kh2 c1=Q 42. Qxc1 Rxc1 *
+40... Ra1+ 41. Kh2 c1=Q 42. Qxc1 Rxc1 *

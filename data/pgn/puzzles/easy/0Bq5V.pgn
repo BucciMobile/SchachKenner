@@ -10,9 +10,9 @@
 [Rating "675"]
 [Themes "backRankMate endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/M52svkgm#37"]
-[Solution "b1b2 d2d1 e7e1 d1e1"]
-[SolutionSAN "Rb2 Rd1+ Re1 Rxe1#"]
-[FEN "2k4r/ppp1R2p/6p1/5p2/8/1P6/P1Pr1PPP/1R4K1 w - - 1 19"]
+[Solution "d2d1 e7e1 d1e1"]
+[SolutionSAN "Rd1+ Re1 Rxe1#"]
+[FEN "2k4r/ppp1R2p/6p1/5p2/8/1P6/PRPr1PPP/6K1 b - - 2 19"]
 [SetUp "1"]
 
-19. Rb2 Rd1+ 20. Re1 Rxe1# *
+19... Rd1+ 20. Re1 Rxe1# *

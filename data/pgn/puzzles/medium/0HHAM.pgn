@@ -10,9 +10,9 @@
 [Rating "1251"]
 [Themes "advantage fork opening short"]
 [GameUrl "https://lichess.org/game/mQxScewA#15"]
-[Solution "g1e2 e7b4 c2c3 b4c4"]
-[SolutionSAN "Ne2 Qb4+ c3 Qxc4"]
-[FEN "rnb1kb1r/ppp1qppp/8/8/2BP4/8/P1P2PPP/R1BQK1NR w KQkq - 1 8"]
+[Solution "e7b4 c2c3 b4c4"]
+[SolutionSAN "Qb4+ c3 Qxc4"]
+[FEN "rnb1kb1r/ppp1qppp/8/8/2BP4/8/P1P1NPPP/R1BQK2R b KQkq - 2 8"]
 [SetUp "1"]
 
-8. Ne2 Qb4+ 9. c3 Qxc4 *
+8... Qb4+ 9. c3 Qxc4 *

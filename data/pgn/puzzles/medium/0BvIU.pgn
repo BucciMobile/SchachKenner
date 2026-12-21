@@ -10,9 +10,9 @@
 [Rating "1463"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/L16pZBvl#55"]
-[Solution "d1b3 b2c3 b3c3 c8c3"]
-[SolutionSAN "Qb3 Qxc3 Qxc3 Rxc3"]
-[FEN "2r3k1/1p3ppp/8/pK6/3N4/P1R1P1P1/1q3P1P/3Q4 w - - 0 28"]
+[Solution "b2c3 b3c3 c8c3"]
+[SolutionSAN "Qxc3 Qxc3 Rxc3"]
+[FEN "2r3k1/1p3ppp/8/pK6/3N4/PQR1P1P1/1q3P1P/8 b - - 1 28"]
 [SetUp "1"]
 
-28. Qb3 Qxc3 29. Qxc3 Rxc3 *
+28... Qxc3 29. Qxc3 Rxc3 *

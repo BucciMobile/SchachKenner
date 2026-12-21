@@ -10,9 +10,9 @@
 [Rating "2673"]
 [Themes "bishopEndgame crushing defensiveMove endgame long"]
 [GameUrl "https://lichess.org/game/rf51qjZj/black#96"]
-[Solution "e7f6 e4e5 f6e7 d4e3 c6g2 e3f4"]
-[SolutionSAN "Kf6 e5+ Ke7 Ke3 Bg2 Kf4"]
-[FEN "8/1p2k3/1Pb5/5P2/3KP1Pp/7P/8/8 b - - 0 48"]
+[Solution "e4e5 f6e7 d4e3 c6g2 e3f4"]
+[SolutionSAN "e5+ Ke7 Ke3 Bg2 Kf4"]
+[FEN "8/1p6/1Pb2k2/5P2/3KP1Pp/7P/8/8 w - - 1 49"]
 [SetUp "1"]
 
-48... Kf6 49. e5+ Ke7 50. Ke3 Bg2 51. Kf4 *
+49. e5+ Ke7 50. Ke3 Bg2 51. Kf4 *

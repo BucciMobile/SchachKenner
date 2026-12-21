@@ -10,9 +10,9 @@
 [Rating "443"]
 [Themes "attackingF2F7 mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/Y5KH8zPZ/black#24"]
-[Solution "g2g8 d5f7"]
-[SolutionSAN "Rg8 Qxf7#"]
-[FEN "r2qkb2/pp1bpp1p/3p4/3Qp3/2B5/2N5/PPP2PrP/2KR3R b q - 1 12"]
+[Solution "d5f7"]
+[SolutionSAN "Qxf7#"]
+[FEN "r2qkbr1/pp1bpp1p/3p4/3Qp3/2B5/2N5/PPP2P1P/2KR3R w q - 2 13"]
 [SetUp "1"]
 
-12... Rg8 13. Qxf7# *
+13. Qxf7# *

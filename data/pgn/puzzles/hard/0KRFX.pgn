@@ -10,9 +10,9 @@
 [Rating "2760"]
 [Themes "advantage discoveredAttack discoveredCheck middlegame short"]
 [GameUrl "https://lichess.org/game/MN8DNM5E/black#60"]
-[Solution "d7e6 h5h4 f6e7 g5f7"]
-[SolutionSAN "Be6 Qh4 Ke7 Nxf7+"]
-[FEN "3r1r2/1p1b1p1R/p4k2/4qpNQ/3p4/2b5/5PPP/1R4K1 b - - 1 30"]
+[Solution "h5h4 f6e7 g5f7"]
+[SolutionSAN "Qh4 Ke7 Nxf7+"]
+[FEN "3r1r2/1p3p1R/p3bk2/4qpNQ/3p4/2b5/5PPP/1R4K1 w - - 2 31"]
 [SetUp "1"]
 
-30... Be6 31. Qh4 Ke7 32. Nxf7+ *
+31. Qh4 Ke7 32. Nxf7+ *

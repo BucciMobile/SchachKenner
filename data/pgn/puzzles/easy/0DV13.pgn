@@ -10,9 +10,9 @@
 [Rating "633"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/nsJCxiD7#75"]
-[Solution "e5e6 a2a1"]
-[SolutionSAN "e6 Ra1#"]
-[FEN "3k4/p7/6R1/4P1Np/6n1/8/r4PP1/6K1 w - - 1 38"]
+[Solution "a2a1"]
+[SolutionSAN "Ra1#"]
+[FEN "3k4/p7/4P1R1/6Np/6n1/8/r4PP1/6K1 b - - 0 38"]
 [SetUp "1"]
 
-38. e6 Ra1# *
+38... Ra1# *

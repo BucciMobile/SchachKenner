@@ -10,9 +10,9 @@
 [Rating "857"]
 [Themes "endgame mate mateIn2 queenRookEndgame short"]
 [GameUrl "https://lichess.org/game/9ud3DDbG/black#50"]
-[Solution "f8f7 d1d8 f7f8 f1f8"]
-[SolutionSAN "Rxf7 Rd8+ Rf8 Rfxf8#"]
-[FEN "5rk1/p4Qpp/7q/8/4P3/2P5/P5PP/3R1R1K b - - 0 25"]
+[Solution "d1d8 f7f8 f1f8"]
+[SolutionSAN "Rd8+ Rf8 Rfxf8#"]
+[FEN "6k1/p4rpp/7q/8/4P3/2P5/P5PP/3R1R1K w - - 0 26"]
 [SetUp "1"]
 
-25... Rxf7 26. Rd8+ Rf8 27. Rfxf8# *
+26. Rd8+ Rf8 27. Rfxf8# *

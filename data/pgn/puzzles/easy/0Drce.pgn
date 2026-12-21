@@ -10,9 +10,9 @@
 [Rating "1155"]
 [Themes "endgame hookMate mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/Vw7utgPJ#73"]
-[Solution "g1f2 c1f1"]
-[SolutionSAN "Kf2 Rf1#"]
-[FEN "6k1/p4p2/1p1N2p1/3P4/7p/P3RPnP/R5P1/2r3K1 w - - 1 37"]
+[Solution "c1f1"]
+[SolutionSAN "Rf1#"]
+[FEN "6k1/p4p2/1p1N2p1/3P4/7p/P3RPnP/R4KP1/2r5 b - - 2 37"]
 [SetUp "1"]
 
-37. Kf2 Rf1# *
+37... Rf1# *

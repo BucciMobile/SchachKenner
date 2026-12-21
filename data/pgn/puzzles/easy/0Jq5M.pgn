@@ -10,9 +10,9 @@
 [Rating "931"]
 [Themes "advantage fork hangingPiece master middlegame short"]
 [GameUrl "https://lichess.org/game/EQ3SpBU3/black#64"]
-[Solution "b6c5 b5c6 c8d7 c6a8"]
-[SolutionSAN "bxc5 Bxc6+ Bd7 Bxa8"]
-[FEN "r1b1k3/p7/1pn1p1p1/1BN1bp2/1P6/P1P1B3/8/R6K b q - 1 32"]
+[Solution "b5c6 c8d7 c6a8"]
+[SolutionSAN "Bxc6+ Bd7 Bxa8"]
+[FEN "r1b1k3/p7/2n1p1p1/1Bp1bp2/1P6/P1P1B3/8/R6K w q - 0 33"]
 [SetUp "1"]
 
-32... bxc5 33. Bxc6+ Bd7 34. Bxa8 *
+33. Bxc6+ Bd7 34. Bxa8 *

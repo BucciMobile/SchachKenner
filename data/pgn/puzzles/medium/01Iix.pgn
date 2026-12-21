@@ -10,9 +10,9 @@
 [Rating "1298"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/LvKED8Vy#33"]
-[Solution "c1d2 f2d2"]
-[SolutionSAN "Bd2 Qxd2#"]
-[FEN "rn1r4/pp2k3/8/2b4N/4p1Q1/1B6/PPP2qPP/R1BK3R w - - 2 17"]
+[Solution "f2d2"]
+[SolutionSAN "Qxd2#"]
+[FEN "rn1r4/pp2k3/8/2b4N/4p1Q1/1B6/PPPB1qPP/R2K3R b - - 3 17"]
 [SetUp "1"]
 
-17. Bd2 Qxd2# *
+17... Qxd2# *

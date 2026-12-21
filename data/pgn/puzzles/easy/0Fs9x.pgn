@@ -10,9 +10,9 @@
 [Rating "1037"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/tAR5QTfD/black#118"]
-[Solution "f5e6 c4e4 e6d7 e4e1"]
-[SolutionSAN "Ke6 Re4+ Kd7 Rxe1"]
-[FEN "1r6/8/8/5k2/KPR5/P7/8/4b3 b - - 0 59"]
+[Solution "c4e4 e6d7 e4e1"]
+[SolutionSAN "Re4+ Kd7 Rxe1"]
+[FEN "1r6/8/4k3/8/KPR5/P7/8/4b3 w - - 1 60"]
 [SetUp "1"]
 
-59... Ke6 60. Re4+ Kd7 61. Rxe1 *
+60. Re4+ Kd7 61. Rxe1 *

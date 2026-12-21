@@ -10,9 +10,9 @@
 [Rating "1269"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/08vT9Tyv#15"]
-[Solution "g1f1 b6f2"]
-[SolutionSAN "Kf1 Qf2#"]
-[FEN "rnb1k2r/pp1p1ppp/1qp5/4p3/2B1P1n1/2NP1N2/PPP3PP/R1BQ2KR w kq - 1 8"]
+[Solution "b6f2"]
+[SolutionSAN "Qf2#"]
+[FEN "rnb1k2r/pp1p1ppp/1qp5/4p3/2B1P1n1/2NP1N2/PPP3PP/R1BQ1K1R b kq - 2 8"]
 [SetUp "1"]
 
-8. Kf1 Qf2# *
+8... Qf2# *

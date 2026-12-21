@@ -10,9 +10,9 @@
 [Rating "794"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/vzy5ms5E/black#76"]
-[Solution "c6d5 e5d6 c5d6 g3d6"]
-[SolutionSAN "cxd5 Bxd6+ Qxd6 Qxd6+"]
-[FEN "1k1n4/pp6/2pr4/2qPB3/4P3/6Q1/1P1K4/8 b - - 5 38"]
+[Solution "e5d6 c5d6 g3d6"]
+[SolutionSAN "Bxd6+ Qxd6 Qxd6+"]
+[FEN "1k1n4/pp6/3r4/2qpB3/4P3/6Q1/1P1K4/8 w - - 0 39"]
 [SetUp "1"]
 
-38... cxd5 39. Bxd6+ Qxd6 40. Qxd6+ *
+39. Bxd6+ Qxd6 40. Qxd6+ *

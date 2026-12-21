@@ -10,9 +10,9 @@
 [Rating "1222"]
 [Themes "crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/03mVjNVk/black#46"]
-[Solution "e8e2 c1c8 g8h7 d5d3 f6g6 d3e2"]
-[SolutionSAN "Re2 Rc8+ Kh7 Qd3+ Qg6 Qxe2"]
-[FEN "4r1k1/5pp1/p2p1q1p/3Q4/8/1P5P/P4PP1/2R3K1 b - - 0 23"]
+[Solution "c1c8 g8h7 d5d3 f6g6 d3e2"]
+[SolutionSAN "Rc8+ Kh7 Qd3+ Qg6 Qxe2"]
+[FEN "6k1/5pp1/p2p1q1p/3Q4/8/1P5P/P3rPP1/2R3K1 w - - 1 24"]
 [SetUp "1"]
 
-23... Re2 24. Rc8+ Kh7 25. Qd3+ Qg6 26. Qxe2 *
+24. Rc8+ Kh7 25. Qd3+ Qg6 26. Qxe2 *

@@ -10,9 +10,9 @@
 [Rating "1638"]
 [Themes "crushing defensiveMove endgame long pawnEndgame"]
 [GameUrl "https://lichess.org/game/3yfPibwA#101"]
-[Solution "f2f3 f5g5 d2e2 g5h4 e2f2 h4h3"]
-[SolutionSAN "f3 Kxg5 Ke2 Kh4 Kf2 Kh3"]
-[FEN "8/8/8/4pkP1/5p2/8/3K1P2/8 w - - 1 51"]
+[Solution "f5g5 d2e2 g5h4 e2f2 h4h3"]
+[SolutionSAN "Kxg5 Ke2 Kh4 Kf2 Kh3"]
+[FEN "8/8/8/4pkP1/5p2/5P2/3K4/8 b - - 0 51"]
 [SetUp "1"]
 
-51. f3 Kxg5 52. Ke2 Kh4 53. Kf2 Kh3 *
+51... Kxg5 52. Ke2 Kh4 53. Kf2 Kh3 *

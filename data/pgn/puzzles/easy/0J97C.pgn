@@ -10,9 +10,9 @@
 [Rating "779"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/MCEFCGpx/black#56"]
-[Solution "e4g5 e2e8"]
-[SolutionSAN "Ng5 Re8#"]
-[FEN "6k1/5ppp/2p5/1p1p4/3Pn2n/2PQ1PqP/1P2R1P1/rB4K1 b - - 10 28"]
+[Solution "e2e8"]
+[SolutionSAN "Re8#"]
+[FEN "6k1/5ppp/2p5/1p1p2n1/3P3n/2PQ1PqP/1P2R1P1/rB4K1 w - - 11 29"]
 [SetUp "1"]
 
-28... Ng5 29. Re8# *
+29. Re8# *

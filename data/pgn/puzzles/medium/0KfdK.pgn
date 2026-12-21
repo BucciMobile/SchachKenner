@@ -10,9 +10,9 @@
 [Rating "1434"]
 [Themes "advancedPawn crushing endgame long"]
 [GameUrl "https://lichess.org/game/jDoJA0Pq#101"]
-[Solution "c4b2 g4h3 b2d3 b4a3 d3f2 h3h2"]
-[SolutionSAN "Nb2 gxh3 Nd3+ Ka3 Nf2 h2"]
-[FEN "8/8/5p2/p4p2/PkN2bp1/1P3P1P/2K5/8 w - - 0 51"]
+[Solution "g4h3 b2d3 b4a3 d3f2 h3h2"]
+[SolutionSAN "gxh3 Nd3+ Ka3 Nf2 h2"]
+[FEN "8/8/5p2/p4p2/Pk3bp1/1P3P1P/1NK5/8 b - - 1 51"]
 [SetUp "1"]
 
-51. Nb2 gxh3 52. Nd3+ Ka3 53. Nf2 h2 *
+51... gxh3 52. Nd3+ Ka3 53. Nf2 h2 *

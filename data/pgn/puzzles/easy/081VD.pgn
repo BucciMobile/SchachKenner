@@ -10,9 +10,9 @@
 [Rating "1168"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/NeBul0L4#43"]
-[Solution "c3d4 b6a5 e1f1 b8b3"]
-[SolutionSAN "cxd4 Ba5+ Kf1 Rxb3"]
-[FEN "1r6/p1p1k3/1b2p1rp/4P1q1/3p2B1/1QP4P/PP3PP1/R3K2R w KQ - 2 22"]
+[Solution "b6a5 e1f1 b8b3"]
+[SolutionSAN "Ba5+ Kf1 Rxb3"]
+[FEN "1r6/p1p1k3/1b2p1rp/4P1q1/3P2B1/1Q5P/PP3PP1/R3K2R b KQ - 0 22"]
 [SetUp "1"]
 
-22. cxd4 Ba5+ 23. Kf1 Rxb3 *
+22... Ba5+ 23. Kf1 Rxb3 *

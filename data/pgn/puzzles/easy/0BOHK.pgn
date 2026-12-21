@@ -10,9 +10,9 @@
 [Rating "774"]
 [Themes "crushing endgame fork knightEndgame short"]
 [GameUrl "https://lichess.org/game/cYPHytiq#87"]
-[Solution "b5c3 d5d4 e3d2 d4c3"]
-[SolutionSAN "Nc3 d4+ Kd2 dxc3+"]
-[FEN "2k5/2P5/8/1N1pp2p/6pP/4K1P1/8/8 w - - 3 44"]
+[Solution "d5d4 e3d2 d4c3"]
+[SolutionSAN "d4+ Kd2 dxc3+"]
+[FEN "2k5/2P5/8/3pp2p/6pP/2N1K1P1/8/8 b - - 4 44"]
 [SetUp "1"]
 
-44. Nc3 d4+ 45. Kd2 dxc3+ *
+44... d4+ 45. Kd2 dxc3+ *

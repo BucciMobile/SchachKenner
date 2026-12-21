@@ -10,9 +10,9 @@
 [Rating "1867"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/3ATy9Hzk/black#32"]
-[Solution "c6d4 g1f3 h1g2 f3d4"]
-[SolutionSAN "Nd4 Nf3 Qg2 Nxd4"]
-[FEN "3r1rk1/ppp2ppp/2n5/1B2P3/8/4Q3/PPP4P/2K2RNq b - - 4 16"]
+[Solution "g1f3 h1g2 f3d4"]
+[SolutionSAN "Nf3 Qg2 Nxd4"]
+[FEN "3r1rk1/ppp2ppp/8/1B2P3/3n4/4Q3/PPP4P/2K2RNq w - - 5 17"]
 [SetUp "1"]
 
-16... Nd4 17. Nf3 Qg2 18. Nxd4 *
+17. Nf3 Qg2 18. Nxd4 *

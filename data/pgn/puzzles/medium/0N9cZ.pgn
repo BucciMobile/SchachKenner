@@ -10,9 +10,9 @@
 [Rating "1389"]
 [Themes "crushing discoveredAttack endgame master rookEndgame short"]
 [GameUrl "https://lichess.org/game/5G9jHJKn/black#86"]
-[Solution "c4c3 f2f4 e5e4 d2g2"]
-[SolutionSAN "c3 f4+ Ke4 Rxg2"]
-[FEN "8/8/7K/pp2kp1P/2p5/4P3/P2R1Pr1/8 b - - 5 43"]
+[Solution "f2f4 e5e4 d2g2"]
+[SolutionSAN "f4+ Ke4 Rxg2"]
+[FEN "8/8/7K/pp2kp1P/8/2p1P3/P2R1Pr1/8 w - - 0 44"]
 [SetUp "1"]
 
-43... c3 44. f4+ Ke4 45. Rxg2 *
+44. f4+ Ke4 45. Rxg2 *

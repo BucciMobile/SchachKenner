@@ -10,9 +10,9 @@
 [Rating "1172"]
 [Themes "advancedPawn advantage attraction endgame promotion short"]
 [GameUrl "https://lichess.org/game/jJppUYmo#71"]
-[Solution "b5c3 a1f1 f2f1 a2a1q"]
-[SolutionSAN "Nc3 Rf1+ Kxf1 a1=Q+"]
-[FEN "8/1p6/1k6/1N5R/2P5/8/p4KPP/r7 w - - 0 36"]
+[Solution "a1f1 f2f1 a2a1q"]
+[SolutionSAN "Rf1+ Kxf1 a1=Q+"]
+[FEN "8/1p6/1k6/7R/2P5/2N5/p4KPP/r7 b - - 1 36"]
 [SetUp "1"]
 
-36. Nc3 Rf1+ 37. Kxf1 a1=Q+ *
+36... Rf1+ 37. Kxf1 a1=Q+ *

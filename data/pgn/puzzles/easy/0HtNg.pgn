@@ -10,9 +10,9 @@
 [Rating "1186"]
 [Themes "advantage endgame fork long"]
 [GameUrl "https://lichess.org/game/c2TDNghq/black#48"]
-[Solution "d5c4 e5f6 e7f6 d4f6 g7f6 e1e8"]
-[SolutionSAN "dxc4 exf6+ Qxf6 Qxf6+ Kxf6 Rxe8"]
-[FEN "4r3/2p1qpkp/1p3np1/3pP3/2NQ4/5P2/1PP3PP/4R1K1 b - - 0 24"]
+[Solution "e5f6 e7f6 d4f6 g7f6 e1e8"]
+[SolutionSAN "exf6+ Qxf6 Qxf6+ Kxf6 Rxe8"]
+[FEN "4r3/2p1qpkp/1p3np1/4P3/2pQ4/5P2/1PP3PP/4R1K1 w - - 0 25"]
 [SetUp "1"]
 
-24... dxc4 25. exf6+ Qxf6 26. Qxf6+ Kxf6 27. Rxe8 *
+25. exf6+ Qxf6 26. Qxf6+ Kxf6 27. Rxe8 *

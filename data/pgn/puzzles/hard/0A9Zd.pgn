@@ -10,9 +10,9 @@
 [Rating "1811"]
 [Themes "attraction mate mateIn2 middlegame operaMate pillsburysMate queensideAttack sacrifice short"]
 [GameUrl "https://lichess.org/game/f5bYCUXS/black#48"]
-[Solution "d6e5 a8b8 c8b8 a1a8"]
-[SolutionSAN "dxe5 Qxb8+ Kxb8 Ra8#"]
-[FEN "Qnk4r/3r3q/1B1pbn1b/1P2P3/2P3p1/6P1/3NK1BP/R6R b - - 0 24"]
+[Solution "a8b8 c8b8 a1a8"]
+[SolutionSAN "Qxb8+ Kxb8 Ra8#"]
+[FEN "Qnk4r/3r3q/1B2bn1b/1P2p3/2P3p1/6P1/3NK1BP/R6R w - - 0 25"]
 [SetUp "1"]
 
-24... dxe5 25. Qxb8+ Kxb8 26. Ra8# *
+25. Qxb8+ Kxb8 26. Ra8# *

@@ -10,9 +10,9 @@
 [Rating "844"]
 [Themes "crushing endgame fork master short"]
 [GameUrl "https://lichess.org/game/iTaSWaoc#91"]
-[Solution "g5g6 b2c4 e3f4 c4d6"]
-[SolutionSAN "g6 Nc4+ Kf4 Nxd6"]
-[FEN "6r1/8/p2R4/2pP1PPk/4P3/4K3/Pn6/8 w - - 0 46"]
+[Solution "b2c4 e3f4 c4d6"]
+[SolutionSAN "Nc4+ Kf4 Nxd6"]
+[FEN "6r1/8/p2R2P1/2pP1P1k/4P3/4K3/Pn6/8 b - - 0 46"]
 [SetUp "1"]
 
-46. g6 Nc4+ 47. Kf4 Nxd6 *
+46... Nc4+ 47. Kf4 Nxd6 *

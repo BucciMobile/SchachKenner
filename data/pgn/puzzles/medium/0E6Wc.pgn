@@ -10,9 +10,9 @@
 [Rating "1222"]
 [Themes "clearance kingsideAttack long mate mateIn3 middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/LynAisPj/black#38"]
-[Solution "h5f4 e5f7 f8f7 e1e8 f7f8 e8f8"]
-[SolutionSAN "Nf4 Nxf7+ Rxf7 Re8+ Rf8 Rxf8#"]
-[FEN "r1b2r1k/1p3ppB/2p4p/p3N1qn/P2P4/8/1PQ2PPP/R3R1K1 b - - 4 19"]
+[Solution "e5f7 f8f7 e1e8 f7f8 e8f8"]
+[SolutionSAN "Nxf7+ Rxf7 Re8+ Rf8 Rxf8#"]
+[FEN "r1b2r1k/1p3ppB/2p4p/p3N1q1/P2P1n2/8/1PQ2PPP/R3R1K1 w - - 5 20"]
 [SetUp "1"]
 
-19... Nf4 20. Nxf7+ Rxf7 21. Re8+ Rf8 22. Rxf8# *
+20. Nxf7+ Rxf7 21. Re8+ Rf8 22. Rxf8# *

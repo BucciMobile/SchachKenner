@@ -10,9 +10,9 @@
 [Rating "1317"]
 [Themes "dovetailMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/XvWqFqtF/black#34"]
-[Solution "e7f6 c7e5"]
-[SolutionSAN "Kf6 Qe5#"]
-[FEN "5bnr/2Qpkp2/p5pp/3p4/2q5/2N5/PP1K1P1P/4R3 b - - 1 17"]
+[Solution "c7e5"]
+[SolutionSAN "Qe5#"]
+[FEN "5bnr/2Qp1p2/p4kpp/3p4/2q5/2N5/PP1K1P1P/4R3 w - - 2 18"]
 [SetUp "1"]
 
-17... Kf6 18. Qe5# *
+18. Qe5# *

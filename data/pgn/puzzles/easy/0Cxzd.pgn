@@ -10,9 +10,9 @@
 [Rating "1108"]
 [Themes "crushing opening short"]
 [GameUrl "https://lichess.org/game/4vMzUDEJ#25"]
-[Solution "c4d5 g3f2 e2d3 c6b4"]
-[SolutionSAN "cxd5 Qf2+ Kd3 Nb4+"]
-[FEN "r3kb1r/ppp2ppp/2n1p3/3p4/2PPnPP1/4PNqP/PP2K1B1/1RBQ2R1 w kq - 9 13"]
+[Solution "g3f2 e2d3 c6b4"]
+[SolutionSAN "Qf2+ Kd3 Nb4+"]
+[FEN "r3kb1r/ppp2ppp/2n1p3/3P4/3PnPP1/4PNqP/PP2K1B1/1RBQ2R1 b kq - 0 13"]
 [SetUp "1"]
 
-13. cxd5 Qf2+ 14. Kd3 Nb4+ *
+13... Qf2+ 14. Kd3 Nb4+ *

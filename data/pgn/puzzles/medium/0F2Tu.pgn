@@ -10,9 +10,9 @@
 [Rating "1527"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/hmSrRHdW/black#40"]
-[Solution "g5c1 d7e8 e4e8 f1c1"]
-[SolutionSAN "Qc1 Qxe8+ Rxe8 Rxc1"]
-[FEN "4r1k1/p1pQ1pp1/7p/2pR2q1/4r3/2P5/PP3PPP/5RK1 b - - 2 20"]
+[Solution "d7e8 e4e8 f1c1"]
+[SolutionSAN "Qxe8+ Rxe8 Rxc1"]
+[FEN "4r1k1/p1pQ1pp1/7p/2pR4/4r3/2P5/PP3PPP/2q2RK1 w - - 3 21"]
 [SetUp "1"]
 
-20... Qc1 21. Qxe8+ Rxe8 22. Rxc1 *
+21. Qxe8+ Rxe8 22. Rxc1 *

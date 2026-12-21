@@ -10,9 +10,9 @@
 [Rating "1647"]
 [Themes "bishopEndgame crushing endgame short"]
 [GameUrl "https://lichess.org/game/PzYTPArh#79"]
-[Solution "g3g4 b7d5 e4f5 d5e6"]
-[SolutionSAN "g4 Bxd5+ Kf5 Be6+"]
-[FEN "8/pbP5/3k4/3Pp3/PP2K3/6P1/8/8 w - - 1 40"]
+[Solution "b7d5 e4f5 d5e6"]
+[SolutionSAN "Bxd5+ Kf5 Be6+"]
+[FEN "8/pbP5/3k4/3Pp3/PP2K1P1/8/8/8 b - - 0 40"]
 [SetUp "1"]
 
-40. g4 Bxd5+ 41. Kf5 Be6+ *
+40... Bxd5+ 41. Kf5 Be6+ *

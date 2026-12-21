@@ -10,9 +10,9 @@
 [Rating "1349"]
 [Themes "advantage endgame fork long sacrifice"]
 [GameUrl "https://lichess.org/game/UgOe9lUZ/black#50"]
-[Solution "g8f7 c1c5 b6c5 f5d6 f7e6 d6c8"]
-[SolutionSAN "Kf7 Rxc5 bxc5 Nd6+ Ke6 Nxc8"]
-[FEN "2r3k1/p5pp/1pP2p2/2bnpN2/8/P3P2P/1B3PP1/2R3K1 b - - 1 25"]
+[Solution "c1c5 b6c5 f5d6 f7e6 d6c8"]
+[SolutionSAN "Rxc5 bxc5 Nd6+ Ke6 Nxc8"]
+[FEN "2r5/p4kpp/1pP2p2/2bnpN2/8/P3P2P/1B3PP1/2R3K1 w - - 2 26"]
 [SetUp "1"]
 
-25... Kf7 26. Rxc5 bxc5 27. Nd6+ Ke6 28. Nxc8 *
+26. Rxc5 bxc5 27. Nd6+ Ke6 28. Nxc8 *

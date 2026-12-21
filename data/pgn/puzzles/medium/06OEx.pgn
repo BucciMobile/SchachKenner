@@ -10,9 +10,9 @@
 [Rating "1612"]
 [Themes "fork mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/vAKbaXFc#59"]
-[Solution "e8d8 c7c2 b1a1 c2a2"]
-[SolutionSAN "Rxd8 Qxc2+ Ka1 Qa2#"]
-[FEN "3rR3/2q3pp/1k1b1p2/pp6/1n1p4/1P1N2PP/2PP1PQ1/1K2R2B w - - 1 30"]
+[Solution "c7c2 b1a1 c2a2"]
+[SolutionSAN "Qxc2+ Ka1 Qa2#"]
+[FEN "3R4/2q3pp/1k1b1p2/pp6/1n1p4/1P1N2PP/2PP1PQ1/1K2R2B b - - 0 30"]
 [SetUp "1"]
 
-30. Rxd8 Qxc2+ 31. Ka1 Qa2# *
+30... Qxc2+ 31. Ka1 Qa2# *

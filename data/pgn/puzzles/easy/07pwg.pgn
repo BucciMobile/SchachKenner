@@ -10,9 +10,9 @@
 [Rating "938"]
 [Themes "master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/HyDfyeaR/black#96"]
-[Solution "e5e1 d4g7"]
-[SolutionSAN "Rxe1 Qg7#"]
-[FEN "8/2q2p2/1p6/4rNk1/2bQ1bP1/2P2B2/1P4K1/4R3 b - - 1 48"]
+[Solution "d4g7"]
+[SolutionSAN "Qg7#"]
+[FEN "8/2q2p2/1p6/5Nk1/2bQ1bP1/2P2B2/1P4K1/4r3 w - - 0 49"]
 [SetUp "1"]
 
-48... Rxe1 49. Qg7# *
+49. Qg7# *

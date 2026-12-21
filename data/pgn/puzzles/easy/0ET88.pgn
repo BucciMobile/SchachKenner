@@ -10,9 +10,9 @@
 [Rating "899"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/DIKq7yMU#81"]
-[Solution "d4d3 d7b5 d3d4 b5a6"]
-[SolutionSAN "Kd3 Bb5+ Kd4 Bxa6"]
-[FEN "8/3bk3/R7/8/1p1KP3/1P3N2/P3r3/8 w - - 3 41"]
+[Solution "d7b5 d3d4 b5a6"]
+[SolutionSAN "Bb5+ Kd4 Bxa6"]
+[FEN "8/3bk3/R7/8/1p2P3/1P1K1N2/P3r3/8 b - - 4 41"]
 [SetUp "1"]
 
-41. Kd3 Bb5+ 42. Kd4 Bxa6 *
+41... Bb5+ 42. Kd4 Bxa6 *

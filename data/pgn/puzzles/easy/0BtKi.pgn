@@ -10,9 +10,9 @@
 [Rating "922"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/JHXDTAtw/black#36"]
-[Solution "f8g8 g6h6"]
-[SolutionSAN "Rg8 Qh6#"]
-[FEN "r1bq1r1k/1p2b3/p1pp1pQ1/8/4P2P/1P3N2/1P3PP1/R3R1K1 b - - 0 18"]
+[Solution "g6h6"]
+[SolutionSAN "Qh6#"]
+[FEN "r1bq2rk/1p2b3/p1pp1pQ1/8/4P2P/1P3N2/1P3PP1/R3R1K1 w - - 1 19"]
 [SetUp "1"]
 
-18... Rg8 19. Qh6# *
+19. Qh6# *

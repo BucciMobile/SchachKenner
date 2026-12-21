@@ -10,9 +10,9 @@
 [Rating "956"]
 [Themes "backRankMate endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/4PzhZveG/black#66"]
-[Solution "a8a5 b6b8"]
-[SolutionSAN "Rxa5 Rb8#"]
-[FEN "r5k1/5ppp/1R6/R7/8/3Pp1P1/4P1KP/8 b - - 0 33"]
+[Solution "b6b8"]
+[SolutionSAN "Rb8#"]
+[FEN "6k1/5ppp/1R6/r7/8/3Pp1P1/4P1KP/8 w - - 0 34"]
 [SetUp "1"]
 
-33... Rxa5 34. Rb8# *
+34. Rb8# *

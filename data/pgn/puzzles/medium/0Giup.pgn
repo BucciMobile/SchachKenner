@@ -10,9 +10,9 @@
 [Rating "1362"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/xFiA3x5z#61"]
-[Solution "e2e5 e7d6 e5d6 e6d6"]
-[SolutionSAN "Qxe5 Bd6 Qxd6 Qxd6+"]
-[FEN "6k1/4bpp1/p3q2p/1p1pn3/3P2PP/PN3PK1/1P2Q3/8 w - - 0 31"]
+[Solution "e7d6 e5d6 e6d6"]
+[SolutionSAN "Bd6 Qxd6 Qxd6+"]
+[FEN "6k1/4bpp1/p3q2p/1p1pQ3/3P2PP/PN3PK1/1P6/8 b - - 0 31"]
 [SetUp "1"]
 
-31. Qxe5 Bd6 32. Qxd6 Qxd6+ *
+31... Bd6 32. Qxd6 Qxd6+ *

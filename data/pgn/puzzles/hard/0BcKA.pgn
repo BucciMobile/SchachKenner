@@ -10,9 +10,9 @@
 [Rating "1856"]
 [Themes "advantage endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/7TnLCUz9#77"]
-[Solution "g2f3 d8d3 f3g4 g7g6 c6f6 g6f6"]
-[SolutionSAN "Kf3 R8d3+ Kg4 Kg6 Rxf6+ Kxf6"]
-[FEN "3r4/p5k1/2R2p1p/6p1/4P3/1P4PP/P1Rr2K1/8 w - - 1 39"]
+[Solution "d8d3 f3g4 g7g6 c6f6 g6f6"]
+[SolutionSAN "R8d3+ Kg4 Kg6 Rxf6+ Kxf6"]
+[FEN "3r4/p5k1/2R2p1p/6p1/4P3/1P3KPP/P1Rr4/8 b - - 2 39"]
 [SetUp "1"]
 
-39. Kf3 R8d3+ 40. Kg4 Kg6 41. Rxf6+ Kxf6 *
+39... R8d3+ 40. Kg4 Kg6 41. Rxf6+ Kxf6 *

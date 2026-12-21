@@ -10,9 +10,9 @@
 [Rating "2361"]
 [Themes "advantage fork long opening"]
 [GameUrl "https://lichess.org/game/NB6nJuuZ/black#20"]
-[Solution "f6e4 d1h5 f7f6 d2d3 e6f5 d3c4"]
-[SolutionSAN "Ne4 Qh5+ Kf6 d3 exf5 dxc4"]
-[FEN "rnb4r/pp2bkpp/4pn2/2p2P2/2q5/8/PPPP1RPP/RNBQ2K1 b - - 0 10"]
+[Solution "d1h5 f7f6 d2d3 e6f5 d3c4"]
+[SolutionSAN "Qh5+ Kf6 d3 exf5 dxc4"]
+[FEN "rnb4r/pp2bkpp/4p3/2p2P2/2q1n3/8/PPPP1RPP/RNBQ2K1 w - - 1 11"]
 [SetUp "1"]
 
-10... Ne4 11. Qh5+ Kf6 12. d3 exf5 13. dxc4 *
+11. Qh5+ Kf6 12. d3 exf5 13. dxc4 *

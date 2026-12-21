@@ -10,9 +10,9 @@
 [Rating "1194"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/QJ5yVurK#65"]
-[Solution "d1e2 e6h6 e2h5 h6h5"]
-[SolutionSAN "Bxe2 Rh6+ Bh5 Rxh5#"]
-[FEN "6k1/1p3pp1/p1p1r3/3p4/3Pq3/2Q3PK/P3rP1P/2RB1R2 w - - 1 33"]
+[Solution "e6h6 e2h5 h6h5"]
+[SolutionSAN "Rh6+ Bh5 Rxh5#"]
+[FEN "6k1/1p3pp1/p1p1r3/3p4/3Pq3/2Q3PK/P3BP1P/2R2R2 b - - 0 33"]
 [SetUp "1"]
 
-33. Bxe2 Rh6+ 34. Bh5 Rxh5# *
+33... Rh6+ 34. Bh5 Rxh5# *

@@ -10,9 +10,9 @@
 [Rating "1483"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/K6SytdCU/black#98"]
-[Solution "a6b7 b2b1"]
-[SolutionSAN "Bxb7 Rb1#"]
-[FEN "8/1P5p/b6r/8/5N2/4p1K1/1R6/5k2 b - - 0 49"]
+[Solution "b2b1"]
+[SolutionSAN "Rb1#"]
+[FEN "8/1b5p/7r/8/5N2/4p1K1/1R6/5k2 w - - 0 50"]
 [SetUp "1"]
 
-49... Bxb7 50. Rb1# *
+50. Rb1# *

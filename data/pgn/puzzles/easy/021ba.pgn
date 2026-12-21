@@ -10,9 +10,9 @@
 [Rating "940"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/L6UBVPzi/black#54"]
-[Solution "g8h8 e5f7 f5f7 c4f7"]
-[SolutionSAN "Kh8 Nf7+ Qxf7 Qxf7"]
-[FEN "4r1k1/pnp3pp/1p1P4/4Nq2/2Q2B2/4b1P1/PP4KP/8 b - - 0 27"]
+[Solution "e5f7 f5f7 c4f7"]
+[SolutionSAN "Nf7+ Qxf7 Qxf7"]
+[FEN "4r2k/pnp3pp/1p1P4/4Nq2/2Q2B2/4b1P1/PP4KP/8 w - - 1 28"]
 [SetUp "1"]
 
-27... Kh8 28. Nf7+ Qxf7 29. Qxf7 *
+28. Nf7+ Qxf7 29. Qxf7 *

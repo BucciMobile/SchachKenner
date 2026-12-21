@@ -10,9 +10,9 @@
 [Rating "1370"]
 [Themes "endgame master mate mateIn2 queensideAttack short"]
 [GameUrl "https://lichess.org/game/JUdJkWX8/black#68"]
-[Solution "d7c8 c6a8 c8d7 a8d8"]
-[SolutionSAN "Kc8 Qa8+ Kd7 Qd8#"]
-[FEN "8/2pk1pp1/1pQp3p/pPb2P2/P1P4B/5P1P/6PK/q7 b - - 9 34"]
+[Solution "c6a8 c8d7 a8d8"]
+[SolutionSAN "Qa8+ Kd7 Qd8#"]
+[FEN "2k5/2p2pp1/1pQp3p/pPb2P2/P1P4B/5P1P/6PK/q7 w - - 10 35"]
 [SetUp "1"]
 
-34... Kc8 35. Qa8+ Kd7 36. Qd8# *
+35. Qa8+ Kd7 36. Qd8# *

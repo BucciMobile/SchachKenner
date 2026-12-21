@@ -10,9 +10,9 @@
 [Rating "1136"]
 [Themes "crushing deflection kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/iUrQH9jd/black#48"]
-[Solution "e8f7 d3h7 g8h7 f3f7"]
-[SolutionSAN "Qf7 Bh7+ Kxh7 Qxf7"]
-[FEN "r3q1k1/pb4p1/1p2p2p/3pP1b1/3P2P1/BP1B1Q2/P1P4P/6K1 b - - 0 24"]
+[Solution "d3h7 g8h7 f3f7"]
+[SolutionSAN "Bh7+ Kxh7 Qxf7"]
+[FEN "r5k1/pb3qp1/1p2p2p/3pP1b1/3P2P1/BP1B1Q2/P1P4P/6K1 w - - 1 25"]
 [SetUp "1"]
 
-24... Qf7 25. Bh7+ Kxh7 26. Qxf7 *
+25. Bh7+ Kxh7 26. Qxf7 *

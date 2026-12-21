@@ -10,9 +10,9 @@
 [Rating "971"]
 [Themes "mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/gxfDLfqq/black#16"]
-[Solution "f8e7 h5f7"]
-[SolutionSAN "Be7 Qf7#"]
-[FEN "r1bq1bkr/pppp2pp/2n5/4P1NQ/3p4/8/PPP2PPP/RNB1K2R b KQ - 0 8"]
+[Solution "h5f7"]
+[SolutionSAN "Qf7#"]
+[FEN "r1bq2kr/ppppb1pp/2n5/4P1NQ/3p4/8/PPP2PPP/RNB1K2R w KQ - 1 9"]
 [SetUp "1"]
 
-8... Be7 9. Qf7# *
+9. Qf7# *

@@ -10,9 +10,9 @@
 [Rating "2340"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/qkogfU8Y#77"]
-[Solution "c7b8 e3g4 e5d6 g4h2"]
-[SolutionSAN "Kb8 Ng4 Bd6 Nxh2"]
-[FEN "8/1pK2p1p/kP4p1/P3B3/5P2/4n3/7P/8 w - - 4 39"]
+[Solution "e3g4 e5d6 g4h2"]
+[SolutionSAN "Ng4 Bd6 Nxh2"]
+[FEN "1K6/1p3p1p/kP4p1/P3B3/5P2/4n3/7P/8 b - - 5 39"]
 [SetUp "1"]
 
-39. Kb8 Ng4 40. Bd6 Nxh2 *
+39... Ng4 40. Bd6 Nxh2 *

@@ -10,9 +10,9 @@
 [Rating "1446"]
 [Themes "crushing defensiveMove endgame fork long"]
 [GameUrl "https://lichess.org/game/puNHFE2s/black#80"]
-[Solution "f4e3 g1h2 e3f4 g2g3 f4g3 g6g3"]
-[SolutionSAN "Qe3+ Kh2 Qf4+ g3+ Qxg3+ Rxg3"]
-[FEN "8/7n/p5Rp/3R4/4pq1k/7P/PP4P1/6K1 b - - 0 40"]
+[Solution "g1h2 e3f4 g2g3 f4g3 g6g3"]
+[SolutionSAN "Kh2 Qf4+ g3+ Qxg3+ Rxg3"]
+[FEN "8/7n/p5Rp/3R4/4p2k/4q2P/PP4P1/6K1 w - - 1 41"]
 [SetUp "1"]
 
-40... Qe3+ 41. Kh2 Qf4+ 42. g3+ Qxg3+ 43. Rxg3 *
+41. Kh2 Qf4+ 42. g3+ Qxg3+ 43. Rxg3 *

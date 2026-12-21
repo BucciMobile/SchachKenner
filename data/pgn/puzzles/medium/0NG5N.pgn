@@ -10,9 +10,9 @@
 [Rating "1606"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/kK70ss0I/black#60"]
-[Solution "f7f2 g5g7"]
-[SolutionSAN "Rxf2 Qxg7#"]
-[FEN "6k1/3b1rpp/4r3/p2p2Q1/1p1B2P1/7P/1PP2RBK/1q6 b - - 1 30"]
+[Solution "g5g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "6k1/3b2pp/4r3/p2p2Q1/1p1B2P1/7P/1PP2rBK/1q6 w - - 0 31"]
 [SetUp "1"]
 
-30... Rxf2 31. Qxg7# *
+31. Qxg7# *

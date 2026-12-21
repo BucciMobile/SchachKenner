@@ -10,9 +10,9 @@
 [Rating "1340"]
 [Themes "advantage defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/hAfcjJFQ/black#58"]
-[Solution "d4b2 f1f2 b2f2 f5f2"]
-[SolutionSAN "Qxb2+ R1f2 Qxf2+ Rxf2"]
-[FEN "2k4r/ppp5/8/2p1NR2/3q4/P2P3P/1P5K/5R2 b - - 4 29"]
+[Solution "f1f2 b2f2 f5f2"]
+[SolutionSAN "R1f2 Qxf2+ Rxf2"]
+[FEN "2k4r/ppp5/8/2p1NR2/8/P2P3P/1q5K/5R2 w - - 0 30"]
 [SetUp "1"]
 
-29... Qxb2+ 30. R1f2 Qxf2+ 31. Rxf2 *
+30. R1f2 Qxf2+ 31. Rxf2 *

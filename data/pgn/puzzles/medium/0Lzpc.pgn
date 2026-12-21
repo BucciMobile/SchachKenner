@@ -10,9 +10,9 @@
 [Rating "1680"]
 [Themes "advantage attraction kingsideAttack middlegame sacrifice veryLong"]
 [GameUrl "https://lichess.org/game/CAI58kyZ/black#24"]
-[Solution "f6e7 d3h7 g8h7 e5h5 h7g8 f3g5 e7g5 h5g5"]
-[SolutionSAN "Qe7 Bxh7+ Kxh7 Qh5+ Kg8 Ng5 Qxg5 Qxg5"]
-[FEN "rn3rk1/pbp2ppp/1p2pq2/3pQ3/3P4/2PB1N2/P1P2PPP/R3K2R b KQ - 3 12"]
+[Solution "d3h7 g8h7 e5h5 h7g8 f3g5 e7g5 h5g5"]
+[SolutionSAN "Bxh7+ Kxh7 Qh5+ Kg8 Ng5 Qxg5 Qxg5"]
+[FEN "rn3rk1/pbp1qppp/1p2p3/3pQ3/3P4/2PB1N2/P1P2PPP/R3K2R w KQ - 4 13"]
 [SetUp "1"]
 
-12... Qe7 13. Bxh7+ Kxh7 14. Qh5+ Kg8 15. Ng5 Qxg5 16. Qxg5 *
+13. Bxh7+ Kxh7 14. Qh5+ Kg8 15. Ng5 Qxg5 16. Qxg5 *

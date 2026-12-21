@@ -10,9 +10,9 @@
 [Rating "1462"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/8z8rwkS4/black#40"]
-[Solution "f7f6 f5g6 h7g6 g5g6"]
-[SolutionSAN "f6 fxg6 hxg6 Qxg6"]
-[FEN "4rrnk/pp3p1p/6pP/q1pp1PQ1/8/P1NP1P2/1P3KP1/R6R b - - 2 20"]
+[Solution "f5g6 h7g6 g5g6"]
+[SolutionSAN "fxg6 hxg6 Qxg6"]
+[FEN "4rrnk/pp5p/5ppP/q1pp1PQ1/8/P1NP1P2/1P3KP1/R6R w - - 0 21"]
 [SetUp "1"]
 
-20... f6 21. fxg6 hxg6 22. Qxg6 *
+21. fxg6 hxg6 22. Qxg6 *

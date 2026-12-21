@@ -10,9 +10,9 @@
 [Rating "2255"]
 [Themes "advancedPawn crushing endgame master short"]
 [GameUrl "https://lichess.org/game/n8okx6wu#101"]
-[Solution "f5e4 f3f2 e4h7 g8f8"]
-[SolutionSAN "Be4 f2 Bh7+ Kf8"]
-[FEN "6k1/1R6/8/5Bp1/8/5p1P/1p1r2PK/8 w - - 0 51"]
+[Solution "f3f2 e4h7 g8f8"]
+[SolutionSAN "f2 Bh7+ Kf8"]
+[FEN "6k1/1R6/8/6p1/4B3/5p1P/1p1r2PK/8 b - - 1 51"]
 [SetUp "1"]
 
-51. Be4 f2 52. Bh7+ Kf8 *
+51... f2 52. Bh7+ Kf8 *

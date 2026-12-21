@@ -10,9 +10,9 @@
 [Rating "1207"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/3PMB0BJQ/black#72"]
-[Solution "f8d8 e4c5 e6f5 c5b3"]
-[SolutionSAN "Rd8 Nc5+ Kf5 Nxb3"]
-[FEN "5r2/p5p1/2Rpk2p/3n4/1P1PN3/1b5P/3B1P1K/8 b - - 2 36"]
+[Solution "e4c5 e6f5 c5b3"]
+[SolutionSAN "Nc5+ Kf5 Nxb3"]
+[FEN "3r4/p5p1/2Rpk2p/3n4/1P1PN3/1b5P/3B1P1K/8 w - - 3 37"]
 [SetUp "1"]
 
-36... Rd8 37. Nc5+ Kf5 38. Nxb3 *
+37. Nc5+ Kf5 38. Nxb3 *

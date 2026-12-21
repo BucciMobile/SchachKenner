@@ -10,9 +10,9 @@
 [Rating "998"]
 [Themes "advantage endgame fork master queenRookEndgame short"]
 [GameUrl "https://lichess.org/game/yhwEA6DZ#75"]
-[Solution "g3f4 c8c5 g1h1 c5b4"]
-[SolutionSAN "gxf4 Qc5+ Kh1 Qxb4"]
-[FEN "2q5/1p4k1/1P5p/4P3/1R3p2/6P1/6P1/R5K1 w - - 0 38"]
+[Solution "c8c5 g1h1 c5b4"]
+[SolutionSAN "Qc5+ Kh1 Qxb4"]
+[FEN "2q5/1p4k1/1P5p/4P3/1R3P2/8/6P1/R5K1 b - - 0 38"]
 [SetUp "1"]
 
-38. gxf4 Qc5+ 39. Kh1 Qxb4 *
+38... Qc5+ 39. Kh1 Qxb4 *

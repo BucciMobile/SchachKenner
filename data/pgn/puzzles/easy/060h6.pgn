@@ -10,9 +10,9 @@
 [Rating "577"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/rYbhIXE3#49"]
-[Solution "e5f6 c8c1 d3d1 c1d1"]
-[SolutionSAN "exf6 Rc1+ Rd1 Rxd1#"]
-[FEN "2r4k/pb3p2/1p2pq1p/4P3/P2p4/3R2R1/1P3PPP/6K1 w - - 0 25"]
+[Solution "c8c1 d3d1 c1d1"]
+[SolutionSAN "Rc1+ Rd1 Rxd1#"]
+[FEN "2r4k/pb3p2/1p2pP1p/8/P2p4/3R2R1/1P3PPP/6K1 b - - 0 25"]
 [SetUp "1"]
 
-25. exf6 Rc1+ 26. Rd1 Rxd1# *
+25... Rc1+ 26. Rd1 Rxd1# *

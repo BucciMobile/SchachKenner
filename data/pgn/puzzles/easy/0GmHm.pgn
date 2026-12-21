@@ -10,9 +10,9 @@
 [Rating "1195"]
 [Themes "crushing opening pin short"]
 [GameUrl "https://lichess.org/game/8U8at1Mi#17"]
-[Solution "e1g1 f8c5 e3c5 b6c5"]
-[SolutionSAN "O-O Bc5 Qxc5 bxc5"]
-[FEN "r2qkb1r/1bpp1pp1/ppn2n1p/8/4PP2/2NBQ3/PPP1N1PP/R1B1K2R w KQkq - 0 9"]
+[Solution "f8c5 e3c5 b6c5"]
+[SolutionSAN "Bc5 Qxc5 bxc5"]
+[FEN "r2qkb1r/1bpp1pp1/ppn2n1p/8/4PP2/2NBQ3/PPP1N1PP/R1B2RK1 b kq - 1 9"]
 [SetUp "1"]
 
-9. O-O Bc5 10. Qxc5 bxc5 *
+9... Bc5 10. Qxc5 bxc5 *

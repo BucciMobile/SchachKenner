@@ -10,9 +10,9 @@
 [Rating "1519"]
 [Themes "advancedPawn crushing deflection endgame knightEndgame promotion short"]
 [GameUrl "https://lichess.org/game/s1ab1PN7#109"]
-[Solution "f5f6 f4h3 f2h3 h2h1q"]
-[SolutionSAN "f6 Nh3+ Nxh3 h1=Q"]
-[FEN "8/8/8/4pPK1/3kPnP1/8/5N1p/8 w - - 0 55"]
+[Solution "f4h3 f2h3 h2h1q"]
+[SolutionSAN "Nh3+ Nxh3 h1=Q"]
+[FEN "8/8/5P2/4p1K1/3kPnP1/8/5N1p/8 b - - 0 55"]
 [SetUp "1"]
 
-55. f6 Nh3+ 56. Nxh3 h1=Q *
+55... Nh3+ 56. Nxh3 h1=Q *

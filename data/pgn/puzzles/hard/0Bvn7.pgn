@@ -10,9 +10,9 @@
 [Rating "2238"]
 [Themes "advantage long master middlegame queensideAttack"]
 [GameUrl "https://lichess.org/game/ZUOyyj4X#39"]
-[Solution "c2c3 b4b3 e3d4 b3d1 d2d1 c5d4"]
-[SolutionSAN "c3 Qxb3 Qxd4 Qxd1+ Rxd1 cxd4"]
-[FEN "2kr4/1p3ppp/1n2p1b1/p1p5/1q1n2P1/1B2Q2P/PPPR1P2/1NKR4 w - - 0 20"]
+[Solution "b4b3 e3d4 b3d1 d2d1 c5d4"]
+[SolutionSAN "Qxb3 Qxd4 Qxd1+ Rxd1 cxd4"]
+[FEN "2kr4/1p3ppp/1n2p1b1/p1p5/1q1n2P1/1BP1Q2P/PP1R1P2/1NKR4 b - - 0 20"]
 [SetUp "1"]
 
-20. c3 Qxb3 21. Qxd4 Qxd1+ 22. Rxd1 cxd4 *
+20... Qxb3 21. Qxd4 Qxd1+ 22. Rxd1 cxd4 *

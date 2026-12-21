@@ -10,9 +10,9 @@
 [Rating "924"]
 [Themes "kingsideAttack mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/t60V5Jfn/black#34"]
-[Solution "g8h8 h1h6 g7h6 d2h6"]
-[SolutionSAN "Kh8 Rxh6+ gxh6 Qxh6#"]
-[FEN "r4rk1/ppq1b1p1/2n4p/2pBp3/2P3P1/3P2P1/PP1QN3/R3K2R b KQ - 2 17"]
+[Solution "h1h6 g7h6 d2h6"]
+[SolutionSAN "Rxh6+ gxh6 Qxh6#"]
+[FEN "r4r1k/ppq1b1p1/2n4p/2pBp3/2P3P1/3P2P1/PP1QN3/R3K2R w KQ - 3 18"]
 [SetUp "1"]
 
-17... Kh8 18. Rxh6+ gxh6 19. Qxh6# *
+18. Rxh6+ gxh6 19. Qxh6# *

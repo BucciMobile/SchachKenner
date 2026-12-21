@@ -10,9 +10,9 @@
 [Rating "852"]
 [Themes "hangingPiece mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/wV6FD9Uc/black#20"]
-[Solution "a7a6 c1c8"]
-[SolutionSAN "a6 Rxc8#"]
-[FEN "rnb1kb1r/p2ppppp/8/BB2P3/3P4/8/Pn3PPP/2R1K1NR b Kkq - 1 10"]
+[Solution "c1c8"]
+[SolutionSAN "Rxc8#"]
+[FEN "rnb1kb1r/3ppppp/p7/BB2P3/3P4/8/Pn3PPP/2R1K1NR w Kkq - 0 11"]
 [SetUp "1"]
 
-10... a6 11. Rxc8# *
+11. Rxc8# *

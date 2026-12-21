@@ -10,9 +10,9 @@
 [Rating "1393"]
 [Themes "crushing deflection endgame long queensideAttack sacrifice"]
 [GameUrl "https://lichess.org/game/sIDa0P6Y/black#44"]
-[Solution "e8e7 b1b6 a7b6 c6b6 d7b7 b6d8"]
-[SolutionSAN "Re7 Rxb6+ axb6 Qxb6+ Qb7 Qxd8+"]
-[FEN "1k1rr3/p2q2pp/1pQ1p3/4P3/8/8/P4PPP/1RR3K1 b - - 4 22"]
+[Solution "b1b6 a7b6 c6b6 d7b7 b6d8"]
+[SolutionSAN "Rxb6+ axb6 Qxb6+ Qb7 Qxd8+"]
+[FEN "1k1r4/p2qr1pp/1pQ1p3/4P3/8/8/P4PPP/1RR3K1 w - - 5 23"]
 [SetUp "1"]
 
-22... Re7 23. Rxb6+ axb6 24. Qxb6+ Qb7 25. Qxd8+ *
+23. Rxb6+ axb6 24. Qxb6+ Qb7 25. Qxd8+ *

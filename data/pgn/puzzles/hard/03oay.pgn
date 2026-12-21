@@ -10,9 +10,9 @@
 [Rating "1880"]
 [Themes "advantage defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/s6EJBdLw#53"]
-[Solution "f4e4 f7f5 e4e7 h7g8"]
-[SolutionSAN "Qe4+ f5 Qe7+ Kg8"]
-[FEN "2b2r2/5p1k/1q5p/1p5R/2p2QpP/3p2P1/PP4PK/3R4 w - - 4 27"]
+[Solution "f7f5 e4e7 h7g8"]
+[SolutionSAN "f5 Qe7+ Kg8"]
+[FEN "2b2r2/5p1k/1q5p/1p5R/2p1Q1pP/3p2P1/PP4PK/3R4 b - - 5 27"]
 [SetUp "1"]
 
-27. Qe4+ f5 28. Qe7+ Kg8 *
+27... f5 28. Qe7+ Kg8 *

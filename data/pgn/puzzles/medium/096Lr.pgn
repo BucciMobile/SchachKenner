@@ -10,9 +10,9 @@
 [Rating "1387"]
 [Themes "advantage middlegame pin short"]
 [GameUrl "https://lichess.org/game/9Gn5JJjF#35"]
-[Solution "e2d3 e8e5 d3f5 e5f5"]
-[SolutionSAN "Qd3 Rxe5 Qxf5+ Rxf5"]
-[FEN "rn2r3/ppp2p1k/7p/3PNq2/5P2/8/PPP1QK1P/R5R1 w - - 0 18"]
+[Solution "e8e5 d3f5 e5f5"]
+[SolutionSAN "Rxe5 Qxf5+ Rxf5"]
+[FEN "rn2r3/ppp2p1k/7p/3PNq2/5P2/3Q4/PPP2K1P/R5R1 b - - 1 18"]
 [SetUp "1"]
 
-18. Qd3 Rxe5 19. Qxf5+ Rxf5 *
+18... Rxe5 19. Qxf5+ Rxf5 *

@@ -10,9 +10,9 @@
 [Rating "699"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/lKsT48Ke#69"]
-[Solution "h4g5 c2h2"]
-[SolutionSAN "hxg5 Rh2#"]
-[FEN "8/pp5k/1n2p2N/2p3n1/2P4P/1P2R3/Prr5/6RK w - - 1 35"]
+[Solution "c2h2"]
+[SolutionSAN "Rh2#"]
+[FEN "8/pp5k/1n2p2N/2p3P1/2P5/1P2R3/Prr5/6RK b - - 0 35"]
 [SetUp "1"]
 
-35. hxg5 Rh2# *
+35... Rh2# *

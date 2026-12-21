@@ -10,9 +10,9 @@
 [Rating "1370"]
 [Themes "advantage discoveredCheck doubleCheck fork long middlegame"]
 [GameUrl "https://lichess.org/game/OidwrzDD#35"]
-[Solution "f2f3 e5h2 g1h1 e4g3 h1h2 g3f1"]
-[SolutionSAN "f3 Bh2+ Kh1 Ng3+ Kxh2 Nxf1+"]
-[FEN "4rrk1/1pq3pp/p1b5/3pbp2/3Nn3/1BP1B2P/PP3PP1/R2Q1RK1 w - - 2 18"]
+[Solution "e5h2 g1h1 e4g3 h1h2 g3f1"]
+[SolutionSAN "Bh2+ Kh1 Ng3+ Kxh2 Nxf1+"]
+[FEN "4rrk1/1pq3pp/p1b5/3pbp2/3Nn3/1BP1BP1P/PP4P1/R2Q1RK1 b - - 0 18"]
 [SetUp "1"]
 
-18. f3 Bh2+ 19. Kh1 Ng3+ 20. Kxh2 Nxf1+ *
+18... Bh2+ 19. Kh1 Ng3+ 20. Kxh2 Nxf1+ *

@@ -10,9 +10,9 @@
 [Rating "844"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/obwBu5QY/black#92"]
-[Solution "h5e2 f5e5 e6d6 e5e2"]
-[SolutionSAN "Be2 Re5+ Kd6 Rxe2"]
-[FEN "8/8/p3k2p/5R1b/5K2/8/8/8 b - - 0 46"]
+[Solution "f5e5 e6d6 e5e2"]
+[SolutionSAN "Re5+ Kd6 Rxe2"]
+[FEN "8/8/p3k2p/5R2/5K2/8/4b3/8 w - - 1 47"]
 [SetUp "1"]
 
-46... Be2 47. Re5+ Kd6 48. Rxe2 *
+47. Re5+ Kd6 48. Rxe2 *

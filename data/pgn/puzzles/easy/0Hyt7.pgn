@@ -10,9 +10,9 @@
 [Rating "399"]
 [Themes "backRankMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/yXTeGUfO/black#66"]
-[Solution "e4f3 e1e8"]
-[SolutionSAN "exf3 Re8#"]
-[FEN "7k/1pp3pp/p2p4/6q1/4p3/1PN2Q2/1PP5/4RK2 b - - 0 33"]
+[Solution "e1e8"]
+[SolutionSAN "Re8#"]
+[FEN "7k/1pp3pp/p2p4/6q1/8/1PN2p2/1PP5/4RK2 w - - 0 34"]
 [SetUp "1"]
 
-33... exf3 34. Re8# *
+34. Re8# *

@@ -10,9 +10,9 @@
 [Rating "1150"]
 [Themes "bishopEndgame crushing endgame master masterVsMaster short"]
 [GameUrl "https://lichess.org/game/7bm3IF56/black#104"]
-[Solution "a7b8 a6b7 d6c5 a5a6"]
-[SolutionSAN "Bb8 Kb7 Kc5 a6"]
-[FEN "8/b7/K2k4/P7/8/8/7p/7B b - - 5 52"]
+[Solution "a6b7 d6c5 a5a6"]
+[SolutionSAN "Kb7 Kc5 a6"]
+[FEN "1b6/8/K2k4/P7/8/8/7p/7B w - - 6 53"]
 [SetUp "1"]
 
-52... Bb8 53. Kb7 Kc5 54. a6 *
+53. Kb7 Kc5 54. a6 *

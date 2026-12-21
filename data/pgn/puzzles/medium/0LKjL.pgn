@@ -10,9 +10,9 @@
 [Rating "1633"]
 [Themes "advantage discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/wDAkAJwA#59"]
-[Solution "f3f5 d4g1 h2g1 d5d3"]
-[SolutionSAN "Rxf5 Bg1+ Kxg1 Qxd3"]
-[FEN "6k1/7p/6p1/p1pq1r2/3bN3/1P1Q1RPP/P6K/8 w - - 2 30"]
+[Solution "d4g1 h2g1 d5d3"]
+[SolutionSAN "Bg1+ Kxg1 Qxd3"]
+[FEN "6k1/7p/6p1/p1pq1R2/3bN3/1P1Q2PP/P6K/8 b - - 0 30"]
 [SetUp "1"]
 
-30. Rxf5 Bg1+ 31. Kxg1 Qxd3 *
+30... Bg1+ 31. Kxg1 Qxd3 *

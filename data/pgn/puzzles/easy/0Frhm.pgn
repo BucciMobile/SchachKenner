@@ -10,9 +10,9 @@
 [Rating "467"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/HoExhnYK#53"]
-[Solution "g6g7 e8e1"]
-[SolutionSAN "g7 Re1#"]
-[FEN "4r3/pR5R/1p4Pp/2p4P/3p1kn1/2PP4/P1P3P1/6K1 w - - 2 27"]
+[Solution "e8e1"]
+[SolutionSAN "Re1#"]
+[FEN "4r3/pR4PR/1p5p/2p4P/3p1kn1/2PP4/P1P3P1/6K1 b - - 0 27"]
 [SetUp "1"]
 
-27. g7 Re1# *
+27... Re1# *

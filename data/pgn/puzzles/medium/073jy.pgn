@@ -10,9 +10,9 @@
 [Rating "1584"]
 [Themes "crushing endgame fork hangingPiece short"]
 [GameUrl "https://lichess.org/game/ql7ZcJx6/black#138"]
-[Solution "b3b2 d2d5 f5e4 d5d1"]
-[SolutionSAN "b2 Rxd5+ Ke4 Rxd1"]
-[FEN "8/8/8/3b1k2/8/1p5K/3R4/3n4 b - - 4 69"]
+[Solution "d2d5 f5e4 d5d1"]
+[SolutionSAN "Rxd5+ Ke4 Rxd1"]
+[FEN "8/8/8/3b1k2/8/7K/1p1R4/3n4 w - - 0 70"]
 [SetUp "1"]
 
-69... b2 70. Rxd5+ Ke4 71. Rxd1 *
+70. Rxd5+ Ke4 71. Rxd1 *

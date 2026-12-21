@@ -10,9 +10,9 @@
 [Rating "1155"]
 [Themes "crushing endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/sVs3xMy5/black#152"]
-[Solution "f4f3 b7f7 f3e3 f7e7"]
-[SolutionSAN "Kf3 Rf7+ Ke3 Re7+"]
-[FEN "8/1R6/8/8/5kp1/8/4r3/5K2 b - - 8 76"]
+[Solution "b7f7 f3e3 f7e7"]
+[SolutionSAN "Rf7+ Ke3 Re7+"]
+[FEN "8/1R6/8/8/6p1/5k2/4r3/5K2 w - - 9 77"]
 [SetUp "1"]
 
-76... Kf3 77. Rf7+ Ke3 78. Re7+ *
+77. Rf7+ Ke3 78. Re7+ *

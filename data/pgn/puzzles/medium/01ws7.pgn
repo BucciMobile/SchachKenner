@@ -10,9 +10,9 @@
 [Rating "1249"]
 [Themes "crushing fork master opening short"]
 [GameUrl "https://lichess.org/game/3bf6R7A4#15"]
-[Solution "d5e6 b6b4 c2c3 b4c4"]
-[SolutionSAN "dxe6 Qb4+ c3 Qxc4"]
-[FEN "rnb1kb1r/pp3ppp/1q2p3/2pPP3/2B1p3/8/PPP2PPP/R1BQK1NR w KQkq - 1 8"]
+[Solution "b6b4 c2c3 b4c4"]
+[SolutionSAN "Qb4+ c3 Qxc4"]
+[FEN "rnb1kb1r/pp3ppp/1q2P3/2p1P3/2B1p3/8/PPP2PPP/R1BQK1NR b KQkq - 0 8"]
 [SetUp "1"]
 
-8. dxe6 Qb4+ 9. c3 Qxc4 *
+8... Qb4+ 9. c3 Qxc4 *

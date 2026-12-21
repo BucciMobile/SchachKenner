@@ -10,9 +10,9 @@
 [Rating "794"]
 [Themes "mate mateIn1 middlegame oneMove operaMate"]
 [GameUrl "https://lichess.org/game/dql2fdNF#35"]
-[Solution "c1d2 a1d1"]
-[SolutionSAN "Kd2 Rd1#"]
-[FEN "5rk1/4nppp/2pR4/8/1p2NPb1/4B3/1PP2P1P/r1K2B1R w - - 1 18"]
+[Solution "a1d1"]
+[SolutionSAN "Rd1#"]
+[FEN "5rk1/4nppp/2pR4/8/1p2NPb1/4B3/1PPK1P1P/r4B1R b - - 2 18"]
 [SetUp "1"]
 
-18. Kd2 Rd1# *
+18... Rd1# *

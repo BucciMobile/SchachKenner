@@ -10,9 +10,9 @@
 [Rating "1557"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/W0t7INJv#87"]
-[Solution "b5c6 f6c6 c5c6 b7c6"]
-[SolutionSAN "bxc6 Rxc6 Qxc6 bxc6"]
-[FEN "8/1p2qrk1/2p2r2/1PQp1Pp1/3Pp1Pp/4P2P/1R6/2R3K1 w - - 1 44"]
+[Solution "f6c6 c5c6 b7c6"]
+[SolutionSAN "Rxc6 Qxc6 bxc6"]
+[FEN "8/1p2qrk1/2P2r2/2Qp1Pp1/3Pp1Pp/4P2P/1R6/2R3K1 b - - 0 44"]
 [SetUp "1"]
 
-44. bxc6 Rxc6 45. Qxc6 bxc6 *
+44... Rxc6 45. Qxc6 bxc6 *

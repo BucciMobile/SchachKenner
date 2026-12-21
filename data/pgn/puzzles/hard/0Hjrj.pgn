@@ -10,9 +10,9 @@
 [Rating "2264"]
 [Themes "advantage endgame sacrifice short"]
 [GameUrl "https://lichess.org/game/kepeMi5j/black#56"]
-[Solution "e2g3 a8f3 g3f1 f3f4"]
-[SolutionSAN "Ng3 Qf3 Nxf1 Qf4+"]
-[FEN "Q7/4p1q1/p2pP2k/2p1r2p/1p5P/3B3P/PPP1n3/1K3R2 b - - 6 28"]
+[Solution "a8f3 g3f1 f3f4"]
+[SolutionSAN "Qf3 Nxf1 Qf4+"]
+[FEN "Q7/4p1q1/p2pP2k/2p1r2p/1p5P/3B2nP/PPP5/1K3R2 w - - 7 29"]
 [SetUp "1"]
 
-28... Ng3 29. Qf3 Nxf1 30. Qf4+ *
+29. Qf3 Nxf1 30. Qf4+ *

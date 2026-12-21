@@ -10,9 +10,9 @@
 [Rating "1222"]
 [Themes "crushing discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/Qrvjm2rv#91"]
-[Solution "b8d8 d7c5 d3e2 d6d8"]
-[SolutionSAN "Rd8 Nc5+ Ke2 Rxd8"]
-[FEN "1R6/3n1pk1/2pr3r/1p1p3p/3N1P2/1PPKP1P1/R7/8 w - - 3 46"]
+[Solution "d7c5 d3e2 d6d8"]
+[SolutionSAN "Nc5+ Ke2 Rxd8"]
+[FEN "3R4/3n1pk1/2pr3r/1p1p3p/3N1P2/1PPKP1P1/R7/8 b - - 4 46"]
 [SetUp "1"]
 
-46. Rd8 Nc5+ 47. Ke2 Rxd8 *
+46... Nc5+ 47. Ke2 Rxd8 *

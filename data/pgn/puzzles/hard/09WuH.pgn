@@ -10,9 +10,9 @@
 [Rating "2513"]
 [Themes "crushing defensiveMove long middlegame"]
 [GameUrl "https://lichess.org/game/2rUjqz77/black#38"]
-[Solution "a4a1 c1c2 a1a4 c2b1 g7g6 h5f6"]
-[SolutionSAN "Qa1+ Kc2 Qa4+ Kb1 g6 Nf6+"]
-[FEN "r1b2rk1/1p3ppp/p1n5/6PN/q2pQ2P/2PB4/1P3P2/2KR3R b - - 1 19"]
+[Solution "c1c2 a1a4 c2b1 g7g6 h5f6"]
+[SolutionSAN "Kc2 Qa4+ Kb1 g6 Nf6+"]
+[FEN "r1b2rk1/1p3ppp/p1n5/6PN/3pQ2P/2PB4/1P3P2/q1KR3R w - - 2 20"]
 [SetUp "1"]
 
-19... Qa1+ 20. Kc2 Qa4+ 21. Kb1 g6 22. Nf6+ *
+20. Kc2 Qa4+ 21. Kb1 g6 22. Nf6+ *

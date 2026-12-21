@@ -10,9 +10,9 @@
 [Rating "2620"]
 [Themes "crushing endgame long pawnEndgame zugzwang"]
 [GameUrl "https://lichess.org/game/ox2apypU#87"]
-[Solution "e3f4 c5d5 f4e3 d5e5 h5h6 g7h6"]
-[SolutionSAN "Kf4 Kd5 Ke3 Ke5 h6 gxh6"]
-[FEN "8/6pp/5p2/2k2P1P/6P1/4K3/8/8 w - - 1 44"]
+[Solution "c5d5 f4e3 d5e5 h5h6 g7h6"]
+[SolutionSAN "Kd5 Ke3 Ke5 h6 gxh6"]
+[FEN "8/6pp/5p2/2k2P1P/5KP1/8/8/8 b - - 2 44"]
 [SetUp "1"]
 
-44. Kf4 Kd5 45. Ke3 Ke5 46. h6 gxh6 *
+44... Kd5 45. Ke3 Ke5 46. h6 gxh6 *

@@ -10,9 +10,9 @@
 [Rating "1807"]
 [Themes "crushing long middlegame"]
 [GameUrl "https://lichess.org/game/6GKuA2ti/black#52"]
-[Solution "c4a3 e4e5 f6g5 h3g5 d8g5 f4g5"]
-[SolutionSAN "Nxa3 e5 Bxg5 Nxg5 Qxg5 Bxg5"]
-[FEN "r2q1rk1/1p3p2/p2p1b2/3P2Np/P1n1PBb1/R2Q3N/1P4P1/5RK1 b - - 0 26"]
+[Solution "e4e5 f6g5 h3g5 d8g5 f4g5"]
+[SolutionSAN "e5 Bxg5 Nxg5 Qxg5 Bxg5"]
+[FEN "r2q1rk1/1p3p2/p2p1b2/3P2Np/P3PBb1/n2Q3N/1P4P1/5RK1 w - - 0 27"]
 [SetUp "1"]
 
-26... Nxa3 27. e5 Bxg5 28. Nxg5 Qxg5 29. Bxg5 *
+27. e5 Bxg5 28. Nxg5 Qxg5 29. Bxg5 *

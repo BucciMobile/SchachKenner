@@ -10,9 +10,9 @@
 [Rating "1424"]
 [Themes "crushing exposedKing long middlegame"]
 [GameUrl "https://lichess.org/game/AKaTSWu1/black#76"]
-[Solution "b8d8 d2d8 c1e3 d8f8 g7f8 c4e3"]
-[SolutionSAN "Rbd8 Rxd8 Qxe3 Rxf8+ Bxf8 Nxe3"]
-[FEN "1r3r1k/4p1b1/4Bp1p/2p2P2/p1N3PK/4Q2P/PP1R4/2q5 b - - 1 38"]
+[Solution "d2d8 c1e3 d8f8 g7f8 c4e3"]
+[SolutionSAN "Rxd8 Qxe3 Rxf8+ Bxf8 Nxe3"]
+[FEN "3r1r1k/4p1b1/4Bp1p/2p2P2/p1N3PK/4Q2P/PP1R4/2q5 w - - 2 39"]
 [SetUp "1"]
 
-38... Rbd8 39. Rxd8 Qxe3 40. Rxf8+ Bxf8 41. Nxe3 *
+39. Rxd8 Qxe3 40. Rxf8+ Bxf8 41. Nxe3 *

@@ -10,9 +10,9 @@
 [Rating "1196"]
 [Themes "kingsideAttack long mate mateIn3 middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/xwBlIbTq#35"]
-[Solution "g1h1 f5g3 h2g3 f6h6 d1h5 h6h5"]
-[SolutionSAN "Kh1 Ng3+ hxg3 Rh6+ Qh5 Rxh5#"]
-[FEN "r1b5/pp4pk/1q2pr2/3pNn2/5P2/2N5/PP4PP/R2Q1RK1 w - - 3 18"]
+[Solution "f5g3 h2g3 f6h6 d1h5 h6h5"]
+[SolutionSAN "Ng3+ hxg3 Rh6+ Qh5 Rxh5#"]
+[FEN "r1b5/pp4pk/1q2pr2/3pNn2/5P2/2N5/PP4PP/R2Q1R1K b - - 4 18"]
 [SetUp "1"]
 
-18. Kh1 Ng3+ 19. hxg3 Rh6+ 20. Qh5 Rxh5# *
+18... Ng3+ 19. hxg3 Rh6+ 20. Qh5 Rxh5# *

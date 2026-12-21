@@ -10,9 +10,9 @@
 [Rating "1595"]
 [Themes "attraction endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/53IbJwmv/black#86"]
-[Solution "g4f3 b8f8 g8f8 c7d8"]
-[SolutionSAN "Qxf3 Qxf8+ Kxf8 Qd8#"]
-[FEN "1Q3rk1/n1Q2ppp/4p3/4P3/6q1/5R2/5P1P/5K2 b - - 6 43"]
+[Solution "b8f8 g8f8 c7d8"]
+[SolutionSAN "Qxf8+ Kxf8 Qd8#"]
+[FEN "1Q3rk1/n1Q2ppp/4p3/4P3/8/5q2/5P1P/5K2 w - - 0 44"]
 [SetUp "1"]
 
-43... Qxf3 44. Qxf8+ Kxf8 45. Qd8# *
+44. Qxf8+ Kxf8 45. Qd8# *

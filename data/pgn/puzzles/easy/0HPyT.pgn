@@ -10,9 +10,9 @@
 [Rating "552"]
 [Themes "endgame hangingPiece mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/XuP8s86e/black#84"]
-[Solution "g8h8 a8f8"]
-[SolutionSAN "Kxh8 Qxf8#"]
-[FEN "Q4bkQ/5p1p/3p2p1/8/4P3/5PK1/1rr3PP/8 b - - 9 42"]
+[Solution "a8f8"]
+[SolutionSAN "Qxf8#"]
+[FEN "Q4b1k/5p1p/3p2p1/8/4P3/5PK1/1rr3PP/8 w - - 0 43"]
 [SetUp "1"]
 
-42... Kxh8 43. Qxf8# *
+43. Qxf8# *

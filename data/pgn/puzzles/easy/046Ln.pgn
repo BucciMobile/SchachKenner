@@ -10,9 +10,9 @@
 [Rating "972"]
 [Themes "crushing fork master middlegame short"]
 [GameUrl "https://lichess.org/game/GjQ77IiQ#47"]
-[Solution "e2e4 c5d3 c1c7 d3b4"]
-[SolutionSAN "e4 Nd3 Rxc7 Nxb4"]
-[FEN "1r4k1/2r1pp1p/q2p2p1/Ppn5/1Q6/1P4P1/4PPBP/R1R3K1 w - - 7 24"]
+[Solution "c5d3 c1c7 d3b4"]
+[SolutionSAN "Nd3 Rxc7 Nxb4"]
+[FEN "1r4k1/2r1pp1p/q2p2p1/Ppn5/1Q2P3/1P4P1/5PBP/R1R3K1 b - - 0 24"]
 [SetUp "1"]
 
-24. e4 Nd3 25. Rxc7 Nxb4 *
+24... Nd3 25. Rxc7 Nxb4 *

@@ -10,9 +10,9 @@
 [Rating "1408"]
 [Themes "crushing endgame master short"]
 [GameUrl "https://lichess.org/game/7LTAE1zh#57"]
-[Solution "f1g2 f6g4 a4e8 e2e8"]
-[SolutionSAN "Kg2 Ng4 Qxe8+ Qxe8"]
-[FEN "4r1k1/5pp1/5n2/7p/Q1Pp3P/3P2P1/4qP2/3RNK2 w - - 5 29"]
+[Solution "f6g4 a4e8 e2e8"]
+[SolutionSAN "Ng4 Qxe8+ Qxe8"]
+[FEN "4r1k1/5pp1/5n2/7p/Q1Pp3P/3P2P1/4qPK1/3RN3 b - - 6 29"]
 [SetUp "1"]
 
-29. Kg2 Ng4 30. Qxe8+ Qxe8 *
+29... Ng4 30. Qxe8+ Qxe8 *

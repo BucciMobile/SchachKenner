@@ -10,9 +10,9 @@
 [Rating "989"]
 [Themes "mate mateIn1 middlegame oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/1xlA1hWR/black#62"]
-[Solution "a2f7 c1c8"]
-[SolutionSAN "Qf7 Rc8#"]
-[FEN "k7/1p6/pB5p/8/3r1P1N/8/q2r2PP/2R1R1K1 b - - 3 31"]
+[Solution "c1c8"]
+[SolutionSAN "Rc8#"]
+[FEN "k7/1p3q2/pB5p/8/3r1P1N/8/3r2PP/2R1R1K1 w - - 4 32"]
 [SetUp "1"]
 
-31... Qf7 32. Rc8# *
+32. Rc8# *

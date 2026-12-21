@@ -10,9 +10,9 @@
 [Rating "1793"]
 [Themes "crushing fork middlegame short"]
 [GameUrl "https://lichess.org/game/FKHWl27j#29"]
-[Solution "b2b3 a2a3 c1b1 a3d6"]
-[SolutionSAN "b3 Qa3+ Kb1 Qxd6"]
-[FEN "r3k1r1/pp3p1p/2bRpQ2/8/4P3/8/qPP2PPP/2K2B1R w q - 0 15"]
+[Solution "a2a3 c1b1 a3d6"]
+[SolutionSAN "Qa3+ Kb1 Qxd6"]
+[FEN "r3k1r1/pp3p1p/2bRpQ2/8/4P3/1P6/q1P2PPP/2K2B1R b q - 0 15"]
 [SetUp "1"]
 
-15. b3 Qa3+ 16. Kb1 Qxd6 *
+15... Qa3+ 16. Kb1 Qxd6 *

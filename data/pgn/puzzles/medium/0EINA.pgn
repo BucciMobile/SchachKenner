@@ -10,9 +10,9 @@
 [Rating "1583"]
 [Themes "advantage fork opening short"]
 [GameUrl "https://lichess.org/game/LliXbqys#25"]
-[Solution "c3a4 b6a5 b2b4 a5a4"]
-[SolutionSAN "Na4 Qa5+ b4 Qxa4"]
-[FEN "rnb2rk1/1p3ppp/pq6/3Pp3/3bP1n1/P1NB3N/1P2QPPP/R1B1K2R w KQ - 2 13"]
+[Solution "b6a5 b2b4 a5a4"]
+[SolutionSAN "Qa5+ b4 Qxa4"]
+[FEN "rnb2rk1/1p3ppp/pq6/3Pp3/N2bP1n1/P2B3N/1P2QPPP/R1B1K2R b KQ - 3 13"]
 [SetUp "1"]
 
-13. Na4 Qa5+ 14. b4 Qxa4 *
+13... Qa5+ 14. b4 Qxa4 *

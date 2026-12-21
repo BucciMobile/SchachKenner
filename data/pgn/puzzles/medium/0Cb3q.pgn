@@ -10,9 +10,9 @@
 [Rating "1316"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/FbpooPDs#59"]
-[Solution "d3b1 b6d4 g1h1 d4b2"]
-[SolutionSAN "Bb1 Bxd4+ Kh1 Bxb2"]
-[FEN "2r3k1/pp3qpR/1b2p3/1b1pP3/1P1P4/P2B4/1B1N2QP/6K1 w - - 3 30"]
+[Solution "b6d4 g1h1 d4b2"]
+[SolutionSAN "Bxd4+ Kh1 Bxb2"]
+[FEN "2r3k1/pp3qpR/1b2p3/1b1pP3/1P1P4/P7/1B1N2QP/1B4K1 b - - 4 30"]
 [SetUp "1"]
 
-30. Bb1 Bxd4+ 31. Kh1 Bxb2 *
+30... Bxd4+ 31. Kh1 Bxb2 *

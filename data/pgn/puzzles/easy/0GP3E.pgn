@@ -10,9 +10,9 @@
 [Rating "1169"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/4l1YnMDX/black#30"]
-[Solution "d8e8 h5h6"]
-[SolutionSAN "Qe8 Qh6#"]
-[FEN "r1bq1k1r/p2nb2p/2p1Bp2/1p5Q/3P4/2N5/PPP3PP/2KR3R b - - 0 15"]
+[Solution "h5h6"]
+[SolutionSAN "Qh6#"]
+[FEN "r1b1qk1r/p2nb2p/2p1Bp2/1p5Q/3P4/2N5/PPP3PP/2KR3R w - - 1 16"]
 [SetUp "1"]
 
-15... Qe8 16. Qh6# *
+16. Qh6# *

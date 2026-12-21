@@ -10,9 +10,9 @@
 [Rating "1502"]
 [Themes "mate mateIn2 middlegame pillsburysMate short"]
 [GameUrl "https://lichess.org/game/KyoqPCST/black#56"]
-[Solution "f7f6 g2g6 f6e5 h7h5"]
-[SolutionSAN "Kxf6 Rg6+ Ke5 Rh5#"]
-[FEN "r7/5k1R/2p2P2/3p4/pp6/qP1Br3/P1P1N1R1/1K6 b - - 1 28"]
+[Solution "g2g6 f6e5 h7h5"]
+[SolutionSAN "Rg6+ Ke5 Rh5#"]
+[FEN "r7/7R/2p2k2/3p4/pp6/qP1Br3/P1P1N1R1/1K6 w - - 0 29"]
 [SetUp "1"]
 
-28... Kxf6 29. Rg6+ Ke5 30. Rh5# *
+29. Rg6+ Ke5 30. Rh5# *

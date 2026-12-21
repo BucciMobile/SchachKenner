@@ -10,9 +10,9 @@
 [Rating "1673"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/mfkKzpea/black#52"]
-[Solution "e5f4 g3d3 b7e4 d3e4"]
-[SolutionSAN "Bxf4 Qd3 Be4 Qxe4"]
-[FEN "r4r1k/1b1R3p/p3pp2/1p2b1p1/5N2/1P4QP/P4PP1/6K1 b - - 1 26"]
+[Solution "g3d3 b7e4 d3e4"]
+[SolutionSAN "Qd3 Be4 Qxe4"]
+[FEN "r4r1k/1b1R3p/p3pp2/1p4p1/5b2/1P4QP/P4PP1/6K1 w - - 0 27"]
 [SetUp "1"]
 
-26... Bxf4 27. Qd3 Be4 28. Qxe4 *
+27. Qd3 Be4 28. Qxe4 *

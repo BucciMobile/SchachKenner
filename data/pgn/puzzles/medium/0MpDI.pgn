@@ -10,9 +10,9 @@
 [Rating "1650"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/w2xVGt2X#39"]
-[Solution "b1b7 a3e3 g1h1 e3g3"]
-[SolutionSAN "Rxb7 Qxe3+ Kh1 Qg3"]
-[FEN "2r4k/pp3p1p/3p2p1/4b3/4P3/q3P2P/P5P1/1R1Q1RK1 w - - 2 20"]
+[Solution "a3e3 g1h1 e3g3"]
+[SolutionSAN "Qxe3+ Kh1 Qg3"]
+[FEN "2r4k/pR3p1p/3p2p1/4b3/4P3/q3P2P/P5P1/3Q1RK1 b - - 0 20"]
 [SetUp "1"]
 
-20. Rxb7 Qxe3+ 21. Kh1 Qg3 *
+20... Qxe3+ 21. Kh1 Qg3 *

@@ -10,9 +10,9 @@
 [Rating "1905"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/QF7rp0Hu/black#72"]
-[Solution "g8h7 e6f6 c5e7 f6e7"]
-[SolutionSAN "Kh7 Qxf6 Qxe7 Qxe7"]
-[FEN "r5k1/p3R1p1/2p1Qp1p/1pqp1P2/7P/2P3PK/8/8 b - - 3 36"]
+[Solution "e6f6 c5e7 f6e7"]
+[SolutionSAN "Qxf6 Qxe7 Qxe7"]
+[FEN "r7/p3R1pk/2p1Qp1p/1pqp1P2/7P/2P3PK/8/8 w - - 4 37"]
 [SetUp "1"]
 
-36... Kh7 37. Qxf6 Qxe7 38. Qxe7 *
+37. Qxf6 Qxe7 38. Qxe7 *

@@ -10,9 +10,9 @@
 [Rating "1491"]
 [Themes "advancedPawn crushing endgame short"]
 [GameUrl "https://lichess.org/game/SRnbhCOl#81"]
-[Solution "c4b4 e3f2 g1f1 c7g3"]
-[SolutionSAN "Rb4 exf2+ Kf1 Qxg3"]
-[FEN "8/2q3kp/2P3p1/5p2/2R5/3rp1PP/5P2/2Q3K1 w - - 0 41"]
+[Solution "e3f2 g1f1 c7g3"]
+[SolutionSAN "exf2+ Kf1 Qxg3"]
+[FEN "8/2q3kp/2P3p1/5p2/1R6/3rp1PP/5P2/2Q3K1 b - - 1 41"]
 [SetUp "1"]
 
-41. Rb4 exf2+ 42. Kf1 Qxg3 *
+41... exf2+ 42. Kf1 Qxg3 *

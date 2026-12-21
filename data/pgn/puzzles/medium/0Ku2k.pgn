@@ -10,9 +10,9 @@
 [Rating "1345"]
 [Themes "crushing endgame rookEndgame short skewer"]
 [GameUrl "https://lichess.org/game/80R3MWiV#87"]
-[Solution "a1h1 a8h8 h4g3 h8h1"]
-[SolutionSAN "Rh1 Rh8+ Kg3 Rxh1"]
-[FEN "r7/8/8/6P1/p6K/5P2/1k6/R7 w - - 1 44"]
+[Solution "a8h8 h4g3 h8h1"]
+[SolutionSAN "Rh8+ Kg3 Rxh1"]
+[FEN "r7/8/8/6P1/p6K/5P2/1k6/7R b - - 2 44"]
 [SetUp "1"]
 
-44. Rh1 Rh8+ 45. Kg3 Rxh1 *
+44... Rh8+ 45. Kg3 Rxh1 *

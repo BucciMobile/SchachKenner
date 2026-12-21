@@ -10,9 +10,9 @@
 [Rating "1325"]
 [Themes "endgame mate mateIn2 operaMate short"]
 [GameUrl "https://lichess.org/game/ffwlZxCu/black#88"]
-[Solution "f6d6 e5e8 g8h7 e8h8"]
-[SolutionSAN "Rd6 Re8+ Kh7 Rh8#"]
-[FEN "6k1/5p2/5rp1/4R2p/8/1bB3P1/1P4KP/8 b - - 1 44"]
+[Solution "e5e8 g8h7 e8h8"]
+[SolutionSAN "Re8+ Kh7 Rh8#"]
+[FEN "6k1/5p2/3r2p1/4R2p/8/1bB3P1/1P4KP/8 w - - 2 45"]
 [SetUp "1"]
 
-44... Rd6 45. Re8+ Kh7 46. Rh8# *
+45. Re8+ Kh7 46. Rh8# *

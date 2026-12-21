@@ -10,9 +10,9 @@
 [Rating "802"]
 [Themes "bishopEndgame crushing endgame short"]
 [GameUrl "https://lichess.org/game/hsEqhEli/black#62"]
-[Solution "e8d7 d3f5 d7c7 f5c8"]
-[SolutionSAN "Kd7 Bf5+ Kc7 Bxc8"]
-[FEN "2b1k3/5pp1/7p/2Pp4/1p6/pP1B4/P3KPPP/8 b - - 1 31"]
+[Solution "d3f5 d7c7 f5c8"]
+[SolutionSAN "Bf5+ Kc7 Bxc8"]
+[FEN "2b5/3k1pp1/7p/2Pp4/1p6/pP1B4/P3KPPP/8 w - - 2 32"]
 [SetUp "1"]
 
-31... Kd7 32. Bf5+ Kc7 33. Bxc8 *
+32. Bf5+ Kc7 33. Bxc8 *

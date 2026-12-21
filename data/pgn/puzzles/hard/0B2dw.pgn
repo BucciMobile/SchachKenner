@@ -10,9 +10,9 @@
 [Rating "1753"]
 [Themes "advancedPawn crushing endgame long promotion queenRookEndgame sacrifice"]
 [GameUrl "https://lichess.org/game/AWP98lmb#71"]
-[Solution "h7e7 b4e7 a7e7 e5d6 e7f7 d2d1q"]
-[SolutionSAN "Rhe7+ Qxe7 Rxe7+ Kd6 Rf7 d1=Q"]
-[FEN "8/R6R/1p6/4k3/1q6/6PK/3p3P/8 w - - 0 36"]
+[Solution "b4e7 a7e7 e5d6 e7f7 d2d1q"]
+[SolutionSAN "Qxe7 Rxe7+ Kd6 Rf7 d1=Q"]
+[FEN "8/R3R3/1p6/4k3/1q6/6PK/3p3P/8 b - - 1 36"]
 [SetUp "1"]
 
-36. Rhe7+ Qxe7 37. Rxe7+ Kd6 38. Rf7 d1=Q *
+36... Qxe7 37. Rxe7+ Kd6 38. Rf7 d1=Q *

@@ -10,9 +10,9 @@
 [Rating "1004"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/Jkw92my4/black#54"]
-[Solution "b6b3 e2c4 g8h8 c4b3"]
-[SolutionSAN "Rb3 Bc4+ Kh8 Bxb3"]
-[FEN "6k1/1p4bp/prn3p1/5p2/4p3/P3P1NP/4B1P1/2R3K1 b - - 1 27"]
+[Solution "e2c4 g8h8 c4b3"]
+[SolutionSAN "Bc4+ Kh8 Bxb3"]
+[FEN "6k1/1p4bp/p1n3p1/5p2/4p3/Pr2P1NP/4B1P1/2R3K1 w - - 2 28"]
 [SetUp "1"]
 
-27... Rb3 28. Bc4+ Kh8 29. Bxb3 *
+28. Bc4+ Kh8 29. Bxb3 *

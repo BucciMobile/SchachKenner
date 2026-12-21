@@ -10,9 +10,9 @@
 [Rating "1023"]
 [Themes "kingsideAttack mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/XDURiLLZ/black#28"]
-[Solution "f8f7 e1e8 f7f8 f3f8"]
-[SolutionSAN "Rxf7 Re8+ Rf8 Qxf8#"]
-[FEN "r1b2rk1/ppp2Bpp/3p4/3P4/3p4/3P1Q2/PPq2PPP/R3R1K1 b - - 0 14"]
+[Solution "e1e8 f7f8 f3f8"]
+[SolutionSAN "Re8+ Rf8 Qxf8#"]
+[FEN "r1b3k1/ppp2rpp/3p4/3P4/3p4/3P1Q2/PPq2PPP/R3R1K1 w - - 0 15"]
 [SetUp "1"]
 
-14... Rxf7 15. Re8+ Rf8 16. Qxf8# *
+15. Re8+ Rf8 16. Qxf8# *

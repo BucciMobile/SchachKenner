@@ -10,9 +10,9 @@
 [Rating "433"]
 [Themes "backRankMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/SMnpH0w6#37"]
-[Solution "e1f1 f8f1"]
-[SolutionSAN "Rxf1 Rxf1#"]
-[FEN "r4rk1/pPp3pp/3b4/4p3/4Q3/2N5/PPP3PP/4Rq1K w - - 2 19"]
+[Solution "f8f1"]
+[SolutionSAN "Rxf1#"]
+[FEN "r4rk1/pPp3pp/3b4/4p3/4Q3/2N5/PPP3PP/5R1K b - - 0 19"]
 [SetUp "1"]
 
-19. Rxf1 Rxf1# *
+19... Rxf1# *

@@ -10,9 +10,9 @@
 [Rating "824"]
 [Themes "backRankMate endgame hangingPiece mate mateIn1 oneMove queenRookEndgame"]
 [GameUrl "https://lichess.org/game/scvIJz7T#53"]
-[Solution "e6e1 c1e1"]
-[SolutionSAN "Re1 Rxe1#"]
-[FEN "3r2k1/pp4p1/4R2p/8/8/5Q2/1P3PPP/2r3K1 w - - 1 27"]
+[Solution "c1e1"]
+[SolutionSAN "Rxe1#"]
+[FEN "3r2k1/pp4p1/7p/8/8/5Q2/1P3PPP/2r1R1K1 b - - 2 27"]
 [SetUp "1"]
 
-27. Re1 Rxe1# *
+27... Rxe1# *

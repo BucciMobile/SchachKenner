@@ -10,9 +10,9 @@
 [Rating "1214"]
 [Themes "master mate mateIn1 middlegame oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/hcyGsTNN#33"]
-[Solution "f4g2 h8h1"]
-[SolutionSAN "Nxg2 Rh1#"]
-[FEN "r3k2r/1pp2pp1/p1np4/4p3/4PN2/2NPPbp1/PPP3q1/R2QRK2 w kq - 0 17"]
+[Solution "h8h1"]
+[SolutionSAN "Rh1#"]
+[FEN "r3k2r/1pp2pp1/p1np4/4p3/4P3/2NPPbp1/PPP3N1/R2QRK2 b kq - 0 17"]
 [SetUp "1"]
 
-17. Nxg2 Rh1# *
+17... Rh1# *

@@ -10,9 +10,9 @@
 [Rating "941"]
 [Themes "endgame master mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/bKa20T7H/black#106"]
-[Solution "a3a2 a7a8"]
-[SolutionSAN "a2 Ra8#"]
-[FEN "5k2/R7/5K2/7p/7P/p4P2/8/r7 b - - 1 53"]
+[Solution "a7a8"]
+[SolutionSAN "Ra8#"]
+[FEN "5k2/R7/5K2/7p/7P/5P2/p7/r7 w - - 0 54"]
 [SetUp "1"]
 
-53... a2 54. Ra8# *
+54. Ra8# *

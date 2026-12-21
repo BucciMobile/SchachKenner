@@ -10,9 +10,9 @@
 [Rating "660"]
 [Themes "endgame kingsideAttack mate mateIn2 pillsburysMate short"]
 [GameUrl "https://lichess.org/game/SMYcF8TQ/black#56"]
-[Solution "c7g3 e6e8 b8e8 e1e8"]
-[SolutionSAN "Qxg3 Re8+ Rxe8 Rxe8#"]
-[FEN "1r4k1/2q2pp1/4R2p/p2p4/2pP4/2P3QP/Pr3PP1/1B2R1K1 b - - 0 28"]
+[Solution "e6e8 b8e8 e1e8"]
+[SolutionSAN "Re8+ Rxe8 Rxe8#"]
+[FEN "1r4k1/5pp1/4R2p/p2p4/2pP4/2P3qP/Pr3PP1/1B2R1K1 w - - 0 29"]
 [SetUp "1"]
 
-28... Qxg3 29. Re8+ Rxe8 30. Rxe8# *
+29. Re8+ Rxe8 30. Rxe8# *

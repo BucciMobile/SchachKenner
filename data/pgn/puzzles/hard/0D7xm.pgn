@@ -10,9 +10,9 @@
 [Rating "2778"]
 [Themes "crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/h9UMywel/black#50"]
-[Solution "f7f6 f5e6 c4e6 g5e6 f8e8 e6d8"]
-[SolutionSAN "f6 Qe6 Qxe6 Nxe6+ Ke8 Nxd8"]
-[FEN "3r1k2/pp3pp1/8/4bQN1/P1q1P2P/4p3/1pP3P1/1K5R b - - 1 25"]
+[Solution "f5e6 c4e6 g5e6 f8e8 e6d8"]
+[SolutionSAN "Qe6 Qxe6 Nxe6+ Ke8 Nxd8"]
+[FEN "3r1k2/pp4p1/5p2/4bQN1/P1q1P2P/4p3/1pP3P1/1K5R w - - 0 26"]
 [SetUp "1"]
 
-25... f6 26. Qe6 Qxe6 27. Nxe6+ Ke8 28. Nxd8 *
+26. Qe6 Qxe6 27. Nxe6+ Ke8 28. Nxd8 *

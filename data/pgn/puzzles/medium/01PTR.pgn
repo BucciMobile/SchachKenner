@@ -10,9 +10,9 @@
 [Rating "1256"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/eVOlQeMa/black#42"]
-[Solution "d8d6 d5g8 f8g8 d1d6"]
-[SolutionSAN "Qxd6 Bg8+ Rxg8 Qxd6"]
-[FEN "2bq1r2/r5bk/1p1P3p/pPpBppp1/P1P5/5PB1/6PP/R2Q1RK1 b - - 0 21"]
+[Solution "d5g8 f8g8 d1d6"]
+[SolutionSAN "Bg8+ Rxg8 Qxd6"]
+[FEN "2b2r2/r5bk/1p1q3p/pPpBppp1/P1P5/5PB1/6PP/R2Q1RK1 w - - 0 22"]
 [SetUp "1"]
 
-21... Qxd6 22. Bg8+ Rxg8 23. Qxd6 *
+22. Bg8+ Rxg8 23. Qxd6 *

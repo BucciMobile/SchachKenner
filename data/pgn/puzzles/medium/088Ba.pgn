@@ -10,9 +10,9 @@
 [Rating "1515"]
 [Themes "advantage defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/RU7bJs10/black#102"]
-[Solution "g6f7 d5d6 f7e8 e5e6"]
-[SolutionSAN "Kf7 d6 Ke8 Ke6"]
-[FEN "2r5/8/6k1/1p1PK3/1B5P/P7/8/8 b - - 0 51"]
+[Solution "d5d6 f7e8 e5e6"]
+[SolutionSAN "d6 Ke8 Ke6"]
+[FEN "2r5/5k2/8/1p1PK3/1B5P/P7/8/8 w - - 1 52"]
 [SetUp "1"]
 
-51... Kf7 52. d6 Ke8 53. Ke6 *
+52. d6 Ke8 53. Ke6 *

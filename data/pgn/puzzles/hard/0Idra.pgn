@@ -10,9 +10,9 @@
 [Rating "2289"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/salFljqC/black#58"]
-[Solution "g7g5 c3c7 f8f7 h3h5"]
-[SolutionSAN "g5 Rc7 Rf7 Qh5"]
-[FEN "4qr1k/1b4pp/pp6/3pP3/P2n1N2/1PR3PQ/6BP/6K1 b - - 0 29"]
+[Solution "c3c7 f8f7 h3h5"]
+[SolutionSAN "Rc7 Rf7 Qh5"]
+[FEN "4qr1k/1b5p/pp6/3pP1p1/P2n1N2/1PR3PQ/6BP/6K1 w - - 0 30"]
 [SetUp "1"]
 
-29... g5 30. Rc7 Rf7 31. Qh5 *
+30. Rc7 Rf7 31. Qh5 *

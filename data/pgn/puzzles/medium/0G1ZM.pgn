@@ -10,9 +10,9 @@
 [Rating "1479"]
 [Themes "advantage bishopEndgame endgame long"]
 [GameUrl "https://lichess.org/game/k9YVw7c4#75"]
-[Solution "c6d5 c4c3 b2c3 b4c3 d5b3 a6d3"]
-[SolutionSAN "Bd5 c3 bxc3 bxc3 Bb3 Bd3"]
-[FEN "8/5pk1/b1B3p1/p1K5/1pp1P3/6P1/PP5P/8 w - - 0 38"]
+[Solution "c4c3 b2c3 b4c3 d5b3 a6d3"]
+[SolutionSAN "c3 bxc3 bxc3 Bb3 Bd3"]
+[FEN "8/5pk1/b5p1/p1KB4/1pp1P3/6P1/PP5P/8 b - - 1 38"]
 [SetUp "1"]
 
-38. Bd5 c3 39. bxc3 bxc3 40. Bb3 Bd3 *
+38... c3 39. bxc3 bxc3 40. Bb3 Bd3 *

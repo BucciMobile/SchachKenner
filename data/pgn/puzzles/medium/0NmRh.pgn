@@ -10,9 +10,9 @@
 [Rating "1250"]
 [Themes "crushing middlegame pin short"]
 [GameUrl "https://lichess.org/game/DT14AlCN#35"]
-[Solution "d2g5 g7h6 g5h6 h7h6"]
-[SolutionSAN "Qxg5 Bh6 Qxh6+ Kxh6"]
-[FEN "1r1q1r2/p1n1ppbk/3p4/1ppP2pP/2P1P3/2N5/PP1QN3/2KR3R w - - 0 18"]
+[Solution "g7h6 g5h6 h7h6"]
+[SolutionSAN "Bh6 Qxh6+ Kxh6"]
+[FEN "1r1q1r2/p1n1ppbk/3p4/1ppP2QP/2P1P3/2N5/PP2N3/2KR3R b - - 0 18"]
 [SetUp "1"]
 
-18. Qxg5 Bh6 19. Qxh6+ Kxh6 *
+18... Bh6 19. Qxh6+ Kxh6 *

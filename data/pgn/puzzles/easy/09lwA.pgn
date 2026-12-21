@@ -10,9 +10,9 @@
 [Rating "1100"]
 [Themes "crushing discoveredAttack endgame short"]
 [GameUrl "https://lichess.org/game/FSCHH7bn#73"]
-[Solution "f7h7 e7c5 e4c5 d7h7"]
-[SolutionSAN "Rh7 Bc5+ Nxc5 Rxh7"]
-[FEN "8/3rbR2/2p5/1p2k3/4N3/2P1K2P/8/8 w - - 2 37"]
+[Solution "e7c5 e4c5 d7h7"]
+[SolutionSAN "Bc5+ Nxc5 Rxh7"]
+[FEN "8/3rb2R/2p5/1p2k3/4N3/2P1K2P/8/8 b - - 3 37"]
 [SetUp "1"]
 
-37. Rh7 Bc5+ 38. Nxc5 Rxh7 *
+37... Bc5+ 38. Nxc5 Rxh7 *

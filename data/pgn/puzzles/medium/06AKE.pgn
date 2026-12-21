@@ -10,9 +10,9 @@
 [Rating "1290"]
 [Themes "advancedPawn endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/z0KUYnK4/black#68"]
-[Solution "d6g3 h6h7"]
-[SolutionSAN "Qxg3 h7#"]
-[FEN "5bk1/1p1Q4/r2qpB1P/2p5/p1P5/1P4RP/P5P1/6K1 b - - 0 34"]
+[Solution "h6h7"]
+[SolutionSAN "h7#"]
+[FEN "5bk1/1p1Q4/r3pB1P/2p5/p1P5/1P4qP/P5P1/6K1 w - - 0 35"]
 [SetUp "1"]
 
-34... Qxg3 35. h7# *
+35. h7# *

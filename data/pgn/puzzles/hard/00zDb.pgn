@@ -10,9 +10,9 @@
 [Rating "1926"]
 [Themes "advantage endgame interference master masterVsMaster short"]
 [GameUrl "https://lichess.org/game/QzK6TTSA#71"]
-[Solution "b3a4 c5c4 d4d3 c4a4"]
-[SolutionSAN "Bxa4 Rc4 Qd3 Rxa4"]
-[FEN "8/1pk1q3/1n3p2/2r2Pp1/p2QP2p/PB3P2/KP4P1/3R4 w - - 0 36"]
+[Solution "c5c4 d4d3 c4a4"]
+[SolutionSAN "Rc4 Qd3 Rxa4"]
+[FEN "8/1pk1q3/1n3p2/2r2Pp1/B2QP2p/P4P2/KP4P1/3R4 b - - 0 36"]
 [SetUp "1"]
 
-36. Bxa4 Rc4 37. Qd3 Rxa4 *
+36... Rc4 37. Qd3 Rxa4 *

@@ -10,9 +10,9 @@
 [Rating "1121"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/f5mzPfMV#111"]
-[Solution "e6e4 g3h3 e4h4 h3h4"]
-[SolutionSAN "Rxe4 Rxh3+ Rh4 Rxh4#"]
-[FEN "8/5k1K/4R3/5P2/3Bn3/2P3rP/8/8 w - - 11 56"]
+[Solution "g3h3 e4h4 h3h4"]
+[SolutionSAN "Rxh3+ Rh4 Rxh4#"]
+[FEN "8/5k1K/8/5P2/3BR3/2P3rP/8/8 b - - 0 56"]
 [SetUp "1"]
 
-56. Rxe4 Rxh3+ 57. Rh4 Rxh4# *
+56... Rxh3+ 57. Rh4 Rxh4# *

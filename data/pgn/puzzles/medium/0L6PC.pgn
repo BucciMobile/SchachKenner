@@ -10,9 +10,9 @@
 [Rating "1382"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/zhp0RXVH#87"]
-[Solution "g3h4 g1h2"]
-[SolutionSAN "Kh4 Qh2#"]
-[FEN "8/5Q1p/3pB1pk/2pP4/2P2PP1/6K1/p7/6q1 w - - 7 44"]
+[Solution "g1h2"]
+[SolutionSAN "Qh2#"]
+[FEN "8/5Q1p/3pB1pk/2pP4/2P2PPK/8/p7/6q1 b - - 8 44"]
 [SetUp "1"]
 
-44. Kh4 Qh2# *
+44... Qh2# *

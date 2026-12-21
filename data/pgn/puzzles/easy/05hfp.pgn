@@ -10,9 +10,9 @@
 [Rating "975"]
 [Themes "endgame knightEndgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/nrBPESi3#101"]
-[Solution "f6f7 g4f2"]
-[SolutionSAN "f7 Nf2#"]
-[FEN "8/4N2p/5P2/6p1/6n1/5k1K/7P/8 w - - 0 51"]
+[Solution "g4f2"]
+[SolutionSAN "Nf2#"]
+[FEN "8/4NP1p/8/6p1/6n1/5k1K/7P/8 b - - 0 51"]
 [SetUp "1"]
 
-51. f7 Nf2# *
+51... Nf2# *

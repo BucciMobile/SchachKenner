@@ -10,9 +10,9 @@
 [Rating "1756"]
 [Themes "discoveredCheck doubleCheck master mate mateIn1 middlegame oneMove pillsburysMate"]
 [GameUrl "https://lichess.org/game/d3PX1xhU#45"]
-[Solution "f4h3 e6c4"]
-[SolutionSAN "Nxh3 Bc4#"]
-[FEN "1r2r1k1/5p1p/4b1p1/2p5/1n1b1N2/1P3PPq/P2BK2P/1BRQ3R w - - 9 23"]
+[Solution "e6c4"]
+[SolutionSAN "Bc4#"]
+[FEN "1r2r1k1/5p1p/4b1p1/2p5/1n1b4/1P3PPN/P2BK2P/1BRQ3R b - - 0 23"]
 [SetUp "1"]
 
-23. Nxh3 Bc4# *
+23... Bc4# *

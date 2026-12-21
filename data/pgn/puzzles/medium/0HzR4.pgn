@@ -10,9 +10,9 @@
 [Rating "1214"]
 [Themes "advancedPawn crushing endgame master short"]
 [GameUrl "https://lichess.org/game/hP23fNpg/black#90"]
-[Solution "b7a7 c5a7 d7a7 d6d7"]
-[SolutionSAN "Qa7 Qxa7 Rxa7 d7"]
-[FEN "8/1q1r1kp1/3Pp3/p1Q2p2/P3pP1p/7P/6PK/3R4 b - - 7 45"]
+[Solution "c5a7 d7a7 d6d7"]
+[SolutionSAN "Qxa7 Rxa7 d7"]
+[FEN "8/q2r1kp1/3Pp3/p1Q2p2/P3pP1p/7P/6PK/3R4 w - - 8 46"]
 [SetUp "1"]
 
-45... Qa7 46. Qxa7 Rxa7 47. d7 *
+46. Qxa7 Rxa7 47. d7 *

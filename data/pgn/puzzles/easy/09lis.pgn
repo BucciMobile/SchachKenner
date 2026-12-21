@@ -10,9 +10,9 @@
 [Rating "1048"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/dMCLvOkk#49"]
-[Solution "e3g5 f6f2"]
-[SolutionSAN "Bg5 Qxf2#"]
-[FEN "r3r3/5kbR/2p2qp1/p3n3/1p2P1n1/4B1N1/PPPQBP2/5K1R w - - 5 25"]
+[Solution "f6f2"]
+[SolutionSAN "Qxf2#"]
+[FEN "r3r3/5kbR/2p2qp1/p3n1B1/1p2P1n1/6N1/PPPQBP2/5K1R b - - 6 25"]
 [SetUp "1"]
 
-25. Bg5 Qxf2# *
+25... Qxf2# *

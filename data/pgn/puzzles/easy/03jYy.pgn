@@ -10,9 +10,9 @@
 [Rating "863"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/Pojwpp6O/black#42"]
-[Solution "d7b5 d3h7"]
-[SolutionSAN "Bb5 Qh7#"]
-[FEN "2rq1rk1/3bbpp1/p3p2p/n2pP3/1p1P4/1P1Q1NN1/P1BR1PPP/R5K1 b - - 5 21"]
+[Solution "d3h7"]
+[SolutionSAN "Qh7#"]
+[FEN "2rq1rk1/4bpp1/p3p2p/nb1pP3/1p1P4/1P1Q1NN1/P1BR1PPP/R5K1 w - - 6 22"]
 [SetUp "1"]
 
-21... Bb5 22. Qh7# *
+22. Qh7# *

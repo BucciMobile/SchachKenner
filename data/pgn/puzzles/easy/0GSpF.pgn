@@ -10,9 +10,9 @@
 [Rating "708"]
 [Themes "bodenMate mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/EYQ0jPEo/black#16"]
-[Solution "h7g6 d3g6"]
-[SolutionSAN "hxg6 Bxg6#"]
-[FEN "r2qkb1r/pppbp2p/2np1nN1/8/8/2NB4/PPPP1PPP/R1BQK2R b KQkq - 0 8"]
+[Solution "d3g6"]
+[SolutionSAN "Bxg6#"]
+[FEN "r2qkb1r/pppbp3/2np1np1/8/8/2NB4/PPPP1PPP/R1BQK2R w KQkq - 0 9"]
 [SetUp "1"]
 
-8... hxg6 9. Bxg6# *
+9. Bxg6# *

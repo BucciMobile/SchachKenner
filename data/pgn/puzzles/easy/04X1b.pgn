@@ -10,9 +10,9 @@
 [Rating "996"]
 [Themes "crushing deflection endgame short skewer"]
 [GameUrl "https://lichess.org/game/N9pnAPR4/black#130"]
-[Solution "e7f6 b5b8 f8e7 b8g8"]
-[SolutionSAN "Bf6 Rb8+ Ke7 Rxg8"]
-[FEN "5kr1/p3b3/6PK/1R6/8/1P6/8/8 b - - 4 65"]
+[Solution "b5b8 f8e7 b8g8"]
+[SolutionSAN "Rb8+ Ke7 Rxg8"]
+[FEN "5kr1/p7/5bPK/1R6/8/1P6/8/8 w - - 5 66"]
 [SetUp "1"]
 
-65... Bf6 66. Rb8+ Ke7 67. Rxg8 *
+66. Rb8+ Ke7 67. Rxg8 *

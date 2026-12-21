@@ -10,9 +10,9 @@
 [Rating "1037"]
 [Themes "master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/NTEimGeW#55"]
-[Solution "d2f4 g3g2"]
-[SolutionSAN "Bf4 Qxg2#"]
-[FEN "6R1/ppkn1Q2/2pb2r1/8/P7/3P2qP/1PPB2B1/R6K w - - 1 28"]
+[Solution "g3g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "6R1/ppkn1Q2/2pb2r1/8/P4B2/3P2qP/1PP3B1/R6K b - - 2 28"]
 [SetUp "1"]
 
-28. Bf4 Qxg2# *
+28... Qxg2# *

@@ -10,9 +10,9 @@
 [Rating "1898"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/NLOK8h0L#63"]
-[Solution "f4g5 g2h2"]
-[SolutionSAN "fxg5 Qh2#"]
-[FEN "4r2k/R7/1p6/5ppp/3P1P1K/4P3/PP2QPq1/2R5 w - - 0 32"]
+[Solution "g2h2"]
+[SolutionSAN "Qh2#"]
+[FEN "4r2k/R7/1p6/5pPp/3P3K/4P3/PP2QPq1/2R5 b - - 0 32"]
 [SetUp "1"]
 
-32. fxg5 Qh2# *
+32... Qh2# *

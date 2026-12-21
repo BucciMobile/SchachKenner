@@ -10,9 +10,9 @@
 [Rating "686"]
 [Themes "endgame mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/HRglcTgk/black#122"]
-[Solution "a3a2 e1e8"]
-[SolutionSAN "a2 Re8#"]
-[FEN "2k5/r5p1/2K2p1p/8/7P/p7/8/4R3 b - - 7 61"]
+[Solution "e1e8"]
+[SolutionSAN "Re8#"]
+[FEN "2k5/r5p1/2K2p1p/8/7P/8/p7/4R3 w - - 0 62"]
 [SetUp "1"]
 
-61... a2 62. Re8# *
+62. Re8# *

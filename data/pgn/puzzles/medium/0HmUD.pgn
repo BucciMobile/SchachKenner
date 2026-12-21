@@ -10,9 +10,9 @@
 [Rating "1368"]
 [Themes "crushing master masterVsMaster middlegame short"]
 [GameUrl "https://lichess.org/game/HyUsb7is#71"]
-[Solution "g1h1 c4f4 e2e4 f4f3"]
-[SolutionSAN "Kh1 Rf4 Re4 Rxf3"]
-[FEN "4r1k1/3p1p2/1p3Ppq/1P2P1b1/1Pr3P1/P4Q1p/1B2R2P/5RK1 w - - 2 36"]
+[Solution "c4f4 e2e4 f4f3"]
+[SolutionSAN "Rf4 Re4 Rxf3"]
+[FEN "4r1k1/3p1p2/1p3Ppq/1P2P1b1/1Pr3P1/P4Q1p/1B2R2P/5R1K b - - 3 36"]
 [SetUp "1"]
 
-36. Kh1 Rf4 37. Re4 Rxf3 *
+36... Rf4 37. Re4 Rxf3 *

@@ -10,9 +10,9 @@
 [Rating "1644"]
 [Themes "advantage endgame fork short"]
 [GameUrl "https://lichess.org/game/XraqKqIw#65"]
-[Solution "d2c3 f2e3 c3b4 e3h6"]
-[SolutionSAN "Kc3 Qxe3+ Kb4 Qxh6"]
-[FEN "6r1/2p2k1p/1p1p3R/1P3p2/p1PPp3/P3P1P1/2QK1q2/R7 w - - 0 33"]
+[Solution "f2e3 c3b4 e3h6"]
+[SolutionSAN "Qxe3+ Kb4 Qxh6"]
+[FEN "6r1/2p2k1p/1p1p3R/1P3p2/p1PPp3/P1K1P1P1/2Q2q2/R7 b - - 1 33"]
 [SetUp "1"]
 
-33. Kc3 Qxe3+ 34. Kb4 Qxh6 *
+33... Qxe3+ 34. Kb4 Qxh6 *

@@ -10,9 +10,9 @@
 [Rating "807"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/k7VpyZ4o#69"]
-[Solution "b1a1 f2f1 f3d1 f1d1"]
-[SolutionSAN "Kxa1 Rf1+ Bd1 Rxd1#"]
-[FEN "8/7p/6pk/3NR3/4P3/pPP2B1P/P4rP1/bK6 w - - 5 35"]
+[Solution "f2f1 f3d1 f1d1"]
+[SolutionSAN "Rf1+ Bd1 Rxd1#"]
+[FEN "8/7p/6pk/3NR3/4P3/pPP2B1P/P4rP1/K7 b - - 0 35"]
 [SetUp "1"]
 
-35. Kxa1 Rf1+ 36. Bd1 Rxd1# *
+35... Rf1+ 36. Bd1 Rxd1# *

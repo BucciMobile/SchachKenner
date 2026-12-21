@@ -10,9 +10,9 @@
 [Rating "1401"]
 [Themes "master mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/M5GvgFxs#49"]
-[Solution "d3d8 c6g2"]
-[SolutionSAN "Rxd8 Qg2#"]
-[FEN "2rrnnk1/1b3pp1/ppq5/2p1P2Q/5P2/1P1R2N1/PB5P/1BR3K1 w - - 1 25"]
+[Solution "c6g2"]
+[SolutionSAN "Qg2#"]
+[FEN "2rRnnk1/1b3pp1/ppq5/2p1P2Q/5P2/1P4N1/PB5P/1BR3K1 b - - 0 25"]
 [SetUp "1"]
 
-25. Rxd8 Qg2# *
+25... Qg2# *

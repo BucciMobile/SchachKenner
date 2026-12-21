@@ -10,9 +10,9 @@
 [Rating "2120"]
 [Themes "crushing endgame quietMove short"]
 [GameUrl "https://lichess.org/game/kuFe7bBo#47"]
-[Solution "d1d4 a8e8 d4a4 e6e5"]
-[SolutionSAN "Qd4 Re8 Qxa4 Qxe5"]
-[FEN "r5k1/1pp2p1p/4q3/bP2B3/p7/8/P4PPP/R2Q2K1 w - - 0 24"]
+[Solution "a8e8 d4a4 e6e5"]
+[SolutionSAN "Re8 Qxa4 Qxe5"]
+[FEN "r5k1/1pp2p1p/4q3/bP2B3/p2Q4/8/P4PPP/R5K1 b - - 1 24"]
 [SetUp "1"]
 
-24. Qd4 Re8 25. Qxa4 Qxe5 *
+24... Re8 25. Qxa4 Qxe5 *

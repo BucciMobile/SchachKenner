@@ -10,9 +10,9 @@
 [Rating "1241"]
 [Themes "kingsideAttack mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/5NTfhKDN#57"]
-[Solution "g2h1 g4f3 h1g1 f3g2"]
-[SolutionSAN "Kh1 Qf3+ Kg1 Qg2#"]
-[FEN "1r1r2k1/5pp1/pp1Np2p/2P5/1P3nq1/P5P1/2QR1PKP/3R4 w - - 4 29"]
+[Solution "g4f3 h1g1 f3g2"]
+[SolutionSAN "Qf3+ Kg1 Qg2#"]
+[FEN "1r1r2k1/5pp1/pp1Np2p/2P5/1P3nq1/P5P1/2QR1P1P/3R3K b - - 5 29"]
 [SetUp "1"]
 
-29. Kh1 Qf3+ 30. Kg1 Qg2# *
+29... Qf3+ 30. Kg1 Qg2# *

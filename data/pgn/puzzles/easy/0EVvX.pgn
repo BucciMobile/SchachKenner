@@ -10,9 +10,9 @@
 [Rating "1057"]
 [Themes "endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/aULaQEBO#85"]
-[Solution "h2h3 h7h3 g2h3 e3h3"]
-[SolutionSAN "h3 Rxh3+ gxh3 Qxh3#"]
-[FEN "8/7r/2Q5/k2Pp3/4P3/4q3/P5PP/6RK w - - 13 43"]
+[Solution "h7h3 g2h3 e3h3"]
+[SolutionSAN "Rxh3+ gxh3 Qxh3#"]
+[FEN "8/7r/2Q5/k2Pp3/4P3/4q2P/P5P1/6RK b - - 0 43"]
 [SetUp "1"]
 
-43. h3 Rxh3+ 44. gxh3 Qxh3# *
+43... Rxh3+ 44. gxh3 Qxh3# *

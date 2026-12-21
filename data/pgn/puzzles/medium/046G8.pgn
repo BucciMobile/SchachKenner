@@ -10,9 +10,9 @@
 [Rating "1350"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/BXp3jCiY/black#48"]
-[Solution "h6g5 d6e4 g5h6 e4f2"]
-[SolutionSAN "Kxg5 Ne4+ Kh6 Nxf2"]
-[FEN "r7/pQ5p/3N1r1k/4p1Bn/8/1P6/P4qPP/R2b3K b - - 0 24"]
+[Solution "d6e4 g5h6 e4f2"]
+[SolutionSAN "Ne4+ Kh6 Nxf2"]
+[FEN "r7/pQ5p/3N1r2/4p1kn/8/1P6/P4qPP/R2b3K w - - 0 25"]
 [SetUp "1"]
 
-24... Kxg5 25. Ne4+ Kh6 26. Nxf2 *
+25. Ne4+ Kh6 26. Nxf2 *

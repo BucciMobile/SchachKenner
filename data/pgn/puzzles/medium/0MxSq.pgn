@@ -10,9 +10,9 @@
 [Rating "1425"]
 [Themes "advantage kingsideAttack middlegame pin short"]
 [GameUrl "https://lichess.org/game/sz2WOVtk#51"]
-[Solution "d1c2 e5f3 e4f3 f8f3"]
-[SolutionSAN "Bc2 Nf3+ Qxf3 Rxf3"]
-[FEN "5rk1/3n2p1/pp1NR2p/2pPn1q1/2P1Q3/7P/PP3PP1/3B2K1 w - - 6 26"]
+[Solution "e5f3 e4f3 f8f3"]
+[SolutionSAN "Nf3+ Qxf3 Rxf3"]
+[FEN "5rk1/3n2p1/pp1NR2p/2pPn1q1/2P1Q3/7P/PPB2PP1/6K1 b - - 7 26"]
 [SetUp "1"]
 
-26. Bc2 Nf3+ 27. Qxf3 Rxf3 *
+26... Nf3+ 27. Qxf3 Rxf3 *

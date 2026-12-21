@@ -10,9 +10,9 @@
 [Rating "1214"]
 [Themes "hangingPiece mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/YkxEMfU3/black#26"]
-[Solution "e8f8 d1d8"]
-[SolutionSAN "Kf8 Qxd8#"]
-[FEN "r1bqk2r/p4pp1/5P1p/8/2p5/2b5/PPP3PP/R1BQR1K1 b kq - 1 13"]
+[Solution "d1d8"]
+[SolutionSAN "Qxd8#"]
+[FEN "r1bq1k1r/p4pp1/5P1p/8/2p5/2b5/PPP3PP/R1BQR1K1 w - - 2 14"]
 [SetUp "1"]
 
-13... Kf8 14. Qxd8# *
+14. Qxd8# *

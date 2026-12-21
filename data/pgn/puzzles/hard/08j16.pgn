@@ -10,9 +10,9 @@
 [Rating "2451"]
 [Themes "advantage hangingPiece intermezzo long middlegame"]
 [GameUrl "https://lichess.org/game/q1QmyhFp/black#38"]
-[Solution "g7c3 d2d3 g5f5 e2c3 f5d3 d1d3"]
-[SolutionSAN "Bxc3 Qxd3 Qf5 Nxc3 Qxd3+ Rxd3"]
-[FEN "r1b2rk1/p4pbp/1p1p2p1/2pP2q1/2P5/2NnB3/PP1QN2P/1K1R3R b - - 0 19"]
+[Solution "d2d3 g5f5 e2c3 f5d3 d1d3"]
+[SolutionSAN "Qxd3 Qf5 Nxc3 Qxd3+ Rxd3"]
+[FEN "r1b2rk1/p4p1p/1p1p2p1/2pP2q1/2P5/2bnB3/PP1QN2P/1K1R3R w - - 0 20"]
 [SetUp "1"]
 
-19... Bxc3 20. Qxd3 Qf5 21. Nxc3 Qxd3+ 22. Rxd3 *
+20. Qxd3 Qf5 21. Nxc3 Qxd3+ 22. Rxd3 *

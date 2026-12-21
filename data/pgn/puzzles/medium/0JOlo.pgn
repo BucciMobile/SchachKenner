@@ -10,9 +10,9 @@
 [Rating "1207"]
 [Themes "endgame hookMate mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/lVVM2uAI/black#78"]
-[Solution "g7f6 d7f7"]
-[SolutionSAN "Kf6 Rf7#"]
-[FEN "8/3R2k1/3p2p1/1p1nr1Np/1Pn4P/5B2/6P1/7K b - - 6 39"]
+[Solution "d7f7"]
+[SolutionSAN "Rf7#"]
+[FEN "8/3R4/3p1kp1/1p1nr1Np/1Pn4P/5B2/6P1/7K w - - 7 40"]
 [SetUp "1"]
 
-39... Kf6 40. Rf7# *
+40. Rf7# *

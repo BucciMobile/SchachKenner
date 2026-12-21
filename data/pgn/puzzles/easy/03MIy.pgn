@@ -10,9 +10,9 @@
 [Rating "481"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/nehFAlkV/black#36"]
-[Solution "d7c6 e4h7"]
-[SolutionSAN "Bc6 Qh7#"]
-[FEN "3r1rk1/1p1bqpp1/p3p2p/8/3PQ3/3B4/PP3PPP/3RR1K1 b - - 2 18"]
+[Solution "e4h7"]
+[SolutionSAN "Qh7#"]
+[FEN "3r1rk1/1p2qpp1/p1b1p2p/8/3PQ3/3B4/PP3PPP/3RR1K1 w - - 3 19"]
 [SetUp "1"]
 
-18... Bc6 19. Qh7# *
+19. Qh7# *

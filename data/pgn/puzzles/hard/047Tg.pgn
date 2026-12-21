@@ -10,9 +10,9 @@
 [Rating "1762"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/KsmmudGP/black#30"]
-[Solution "e8g8 d4d5 b4c3 d5e6"]
-[SolutionSAN "O-O d5 Bxc3 dxe6"]
-[FEN "r3k2r/pp1n1pp1/4b2p/q7/1bpP3B/2N5/PPB3PP/R2Q1RK1 b kq - 0 15"]
+[Solution "d4d5 b4c3 d5e6"]
+[SolutionSAN "d5 Bxc3 dxe6"]
+[FEN "r4rk1/pp1n1pp1/4b2p/q7/1bpP3B/2N5/PPB3PP/R2Q1RK1 w - - 1 16"]
 [SetUp "1"]
 
-15... O-O 16. d5 Bxc3 17. dxe6 *
+16. d5 Bxc3 17. dxe6 *

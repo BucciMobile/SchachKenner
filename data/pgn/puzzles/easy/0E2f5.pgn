@@ -10,9 +10,9 @@
 [Rating "1031"]
 [Themes "crushing discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/TIYcne3i#53"]
-[Solution "g1f2 c5d3 d1d3 e7b4"]
-[SolutionSAN "Kxf2 Nxd3+ Rxd3 Qxb4"]
-[FEN "r7/2k1qp2/p1b1p3/2n1P3/PQ6/1P1B2P1/2P2p1P/R2R2K1 w - - 0 27"]
+[Solution "c5d3 d1d3 e7b4"]
+[SolutionSAN "Nxd3+ Rxd3 Qxb4"]
+[FEN "r7/2k1qp2/p1b1p3/2n1P3/PQ6/1P1B2P1/2P2K1P/R2R4 b - - 0 27"]
 [SetUp "1"]
 
-27. Kxf2 Nxd3+ 28. Rxd3 Qxb4 *
+27... Nxd3+ 28. Rxd3 Qxb4 *

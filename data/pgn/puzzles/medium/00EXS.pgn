@@ -10,9 +10,9 @@
 [Rating "1548"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/CeNY4SjC#37"]
-[Solution "f1h1 f2e3 c1b1 h2e2"]
-[SolutionSAN "Rh1 Bxe3+ Kb1 Qxe2"]
-[FEN "r3r1k1/p2Q1p1p/1p2p1p1/8/1P1P4/P3P3/1B2Nb1q/2KR1R2 w - - 0 19"]
+[Solution "f2e3 c1b1 h2e2"]
+[SolutionSAN "Bxe3+ Kb1 Qxe2"]
+[FEN "r3r1k1/p2Q1p1p/1p2p1p1/8/1P1P4/P3P3/1B2Nb1q/2KR3R b - - 1 19"]
 [SetUp "1"]
 
-19. Rh1 Bxe3+ 20. Kb1 Qxe2 *
+19... Bxe3+ 20. Kb1 Qxe2 *

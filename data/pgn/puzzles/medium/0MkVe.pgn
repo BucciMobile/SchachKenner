@@ -10,9 +10,9 @@
 [Rating "1266"]
 [Themes "crushing opening short trappedPiece"]
 [GameUrl "https://lichess.org/game/QvpSOCsI/black#18"]
-[Solution "f8e8 e2c4 d5c4 b3c4"]
-[SolutionSAN "Re8 Bc4 Qxc4 bxc4"]
-[FEN "r1b2rk1/pp3ppp/2nb1n2/2pqp3/8/1PP2N1P/P2PBPP1/RNBQR1K1 b - - 0 9"]
+[Solution "e2c4 d5c4 b3c4"]
+[SolutionSAN "Bc4 Qxc4 bxc4"]
+[FEN "r1b1r1k1/pp3ppp/2nb1n2/2pqp3/8/1PP2N1P/P2PBPP1/RNBQR1K1 w - - 1 10"]
 [SetUp "1"]
 
-9... Re8 10. Bc4 Qxc4 11. bxc4 *
+10. Bc4 Qxc4 11. bxc4 *

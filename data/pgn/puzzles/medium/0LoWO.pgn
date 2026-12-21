@@ -10,9 +10,9 @@
 [Rating "1610"]
 [Themes "crushing endgame knightEndgame long quietMove"]
 [GameUrl "https://lichess.org/game/ZSGF1fvP#115"]
-[Solution "g5h3 a7a5 d7d6 a5a4 b3a4 b5a4"]
-[SolutionSAN "Nh3 a5 Kd6 a4 bxa4 bxa4"]
-[FEN "8/p2K4/6k1/1p4N1/7p/1P6/8/8 w - - 0 58"]
+[Solution "a7a5 d7d6 a5a4 b3a4 b5a4"]
+[SolutionSAN "a5 Kd6 a4 bxa4 bxa4"]
+[FEN "8/p2K4/6k1/1p6/7p/1P5N/8/8 b - - 1 58"]
 [SetUp "1"]
 
-58. Nh3 a5 59. Kd6 a4 60. bxa4 bxa4 *
+58... a5 59. Kd6 a4 60. bxa4 bxa4 *

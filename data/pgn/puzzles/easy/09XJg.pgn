@@ -10,9 +10,9 @@
 [Rating "1126"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/7IfIU8Ik/black#70"]
-[Solution "g3f1 h6h3"]
-[SolutionSAN "Nxf1 Qh3#"]
-[FEN "8/pp6/7Q/5rP1/1q1P1Pk1/4P1n1/2P3K1/5R2 b - - 4 35"]
+[Solution "h6h3"]
+[SolutionSAN "Qh3#"]
+[FEN "8/pp6/7Q/5rP1/1q1P1Pk1/4P3/2P3K1/5n2 w - - 0 36"]
 [SetUp "1"]
 
-35... Nxf1 36. Qh3# *
+36. Qh3# *

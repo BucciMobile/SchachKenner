@@ -10,9 +10,9 @@
 [Rating "1733"]
 [Themes "crushing long middlegame"]
 [GameUrl "https://lichess.org/game/ErMIbG3i/black#60"]
-[Solution "g7f6 e3h6 h8g8 e1e7 f8f7 e7f7"]
-[SolutionSAN "gxf6 Qxh6+ Kg8 Re7 Rf7 Rxf7"]
-[FEN "r4r1k/pp4p1/3R1B1p/3P1b2/1q6/4Q2P/P4PP1/4R1K1 b - - 0 30"]
+[Solution "e3h6 h8g8 e1e7 f8f7 e7f7"]
+[SolutionSAN "Qxh6+ Kg8 Re7 Rf7 Rxf7"]
+[FEN "r4r1k/pp6/3R1p1p/3P1b2/1q6/4Q2P/P4PP1/4R1K1 w - - 0 31"]
 [SetUp "1"]
 
-30... gxf6 31. Qxh6+ Kg8 32. Re7 Rf7 33. Rxf7 *
+31. Qxh6+ Kg8 32. Re7 Rf7 33. Rxf7 *

@@ -10,9 +10,9 @@
 [Rating "1709"]
 [Themes "advantage middlegame veryLong"]
 [GameUrl "https://lichess.org/game/wKFxe7W0/black#26"]
-[Solution "f6e4 e1e4 d5e4 d1d8 a8d8 h4e7 d8d1 f3e1"]
-[SolutionSAN "Nxe4 Rxe4 dxe4 Rxd8 Raxd8 Bxe7 Rd1+ Ne1"]
-[FEN "r2q1rk1/p1p1bpp1/1pn2n1p/3p4/2N1P2B/2Q2N2/PPP2PPP/3RR1K1 b - - 1 13"]
+[Solution "e1e4 d5e4 d1d8 a8d8 h4e7 d8d1 f3e1"]
+[SolutionSAN "Rxe4 dxe4 Rxd8 Raxd8 Bxe7 Rd1+ Ne1"]
+[FEN "r2q1rk1/p1p1bpp1/1pn4p/3p4/2N1n2B/2Q2N2/PPP2PPP/3RR1K1 w - - 0 14"]
 [SetUp "1"]
 
-13... Nxe4 14. Rxe4 dxe4 15. Rxd8 Raxd8 16. Bxe7 Rd1+ 17. Ne1 *
+14. Rxe4 dxe4 15. Rxd8 Raxd8 16. Bxe7 Rd1+ 17. Ne1 *

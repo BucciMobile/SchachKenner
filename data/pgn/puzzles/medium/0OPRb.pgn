@@ -10,9 +10,9 @@
 [Rating "1240"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/wPddVbEX#75"]
-[Solution "e6e7 c6e8 e7f8r g7f8"]
-[SolutionSAN "e7 Bxe8 exf8=R+ Bxf8"]
-[FEN "4Qnk1/6b1/p1b1P3/1p2n3/8/P6P/1PP3P1/5R1K w - - 1 38"]
+[Solution "c6e8 e7f8r g7f8"]
+[SolutionSAN "Bxe8 exf8=R+ Bxf8"]
+[FEN "4Qnk1/4P1b1/p1b5/1p2n3/8/P6P/1PP3P1/5R1K b - - 0 38"]
 [SetUp "1"]
 
-38. e7 Bxe8 39. exf8=R+ Bxf8 *
+38... Bxe8 39. exf8=R+ Bxf8 *

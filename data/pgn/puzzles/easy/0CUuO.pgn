@@ -10,9 +10,9 @@
 [Rating "1096"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/ubmyynNq/black#66"]
-[Solution "c4a2 d1d8 g8h7 g5g6 g4g6 h5g6"]
-[SolutionSAN "Qa2 Qd8+ Kh7 g6+ Rxg6 hxg6+"]
-[FEN "6k1/1p4p1/p6p/2p3PP/2q3r1/P1b2N1R/8/3Q3K b - - 3 33"]
+[Solution "d1d8 g8h7 g5g6 g4g6 h5g6"]
+[SolutionSAN "Qd8+ Kh7 g6+ Rxg6 hxg6+"]
+[FEN "6k1/1p4p1/p6p/2p3PP/6r1/P1b2N1R/q7/3Q3K w - - 4 34"]
 [SetUp "1"]
 
-33... Qa2 34. Qd8+ Kh7 35. g6+ Rxg6 36. hxg6+ *
+34. Qd8+ Kh7 35. g6+ Rxg6 36. hxg6+ *

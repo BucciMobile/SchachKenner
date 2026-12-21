@@ -10,9 +10,9 @@
 [Rating "601"]
 [Themes "backRankMate endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/HzoRfMCE/black#46"]
-[Solution "d8d4 c1c8 d4d8 c8d8"]
-[SolutionSAN "Rxd4 Rc8+ Rd8 Rxd8#"]
-[FEN "1N1r2k1/1p3ppp/p7/8/3RP3/8/bP3PPP/2R3K1 b - - 0 23"]
+[Solution "c1c8 d4d8 c8d8"]
+[SolutionSAN "Rc8+ Rd8 Rxd8#"]
+[FEN "1N4k1/1p3ppp/p7/8/3rP3/8/bP3PPP/2R3K1 w - - 0 24"]
 [SetUp "1"]
 
-23... Rxd4 24. Rc8+ Rd8 25. Rxd8# *
+24. Rc8+ Rd8 25. Rxd8# *

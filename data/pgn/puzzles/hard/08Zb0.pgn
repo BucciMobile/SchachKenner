@@ -10,9 +10,9 @@
 [Rating "2614"]
 [Themes "crushing endgame pawnEndgame quietMove veryLong"]
 [GameUrl "https://lichess.org/game/Y7ZrK7bA/black#92"]
-[Solution "d4e3 h3h4 f6g5 f4g5 e3f3 h4h5 f3g3 h5h6"]
-[SolutionSAN "Ke3 h4 fxg5 fxg5 Kf3 h5 Kg3 h6"]
-[FEN "8/6pp/5p2/5KP1/3k1P2/7P/8/8 b - - 0 46"]
+[Solution "h3h4 f6g5 f4g5 e3f3 h4h5 f3g3 h5h6"]
+[SolutionSAN "h4 fxg5 fxg5 Kf3 h5 Kg3 h6"]
+[FEN "8/6pp/5p2/5KP1/5P2/4k2P/8/8 w - - 1 47"]
 [SetUp "1"]
 
-46... Ke3 47. h4 fxg5 48. fxg5 Kf3 49. h5 Kg3 50. h6 *
+47. h4 fxg5 48. fxg5 Kf3 49. h5 Kg3 50. h6 *

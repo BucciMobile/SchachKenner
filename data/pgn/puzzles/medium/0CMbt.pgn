@@ -10,9 +10,9 @@
 [Rating "1320"]
 [Themes "advantage discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/RwnIe26L#27"]
-[Solution "c3d5 f6d5 d4d5 e7g5"]
-[SolutionSAN "Nxd5 Nxd5 Qxd5 Bxg5"]
-[FEN "r2q1rk1/pp1bbppp/5n2/3p2B1/3Q4/2N2BP1/PP2PP1P/R4RK1 w - - 5 14"]
+[Solution "f6d5 d4d5 e7g5"]
+[SolutionSAN "Nxd5 Qxd5 Bxg5"]
+[FEN "r2q1rk1/pp1bbppp/5n2/3N2B1/3Q4/5BP1/PP2PP1P/R4RK1 b - - 0 14"]
 [SetUp "1"]
 
-14. Nxd5 Nxd5 15. Qxd5 Bxg5 *
+14... Nxd5 15. Qxd5 Bxg5 *

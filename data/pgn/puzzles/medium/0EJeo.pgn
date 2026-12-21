@@ -10,9 +10,9 @@
 [Rating "1241"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/9YJkFd37#45"]
-[Solution "d4c2 b6b2"]
-[SolutionSAN "Nxc2 Qxb2#"]
-[FEN "4k2r/4ppbp/1q1p2p1/7P/p2Nn1P1/P3B3/1Pr1N3/K2RQB1R w k - 2 23"]
+[Solution "b6b2"]
+[SolutionSAN "Qxb2#"]
+[FEN "4k2r/4ppbp/1q1p2p1/7P/p3n1P1/P3B3/1PN1N3/K2RQB1R b k - 0 23"]
 [SetUp "1"]
 
-23. Nxc2 Qxb2# *
+23... Qxb2# *

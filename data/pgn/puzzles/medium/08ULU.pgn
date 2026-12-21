@@ -10,9 +10,9 @@
 [Rating "1530"]
 [Themes "endgame mate mateIn2 pin short"]
 [GameUrl "https://lichess.org/game/KrV5hEux#57"]
-[Solution "a5a6 d4f3 g1h1 g3e1"]
-[SolutionSAN "a6 Nf3+ Kh1 Qe1#"]
-[FEN "3Q4/5pkp/2p5/P3p3/3nP3/2N3q1/1PP3P1/6K1 w - - 0 29"]
+[Solution "d4f3 g1h1 g3e1"]
+[SolutionSAN "Nf3+ Kh1 Qe1#"]
+[FEN "3Q4/5pkp/P1p5/4p3/3nP3/2N3q1/1PP3P1/6K1 b - - 0 29"]
 [SetUp "1"]
 
-29. a6 Nf3+ 30. Kh1 Qe1# *
+29... Nf3+ 30. Kh1 Qe1# *

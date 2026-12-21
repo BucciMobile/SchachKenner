@@ -10,9 +10,9 @@
 [Rating "627"]
 [Themes "endgame mate mateIn1 oneMove queenRookEndgame"]
 [GameUrl "https://lichess.org/game/NQTNj8zd/black#80"]
-[Solution "g7h6 d7h7"]
-[SolutionSAN "gxh6 Rh7#"]
-[FEN "6rk/1R1R2p1/1p5Q/p1p5/4p2P/1q4P1/5PK1/8 b - - 0 40"]
+[Solution "d7h7"]
+[SolutionSAN "Rh7#"]
+[FEN "6rk/1R1R4/1p5p/p1p5/4p2P/1q4P1/5PK1/8 w - - 0 41"]
 [SetUp "1"]
 
-40... gxh6 41. Rh7# *
+41. Rh7# *

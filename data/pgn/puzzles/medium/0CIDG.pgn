@@ -10,9 +10,9 @@
 [Rating "1514"]
 [Themes "crushing endgame long pin"]
 [GameUrl "https://lichess.org/game/RBodpUCu/black#48"]
-[Solution "e6h6 d3f5 d4d3 g5h5 h6h5 f5h5"]
-[SolutionSAN "Qh6 Qf5 d3 Rh5 Qxh5 Qxh5+"]
-[FEN "r6k/bp3p2/p3q3/3pP1R1/3p4/3Q1P2/PP3P1P/7K b - - 0 24"]
+[Solution "d3f5 d4d3 g5h5 h6h5 f5h5"]
+[SolutionSAN "Qf5 d3 Rh5 Qxh5 Qxh5+"]
+[FEN "r6k/bp3p2/p6q/3pP1R1/3p4/3Q1P2/PP3P1P/7K w - - 1 25"]
 [SetUp "1"]
 
-24... Qh6 25. Qf5 d3 26. Rh5 Qxh5 27. Qxh5+ *
+25. Qf5 d3 26. Rh5 Qxh5 27. Qxh5+ *

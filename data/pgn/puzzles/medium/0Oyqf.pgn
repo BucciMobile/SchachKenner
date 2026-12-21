@@ -10,9 +10,9 @@
 [Rating "1283"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/CZpWCTVu#41"]
-[Solution "e5f4 g5g1 c1d2 g1f2"]
-[SolutionSAN "Bf4 Qg1+ Kd2 Qxf2+"]
-[FEN "6n1/pkp2p2/1pp5/4B1q1/Q7/8/PPP2P1P/2K5 w - - 1 21"]
+[Solution "g5g1 c1d2 g1f2"]
+[SolutionSAN "Qg1+ Kd2 Qxf2+"]
+[FEN "6n1/pkp2p2/1pp5/6q1/Q4B2/8/PPP2P1P/2K5 b - - 2 21"]
 [SetUp "1"]
 
-21. Bf4 Qg1+ 22. Kd2 Qxf2+ *
+21... Qg1+ 22. Kd2 Qxf2+ *

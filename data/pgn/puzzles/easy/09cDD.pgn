@@ -10,9 +10,9 @@
 [Rating "924"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/ULKHYUT9#39"]
-[Solution "c4e5 c6g2"]
-[SolutionSAN "Ne5 Qxg2#"]
-[FEN "r4rk1/ppp5/2q1ppbp/6p1/1PNP1n2/P6P/1B1QBPP1/2R2RK1 w - - 6 20"]
+[Solution "c6g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "r4rk1/ppp5/2q1ppbp/4N1p1/1P1P1n2/P6P/1B1QBPP1/2R2RK1 b - - 7 20"]
 [SetUp "1"]
 
-20. Ne5 Qxg2# *
+20... Qxg2# *

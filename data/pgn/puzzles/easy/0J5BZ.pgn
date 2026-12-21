@@ -10,9 +10,9 @@
 [Rating "656"]
 [Themes "kingsideAttack mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/ECRZ97LW#19"]
-[Solution "f3e5 d5g2"]
-[SolutionSAN "Ne5 Qxg2#"]
-[FEN "2kr1bnr/1p3ppp/p1b1p3/2pq4/3P4/2P2N2/PP3PPP/RNBQ1RK1 w - - 0 10"]
+[Solution "d5g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "2kr1bnr/1p3ppp/p1b1p3/2pqN3/3P4/2P5/PP3PPP/RNBQ1RK1 b - - 1 10"]
 [SetUp "1"]
 
-10. Ne5 Qxg2# *
+10... Qxg2# *

@@ -10,9 +10,9 @@
 [Rating "573"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/GCwzRET2/black#30"]
-[Solution "d5f4 e4h7"]
-[SolutionSAN "Nf4 Qxh7#"]
-[FEN "r4rk1/b1p2ppp/p4q2/1p1np1N1/1PPnQ3/1B1P4/P4PPP/RNB3K1 b - - 2 15"]
+[Solution "e4h7"]
+[SolutionSAN "Qxh7#"]
+[FEN "r4rk1/b1p2ppp/p4q2/1p2p1N1/1PPnQn2/1B1P4/P4PPP/RNB3K1 w - - 3 16"]
 [SetUp "1"]
 
-15... Nf4 16. Qxh7# *
+16. Qxh7# *

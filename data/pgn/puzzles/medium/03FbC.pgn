@@ -10,9 +10,9 @@
 [Rating "1572"]
 [Themes "crushing endgame fork short"]
 [GameUrl "https://lichess.org/game/A03ZkCfd/black#64"]
-[Solution "g6g5 b4e7 g5f5 e7d8"]
-[SolutionSAN "Rg5 Be7 Rxf5 Bxd8"]
-[FEN "3r2k1/5ppp/p5r1/1p2PP1n/1B1p4/5P2/PP5P/3R1R1K b - - 0 32"]
+[Solution "b4e7 g5f5 e7d8"]
+[SolutionSAN "Be7 Rxf5 Bxd8"]
+[FEN "3r2k1/5ppp/p7/1p2PPrn/1B1p4/5P2/PP5P/3R1R1K w - - 1 33"]
 [SetUp "1"]
 
-32... Rg5 33. Be7 Rxf5 34. Bxd8 *
+33. Be7 Rxf5 34. Bxd8 *

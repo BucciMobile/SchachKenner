@@ -10,9 +10,9 @@
 [Rating "689"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/OgeP9AoP/black#66"]
-[Solution "b4a5 b2b7"]
-[SolutionSAN "Qxa5 Qb7#"]
-[FEN "2r3r1/k1p2p1p/2P4p/R3P3/1q2B3/8/1Q3PP1/6K1 b - - 0 33"]
+[Solution "b2b7"]
+[SolutionSAN "Qb7#"]
+[FEN "2r3r1/k1p2p1p/2P4p/q3P3/4B3/8/1Q3PP1/6K1 w - - 0 34"]
 [SetUp "1"]
 
-33... Qxa5 34. Qb7# *
+34. Qb7# *

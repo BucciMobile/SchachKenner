@@ -10,9 +10,9 @@
 [Rating "1603"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/9sjH2kpm#35"]
-[Solution "g1g2 d7e5 f3e5 g4d1"]
-[SolutionSAN "Kg2 Ne5 Nxe5 Bxd1"]
-[FEN "r4rk1/pp1nppbp/6p1/q2P4/6b1/1BN1BN2/PP3P2/2RQ1RK1 w - - 0 18"]
+[Solution "d7e5 f3e5 g4d1"]
+[SolutionSAN "Ne5 Nxe5 Bxd1"]
+[FEN "r4rk1/pp1nppbp/6p1/q2P4/6b1/1BN1BN2/PP3PK1/2RQ1R2 b - - 1 18"]
 [SetUp "1"]
 
-18. Kg2 Ne5 19. Nxe5 Bxd1 *
+18... Ne5 19. Nxe5 Bxd1 *

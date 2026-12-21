@@ -10,9 +10,9 @@
 [Rating "877"]
 [Themes "crushing endgame fork master masterVsMaster short"]
 [GameUrl "https://lichess.org/game/NySv8zCx/black#72"]
-[Solution "h4g3 c5e4 f6f5 e4g3"]
-[SolutionSAN "Bg3 Ne4+ Kf5 Nxg3+"]
-[FEN "8/8/2p1pkp1/2N4p/3P3b/2PK1P2/1P6/8 b - - 3 36"]
+[Solution "c5e4 f6f5 e4g3"]
+[SolutionSAN "Ne4+ Kf5 Nxg3+"]
+[FEN "8/8/2p1pkp1/2N4p/3P4/2PK1Pb1/1P6/8 w - - 4 37"]
 [SetUp "1"]
 
-36... Bg3 37. Ne4+ Kf5 38. Nxg3+ *
+37. Ne4+ Kf5 38. Nxg3+ *

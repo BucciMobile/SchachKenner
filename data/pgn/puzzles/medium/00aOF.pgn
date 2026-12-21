@@ -10,9 +10,9 @@
 [Rating "1245"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/9tRSkE9Q#47"]
-[Solution "e1e7 a5c5 f1f2 c5e7"]
-[SolutionSAN "Re7 Qc5+ Rf2 Qxe7"]
-[FEN "3r2k1/pp5p/5pbQ/q2p4/6PP/1Br2P2/P1P5/4RRK1 w - - 0 24"]
+[Solution "a5c5 f1f2 c5e7"]
+[SolutionSAN "Qc5+ Rf2 Qxe7"]
+[FEN "3r2k1/pp2R2p/5pbQ/q2p4/6PP/1Br2P2/P1P5/5RK1 b - - 1 24"]
 [SetUp "1"]
 
-24. Re7 Qc5+ 25. Rf2 Qxe7 *
+24... Qc5+ 25. Rf2 Qxe7 *

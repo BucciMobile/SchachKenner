@@ -10,9 +10,9 @@
 [Rating "1313"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/aaqTkQVF#75"]
-[Solution "e4f4 d5e5"]
-[SolutionSAN "Kf4 Qe5#"]
-[FEN "rk6/p1R2Q2/2ppN2B/3q4/4K3/6rP/6P1/8 w - - 4 38"]
+[Solution "d5e5"]
+[SolutionSAN "Qe5#"]
+[FEN "rk6/p1R2Q2/2ppN2B/3q4/5K2/6rP/6P1/8 b - - 5 38"]
 [SetUp "1"]
 
-38. Kf4 Qe5# *
+38... Qe5# *

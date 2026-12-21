@@ -10,9 +10,9 @@
 [Rating "1557"]
 [Themes "advancedPawn crushing endgame promotion short"]
 [GameUrl "https://lichess.org/game/GmoYQzJ1#83"]
-[Solution "h6h7 a3d3 g3d3 c2c1q"]
-[SolutionSAN "h7 Rxd3 Rxd3 c1=Q+"]
-[FEN "8/2k5/p6P/8/1p6/r2N2R1/2p5/6K1 w - - 2 42"]
+[Solution "a3d3 g3d3 c2c1q"]
+[SolutionSAN "Rxd3 Rxd3 c1=Q+"]
+[FEN "8/2k4P/p7/8/1p6/r2N2R1/2p5/6K1 b - - 0 42"]
 [SetUp "1"]
 
-42. h7 Rxd3 43. Rxd3 c1=Q+ *
+42... Rxd3 43. Rxd3 c1=Q+ *

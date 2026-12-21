@@ -10,9 +10,9 @@
 [Rating "1036"]
 [Themes "crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/ti8XGlJ9/black#82"]
-[Solution "h7h5 e2d2 e3d2 f1e2 d2d1q e2d1"]
-[SolutionSAN "h5 Rxd2 exd2 Ke2 d1=Q+ Kxd1"]
-[FEN "7k/7p/1p6/1P6/P4p2/4pP1P/3rR3/5K2 b - - 2 41"]
+[Solution "e2d2 e3d2 f1e2 d2d1q e2d1"]
+[SolutionSAN "Rxd2 exd2 Ke2 d1=Q+ Kxd1"]
+[FEN "7k/8/1p6/1P5p/P4p2/4pP1P/3rR3/5K2 w - - 0 42"]
 [SetUp "1"]
 
-41... h5 42. Rxd2 exd2 43. Ke2 d1=Q+ 44. Kxd1 *
+42. Rxd2 exd2 43. Ke2 d1=Q+ 44. Kxd1 *

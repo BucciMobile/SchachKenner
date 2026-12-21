@@ -10,9 +10,9 @@
 [Rating "1116"]
 [Themes "deflection endgame mate mateIn2 rookEndgame short"]
 [GameUrl "https://lichess.org/game/iN9cpPcA#77"]
-[Solution "c2b3 d8d3 b3a4 d2a2"]
-[SolutionSAN "Kb3 R8d3+ Ka4 Rxa2#"]
-[FEN "3r4/R5pk/4pp1p/1Pp4P/2P2P2/4PP2/R1Kr4/8 w - - 3 39"]
+[Solution "d8d3 b3a4 d2a2"]
+[SolutionSAN "R8d3+ Ka4 Rxa2#"]
+[FEN "3r4/R5pk/4pp1p/1Pp4P/2P2P2/1K2PP2/R2r4/8 b - - 4 39"]
 [SetUp "1"]
 
-39. Kb3 R8d3+ 40. Ka4 Rxa2# *
+39... R8d3+ 40. Ka4 Rxa2# *

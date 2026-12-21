@@ -10,9 +10,9 @@
 [Rating "729"]
 [Themes "kingsideAttack mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/yDIQZ6Ir/black#18"]
-[Solution "d5f4 d3h7"]
-[SolutionSAN "Nxf4 Qxh7#"]
-[FEN "r1bq1rk1/pppp1ppp/2n5/3nP1N1/1b1P1B2/2NQ4/PPP3PP/R3KB1R b KQ - 2 9"]
+[Solution "d3h7"]
+[SolutionSAN "Qxh7#"]
+[FEN "r1bq1rk1/pppp1ppp/2n5/4P1N1/1b1P1n2/2NQ4/PPP3PP/R3KB1R w KQ - 0 10"]
 [SetUp "1"]
 
-9... Nxf4 10. Qxh7# *
+10. Qxh7# *

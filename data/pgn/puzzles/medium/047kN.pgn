@@ -10,9 +10,9 @@
 [Rating "1231"]
 [Themes "advantage endgame master short skewer"]
 [GameUrl "https://lichess.org/game/uY7LqDCA#73"]
-[Solution "b3b6 c1e3 d4c4 e3b6"]
-[SolutionSAN "Rxb6 Be3+ Kc4 Bxb6"]
-[FEN "8/3R1pkp/1p6/p7/P2K4/1R1P2P1/4r2P/2b5 w - - 0 37"]
+[Solution "c1e3 d4c4 e3b6"]
+[SolutionSAN "Be3+ Kc4 Bxb6"]
+[FEN "8/3R1pkp/1R6/p7/P2K4/3P2P1/4r2P/2b5 b - - 0 37"]
 [SetUp "1"]
 
-37. Rxb6 Be3+ 38. Kc4 Bxb6 *
+37... Be3+ 38. Kc4 Bxb6 *

@@ -10,9 +10,9 @@
 [Rating "1765"]
 [Themes "deflection mate mateIn2 middlegame pin short"]
 [GameUrl "https://lichess.org/game/lGCauifF#49"]
-[Solution "h4f6 a3d3 d2e1 d3e3"]
-[SolutionSAN "Qxf6 Qxd3+ Ke1 Qxe3#"]
-[FEN "2r3k1/5p1p/4pnpP/Bb1p4/p2P3Q/q2BPP2/1rPK2P1/3R3R w - - 5 25"]
+[Solution "a3d3 d2e1 d3e3"]
+[SolutionSAN "Qxd3+ Ke1 Qxe3#"]
+[FEN "2r3k1/5p1p/4pQpP/Bb1p4/p2P4/q2BPP2/1rPK2P1/3R3R b - - 0 25"]
 [SetUp "1"]
 
-25. Qxf6 Qxd3+ 26. Ke1 Qxe3# *
+25... Qxd3+ 26. Ke1 Qxe3# *

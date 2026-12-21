@@ -10,9 +10,9 @@
 [Rating "1547"]
 [Themes "advantage deflection endgame short"]
 [GameUrl "https://lichess.org/game/0DMopPJF/black#74"]
-[Solution "c6b5 a3a4 b5a4 g6b6"]
-[SolutionSAN "Kb5 a4+ Kxa4 Rxb6"]
-[FEN "r7/8/pbk3RB/8/2b5/P7/5PPP/6K1 b - - 0 37"]
+[Solution "a3a4 b5a4 g6b6"]
+[SolutionSAN "a4+ Kxa4 Rxb6"]
+[FEN "r7/8/pb4RB/1k6/2b5/P7/5PPP/6K1 w - - 1 38"]
 [SetUp "1"]
 
-37... Kb5 38. a4+ Kxa4 39. Rxb6 *
+38. a4+ Kxa4 39. Rxb6 *

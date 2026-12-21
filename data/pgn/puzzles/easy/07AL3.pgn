@@ -10,9 +10,9 @@
 [Rating "825"]
 [Themes "endgame mate mateIn2 short xRayAttack"]
 [GameUrl "https://lichess.org/game/lNaGfZNz#81"]
-[Solution "e3d2 e8e1 d2e1 b4e1"]
-[SolutionSAN "Bd2 Rxe1+ Bxe1 Qxe1#"]
-[FEN "4r2k/p5p1/3Q1p1p/2P5/1q6/4B3/P4PPP/4R1K1 w - - 6 41"]
+[Solution "e8e1 d2e1 b4e1"]
+[SolutionSAN "Rxe1+ Bxe1 Qxe1#"]
+[FEN "4r2k/p5p1/3Q1p1p/2P5/1q6/8/P2B1PPP/4R1K1 b - - 7 41"]
 [SetUp "1"]
 
-41. Bd2 Rxe1+ 42. Bxe1 Qxe1# *
+41... Rxe1+ 42. Bxe1 Qxe1# *

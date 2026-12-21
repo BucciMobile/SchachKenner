@@ -10,9 +10,9 @@
 [Rating "1729"]
 [Themes "crushing long middlegame"]
 [GameUrl "https://lichess.org/game/sapx9F8N#51"]
-[Solution "g1f2 e2c3 d1d6 c3e4 f3e4 d8d6"]
-[SolutionSAN "Kf2 Nxc3 Rxd6 Nxe4+ fxe4 Rxd6"]
-[FEN "3r3k/1p4p1/p1nr3p/8/4B3/P1N2P2/1P2n1PP/3R1RK1 w - - 5 26"]
+[Solution "e2c3 d1d6 c3e4 f3e4 d8d6"]
+[SolutionSAN "Nxc3 Rxd6 Nxe4+ fxe4 Rxd6"]
+[FEN "3r3k/1p4p1/p1nr3p/8/4B3/P1N2P2/1P2nKPP/3R1R2 b - - 6 26"]
 [SetUp "1"]
 
-26. Kf2 Nxc3 27. Rxd6 Nxe4+ 28. fxe4 Rxd6 *
+26... Nxc3 27. Rxd6 Nxe4+ 28. fxe4 Rxd6 *

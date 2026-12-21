@@ -10,9 +10,9 @@
 [Rating "1836"]
 [Themes "advantage endgame kingsideAttack short"]
 [GameUrl "https://lichess.org/game/xbfdjky9/black#52"]
-[Solution "g6d6 f2h4 h5f6 d5f6"]
-[SolutionSAN "Qd6 Qh4 Nf6 Nxf6+"]
-[FEN "3r2k1/p4pp1/1p4qp/2pNp2n/2P1P3/5P1P/PP3QP1/3R2K1 b - - 0 26"]
+[Solution "f2h4 h5f6 d5f6"]
+[SolutionSAN "Qh4 Nf6 Nxf6+"]
+[FEN "3r2k1/p4pp1/1p1q3p/2pNp2n/2P1P3/5P1P/PP3QP1/3R2K1 w - - 1 27"]
 [SetUp "1"]
 
-26... Qd6 27. Qh4 Nf6 28. Nxf6+ *
+27. Qh4 Nf6 28. Nxf6+ *

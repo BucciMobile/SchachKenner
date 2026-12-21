@@ -10,9 +10,9 @@
 [Rating "1408"]
 [Themes "crushing endgame long"]
 [GameUrl "https://lichess.org/game/yviAzG3k#49"]
-[Solution "g1h1 e4g3 h1h2 g3f1 d2f1 f2c2"]
-[SolutionSAN "Kh1 Ng3+ Kh2 Nf1+ Nxf1 Qxc2"]
-[FEN "6k1/p4pp1/2n4p/1p1P4/3Pn3/2P2N1P/P1QN1qP1/6K1 w - - 0 25"]
+[Solution "e4g3 h1h2 g3f1 d2f1 f2c2"]
+[SolutionSAN "Ng3+ Kh2 Nf1+ Nxf1 Qxc2"]
+[FEN "6k1/p4pp1/2n4p/1p1P4/3Pn3/2P2N1P/P1QN1qP1/7K b - - 1 25"]
 [SetUp "1"]
 
-25. Kh1 Ng3+ 26. Kh2 Nf1+ 27. Nxf1 Qxc2 *
+25... Ng3+ 26. Kh2 Nf1+ 27. Nxf1 Qxc2 *

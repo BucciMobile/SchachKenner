@@ -10,9 +10,9 @@
 [Rating "433"]
 [Themes "endgame mate mateIn2 operaMate short"]
 [GameUrl "https://lichess.org/game/XKExX2pC#69"]
-[Solution "e4g5 b2b1 g1h2 b1h1"]
-[SolutionSAN "Nxg5 Rb1+ Kh2 Rh1#"]
-[FEN "8/1k6/7R/p3p1p1/P3N3/1P3bPP/1r3P2/6K1 w - - 1 35"]
+[Solution "b2b1 g1h2 b1h1"]
+[SolutionSAN "Rb1+ Kh2 Rh1#"]
+[FEN "8/1k6/7R/p3p1N1/P7/1P3bPP/1r3P2/6K1 b - - 0 35"]
 [SetUp "1"]
 
-35. Nxg5 Rb1+ 36. Kh2 Rh1# *
+35... Rb1+ 36. Kh2 Rh1# *

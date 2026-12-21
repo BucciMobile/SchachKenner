@@ -10,9 +10,9 @@
 [Rating "1984"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/CpuPpbvS/black#60"]
-[Solution "g7g6 h4c4 b6c4 f3c6"]
-[SolutionSAN "g6 Rxc4 Nxc4 Bxc6"]
-[FEN "3r2k1/1pp2ppp/1nn1p3/4P1Q1/Ppq4R/5BP1/5PKP/8 b - - 1 30"]
+[Solution "h4c4 b6c4 f3c6"]
+[SolutionSAN "Rxc4 Nxc4 Bxc6"]
+[FEN "3r2k1/1pp2p1p/1nn1p1p1/4P1Q1/Ppq4R/5BP1/5PKP/8 w - - 0 31"]
 [SetUp "1"]
 
-30... g6 31. Rxc4 Nxc4 32. Bxc6 *
+31. Rxc4 Nxc4 32. Bxc6 *

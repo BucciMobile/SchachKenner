@@ -10,9 +10,9 @@
 [Rating "1457"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/LPUpfznj/black#44"]
-[Solution "g4e6 e2e3 b6e3 e1e3"]
-[SolutionSAN "Be6 Qxe3 Qxe3 Rxe3"]
-[FEN "2r1r1k1/pp3ppp/1q6/8/6b1/1BP1nN2/P3Q1PP/3RR2K b - - 7 22"]
+[Solution "e2e3 b6e3 e1e3"]
+[SolutionSAN "Qxe3 Qxe3 Rxe3"]
+[FEN "2r1r1k1/pp3ppp/1q2b3/8/8/1BP1nN2/P3Q1PP/3RR2K w - - 8 23"]
 [SetUp "1"]
 
-22... Be6 23. Qxe3 Qxe3 24. Rxe3 *
+23. Qxe3 Qxe3 24. Rxe3 *

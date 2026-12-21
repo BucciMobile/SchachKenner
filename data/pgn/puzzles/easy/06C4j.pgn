@@ -10,9 +10,9 @@
 [Rating "874"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/RXuZxkNg#35"]
-[Solution "f3d2 g4g2"]
-[SolutionSAN "Nxd2 Qxg2#"]
-[FEN "2Nr2k1/1b2bppp/np2p3/8/2B3q1/1P3N2/P2n1PPP/2RQ1RK1 w - - 0 18"]
+[Solution "g4g2"]
+[SolutionSAN "Qxg2#"]
+[FEN "2Nr2k1/1b2bppp/np2p3/8/2B3q1/1P6/P2N1PPP/2RQ1RK1 b - - 0 18"]
 [SetUp "1"]
 
-18. Nxd2 Qxg2# *
+18... Qxg2# *

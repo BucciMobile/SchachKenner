@@ -10,9 +10,9 @@
 [Rating "974"]
 [Themes "mate mateIn1 middlegame oneMove queensideAttack"]
 [GameUrl "https://lichess.org/game/L9EpuxGc/black#52"]
-[Solution "c6e5 h7c7"]
-[SolutionSAN "Nxe5 Qxc7#"]
-[FEN "2k2r2/1pp4Q/p1nrp3/3pNn2/3P4/8/4q1PP/2R2RK1 b - - 4 26"]
+[Solution "h7c7"]
+[SolutionSAN "Qxc7#"]
+[FEN "2k2r2/1pp4Q/p2rp3/3pnn2/3P4/8/4q1PP/2R2RK1 w - - 0 27"]
 [SetUp "1"]
 
-26... Nxe5 27. Qxc7# *
+27. Qxc7# *

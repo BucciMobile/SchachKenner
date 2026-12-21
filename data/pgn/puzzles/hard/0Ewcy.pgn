@@ -10,9 +10,9 @@
 [Rating "1839"]
 [Themes "fork mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/xsnuLHJm/black#48"]
-[Solution "h6h5 f5h7 f8h6 h7h6"]
-[SolutionSAN "Kh5 Qh7+ Bh6 Qxh6#"]
-[FEN "r2q1br1/ppp5/1n1pp2k/5QP1/5n2/8/PPP2P1P/RN2K1R1 b Q - 0 24"]
+[Solution "f5h7 f8h6 h7h6"]
+[SolutionSAN "Qh7+ Bh6 Qxh6#"]
+[FEN "r2q1br1/ppp5/1n1pp3/5QPk/5n2/8/PPP2P1P/RN2K1R1 w Q - 1 25"]
 [SetUp "1"]
 
-24... Kh5 25. Qh7+ Bh6 26. Qxh6# *
+25. Qh7+ Bh6 26. Qxh6# *

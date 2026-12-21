@@ -10,9 +10,9 @@
 [Rating "1406"]
 [Themes "advantage discoveredAttack discoveredCheck intermezzo kingsideAttack long middlegame"]
 [GameUrl "https://lichess.org/game/HIXIuFaM#49"]
-[Solution "f3g4 e3f2 g1f2 f5g4 f2g1 g4h3"]
-[SolutionSAN "fxg4 Qxf2+ Kxf2 fxg4+ Kg1 gxh3"]
-[FEN "4rr1k/2p3pp/p2P4/1p3p2/1P4n1/1BP1qP1R/P4QP1/R5K1 w - - 0 25"]
+[Solution "e3f2 g1f2 f5g4 f2g1 g4h3"]
+[SolutionSAN "Qxf2+ Kxf2 fxg4+ Kg1 gxh3"]
+[FEN "4rr1k/2p3pp/p2P4/1p3p2/1P4P1/1BP1q2R/P4QP1/R5K1 b - - 0 25"]
 [SetUp "1"]
 
-25. fxg4 Qxf2+ 26. Kxf2 fxg4+ 27. Kg1 gxh3 *
+25... Qxf2+ 26. Kxf2 fxg4+ 27. Kg1 gxh3 *

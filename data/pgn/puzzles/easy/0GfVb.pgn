@@ -10,9 +10,9 @@
 [Rating "671"]
 [Themes "backRankMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/Sy1OZwMx/black#36"]
-[Solution "a8d8 d1d8"]
-[SolutionSAN "Rxd8 Rxd8#"]
-[FEN "r2Q1k1r/pp2npp1/2p4p/4Pq2/5P2/2N3B1/PPP3PP/2KR1B1R b - - 2 18"]
+[Solution "d1d8"]
+[SolutionSAN "Rxd8#"]
+[FEN "3r1k1r/pp2npp1/2p4p/4Pq2/5P2/2N3B1/PPP3PP/2KR1B1R w - - 0 19"]
 [SetUp "1"]
 
-18... Rxd8 19. Rxd8# *
+19. Rxd8# *

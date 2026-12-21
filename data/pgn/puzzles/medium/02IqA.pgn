@@ -10,9 +10,9 @@
 [Rating "1691"]
 [Themes "crushing discoveredAttack middlegame pin short"]
 [GameUrl "https://lichess.org/game/Mmiinbsg/black#68"]
-[Solution "d6h6 f5f6 h6f6 h3d7"]
-[SolutionSAN "Rxh6 f6+ Rxf6 Qxd7"]
-[FEN "2r5/3qp1kp/3r3P/p4Pp1/5R2/1Pp4Q/P2n1R2/2B3K1 b - - 0 34"]
+[Solution "f5f6 h6f6 h3d7"]
+[SolutionSAN "f6+ Rxf6 Qxd7"]
+[FEN "2r5/3qp1kp/7r/p4Pp1/5R2/1Pp4Q/P2n1R2/2B3K1 w - - 0 35"]
 [SetUp "1"]
 
-34... Rxh6 35. f6+ Rxf6 36. Qxd7 *
+35. f6+ Rxf6 36. Qxd7 *

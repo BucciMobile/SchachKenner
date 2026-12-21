@@ -10,9 +10,9 @@
 [Rating "1851"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/l7Qg5deL#69"]
-[Solution "a8h8 f5g5 g2g3 d5f4"]
-[SolutionSAN "Qh8 Rg5 g3 Nf4"]
-[FEN "Q7/2p2kpp/3p4/R2n1r2/4q3/1P5P/2P2PP1/5RK1 w - - 5 35"]
+[Solution "f5g5 g2g3 d5f4"]
+[SolutionSAN "Rg5 g3 Nf4"]
+[FEN "7Q/2p2kpp/3p4/R2n1r2/4q3/1P5P/2P2PP1/5RK1 b - - 6 35"]
 [SetUp "1"]
 
-35. Qh8 Rg5 36. g3 Nf4 *
+35... Rg5 36. g3 Nf4 *

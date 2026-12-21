@@ -10,9 +10,9 @@
 [Rating "707"]
 [Themes "hangingPiece kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/izyYWz2P#35"]
-[Solution "c1e3 b6e3"]
-[SolutionSAN "Be3 Qxe3#"]
-[FEN "r1b1nrk1/pp2p2p/1q1b2p1/3P2N1/8/2N5/PP2B1P1/R1BQ2KR w - - 4 18"]
+[Solution "b6e3"]
+[SolutionSAN "Qxe3#"]
+[FEN "r1b1nrk1/pp2p2p/1q1b2p1/3P2N1/8/2N1B3/PP2B1P1/R2Q2KR b - - 5 18"]
 [SetUp "1"]
 
-18. Be3 Qxe3# *
+18... Qxe3# *

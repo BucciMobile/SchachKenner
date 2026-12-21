@@ -10,9 +10,9 @@
 [Rating "1371"]
 [Themes "attraction endgame kingsideAttack mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/Ukn1tTsd/black#64"]
-[Solution "d1d2 h6h7 h8h7 f4h4"]
-[SolutionSAN "Rd2 Qxh7+ Kxh7 Rh4#"]
-[FEN "6rk/2p2p1p/p3pPpQ/1p6/5R2/5RKP/PPP1q1P1/3r4 b - - 9 32"]
+[Solution "h6h7 h8h7 f4h4"]
+[SolutionSAN "Qxh7+ Kxh7 Rh4#"]
+[FEN "6rk/2p2p1p/p3pPpQ/1p6/5R2/5RKP/PPPrq1P1/8 w - - 10 33"]
 [SetUp "1"]
 
-32... Rd2 33. Qxh7+ Kxh7 34. Rh4# *
+33. Qxh7+ Kxh7 34. Rh4# *

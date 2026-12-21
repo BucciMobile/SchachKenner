@@ -10,9 +10,9 @@
 [Rating "1373"]
 [Themes "advantage middlegame oneMove"]
 [GameUrl "https://lichess.org/game/jgc9R6IG#29"]
-[Solution "d2b3 e5e4"]
-[SolutionSAN "Nb3 e4"]
-[FEN "r4rk1/2p3pp/p1pq4/1p2pb2/8/3P1N1P/PPPN1KP1/R1BQ4 w - - 1 15"]
+[Solution "e5e4"]
+[SolutionSAN "e4"]
+[FEN "r4rk1/2p3pp/p1pq4/1p2pb2/8/1N1P1N1P/PPP2KP1/R1BQ4 b - - 2 15"]
 [SetUp "1"]
 
-15. Nb3 e4 *
+15... e4 *

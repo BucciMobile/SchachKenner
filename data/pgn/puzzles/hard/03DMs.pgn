@@ -10,9 +10,9 @@
 [Rating "2427"]
 [Themes "crushing kingsideAttack middlegame pin short"]
 [GameUrl "https://lichess.org/game/P3UpyKfh/black#66"]
-[Solution "d7c6 d5f6 g7f6 g2g6"]
-[SolutionSAN "Qc6 Nf6+ gxf6 Rxg6+"]
-[FEN "1r4k1/3q1pp1/p2b2n1/Bp1Nr3/8/PQ6/1PP3RP/2K2R2 b - - 0 33"]
+[Solution "d5f6 g7f6 g2g6"]
+[SolutionSAN "Nf6+ gxf6 Rxg6+"]
+[FEN "1r4k1/5pp1/p1qb2n1/Bp1Nr3/8/PQ6/1PP3RP/2K2R2 w - - 1 34"]
 [SetUp "1"]
 
-33... Qc6 34. Nf6+ gxf6 35. Rxg6+ *
+34. Nf6+ gxf6 35. Rxg6+ *

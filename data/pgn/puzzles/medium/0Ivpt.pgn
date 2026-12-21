@@ -10,9 +10,9 @@
 [Rating "1252"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/1hLpkx6d/black#36"]
-[Solution "g4f3 f4g6"]
-[SolutionSAN "Bxf3 Ng6#"]
-[FEN "rn1qrk2/pp4p1/1b5p/8/1P2nNb1/PQ3N2/3B1PPP/R4RK1 b - - 3 18"]
+[Solution "f4g6"]
+[SolutionSAN "Ng6#"]
+[FEN "rn1qrk2/pp4p1/1b5p/8/1P2nN2/PQ3b2/3B1PPP/R4RK1 w - - 0 19"]
 [SetUp "1"]
 
-18... Bxf3 19. Ng6# *
+19. Ng6# *

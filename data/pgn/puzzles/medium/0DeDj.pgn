@@ -10,9 +10,9 @@
 [Rating "1210"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/xhAvBwkW/black#32"]
-[Solution "e8f8 h5f7"]
-[SolutionSAN "Kxf8 Qf7#"]
-[FEN "rnb1kR2/ppp3pp/8/4N2Q/1b1q4/2N1n3/PP4PP/R5K1 b - - 1 16"]
+[Solution "h5f7"]
+[SolutionSAN "Qf7#"]
+[FEN "rnb2k2/ppp3pp/8/4N2Q/1b1q4/2N1n3/PP4PP/R5K1 w - - 0 17"]
 [SetUp "1"]
 
-16... Kxf8 17. Qf7# *
+17. Qf7# *

@@ -10,9 +10,9 @@
 [Rating "1409"]
 [Themes "advancedPawn crushing endgame knightEndgame short"]
 [GameUrl "https://lichess.org/game/jXFjUSJk#101"]
-[Solution "c5a6 c4c3 b3b4 c3c2"]
-[SolutionSAN "Nxa6 c3 b4 c2"]
-[FEN "8/8/b1k5/p1N5/2p5/1P4P1/P6P/6K1 w - - 1 51"]
+[Solution "c4c3 b3b4 c3c2"]
+[SolutionSAN "c3 b4 c2"]
+[FEN "8/8/N1k5/p7/2p5/1P4P1/P6P/6K1 b - - 0 51"]
 [SetUp "1"]
 
-51. Nxa6 c3 52. b4 c2 *
+51... c3 52. b4 c2 *

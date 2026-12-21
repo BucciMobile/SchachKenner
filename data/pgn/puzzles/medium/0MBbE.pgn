@@ -10,9 +10,9 @@
 [Rating "1312"]
 [Themes "advantage middlegame short"]
 [GameUrl "https://lichess.org/game/ZbThyOcW/black#42"]
-[Solution "f4f3 e2c4 g8h8 d4f5"]
-[SolutionSAN "f3 Qc4+ Kh8 Nxf5"]
-[FEN "r3r1k1/p1q3pp/1pp5/5b2/3Npp2/P1P4P/1P1RQPP1/R5K1 b - - 1 21"]
+[Solution "e2c4 g8h8 d4f5"]
+[SolutionSAN "Qc4+ Kh8 Nxf5"]
+[FEN "r3r1k1/p1q3pp/1pp5/5b2/3Np3/P1P2p1P/1P1RQPP1/R5K1 w - - 0 22"]
 [SetUp "1"]
 
-21... f3 22. Qc4+ Kh8 23. Nxf5 *
+22. Qc4+ Kh8 23. Nxf5 *

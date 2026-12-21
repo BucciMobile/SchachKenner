@@ -10,9 +10,9 @@
 [Rating "1990"]
 [Themes "advantage defensiveMove discoveredAttack middlegame short"]
 [GameUrl "https://lichess.org/game/qi7ke81T/black#18"]
-[Solution "a1b1 e1d2 g8h6 h1b1"]
-[SolutionSAN "Qxb1+ Kd2 Nh6 Rxb1"]
-[FEN "r1b1k1nr/pppp1ppp/2N5/8/2B1P3/4PQ2/P1P3PP/qN2K2R b Kkq - 1 9"]
+[Solution "e1d2 g8h6 h1b1"]
+[SolutionSAN "Kd2 Nh6 Rxb1"]
+[FEN "r1b1k1nr/pppp1ppp/2N5/8/2B1P3/4PQ2/P1P3PP/1q2K2R w Kkq - 0 10"]
 [SetUp "1"]
 
-9... Qxb1+ 10. Kd2 Nh6 11. Rxb1 *
+10. Kd2 Nh6 11. Rxb1 *

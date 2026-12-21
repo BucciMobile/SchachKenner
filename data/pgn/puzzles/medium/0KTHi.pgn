@@ -10,9 +10,9 @@
 [Rating "1385"]
 [Themes "advancedPawn crushing endgame hangingPiece long promotion"]
 [GameUrl "https://lichess.org/game/LZ3dbBhO/black#78"]
-[Solution "h4h3 e2f4 h3h2 c6c7 h2h1q c7c8q"]
-[SolutionSAN "h3 Nxf4 h2 c7 h1=Q c8=Q+"]
-[FEN "6k1/8/p1P5/3p4/3P1b1p/3Kp3/PP2N3/8 b - - 1 39"]
+[Solution "e2f4 h3h2 c6c7 h2h1q c7c8q"]
+[SolutionSAN "Nxf4 h2 c7 h1=Q c8=Q+"]
+[FEN "6k1/8/p1P5/3p4/3P1b2/3Kp2p/PP2N3/8 w - - 0 40"]
 [SetUp "1"]
 
-39... h3 40. Nxf4 h2 41. c7 h1=Q 42. c8=Q+ *
+40. Nxf4 h2 41. c7 h1=Q 42. c8=Q+ *

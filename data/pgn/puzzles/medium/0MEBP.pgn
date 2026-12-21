@@ -10,9 +10,9 @@
 [Rating "1289"]
 [Themes "kingsideAttack mate mateIn2 middlegame pin short"]
 [GameUrl "https://lichess.org/game/O3zRjE2I/black#38"]
-[Solution "e7e6 f3f8 a8f8 g3g7"]
-[SolutionSAN "Rxe6 Rxf8+ Rxf8 Qxg7#"]
-[FEN "r4bk1/1b2r1p1/pqnNB2B/1pp1n3/8/2NP1RQ1/PPP3PP/R6K b - - 0 19"]
+[Solution "f3f8 a8f8 g3g7"]
+[SolutionSAN "Rxf8+ Rxf8 Qxg7#"]
+[FEN "r4bk1/1b4p1/pqnNr2B/1pp1n3/8/2NP1RQ1/PPP3PP/R6K w - - 0 20"]
 [SetUp "1"]
 
-19... Rxe6 20. Rxf8+ Rxf8 21. Qxg7# *
+20. Rxf8+ Rxf8 21. Qxg7# *

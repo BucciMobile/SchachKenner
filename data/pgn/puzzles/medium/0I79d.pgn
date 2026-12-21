@@ -10,9 +10,9 @@
 [Rating "1481"]
 [Themes "mate mateIn2 middlegame queensideAttack sacrifice short xRayAttack"]
 [GameUrl "https://lichess.org/game/EeaBRJ51#35"]
-[Solution "c3e4 a8a1 b2a1 f6a1"]
-[SolutionSAN "Ne4 Ra1+ Bxa1 Qxa1#"]
-[FEN "r4kr1/1bpB3p/4pq2/8/1b6/2N2NP1/1BP1QP1P/2KR3R w - - 1 18"]
+[Solution "a8a1 b2a1 f6a1"]
+[SolutionSAN "Ra1+ Bxa1 Qxa1#"]
+[FEN "r4kr1/1bpB3p/4pq2/8/1b2N3/5NP1/1BP1QP1P/2KR3R b - - 2 18"]
 [SetUp "1"]
 
-18. Ne4 Ra1+ 19. Bxa1 Qxa1# *
+18... Ra1+ 19. Bxa1 Qxa1# *

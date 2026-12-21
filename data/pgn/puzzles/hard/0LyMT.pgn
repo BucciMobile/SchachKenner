@@ -10,9 +10,9 @@
 [Rating "1817"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/PBARgO34#45"]
-[Solution "d4g4 h5h2 g4c8 h8g7"]
-[SolutionSAN "Qg4 Qh2 Qc8+ Kg7"]
-[FEN "7k/ppp2p1p/3b1p2/3r3q/3Q4/5P2/PP1N4/R2K1R2 w - - 0 23"]
+[Solution "h5h2 g4c8 h8g7"]
+[SolutionSAN "Qh2 Qc8+ Kg7"]
+[FEN "7k/ppp2p1p/3b1p2/3r3q/6Q1/5P2/PP1N4/R2K1R2 b - - 1 23"]
 [SetUp "1"]
 
-23. Qg4 Qh2 24. Qc8+ Kg7 *
+23... Qh2 24. Qc8+ Kg7 *

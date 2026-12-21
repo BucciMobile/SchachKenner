@@ -10,9 +10,9 @@
 [Rating "2122"]
 [Themes "advantage endgame long pin"]
 [GameUrl "https://lichess.org/game/eDUBce3f/black#50"]
-[Solution "e8e6 d1d8 g8h7 b5f5 e6g6 f3e5"]
-[SolutionSAN "Re6 Rd8+ Kh7 Qf5+ Rg6 Ne5"]
-[FEN "4r1k1/pp3pp1/7p/1Q6/8/4qN1P/KPP1n1P1/3R4 b - - 1 25"]
+[Solution "d1d8 g8h7 b5f5 e6g6 f3e5"]
+[SolutionSAN "Rd8+ Kh7 Qf5+ Rg6 Ne5"]
+[FEN "6k1/pp3pp1/4r2p/1Q6/8/4qN1P/KPP1n1P1/3R4 w - - 2 26"]
 [SetUp "1"]
 
-25... Re6 26. Rd8+ Kh7 27. Qf5+ Rg6 28. Ne5 *
+26. Rd8+ Kh7 27. Qf5+ Rg6 28. Ne5 *

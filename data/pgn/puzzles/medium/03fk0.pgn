@@ -10,9 +10,9 @@
 [Rating "1502"]
 [Themes "crushing middlegame short"]
 [GameUrl "https://lichess.org/game/G76F7THT/black#30"]
-[Solution "g8h8 d1h5 d8g5 h5g5"]
-[SolutionSAN "Kh8 Qh5 Qg5 Qxg5"]
-[FEN "r1bq1rk1/pp3ppB/2p1p3/8/2NP4/2n1P3/P4PPP/1R1Q1RK1 b - - 0 15"]
+[Solution "d1h5 d8g5 h5g5"]
+[SolutionSAN "Qh5 Qg5 Qxg5"]
+[FEN "r1bq1r1k/pp3ppB/2p1p3/8/2NP4/2n1P3/P4PPP/1R1Q1RK1 w - - 1 16"]
 [SetUp "1"]
 
-15... Kh8 16. Qh5 Qg5 17. Qxg5 *
+16. Qh5 Qg5 17. Qxg5 *

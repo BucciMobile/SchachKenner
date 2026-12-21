@@ -10,9 +10,9 @@
 [Rating "1233"]
 [Themes "advantage discoveredAttack kingsideAttack middlegame short"]
 [GameUrl "https://lichess.org/game/TbNHcLzM#25"]
-[Solution "e5d4 d6h2 g1h2 d8d4"]
-[SolutionSAN "Qd4 Bxh2+ Kxh2 Qxd4"]
-[FEN "1r1q1rk1/ppp2ppp/3bb3/4Q3/4N3/3P4/PPP2PPP/R1B2RK1 w - - 1 13"]
+[Solution "d6h2 g1h2 d8d4"]
+[SolutionSAN "Bxh2+ Kxh2 Qxd4"]
+[FEN "1r1q1rk1/ppp2ppp/3bb3/8/3QN3/3P4/PPP2PPP/R1B2RK1 b - - 2 13"]
 [SetUp "1"]
 
-13. Qd4 Bxh2+ 14. Kxh2 Qxd4 *
+13... Bxh2+ 14. Kxh2 Qxd4 *

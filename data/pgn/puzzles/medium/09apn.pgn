@@ -10,9 +10,9 @@
 [Rating "1556"]
 [Themes "master mate mateIn2 middlegame sacrifice short"]
 [GameUrl "https://lichess.org/game/8sx8tU7J#77"]
-[Solution "d6e5 f2f1 e1f1 h3h2"]
-[SolutionSAN "Be5 Rxf1+ Rxf1 Qh2#"]
-[FEN "6rk/2R3p1/3B4/p7/P3Q1nP/6Pq/5r2/4RNK1 w - - 1 39"]
+[Solution "f2f1 e1f1 h3h2"]
+[SolutionSAN "Rxf1+ Rxf1 Qh2#"]
+[FEN "6rk/2R3p1/8/p3B3/P3Q1nP/6Pq/5r2/4RNK1 b - - 2 39"]
 [SetUp "1"]
 
-39. Be5 Rxf1+ 40. Rxf1 Qh2# *
+39... Rxf1+ 40. Rxf1 Qh2# *

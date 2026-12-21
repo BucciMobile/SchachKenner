@@ -10,9 +10,9 @@
 [Rating "438"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/HfpyELIs/black#42"]
-[Solution "g4e4 c3g7"]
-[SolutionSAN "Qxe4 Qg7#"]
-[FEN "2r2rk1/pb2bp1p/1p1p2p1/2pP4/4P1q1/1PQ5/PB3PNP/R4R1K b - - 1 21"]
+[Solution "c3g7"]
+[SolutionSAN "Qg7#"]
+[FEN "2r2rk1/pb2bp1p/1p1p2p1/2pP4/4q3/1PQ5/PB3PNP/R4R1K w - - 0 22"]
 [SetUp "1"]
 
-21... Qxe4 22. Qg7# *
+22. Qg7# *

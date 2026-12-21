@@ -10,9 +10,9 @@
 [Rating "1445"]
 [Themes "exposedKing kingsideAttack long mate mateIn3 middlegame"]
 [GameUrl "https://lichess.org/game/5M84R43W#73"]
-[Solution "g2h3 h4h3 e2h2 h3f1 b6g1 g8g1"]
-[SolutionSAN "gxh3 Qxh3+ Rh2 Qf1+ Qg1 Rxg1#"]
-[FEN "6r1/5p2/pQ1ppk1p/1p2b3/4Pp1q/P1PN1P1r/1P1RR1P1/7K w - - 0 37"]
+[Solution "h4h3 e2h2 h3f1 b6g1 g8g1"]
+[SolutionSAN "Qxh3+ Rh2 Qf1+ Qg1 Rxg1#"]
+[FEN "6r1/5p2/pQ1ppk1p/1p2b3/4Pp1q/P1PN1P1P/1P1RR3/7K b - - 0 37"]
 [SetUp "1"]
 
-37. gxh3 Qxh3+ 38. Rh2 Qf1+ 39. Qg1 Rxg1# *
+37... Qxh3+ 38. Rh2 Qf1+ 39. Qg1 Rxg1# *

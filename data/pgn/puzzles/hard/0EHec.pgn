@@ -10,9 +10,9 @@
 [Rating "2043"]
 [Themes "advancedPawn attraction endgame exposedKing mate mateIn4 promotion queenRookEndgame veryLong"]
 [GameUrl "https://lichess.org/game/aKOX6p9E/black#102"]
-[Solution "b2b1q c8h8 h7h8 e7e8q h8h7 e8g8 h7h6 g8g7"]
-[SolutionSAN "b1=Q Rh8+ Kxh8 e8=Q+ Kh7 Qg8+ Kh6 Qg7#"]
-[FEN "2R5/4PK1k/5P2/p6p/2P5/5r2/1p6/8 b - - 0 51"]
+[Solution "c8h8 h7h8 e7e8q h8h7 e8g8 h7h6 g8g7"]
+[SolutionSAN "Rh8+ Kxh8 e8=Q+ Kh7 Qg8+ Kh6 Qg7#"]
+[FEN "2R5/4PK1k/5P2/p6p/2P5/5r2/8/1q6 w - - 0 52"]
 [SetUp "1"]
 
-51... b1=Q 52. Rh8+ Kxh8 53. e8=Q+ Kh7 54. Qg8+ Kh6 55. Qg7# *
+52. Rh8+ Kxh8 53. e8=Q+ Kh7 54. Qg8+ Kh6 55. Qg7# *

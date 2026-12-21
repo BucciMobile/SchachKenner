@@ -10,9 +10,9 @@
 [Rating "2511"]
 [Themes "advancedPawn crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/vBgyFox8/black#106"]
-[Solution "h3h8 g6g7 h8a8 c1a1 c2c1b a1c1"]
-[SolutionSAN "Rh8 g7 Ra8 Ra1 c1=B+ Rxc1+"]
-[FEN "8/8/6P1/5P2/2k5/1p5r/1Kp5/2R5 b - - 0 53"]
+[Solution "g6g7 h8a8 c1a1 c2c1b a1c1"]
+[SolutionSAN "g7 Ra8 Ra1 c1=B+ Rxc1+"]
+[FEN "7r/8/6P1/5P2/2k5/1p6/1Kp5/2R5 w - - 1 54"]
 [SetUp "1"]
 
-53... Rh8 54. g7 Ra8 55. Ra1 c1=B+ 56. Rxc1+ *
+54. g7 Ra8 55. Ra1 c1=B+ 56. Rxc1+ *

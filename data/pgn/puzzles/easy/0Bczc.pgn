@@ -10,9 +10,9 @@
 [Rating "805"]
 [Themes "bodenMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/PzR6uIsH/black#32"]
-[Solution "b7b6 e2a6"]
-[SolutionSAN "b6 Ba6#"]
-[FEN "2kr3r/pp1n1ppp/2pB2n1/2P5/3P4/5P2/P3BP1P/2KR3R b - - 0 16"]
+[Solution "e2a6"]
+[SolutionSAN "Ba6#"]
+[FEN "2kr3r/p2n1ppp/1ppB2n1/2P5/3P4/5P2/P3BP1P/2KR3R w - - 0 17"]
 [SetUp "1"]
 
-16... b6 17. Ba6# *
+17. Ba6# *

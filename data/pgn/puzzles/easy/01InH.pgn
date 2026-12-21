@@ -10,9 +10,9 @@
 [Rating "821"]
 [Themes "kingsideAttack mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/mT8UmU6y#41"]
-[Solution "d1f3 h7h2"]
-[SolutionSAN "Qxf3 Qxh2#"]
-[FEN "4k1nr/r1pp1ppq/1p2p3/2b5/2P1PP2/pPNP1nP1/P2B1N1P/R2Q1RKB w k - 3 21"]
+[Solution "h7h2"]
+[SolutionSAN "Qxh2#"]
+[FEN "4k1nr/r1pp1ppq/1p2p3/2b5/2P1PP2/pPNP1QP1/P2B1N1P/R4RKB b k - 0 21"]
 [SetUp "1"]
 
-21. Qxf3 Qxh2# *
+21... Qxh2# *

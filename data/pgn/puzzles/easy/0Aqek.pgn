@@ -10,9 +10,9 @@
 [Rating "855"]
 [Themes "fork mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/hBVcBtOP/black#48"]
-[Solution "a5a2 c2g6 h6g7 g6g7"]
-[SolutionSAN "Qxa2 Qg6+ Bg7 Qxg7#"]
-[FEN "3r1rk1/1p6/p1b1p2b/q1p1B3/2P3P1/4P3/PPQ1BP2/2K2R2 b - - 0 24"]
+[Solution "c2g6 h6g7 g6g7"]
+[SolutionSAN "Qg6+ Bg7 Qxg7#"]
+[FEN "3r1rk1/1p6/p1b1p2b/2p1B3/2P3P1/4P3/qPQ1BP2/2K2R2 w - - 0 25"]
 [SetUp "1"]
 
-24... Qxa2 25. Qg6+ Bg7 26. Qxg7# *
+25. Qg6+ Bg7 26. Qxg7# *

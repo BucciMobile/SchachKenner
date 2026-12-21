@@ -10,9 +10,9 @@
 [Rating "1635"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/YFFyYvZy#31"]
-[Solution "g2d5 c6d5 c2c7 d6c7"]
-[SolutionSAN "Bxd5 cxd5 Qxc7 Bxc7"]
-[FEN "r3k2r/p1qb1pp1/2pb4/3p3p/N5n1/4P1P1/PPQB1PBP/2R2RK1 w kq - 2 16"]
+[Solution "c6d5 c2c7 d6c7"]
+[SolutionSAN "cxd5 Qxc7 Bxc7"]
+[FEN "r3k2r/p1qb1pp1/2pb4/3B3p/N5n1/4P1P1/PPQB1P1P/2R2RK1 b kq - 0 16"]
 [SetUp "1"]
 
-16. Bxd5 cxd5 17. Qxc7 Bxc7 *
+16... cxd5 17. Qxc7 Bxc7 *

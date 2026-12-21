@@ -10,9 +10,9 @@
 [Rating "1528"]
 [Themes "crushing exposedKing fork long middlegame"]
 [GameUrl "https://lichess.org/game/6TVz3OZd#23"]
-[Solution "f1g2 f6e4 d3e4 e8e4 e1f2 e4f4"]
-[SolutionSAN "Bg2 Nxe4 dxe4 Rxe4+ Kf2 Rxf4"]
-[FEN "r2qr1k1/pbp2ppp/1pnp1n2/8/2P1PBP1/2PP1N1P/P7/1R1QKB1R w K - 2 12"]
+[Solution "f6e4 d3e4 e8e4 e1f2 e4f4"]
+[SolutionSAN "Nxe4 dxe4 Rxe4+ Kf2 Rxf4"]
+[FEN "r2qr1k1/pbp2ppp/1pnp1n2/8/2P1PBP1/2PP1N1P/P5B1/1R1QK2R b K - 3 12"]
 [SetUp "1"]
 
-12. Bg2 Nxe4 13. dxe4 Rxe4+ 14. Kf2 Rxf4 *
+12... Nxe4 13. dxe4 Rxe4+ 14. Kf2 Rxf4 *

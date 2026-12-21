@@ -10,9 +10,9 @@
 [Rating "1350"]
 [Themes "endgame master mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/bmPBG7N6/black#64"]
-[Solution "g8f7 h5h7"]
-[SolutionSAN "Kf7 Rh7#"]
-[FEN "1r4kQ/3b4/3qp1p1/3p3R/p2P3P/2P3P1/P4P2/6K1 b - - 1 32"]
+[Solution "h5h7"]
+[SolutionSAN "Rh7#"]
+[FEN "1r5Q/3b1k2/3qp1p1/3p3R/p2P3P/2P3P1/P4P2/6K1 w - - 2 33"]
 [SetUp "1"]
 
-32... Kf7 33. Rh7# *
+33. Rh7# *

@@ -10,9 +10,9 @@
 [Rating "976"]
 [Themes "discoveredAttack kingsideAttack mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/5FjIyDU0/black#46"]
-[Solution "d6e5 d5e7 g8f8 d1d8"]
-[SolutionSAN "Be5 Ne7+ Kf8 Qxd8#"]
-[FEN "3r2k1/Bpp2ppp/3b4/3N4/2P5/P4qPP/1P2rP2/1K1Q3R b - - 4 23"]
+[Solution "d5e7 g8f8 d1d8"]
+[SolutionSAN "Ne7+ Kf8 Qxd8#"]
+[FEN "3r2k1/Bpp2ppp/8/3Nb3/2P5/P4qPP/1P2rP2/1K1Q3R w - - 5 24"]
 [SetUp "1"]
 
-23... Be5 24. Ne7+ Kf8 25. Qxd8# *
+24. Ne7+ Kf8 25. Qxd8# *

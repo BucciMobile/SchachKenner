@@ -10,9 +10,9 @@
 [Rating "1532"]
 [Themes "crushing fork long middlegame sacrifice"]
 [GameUrl "https://lichess.org/game/lUjwa4oU/black#32"]
-[Solution "e7e6 f1f7 f8f7 g5e6 g7h7 e6d8"]
-[SolutionSAN "e6 Rxf7+ Rxf7 Nxe6+ Kh7 Nxd8"]
-[FEN "r2q1r2/4ppk1/p1np2p1/1pp3N1/4P3/2PP4/PP2Q1PP/R4RK1 b - - 0 16"]
+[Solution "f1f7 f8f7 g5e6 g7h7 e6d8"]
+[SolutionSAN "Rxf7+ Rxf7 Nxe6+ Kh7 Nxd8"]
+[FEN "r2q1r2/5pk1/p1npp1p1/1pp3N1/4P3/2PP4/PP2Q1PP/R4RK1 w - - 0 17"]
 [SetUp "1"]
 
-16... e6 17. Rxf7+ Rxf7 18. Nxe6+ Kh7 19. Nxd8 *
+17. Rxf7+ Rxf7 18. Nxe6+ Kh7 19. Nxd8 *

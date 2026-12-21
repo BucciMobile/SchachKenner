@@ -10,9 +10,9 @@
 [Rating "1748"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/zZ1DGW9F#79"]
-[Solution "d3e2 e3c2 e2d2 c2b4"]
-[SolutionSAN "Ke2 Nc2 Kd2 Nxb4"]
-[FEN "8/8/3k4/1p2p1p1/1P2PpB1/3KnP1P/8/8 w - - 8 40"]
+[Solution "e3c2 e2d2 c2b4"]
+[SolutionSAN "Nc2 Kd2 Nxb4"]
+[FEN "8/8/3k4/1p2p1p1/1P2PpB1/4nP1P/4K3/8 b - - 9 40"]
 [SetUp "1"]
 
-40. Ke2 Nc2 41. Kd2 Nxb4 *
+40... Nc2 41. Kd2 Nxb4 *

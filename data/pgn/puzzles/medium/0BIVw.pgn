@@ -10,9 +10,9 @@
 [Rating "1208"]
 [Themes "backRankMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/ORTiBw0I#61"]
-[Solution "d5a8 e6e1"]
-[SolutionSAN "Bxa8 Re1#"]
-[FEN "r7/5kb1/4r1pp/3B4/8/p1PR4/P4PPP/6K1 w - - 1 31"]
+[Solution "e6e1"]
+[SolutionSAN "Re1#"]
+[FEN "B7/5kb1/4r1pp/8/8/p1PR4/P4PPP/6K1 b - - 0 31"]
 [SetUp "1"]
 
-31. Bxa8 Re1# *
+31... Re1# *

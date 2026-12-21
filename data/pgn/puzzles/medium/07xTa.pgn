@@ -10,9 +10,9 @@
 [Rating "1652"]
 [Themes "crushing middlegame pin short"]
 [GameUrl "https://lichess.org/game/PdpAg5zv#59"]
-[Solution "d1g1 c5e4 f2f1 e4d2"]
-[SolutionSAN "Qg1 Ne4+ Kf1 Nd2+"]
-[FEN "6k1/5r1p/2p1b1p1/2n5/1pP3q1/1P3N2/PN2PKB1/1R1Q4 w - - 1 30"]
+[Solution "c5e4 f2f1 e4d2"]
+[SolutionSAN "Ne4+ Kf1 Nd2+"]
+[FEN "6k1/5r1p/2p1b1p1/2n5/1pP3q1/1P3N2/PN2PKB1/1R4Q1 b - - 2 30"]
 [SetUp "1"]
 
-30. Qg1 Ne4+ 31. Kf1 Nd2+ *
+30... Ne4+ 31. Kf1 Nd2+ *

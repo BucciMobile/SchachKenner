@@ -10,9 +10,9 @@
 [Rating "812"]
 [Themes "mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/zE8cHdu5#37"]
-[Solution "h4g5 d8d2 e1f1 d2f2"]
-[SolutionSAN "hxg5 Qd2+ Kf1 Qf2#"]
-[FEN "r2q1rk1/p1p2p2/1p2p2Q/6b1/4n2P/PB3P1R/1PP3P1/R3K3 w Q - 1 19"]
+[Solution "d8d2 e1f1 d2f2"]
+[SolutionSAN "Qd2+ Kf1 Qf2#"]
+[FEN "r2q1rk1/p1p2p2/1p2p2Q/6P1/4n3/PB3P1R/1PP3P1/R3K3 b Q - 0 19"]
 [SetUp "1"]
 
-19. hxg5 Qd2+ 20. Kf1 Qf2# *
+19... Qd2+ 20. Kf1 Qf2# *

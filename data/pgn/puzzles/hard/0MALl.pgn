@@ -10,9 +10,9 @@
 [Rating "1842"]
 [Themes "advantage endgame short trappedPiece"]
 [GameUrl "https://lichess.org/game/yFUVilqc/black#114"]
-[Solution "a2a7 c8a8 a7a8 c6a8"]
-[SolutionSAN "Qa7 Ra8 Qxa8 Qxa8"]
-[FEN "2R5/2p2rp1/1pQp2k1/4p3/4Pp2/5P2/q7/4K3 b - - 12 57"]
+[Solution "c8a8 a7a8 c6a8"]
+[SolutionSAN "Ra8 Qxa8 Qxa8"]
+[FEN "2R5/q1p2rp1/1pQp2k1/4p3/4Pp2/5P2/8/4K3 w - - 13 58"]
 [SetUp "1"]
 
-57... Qa7 58. Ra8 Qxa8 59. Qxa8 *
+58. Ra8 Qxa8 59. Qxa8 *

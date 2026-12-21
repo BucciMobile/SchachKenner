@@ -10,9 +10,9 @@
 [Rating "1253"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/GlfGhqpy/black#74"]
-[Solution "g7f6 d8f6"]
-[SolutionSAN "gxf6 Qxf6#"]
-[FEN "3Qrk2/6p1/p1b2R2/1p4P1/1P2q3/1BP3PP/P6K/8 b - - 0 37"]
+[Solution "d8f6"]
+[SolutionSAN "Qxf6#"]
+[FEN "3Qrk2/8/p1b2p2/1p4P1/1P2q3/1BP3PP/P6K/8 w - - 0 38"]
 [SetUp "1"]
 
-37... gxf6 38. Qxf6# *
+38. Qxf6# *

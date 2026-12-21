@@ -10,9 +10,9 @@
 [Rating "976"]
 [Themes "advantage master middlegame short"]
 [GameUrl "https://lichess.org/game/u1oaKGBJ#51"]
-[Solution "d3f5 g7g5 f5g5 g8g5"]
-[SolutionSAN "Qxf5 Qxg5+ Qxg5 Rxg5"]
-[FEN "r5rk/3np1q1/p2p4/1p3pNP/3P4/3Q4/PPP5/2KR3R w - - 0 26"]
+[Solution "g7g5 f5g5 g8g5"]
+[SolutionSAN "Qxg5+ Qxg5 Rxg5"]
+[FEN "r5rk/3np1q1/p2p4/1p3QNP/3P4/8/PPP5/2KR3R b - - 0 26"]
 [SetUp "1"]
 
-26. Qxf5 Qxg5+ 27. Qxg5 Rxg5 *
+26... Qxg5+ 27. Qxg5 Rxg5 *

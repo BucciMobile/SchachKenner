@@ -10,9 +10,9 @@
 [Rating "412"]
 [Themes "backRankMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/KyJAMqqc/black#72"]
-[Solution "h3h4 d1d8"]
-[SolutionSAN "Rh4 Rd8#"]
-[FEN "k7/pp4b1/2p5/8/P1P1P3/1P4pr/6K1/3R1N2 b - - 1 36"]
+[Solution "d1d8"]
+[SolutionSAN "Rd8#"]
+[FEN "k7/pp4b1/2p5/8/P1P1P2r/1P4p1/6K1/3R1N2 w - - 2 37"]
 [SetUp "1"]
 
-36... Rh4 37. Rd8# *
+37. Rd8# *

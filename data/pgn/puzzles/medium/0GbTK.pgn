@@ -10,9 +10,9 @@
 [Rating "1426"]
 [Themes "advantage hangingPiece middlegame short"]
 [GameUrl "https://lichess.org/game/VEDBRQ1o#33"]
-[Solution "b4c5 b5b1 c1b2 b1a2"]
-[SolutionSAN "bxc5 Qxb1 Bb2 Qa2"]
-[FEN "r4rk1/5ppp/3pbn2/pqp5/1P1pP3/P2P1P2/3QB1PP/1RB2RK1 w - - 0 17"]
+[Solution "b5b1 c1b2 b1a2"]
+[SolutionSAN "Qxb1 Bb2 Qa2"]
+[FEN "r4rk1/5ppp/3pbn2/pqP5/3pP3/P2P1P2/3QB1PP/1RB2RK1 b - - 0 17"]
 [SetUp "1"]
 
-17. bxc5 Qxb1 18. Bb2 Qa2 *
+17... Qxb1 18. Bb2 Qa2 *

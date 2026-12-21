@@ -10,9 +10,9 @@
 [Rating "1241"]
 [Themes "advantage opening short"]
 [GameUrl "https://lichess.org/game/JWwYbiEq/black#22"]
-[Solution "d5c4 d2e4 f6e4 e2e4"]
-[SolutionSAN "dxc4 Nxe4 Nxe4 Qxe4"]
-[FEN "r1bq1rk1/pp2bppp/2p2n2/3p4/B1PPn3/5N1P/PP1NQPP1/R1B2RK1 b - - 0 11"]
+[Solution "d2e4 f6e4 e2e4"]
+[SolutionSAN "Nxe4 Nxe4 Qxe4"]
+[FEN "r1bq1rk1/pp2bppp/2p2n2/8/B1pPn3/5N1P/PP1NQPP1/R1B2RK1 w - - 0 12"]
 [SetUp "1"]
 
-11... dxc4 12. Nxe4 Nxe4 13. Qxe4 *
+12. Nxe4 Nxe4 13. Qxe4 *

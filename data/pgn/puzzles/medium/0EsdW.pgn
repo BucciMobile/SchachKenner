@@ -10,9 +10,9 @@
 [Rating "1229"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/z1VkhQCi#111"]
-[Solution "d6d7 a5e5 e3f2 g7f6"]
-[SolutionSAN "Rd7 Rxe5+ Kf2 Kxf6"]
-[FEN "8/5pk1/3RnR2/r3P1p1/p7/4K3/P7/8 w - - 8 56"]
+[Solution "a5e5 e3f2 g7f6"]
+[SolutionSAN "Rxe5+ Kf2 Kxf6"]
+[FEN "8/3R1pk1/4nR2/r3P1p1/p7/4K3/P7/8 b - - 9 56"]
 [SetUp "1"]
 
-56. Rd7 Rxe5+ 57. Kf2 Kxf6 *
+56... Rxe5+ 57. Kf2 Kxf6 *

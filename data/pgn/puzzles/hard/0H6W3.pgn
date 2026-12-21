@@ -10,9 +10,9 @@
 [Rating "2371"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/aPYJkPVi/black#42"]
-[Solution "f8f5 g3g4 f5f2 g4h5"]
-[SolutionSAN "Rxf5 g4 Rxf2 gxh5"]
-[FEN "r4rk1/2p3pn/pbn4p/1p2pP1q/8/P1PP2P1/5PQN/RNB2RK1 b - - 0 21"]
+[Solution "g3g4 f5f2 g4h5"]
+[SolutionSAN "g4 Rxf2 gxh5"]
+[FEN "r5k1/2p3pn/pbn4p/1p2pr1q/8/P1PP2P1/5PQN/RNB2RK1 w - - 0 22"]
 [SetUp "1"]
 
-21... Rxf5 22. g4 Rxf2 23. gxh5 *
+22. g4 Rxf2 23. gxh5 *

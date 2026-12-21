@@ -10,9 +10,9 @@
 [Rating "1609"]
 [Themes "advantage fork middlegame short"]
 [GameUrl "https://lichess.org/game/kQERPK5J/black#34"]
-[Solution "f8e8 e2c4 d7e6 c4b4"]
-[SolutionSAN "Re8 Qxc4+ Be6 Qxb4"]
-[FEN "r2q1rk1/1p1b2pp/p1p2n2/4Bp2/1bpP4/2N2PP1/PP2Q1BP/2R1R1K1 b - - 3 17"]
+[Solution "e2c4 d7e6 c4b4"]
+[SolutionSAN "Qxc4+ Be6 Qxb4"]
+[FEN "r2qr1k1/1p1b2pp/p1p2n2/4Bp2/1bpP4/2N2PP1/PP2Q1BP/2R1R1K1 w - - 4 18"]
 [SetUp "1"]
 
-17... Re8 18. Qxc4+ Be6 19. Qxb4 *
+18. Qxc4+ Be6 19. Qxb4 *

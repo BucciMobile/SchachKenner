@@ -10,9 +10,9 @@
 [Rating "1215"]
 [Themes "crushing fork middlegame short"]
 [GameUrl "https://lichess.org/game/xhhXOkui/black#42"]
-[Solution "e7d7 f4e5 d7e7 e5h8"]
-[SolutionSAN "Qd7 Qe5+ Qe7 Qxh8"]
-[FEN "4kb1r/1pr1qp2/p7/3p1p1p/P2PpQ2/2P5/2KN1PPP/RR6 b k - 1 21"]
+[Solution "f4e5 d7e7 e5h8"]
+[SolutionSAN "Qe5+ Qe7 Qxh8"]
+[FEN "4kb1r/1prq1p2/p7/3p1p1p/P2PpQ2/2P5/2KN1PPP/RR6 w k - 2 22"]
 [SetUp "1"]
 
-21... Qd7 22. Qe5+ Qe7 23. Qxh8 *
+22. Qe5+ Qe7 23. Qxh8 *

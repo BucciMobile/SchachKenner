@@ -10,9 +10,9 @@
 [Rating "827"]
 [Themes "mate mateIn2 middlegame queensideAttack short"]
 [GameUrl "https://lichess.org/game/4aEeDi2T#51"]
-[Solution "d2f4 g3f4 c1b1 h1d1"]
-[SolutionSAN "Bxf4 Bxf4+ Kb1 Qxd1#"]
-[FEN "7r/pp1k2p1/2p3Q1/6P1/5n2/3P2bP/PPPB4/R1KN3q w - - 0 26"]
+[Solution "g3f4 c1b1 h1d1"]
+[SolutionSAN "Bxf4+ Kb1 Qxd1#"]
+[FEN "7r/pp1k2p1/2p3Q1/6P1/5B2/3P2bP/PPP5/R1KN3q b - - 0 26"]
 [SetUp "1"]
 
-26. Bxf4 Bxf4+ 27. Kb1 Qxd1# *
+26... Bxf4+ 27. Kb1 Qxd1# *

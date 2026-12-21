@@ -10,9 +10,9 @@
 [Rating "1301"]
 [Themes "advantage discoveredAttack endgame pin short"]
 [GameUrl "https://lichess.org/game/FFyGxScT#69"]
-[Solution "d2d1 d5c3 c2c3 d7d4"]
-[SolutionSAN "Kxd1 Nc3+ Rxc3 Qxd4+"]
-[FEN "6k1/3q1p1p/6p1/3nN3/3Q4/P7/2RK1PPP/3r4 w - - 8 35"]
+[Solution "d5c3 c2c3 d7d4"]
+[SolutionSAN "Nc3+ Rxc3 Qxd4+"]
+[FEN "6k1/3q1p1p/6p1/3nN3/3Q4/P7/2R2PPP/3K4 b - - 0 35"]
 [SetUp "1"]
 
-35. Kxd1 Nc3+ 36. Rxc3 Qxd4+ *
+35... Nc3+ 36. Rxc3 Qxd4+ *

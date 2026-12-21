@@ -10,9 +10,9 @@
 [Rating "1720"]
 [Themes "advantage long middlegame quietMove"]
 [GameUrl "https://lichess.org/game/SHURhqn7#43"]
-[Solution "c2c7 b7a6 c7c4 b5c4 c1c4 a6c4"]
-[SolutionSAN "Qc7 Ba6 Qc4 Qxc4 Rxc4 Bxc4"]
-[FEN "5rk1/pb2b1p1/1p1p1nBp/1q1Pp3/8/7P/PPQB1PP1/2R1K2R w K - 0 22"]
+[Solution "b7a6 c7c4 b5c4 c1c4 a6c4"]
+[SolutionSAN "Ba6 Qc4 Qxc4 Rxc4 Bxc4"]
+[FEN "5rk1/pbQ1b1p1/1p1p1nBp/1q1Pp3/8/7P/PP1B1PP1/2R1K2R b K - 1 22"]
 [SetUp "1"]
 
-22. Qc7 Ba6 23. Qc4 Qxc4 24. Rxc4 Bxc4 *
+22... Ba6 23. Qc4 Qxc4 24. Rxc4 Bxc4 *

@@ -10,9 +10,9 @@
 [Rating "1221"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/QzPUCCw6/black#62"]
-[Solution "e8e1 g4g7"]
-[SolutionSAN "Rxe1 Qxg7#"]
-[FEN "4rrk1/p1p3pp/1p1p3P/1q1P4/6Q1/P4P2/5PK1/4R2R b - - 0 31"]
+[Solution "g4g7"]
+[SolutionSAN "Qxg7#"]
+[FEN "5rk1/p1p3pp/1p1p3P/1q1P4/6Q1/P4P2/5PK1/4r2R w - - 0 32"]
 [SetUp "1"]
 
-31... Rxe1 32. Qxg7# *
+32. Qxg7# *

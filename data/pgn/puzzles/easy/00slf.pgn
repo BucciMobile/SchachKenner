@@ -10,9 +10,9 @@
 [Rating "998"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/HpuY1k0j/black#82"]
-[Solution "f8e8 e1e8"]
-[SolutionSAN "Rxe8 Rxe8#"]
-[FEN "1k2Rr2/p1pp4/1p1b4/3Q1pP1/qP3P2/2P4P/6K1/4R3 b - - 5 41"]
+[Solution "e1e8"]
+[SolutionSAN "Rxe8#"]
+[FEN "1k2r3/p1pp4/1p1b4/3Q1pP1/qP3P2/2P4P/6K1/4R3 w - - 0 42"]
 [SetUp "1"]
 
-41... Rxe8 42. Rxe8# *
+42. Rxe8# *

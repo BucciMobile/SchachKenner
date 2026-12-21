@@ -10,9 +10,9 @@
 [Rating "1025"]
 [Themes "hangingPiece mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/SV7WBuRw#35"]
-[Solution "e2f2 h6c1"]
-[SolutionSAN "Qf2 Qxc1#"]
-[FEN "2kr3r/ppp5/7q/3pPp2/1b1n4/2NB2P1/PP2Q2P/2R1K2R w K - 0 18"]
+[Solution "h6c1"]
+[SolutionSAN "Qxc1#"]
+[FEN "2kr3r/ppp5/7q/3pPp2/1b1n4/2NB2P1/PP3Q1P/2R1K2R b K - 1 18"]
 [SetUp "1"]
 
-18. Qf2 Qxc1# *
+18... Qxc1# *

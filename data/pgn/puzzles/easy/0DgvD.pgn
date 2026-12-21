@@ -10,9 +10,9 @@
 [Rating "902"]
 [Themes "crushing deflection endgame short"]
 [GameUrl "https://lichess.org/game/JrnHBifm/black#52"]
-[Solution "c8d7 b3a4 d7c7 f7e7"]
-[SolutionSAN "Kd7 Ba4+ Kc7 Qxe7+"]
-[FEN "2kr4/pp2bQ2/4p1p1/8/2P2PP1/PB5P/KP6/7q b - - 0 26"]
+[Solution "b3a4 d7c7 f7e7"]
+[SolutionSAN "Ba4+ Kc7 Qxe7+"]
+[FEN "3r4/pp1kbQ2/4p1p1/8/2P2PP1/PB5P/KP6/7q w - - 1 27"]
 [SetUp "1"]
 
-26... Kd7 27. Ba4+ Kc7 28. Qxe7+ *
+27. Ba4+ Kc7 28. Qxe7+ *

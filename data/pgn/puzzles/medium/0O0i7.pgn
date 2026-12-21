@@ -10,9 +10,9 @@
 [Rating "1573"]
 [Themes "crushing master middlegame short"]
 [GameUrl "https://lichess.org/game/QdLr15tG/black#66"]
-[Solution "c8d8 f4f5 d8d7 f5h5"]
-[SolutionSAN "Rcd8 Rxf5 Rxd7 Rxh5"]
-[FEN "2r2r2/2pQ2pk/1pP4p/pP3n1q/3PpR2/4P3/3K2RB/8 b - - 1 33"]
+[Solution "f4f5 d8d7 f5h5"]
+[SolutionSAN "Rxf5 Rxd7 Rxh5"]
+[FEN "3r1r2/2pQ2pk/1pP4p/pP3n1q/3PpR2/4P3/3K2RB/8 w - - 2 34"]
 [SetUp "1"]
 
-33... Rcd8 34. Rxf5 Rxd7 35. Rxh5 *
+34. Rxf5 Rxd7 35. Rxh5 *

@@ -10,9 +10,9 @@
 [Rating "829"]
 [Themes "mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/aIGFaJ1u/black#26"]
-[Solution "a5a6 a4c5"]
-[SolutionSAN "Ka6 Nc5#"]
-[FEN "r1b4r/p1B1ppbp/2p2np1/kp6/N2RP3/8/PPP2PPP/2K2B1R b - - 1 13"]
+[Solution "a4c5"]
+[SolutionSAN "Nc5#"]
+[FEN "r1b4r/p1B1ppbp/k1p2np1/1p6/N2RP3/8/PPP2PPP/2K2B1R w - - 2 14"]
 [SetUp "1"]
 
-13... Ka6 14. Nc5# *
+14. Nc5# *

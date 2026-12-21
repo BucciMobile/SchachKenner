@@ -10,9 +10,9 @@
 [Rating "517"]
 [Themes "backRankMate mate mateIn2 middlegame short"]
 [GameUrl "https://lichess.org/game/x5acZ9ke#51"]
-[Solution "c1c7 d5d1 f3e1 d1e1"]
-[SolutionSAN "Rxc7 Rd1+ Ne1 Rxe1#"]
-[FEN "6k1/2qn2bp/3p2p1/1p1r4/1P2N3/4BN2/P4PPP/2R3K1 w - - 0 26"]
+[Solution "d5d1 f3e1 d1e1"]
+[SolutionSAN "Rd1+ Ne1 Rxe1#"]
+[FEN "6k1/2Rn2bp/3p2p1/1p1r4/1P2N3/4BN2/P4PPP/6K1 b - - 0 26"]
 [SetUp "1"]
 
-26. Rxc7 Rd1+ 27. Ne1 Rxe1# *
+26... Rd1+ 27. Ne1 Rxe1# *

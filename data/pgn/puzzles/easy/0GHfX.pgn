@@ -10,9 +10,9 @@
 [Rating "1049"]
 [Themes "endgame epauletteMate mate mateIn1 oneMove rookEndgame"]
 [GameUrl "https://lichess.org/game/X4YVHgib#81"]
-[Solution "e3d4 h3d3"]
-[SolutionSAN "Kd4 Rd3#"]
-[FEN "4r3/1p1R2R1/1k6/1P6/2P1p3/4K2r/8/8 w - - 0 41"]
+[Solution "h3d3"]
+[SolutionSAN "Rd3#"]
+[FEN "4r3/1p1R2R1/1k6/1P6/2PKp3/7r/8/8 b - - 1 41"]
 [SetUp "1"]
 
-41. Kd4 Rd3# *
+41... Rd3# *

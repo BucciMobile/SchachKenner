@@ -10,9 +10,9 @@
 [Rating "1056"]
 [Themes "crushing endgame pin short"]
 [GameUrl "https://lichess.org/game/LmfQwICz/black#78"]
-[Solution "e6g5 h3f5 g6f5 e4f5"]
-[SolutionSAN "Ng5 Bf5 Qxf5 exf5"]
-[FEN "8/6pk/3Qnpq1/2p4p/2b1P3/2B2PPB/7P/7K b - - 1 39"]
+[Solution "h3f5 g6f5 e4f5"]
+[SolutionSAN "Bf5 Qxf5 exf5"]
+[FEN "8/6pk/3Q1pq1/2p3np/2b1P3/2B2PPB/7P/7K w - - 2 40"]
 [SetUp "1"]
 
-39... Ng5 40. Bf5 Qxf5 41. exf5 *
+40. Bf5 Qxf5 41. exf5 *

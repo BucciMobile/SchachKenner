@@ -10,9 +10,9 @@
 [Rating "575"]
 [Themes "kingsideAttack mate mateIn2 middlegame pillsburysMate short"]
 [GameUrl "https://lichess.org/game/LYJbWsFR#43"]
-[Solution "h2h3 e7e1 a1e1 e8e1"]
-[SolutionSAN "h3 Re1+ Rxe1 Rxe1#"]
-[FEN "2k1r3/ppb1r1p1/2p2nRp/8/2Np4/1P1P4/PB1P1PPP/R5K1 w - - 2 22"]
+[Solution "e7e1 a1e1 e8e1"]
+[SolutionSAN "Re1+ Rxe1 Rxe1#"]
+[FEN "2k1r3/ppb1r1p1/2p2nRp/8/2Np4/1P1P3P/PB1P1PP1/R5K1 b - - 0 22"]
 [SetUp "1"]
 
-22. h3 Re1+ 23. Rxe1 Rxe1# *
+22... Re1+ 23. Rxe1 Rxe1# *

@@ -10,9 +10,9 @@
 [Rating "965"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/XwBbYqLQ#95"]
-[Solution "h1g1 h7h2"]
-[SolutionSAN "Kg1 Qh2#"]
-[FEN "k4r2/p6q/PpN5/3Q4/3P4/2P3p1/6P1/R3R2K w - - 1 48"]
+[Solution "h7h2"]
+[SolutionSAN "Qh2#"]
+[FEN "k4r2/p6q/PpN5/3Q4/3P4/2P3p1/6P1/R3R1K1 b - - 2 48"]
 [SetUp "1"]
 
-48. Kg1 Qh2# *
+48... Qh2# *

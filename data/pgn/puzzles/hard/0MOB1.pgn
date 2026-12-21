@@ -10,9 +10,9 @@
 [Rating "1826"]
 [Themes "crushing endgame short"]
 [GameUrl "https://lichess.org/game/TM57UPFk#81"]
-[Solution "f6f7 g4e6 f7g8q e6g8"]
-[SolutionSAN "f7 Qxe6 fxg8=Q Qxg8"]
-[FEN "1k2b1r1/2p5/4QP2/1P1p4/1P3Pq1/2P3Pp/7P/5RK1 w - - 7 41"]
+[Solution "g4e6 f7g8q e6g8"]
+[SolutionSAN "Qxe6 fxg8=Q Qxg8"]
+[FEN "1k2b1r1/2p2P2/4Q3/1P1p4/1P3Pq1/2P3Pp/7P/5RK1 b - - 0 41"]
 [SetUp "1"]
 
-41. f7 Qxe6 42. fxg8=Q Qxg8 *
+41... Qxe6 42. fxg8=Q Qxg8 *

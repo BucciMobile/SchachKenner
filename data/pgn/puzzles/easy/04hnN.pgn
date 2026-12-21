@@ -10,9 +10,9 @@
 [Rating "1186"]
 [Themes "deflection endgame fork long mate mateIn3"]
 [GameUrl "https://lichess.org/game/7ocKSQaG/black#74"]
-[Solution "d3a6 c6e8 e7f8 e8f7 g8h8 f7f8"]
-[SolutionSAN "Qa6 Qe8+ Bf8 Qxf7+ Kh8 Qxf8#"]
-[FEN "6k1/4bppp/1pQ5/2p1N3/3pP3/3q3P/1r3PPK/r7 b - - 1 37"]
+[Solution "c6e8 e7f8 e8f7 g8h8 f7f8"]
+[SolutionSAN "Qe8+ Bf8 Qxf7+ Kh8 Qxf8#"]
+[FEN "6k1/4bppp/qpQ5/2p1N3/3pP3/7P/1r3PPK/r7 w - - 2 38"]
 [SetUp "1"]
 
-37... Qa6 38. Qe8+ Bf8 39. Qxf7+ Kh8 40. Qxf8# *
+38. Qe8+ Bf8 39. Qxf7+ Kh8 40. Qxf8# *

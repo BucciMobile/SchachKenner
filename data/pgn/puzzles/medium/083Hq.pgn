@@ -10,9 +10,9 @@
 [Rating "1698"]
 [Themes "advancedPawn advantage endgame long"]
 [GameUrl "https://lichess.org/game/x9ST9TPL#73"]
-[Solution "a7a2 b3d4 g1f2 c3c2 a2a1 d4b3"]
-[SolutionSAN "Ra2 Nxd4 Kf2 c2 Ra1 Nb3"]
-[FEN "6k1/Rp3p2/4p1p1/4P1P1/1P1P4/1np5/6PP/6K1 w - - 0 37"]
+[Solution "b3d4 g1f2 c3c2 a2a1 d4b3"]
+[SolutionSAN "Nxd4 Kf2 c2 Ra1 Nb3"]
+[FEN "6k1/1p3p2/4p1p1/4P1P1/1P1P4/1np5/R5PP/6K1 b - - 1 37"]
 [SetUp "1"]
 
-37. Ra2 Nxd4 38. Kf2 c2 39. Ra1 Nb3 *
+37... Nxd4 38. Kf2 c2 39. Ra1 Nb3 *

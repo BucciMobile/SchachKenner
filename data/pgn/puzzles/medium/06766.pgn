@@ -10,9 +10,9 @@
 [Rating "1637"]
 [Themes "advancedPawn crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/yaFbfolD#81"]
-[Solution "a2a3 b4a3 b7a7 a3a2 a7a8 e8e7"]
-[SolutionSAN "a3 bxa3 Ra7 a2 Ra8+ Kxe7"]
-[FEN "4k3/1R2P1p1/7p/5P2/1p4P1/7P/Pr6/4K3 w - - 0 41"]
+[Solution "b4a3 b7a7 a3a2 a7a8 e8e7"]
+[SolutionSAN "bxa3 Ra7 a2 Ra8+ Kxe7"]
+[FEN "4k3/1R2P1p1/7p/5P2/1p4P1/P6P/1r6/4K3 b - - 0 41"]
 [SetUp "1"]
 
-41. a3 bxa3 42. Ra7 a2 43. Ra8+ Kxe7 *
+41... bxa3 42. Ra7 a2 43. Ra8+ Kxe7 *

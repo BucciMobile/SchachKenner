@@ -10,9 +10,9 @@
 [Rating "1092"]
 [Themes "cornerMate mate mateIn1 middlegame oneMove"]
 [GameUrl "https://lichess.org/game/zZv43HeY/black#44"]
-[Solution "h6g7 h4f5"]
-[SolutionSAN "Kg7 Nf5#"]
-[FEN "1r3bnr/1q5p/4Q2k/2PpP3/5P1N/1P1P2P1/P1n3BP/1b3K1R b - - 0 22"]
+[Solution "h4f5"]
+[SolutionSAN "Nf5#"]
+[FEN "1r3bnr/1q4kp/4Q3/2PpP3/5P1N/1P1P2P1/P1n3BP/1b3K1R w - - 1 23"]
 [SetUp "1"]
 
-22... Kg7 23. Nf5# *
+23. Nf5# *

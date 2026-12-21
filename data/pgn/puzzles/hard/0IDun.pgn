@@ -10,9 +10,9 @@
 [Rating "2564"]
 [Themes "advantage long middlegame"]
 [GameUrl "https://lichess.org/game/TeNTnOfq/black#30"]
-[Solution "c5d4 e3d4 g5f5 f1h3 e5f3 g1g2"]
-[SolutionSAN "Bxd4 exd4 Qf5 Bxh3 Nf3+ Kg2"]
-[FEN "r4rk1/ppp3pp/8/2b1n1q1/3Np3/P1P1P1Pb/5P1P/R1BQRBK1 b - - 4 15"]
+[Solution "e3d4 g5f5 f1h3 e5f3 g1g2"]
+[SolutionSAN "exd4 Qf5 Bxh3 Nf3+ Kg2"]
+[FEN "r4rk1/ppp3pp/8/4n1q1/3bp3/P1P1P1Pb/5P1P/R1BQRBK1 w - - 0 16"]
 [SetUp "1"]
 
-15... Bxd4 16. exd4 Qf5 17. Bxh3 Nf3+ 18. Kg2 *
+16. exd4 Qf5 17. Bxh3 Nf3+ 18. Kg2 *

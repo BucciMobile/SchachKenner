@@ -10,9 +10,9 @@
 [Rating "2114"]
 [Themes "clearance crushing endgame long rookEndgame"]
 [GameUrl "https://lichess.org/game/gNBc4gpY#95"]
-[Solution "h3h4 g4g3 e2g2 f4g4 h4h5 e6e5"]
-[SolutionSAN "h4 g3 Rg2 Rg4 h5 Kxe5"]
-[FEN "8/8/4k3/2K1P3/5rp1/7P/4R3/8 w - - 0 48"]
+[Solution "g4g3 e2g2 f4g4 h4h5 e6e5"]
+[SolutionSAN "g3 Rg2 Rg4 h5 Kxe5"]
+[FEN "8/8/4k3/2K1P3/5rpP/8/4R3/8 b - - 0 48"]
 [SetUp "1"]
 
-48. h4 g3 49. Rg2 Rg4 50. h5 Kxe5 *
+48... g3 49. Rg2 Rg4 50. h5 Kxe5 *

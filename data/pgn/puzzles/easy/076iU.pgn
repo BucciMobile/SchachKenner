@@ -10,9 +10,9 @@
 [Rating "961"]
 [Themes "endgame mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/nQvATnnz#61"]
-[Solution "d5b3 b6f2 g1h2 f2g2"]
-[SolutionSAN "Qb3 Qxf2+ Kh2 Qxg2#"]
-[FEN "8/kp6/pq6/3Q4/8/6NP/PPr2PP1/1R4K1 w - - 0 31"]
+[Solution "b6f2 g1h2 f2g2"]
+[SolutionSAN "Qxf2+ Kh2 Qxg2#"]
+[FEN "8/kp6/pq6/8/8/1Q4NP/PPr2PP1/1R4K1 b - - 1 31"]
 [SetUp "1"]
 
-31. Qb3 Qxf2+ 32. Kh2 Qxg2# *
+31... Qxf2+ 32. Kh2 Qxg2# *

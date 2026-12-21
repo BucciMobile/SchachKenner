@@ -10,9 +10,9 @@
 [Rating "1691"]
 [Themes "advantage discoveredAttack discoveredCheck middlegame short"]
 [GameUrl "https://lichess.org/game/6jC9m4Sf#35"]
-[Solution "d6f8 e6c4 f3e5 d7e5"]
-[SolutionSAN "Bxf8 Bc4+ Ne5+ Nxe5"]
-[FEN "2r1qbr1/p2n1k2/Q2Bbn1p/6p1/3P4/3B1N2/PPP2PPP/RN2K2R w KQ - 3 18"]
+[Solution "e6c4 f3e5 d7e5"]
+[SolutionSAN "Bc4+ Ne5+ Nxe5"]
+[FEN "2r1qBr1/p2n1k2/Q3bn1p/6p1/3P4/3B1N2/PPP2PPP/RN2K2R b KQ - 0 18"]
 [SetUp "1"]
 
-18. Bxf8 Bc4+ 19. Ne5+ Nxe5 *
+18... Bc4+ 19. Ne5+ Nxe5 *

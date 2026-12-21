@@ -10,9 +10,9 @@
 [Rating "1987"]
 [Themes "crushing endgame rookEndgame short"]
 [GameUrl "https://lichess.org/game/XuEH9gTr#83"]
-[Solution "c4c3 d3c3 b2c3 g5g4"]
-[SolutionSAN "Rc3 Rxc3 bxc3 g4"]
-[FEN "8/8/6p1/p5p1/P1R4p/3r1k1P/1P3P2/5K2 w - - 0 42"]
+[Solution "d3c3 b2c3 g5g4"]
+[SolutionSAN "Rxc3 bxc3 g4"]
+[FEN "8/8/6p1/p5p1/P6p/2Rr1k1P/1P3P2/5K2 b - - 1 42"]
 [SetUp "1"]
 
-42. Rc3 Rxc3 43. bxc3 g4 *
+42... Rxc3 43. bxc3 g4 *

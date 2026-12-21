@@ -10,9 +10,9 @@
 [Rating "1893"]
 [Themes "advantage endgame master short"]
 [GameUrl "https://lichess.org/game/yBkEPC0t/black#50"]
-[Solution "h6f5 h5f7 g8d8 f7e6"]
-[SolutionSAN "Nxf5 Bf7 Rd8 Be6+"]
-[FEN "2k3r1/pp4pp/1np4n/4pP1B/2P5/BP5P/P7/2KR4 b - - 0 25"]
+[Solution "h5f7 g8d8 f7e6"]
+[SolutionSAN "Bf7 Rd8 Be6+"]
+[FEN "2k3r1/pp4pp/1np5/4pn1B/2P5/BP5P/P7/2KR4 w - - 0 26"]
 [SetUp "1"]
 
-25... Nxf5 26. Bf7 Rd8 27. Be6+ *
+26. Bf7 Rd8 27. Be6+ *

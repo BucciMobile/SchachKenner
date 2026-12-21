@@ -10,9 +10,9 @@
 [Rating "1162"]
 [Themes "backRankMate endgame fork mate mateIn2 short"]
 [GameUrl "https://lichess.org/game/I41Gx3Jo#53"]
-[Solution "a1e1 f8f2 g1h1 f2e1"]
-[SolutionSAN "Rxe1 Qf2+ Kh1 Qxe1#"]
-[FEN "5qk1/pp4p1/6Q1/6N1/1bPp4/3n4/PP4PP/R3r1K1 w - - 3 27"]
+[Solution "f8f2 g1h1 f2e1"]
+[SolutionSAN "Qf2+ Kh1 Qxe1#"]
+[FEN "5qk1/pp4p1/6Q1/6N1/1bPp4/3n4/PP4PP/4R1K1 b - - 0 27"]
 [SetUp "1"]
 
-27. Rxe1 Qf2+ 28. Kh1 Qxe1# *
+27... Qf2+ 28. Kh1 Qxe1# *

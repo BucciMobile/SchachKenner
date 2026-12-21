@@ -10,9 +10,9 @@
 [Rating "929"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/bhOX8hGu/black#92"]
-[Solution "b2f2 g3g4"]
-[SolutionSAN "Rxf2 g4#"]
-[FEN "8/6R1/7p/3n3k/8/4P1PK/1r3P1P/8 b - - 1 46"]
+[Solution "g3g4"]
+[SolutionSAN "g4#"]
+[FEN "8/6R1/7p/3n3k/8/4P1PK/5r1P/8 w - - 0 47"]
 [SetUp "1"]
 
-46... Rxf2 47. g4# *
+47. g4# *

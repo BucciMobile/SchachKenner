@@ -10,9 +10,9 @@
 [Rating "1459"]
 [Themes "endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/W2DIwZFp/black#66"]
-[Solution "f4e5 d6f7"]
-[SolutionSAN "Ke5 Nf7#"]
-[FEN "r6r/p7/3Npp1p/3p4/q4kQ1/5P2/5P1P/6K1 b - - 7 33"]
+[Solution "d6f7"]
+[SolutionSAN "Nf7#"]
+[FEN "r6r/p7/3Npp1p/3pk3/q5Q1/5P2/5P1P/6K1 w - - 8 34"]
 [SetUp "1"]
 
-33... Ke5 34. Nf7# *
+34. Nf7# *

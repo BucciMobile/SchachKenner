@@ -10,9 +10,9 @@
 [Rating "672"]
 [Themes "attackingF2F7 mate mateIn1 oneMove opening"]
 [GameUrl "https://lichess.org/game/5lGJVCDJ/black#24"]
-[Solution "c7b6 f3f7"]
-[SolutionSAN "cxb6 Qxf7#"]
-[FEN "r2qk2r/2pnppb1/pNbp2pp/8/2B1P3/5Q2/PPP2PPP/R1B1K2R b KQkq - 0 12"]
+[Solution "f3f7"]
+[SolutionSAN "Qxf7#"]
+[FEN "r2qk2r/3nppb1/ppbp2pp/8/2B1P3/5Q2/PPP2PPP/R1B1K2R w KQkq - 0 13"]
 [SetUp "1"]
 
-12... cxb6 13. Qxf7# *
+13. Qxf7# *

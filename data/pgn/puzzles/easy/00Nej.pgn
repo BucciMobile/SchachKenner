@@ -10,9 +10,9 @@
 [Rating "1007"]
 [Themes "crushing endgame fork long"]
 [GameUrl "https://lichess.org/game/P5XLEtLV/black#66"]
-[Solution "f6e5 d1d8 g8h7 g3d3 e6g6 d3e2"]
-[SolutionSAN "Be5 Rd8+ Kh7 Qd3+ Qg6 Qxe2"]
-[FEN "6k1/1p3pp1/pB2qb1p/2P5/1P6/6QP/4r1P1/3R3K b - - 4 33"]
+[Solution "d1d8 g8h7 g3d3 e6g6 d3e2"]
+[SolutionSAN "Rd8+ Kh7 Qd3+ Qg6 Qxe2"]
+[FEN "6k1/1p3pp1/pB2q2p/2P1b3/1P6/6QP/4r1P1/3R3K w - - 5 34"]
 [SetUp "1"]
 
-33... Be5 34. Rd8+ Kh7 35. Qd3+ Qg6 36. Qxe2 *
+34. Rd8+ Kh7 35. Qd3+ Qg6 36. Qxe2 *

@@ -10,9 +10,9 @@
 [Rating "1169"]
 [Themes "endgame hookMate master masterVsMaster mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/lYqXJGY8#47"]
-[Solution "g2f3 f8f3"]
-[SolutionSAN "Bxf3 Rxf3#"]
-[FEN "5rk1/p6p/6p1/4p3/1pNnP3/1P1PKrP1/P1PR2BP/8 w - - 7 24"]
+[Solution "f8f3"]
+[SolutionSAN "Rxf3#"]
+[FEN "5rk1/p6p/6p1/4p3/1pNnP3/1P1PKBP1/P1PR3P/8 b - - 0 24"]
 [SetUp "1"]
 
-24. Bxf3 Rxf3# *
+24... Rxf3# *

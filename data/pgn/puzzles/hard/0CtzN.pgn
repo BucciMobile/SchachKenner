@@ -10,9 +10,9 @@
 [Rating "1742"]
 [Themes "endgame mate mateIn2 sacrifice short"]
 [GameUrl "https://lichess.org/game/RWdEJ6SW/black#66"]
-[Solution "e4d3 h5h6 g7h6 h2h6"]
-[SolutionSAN "exd3 Qxh6+ gxh6 Rxh6#"]
-[FEN "3r2rk/pp4p1/2p2PPp/4q1PQ/4p3/3P4/P1P3KR/8 b - - 2 33"]
+[Solution "h5h6 g7h6 h2h6"]
+[SolutionSAN "Qxh6+ gxh6 Rxh6#"]
+[FEN "3r2rk/pp4p1/2p2PPp/4q1PQ/8/3p4/P1P3KR/8 w - - 0 34"]
 [SetUp "1"]
 
-33... exd3 34. Qxh6+ gxh6 35. Rxh6# *
+34. Qxh6+ gxh6 35. Rxh6# *

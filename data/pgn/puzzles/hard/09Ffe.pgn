@@ -10,9 +10,9 @@
 [Rating "2349"]
 [Themes "advancedPawn crushing defensiveMove endgame short"]
 [GameUrl "https://lichess.org/game/EpayYpDn#91"]
-[Solution "h3h4 d3d2 g3g1 b4c2"]
-[SolutionSAN "h4 d2 Rg1 Nc2"]
-[FEN "8/8/8/1p2k3/1n6/1P1p2RP/7K/8 w - - 0 46"]
+[Solution "d3d2 g3g1 b4c2"]
+[SolutionSAN "d2 Rg1 Nc2"]
+[FEN "8/8/8/1p2k3/1n5P/1P1p2R1/7K/8 b - - 0 46"]
 [SetUp "1"]
 
-46. h4 d2 47. Rg1 Nc2 *
+46... d2 47. Rg1 Nc2 *

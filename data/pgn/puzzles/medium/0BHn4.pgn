@@ -10,9 +10,9 @@
 [Rating "1362"]
 [Themes "advantage endgame short"]
 [GameUrl "https://lichess.org/game/InGDnY3w/black#86"]
-[Solution "e2g2 b7g2 d2g2 h2g2"]
-[SolutionSAN "Rxg2+ Qxg2 Rxg2+ Kxg2"]
-[FEN "8/pQ6/6nk/8/2pP2P1/1PP5/P2rr1NK/8 b - - 0 43"]
+[Solution "b7g2 d2g2 h2g2"]
+[SolutionSAN "Qxg2 Rxg2+ Kxg2"]
+[FEN "8/pQ6/6nk/8/2pP2P1/1PP5/P2r2rK/8 w - - 0 44"]
 [SetUp "1"]
 
-43... Rxg2+ 44. Qxg2 Rxg2+ 45. Kxg2 *
+44. Qxg2 Rxg2+ 45. Kxg2 *

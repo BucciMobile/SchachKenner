@@ -10,9 +10,9 @@
 [Rating "427"]
 [Themes "backRankMate endgame mate mateIn1 oneMove"]
 [GameUrl "https://lichess.org/game/L60WrIUZ/black#56"]
-[Solution "h8e8 f7e8"]
-[SolutionSAN "Rxe8 Qxe8#"]
-[FEN "1k2R2r/ppp2Q2/8/6pp/1B1p1p2/P6P/2q2PP1/6K1 b - - 1 28"]
+[Solution "f7e8"]
+[SolutionSAN "Qxe8#"]
+[FEN "1k2r3/ppp2Q2/8/6pp/1B1p1p2/P6P/2q2PP1/6K1 w - - 0 29"]
 [SetUp "1"]
 
-28... Rxe8 29. Qxe8# *
+29. Qxe8# *
