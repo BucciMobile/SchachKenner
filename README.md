@@ -45,6 +45,20 @@ proof in [`licenses/`](licenses/).
 >
 > ♞ **New!** [**Daily puzzles — 3 per day, rotating at 00:00 UTC**](https://BucciMobile.github.io/SchachKenner/puzzles.html) — **9,000 curated puzzles** (easy / medium / hard, CC0), solvable on the board and copyable as PNG 📱
 
+## ♞ Play & learn — the SchachKenner platforms
+
+Besides this CC0 resource collection, we run our own **hosted SchachKenner services** (self-hosted, privacy-friendly: PoW captcha instead of Google, cookieless first-party analytics):
+
+| Platform | What you can do there | Link |
+|---|---|---|
+| **SchachKenner (web)** | Play against friends or the community in your browser — ELO rating, stats, tournaments, game replays | [schachkenner.de](https://schachkenner.de) |
+| **Discord bot** | Challenges via slash commands, boards rendered as images in DMs/threads, moves by click or command — add the bot from the homepage | [schachkenner.de](https://schachkenner.de) |
+| **Daily challenge** | 3 new chess puzzles every day (from lichess, CC0), rotating at 00:00 UTC | [challenge.schachkenner.de](https://challenge.schachkenner.de) |
+| **Quick play** | Instant anonymous game via a shareable code — no account needed, game auto-deleted after 48 h | [now.schachkenner.de](https://now.schachkenner.de) |
+| **Fun variants** | Chess variants & fun modes, optional login | [fun.schachkenner.de](https://fun.schachkenner.de) |
+| **Learn** | Interactive opening lessons with a coach (watch – explain – imitate – practise, spaced repetition) — free to start | [learn.schachkenner.de](https://learn.schachkenner.de) |
+
+
 ## <img src="assets/img/pieces/livius/wb.svg" width="20" alt="bishop"> AI transparency
 
 This repository is curated **with AI assistance** (Mistral Vibe) — openly, because we
