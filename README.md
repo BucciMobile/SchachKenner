@@ -45,19 +45,18 @@ proof in [`licenses/`](licenses/).
 >
 > ♞ **New!** [**Daily puzzles — 3 per day, rotating at 00:00 UTC**](https://BucciMobile.github.io/SchachKenner/puzzles.html) — **9,000 curated puzzles** (easy / medium / hard, CC0), solvable on the board and copyable as PNG 📱
 
-## ♞ Play & learn — the SchachKenner platforms
+## <img src="assets/img/pieces/livius/wn.svg" width="20" alt="knight"> Play & learn — the SchachKenner platforms
 
-Besides this CC0 resource collection, we run our own **hosted SchachKenner services** (self-hosted, privacy-friendly: PoW captcha instead of Google, cookieless first-party analytics):
+Besides this CC0 resource collection, we run our own **hosted SchachKenner services** — self-hosted and privacy-friendly (PoW captcha instead of Google, cookieless first-party analytics):
 
-| Platform | What you can do there | Link |
-|---|---|---|
-| **SchachKenner (web)** | Play against friends or the community in your browser — ELO rating, stats, tournaments, game replays | [schachkenner.de](https://schachkenner.de) |
-| **Discord bot** | Challenges via slash commands, boards rendered as images in DMs/threads, moves by click or command — add the bot from the homepage | [schachkenner.de](https://schachkenner.de) |
-| **Daily challenge** | 3 new chess puzzles every day (from lichess, CC0), rotating at 00:00 UTC | [challenge.schachkenner.de](https://challenge.schachkenner.de) |
-| **Quick play** | Instant anonymous game via a shareable code — no account needed, game auto-deleted after 48 h | [now.schachkenner.de](https://now.schachkenner.de) |
-| **Fun variants** | Chess variants & fun modes, optional login | [fun.schachkenner.de](https://fun.schachkenner.de) |
-| **Learn** | Interactive opening lessons with a coach (watch – explain – imitate – practise, spaced repetition) — free to start | [learn.schachkenner.de](https://learn.schachkenner.de) |
-
+<div>
+<div align="center" style="display:inline-block;vertical-align:top;width:31%;min-width:210px;margin:6px;padding:16px 12px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;"><a href="https://schachkenner.de"><img src="assets/img/pieces/livius/wr.svg" width="34" alt=""></a><br><b style="font-size:1.02em;">SchachKenner web</b><br><span style="font-size:.88em;opacity:.75;">Play against friends or the community in your browser — ELO, stats, tournaments, replays</span><br><a href="https://schachkenner.de" style="font-weight:600;">schachkenner.de ↗</a></div>
+<div align="center" style="display:inline-block;vertical-align:top;width:31%;min-width:210px;margin:6px;padding:16px 12px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;"><a href="https://schachkenner.de"><img src="assets/img/pieces/livius/wn.svg" width="34" alt=""></a><br><b style="font-size:1.02em;">Discord bot</b><br><span style="font-size:.88em;opacity:.75;">Challenges via slash commands, boards as images in DMs/threads, moves by click — add the bot from the homepage</span><br><a href="https://schachkenner.de" style="font-weight:600;">schachkenner.de ↗</a></div>
+<div align="center" style="display:inline-block;vertical-align:top;width:31%;min-width:210px;margin:6px;padding:16px 12px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;"><a href="https://challenge.schachkenner.de"><img src="assets/img/pieces/livius/wp.svg" width="34" alt=""></a><br><b style="font-size:1.02em;">Daily challenge</b><br><span style="font-size:.88em;opacity:.75;">3 new puzzles every day (lichess, CC0), rotating at 00:00 UTC</span><br><a href="https://challenge.schachkenner.de" style="font-weight:600;">challenge.schachkenner.de ↗</a></div>
+<div align="center" style="display:inline-block;vertical-align:top;width:31%;min-width:210px;margin:6px;padding:16px 12px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;"><a href="https://now.schachkenner.de"><img src="assets/img/pieces/livius/wq.svg" width="34" alt=""></a><br><b style="font-size:1.02em;">Quick play</b><br><span style="font-size:.88em;opacity:.75;">Instant anonymous game via a shareable code — no account, auto-deleted after 48 h</span><br><a href="https://now.schachkenner.de" style="font-weight:600;">now.schachkenner.de ↗</a></div>
+<div align="center" style="display:inline-block;vertical-align:top;width:31%;min-width:210px;margin:6px;padding:16px 12px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;"><a href="https://fun.schachkenner.de"><img src="assets/img/pieces/livius/wb.svg" width="34" alt=""></a><br><b style="font-size:1.02em;">Fun variants</b><br><span style="font-size:.88em;opacity:.75;">Chess variants & fun modes, optional login</span><br><a href="https://fun.schachkenner.de" style="font-weight:600;">fun.schachkenner.de ↗</a></div>
+<div align="center" style="display:inline-block;vertical-align:top;width:31%;min-width:210px;margin:6px;padding:16px 12px;border:1px solid #d0d7de;border-radius:12px;background:#f6f8fa;"><a href="https://learn.schachkenner.de"><img src="assets/img/pieces/livius/wk.svg" width="34" alt=""></a><br><b style="font-size:1.02em;">Learn</b><br><span style="font-size:.88em;opacity:.75;">Interactive opening lessons with a coach — watch, explain, imitate, practise — free to start</span><br><a href="https://learn.schachkenner.de" style="font-weight:600;">learn.schachkenner.de ↗</a></div>
+</div>
 
 ## <img src="assets/img/pieces/livius/wb.svg" width="20" alt="bishop"> AI transparency
 
