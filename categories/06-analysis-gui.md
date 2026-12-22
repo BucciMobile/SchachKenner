@@ -22,4 +22,5 @@ Free desktop/web tools to analyze games with engines, manage databases and run e
 | Arena | Win/Linux | Engine GUI with books, Chess960, DGT board support | Free | http://www.playwitharena.de/ |
 | Cute Chess | Win/macOS/Linux | Run engine tournaments/matches (CLI + GUI), SPRT testing | Open source (GPL-3.0) | https://github.com/cutechess/cutechess |
 | En Croissant | Win/macOS/Linux | Repertoire preparation + opening explorer + game DB | Open source (GPL-3.0) | https://encroissant.org/ |
+| 8th Rank | Win/macOS/Linux/Android | Trainer: lessons, offline puzzles, Stockfish analysis with mistakes explained in plain words, live classes for teachers | Open source (GPL-3.0) | https://8thrank.app/ · https://github.com/Abhiraj-Tulsyan/eighth-rank |
 | ChessBase / Fritz | Win/macOS | Commercial reference tools | Commercial — link only | https://en.chessbase.com/ |
